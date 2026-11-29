@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:17:02+00:00",
+ "updated": "2026-11-29T03:17:01+00:00",
  "mode": "paper",
  "capital": 100000,
  "forward_start": "2026-11-13",
@@ -7,9 +7,9 @@
  "fund": {
   "value": 98443.02,
   "total": -0.01557,
-  "days": 14,
+  "days": 15,
   "ann": null,
-  "vol": 0.1712,
+  "vol": 0.165,
   "maxdd": -0.04169,
   "dd": -0.01557,
   "sharpe": null,
@@ -22,9 +22,9 @@
  "twin": {
   "value": 98443.02,
   "total": -0.01557,
-  "days": 14,
+  "days": 15,
   "ann": null,
-  "vol": 0.1712,
+  "vol": 0.165,
   "maxdd": -0.04169,
   "dd": -0.01557,
   "sharpe": null,
@@ -35,9 +35,9 @@
    "label": "SPY buy-and-hold",
    "value": 97104.83,
    "total": -0.02895,
-   "days": 14,
+   "days": 15,
    "ann": null,
-   "vol": 0.354,
+   "vol": 0.3412,
    "maxdd": -0.0803,
    "dd": -0.02895,
    "sharpe": null,
@@ -47,9 +47,9 @@
    "label": "60/40: 60% SPY, 40% AGG, rebalanced monthly",
    "value": 98693.2,
    "total": -0.01307,
-   "days": 14,
+   "days": 15,
    "ann": null,
-   "vol": 0.1993,
+   "vol": 0.1921,
    "maxdd": -0.04424,
    "dd": -0.01307,
    "sharpe": null,
@@ -59,25 +59,25 @@
    "label": "Cash / T-bills (BIL)",
    "value": 100091.97,
    "total": 0.00092,
-   "days": 14,
+   "days": 15,
    "ann": null,
-   "vol": 0.0034,
+   "vol": 0.0033,
    "maxdd": -0.00039,
-   "dd": 0.0,
+   "dd": -0.0,
    "sharpe": null,
    "live_value": 100091.97
   },
   "btc": {
    "label": "BTC buy-and-hold",
-   "value": 90831.69,
-   "total": -0.09168,
-   "days": 14,
+   "value": 90282.34,
+   "total": -0.09718,
+   "days": 15,
    "ann": null,
-   "vol": 0.3609,
+   "vol": 0.3478,
    "maxdd": -0.10368,
-   "dd": -0.09168,
+   "dd": -0.09718,
    "sharpe": null,
-   "live_value": 91095.18
+   "live_value": 90233.53
   }
  },
  "sleeves": [
@@ -91,9 +91,9 @@
    "metrics": {
     "value": 24313.51,
     "total": -0.02746,
-    "days": 14,
+    "days": 15,
     "ann": null,
-    "vol": 0.3573,
+    "vol": 0.3444,
     "maxdd": -0.07499,
     "dd": -0.02746,
     "sharpe": null
@@ -104,7 +104,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [
     {
      "sym": "DBC",
@@ -157,9 +157,9 @@
    "metrics": {
     "value": 19849.63,
     "total": -0.00752,
-    "days": 14,
+    "days": 15,
     "ann": null,
-    "vol": 0.1031,
+    "vol": 0.0994,
     "maxdd": -0.02306,
     "dd": -0.00752,
     "sharpe": null
@@ -170,7 +170,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [
     {
      "sym": "AGG",
@@ -224,9 +224,9 @@
    "metrics": {
     "value": 14747.1,
     "total": -0.01686,
-    "days": 14,
+    "days": 15,
     "ann": null,
-    "vol": 0.2184,
+    "vol": 0.2106,
     "maxdd": -0.0634,
     "dd": -0.01686,
     "sharpe": null
@@ -237,7 +237,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [
     {
      "sym": "QUAL",
@@ -290,9 +290,9 @@
    "metrics": {
     "value": 14695.08,
     "total": -0.02033,
-    "days": 14,
+    "days": 15,
     "ann": null,
-    "vol": 0.1542,
+    "vol": 0.1488,
     "maxdd": -0.03666,
     "dd": -0.02033,
     "sharpe": null
@@ -303,7 +303,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [
     {
      "sym": "GLD",
@@ -347,9 +347,9 @@
    "metrics": {
     "value": 9837.7,
     "total": -0.01623,
-    "days": 14,
+    "days": 15,
     "ann": null,
-    "vol": 0.1644,
+    "vol": 0.1586,
     "maxdd": -0.03315,
     "dd": -0.01623,
     "sharpe": null
@@ -360,7 +360,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [],
    "pending": false,
    "targets": {},
@@ -384,7 +384,7 @@
    "metrics": {
     "value": 10000.0,
     "total": 0.0,
-    "days": 14,
+    "days": 15,
     "ann": null,
     "vol": 0.0,
     "maxdd": 0.0,
@@ -397,7 +397,7 @@
    "fees": 0.0,
    "divs": 0.0,
    "p_beat": null,
-   "verdict": "unproven (15 of 126 days)",
+   "verdict": "unproven (16 of 126 days)",
    "positions": [],
    "pending": false,
    "targets": {},
@@ -488,6 +488,11 @@
     "2026-11-27",
     98443.02,
     0.9844302
+   ],
+   [
+    "2026-11-28",
+    98443.02,
+    0.9844302
    ]
   ],
   "twin": [
@@ -563,6 +568,11 @@
    ],
    [
     "2026-11-27",
+    98443.02,
+    0.9844302
+   ],
+   [
+    "2026-11-28",
     98443.02,
     0.9844302
    ]
@@ -642,6 +652,11 @@
     "2026-11-27",
     97104.83,
     0.97104827
+   ],
+   [
+    "2026-11-28",
+    97104.83,
+    0.97104825
    ]
   ],
   "6040": [
@@ -719,6 +734,11 @@
     "2026-11-27",
     98693.2,
     0.98693187
+   ],
+   [
+    "2026-11-28",
+    98693.2,
+    0.98693184
    ]
   ],
   "bil": [
@@ -796,6 +816,11 @@
     "2026-11-27",
     100091.97,
     1.00091971
+   ],
+   [
+    "2026-11-28",
+    100091.97,
+    1.00091966
    ]
   ],
   "btc": [
@@ -873,6 +898,11 @@
     "2026-11-27",
     90831.69,
     0.9083167
+   ],
+   [
+    "2026-11-28",
+    90282.34,
+    0.90282317
    ]
   ]
  },
@@ -3981,7 +4011,7 @@
   "last_complete": {
    "AGG": "2026-11-27",
    "BIL": "2026-11-27",
-   "BTC-USD": "2026-11-27",
+   "BTC-USD": "2026-11-28",
    "DBC": "2026-11-27",
    "EEM": "2026-11-27",
    "EFA": "2026-11-27",
@@ -3998,16 +4028,16 @@
   },
   "flags": [],
   "spy_last": "2026-11-27",
-  "btc_last": "2026-11-27"
+  "btc_last": "2026-11-28"
  },
  "compare": [
   {
    "name": "News paper book (local model reads headlines)",
    "basis": "$10,000 paper, ETF calls",
-   "pnl": 224.58,
-   "vs": -347.81,
+   "pnl": 160.89,
+   "vs": -236.3,
    "vs_label": "same dollars in SPY",
-   "note": "22 settled so far; updated 2026-11-27 09:06"
+   "note": "25 settled so far; updated 2026-11-28 09:05"
   },
   {
    "name": "Crypto twins up/down paper (Darios, Satya, Jarons Twin)",
@@ -4024,7 +4054,7 @@
    "meeting_close": "2026-12-09T18:55:00Z",
    "implied_rate": 4.2425,
    "strikes": 11,
-   "at": "2026-11-28T03:17:08+00:00"
+   "at": "2026-11-29T03:17:09+00:00"
   },
   "open": null,
   "closed": [],
@@ -4033,13 +4063,13 @@
   "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
  },
  "tuner": {
-  "at": "2026-11-28T03:17:08+00:00",
+  "at": "2026-11-29T03:17:09+00:00",
   "called": true,
   "by": "deepseek:deepseek-flash",
-  "tokens": 1544,
+  "tokens": 1549,
   "decision": "hold",
   "asked": "hold",
-  "note": "Only 14 forward days of noisy data and no data flags, so I'm holding the config unchanged rather than churning against the frozen twin.",
+  "note": "Only 15 forward days of noisy data and no sleeve is clearly breaking down, so I'm holding all weights and vol targets to avoid churn against the frozen twin.",
   "accepted": [],
   "rejected": []
  },

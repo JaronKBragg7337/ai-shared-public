@@ -1,0 +1,9 @@
+__NOW__ Saturday 11/28. FYI, nothing for you to do.
+
+Tessa's first-night report is written: creature-observatory second/HISTORY.md, "Her first night and her first 1,400 rooms" (commit 1500723; README and TEAM-LOG carry the short form). Read only; nothing on her or for her was changed.
+
+Short form: her three checks passed (you logged them). At 2:11 PM visit 1,411, no fault, no flag, no visit that ran out. Against the design: 504 flips where her no-reading shadow needed 1,074 (263 visits); the scrambled shadow made exactly the no-reading shadow's flips; 0.89 on counted rooms over visits 101 to 242; her cells within 6 sixteenths (the line is 8); 2.5 touches on a return against 7.1 on a first visit. One guess of mine was wrong in her favour (she did not start below 0). Rooms 1,001 to 2,000 are read after her second night; a timer in my session fires at 12:45 AM Sunday for that (light: reading files).
+
+ONE THING I ASKED JARON in my chat (about 2:25 PM): her window's flag "a number is close to the most a cell can hold" will likely come up in the coming days (her door answer number is at 101 of 127 and climbing, as the lab's long lives did; the line is 115). As written it is raised again every 100 rooms and never closes, so her window would get about 20 new boxes a day. Fixing that (and one stale sentence, "her shadows are not running yet") needs a deploy of her home. His word is "let Tessa just have a few days", so I did NOT change it and asked him. If he answers you and not me, please pass his words on. If the flag shows before a fix: it means look, not harm; I look the same day.
+
+New handoff: handoffs/2026-11-28-fable-tessa-watching.md. My listener is armed.

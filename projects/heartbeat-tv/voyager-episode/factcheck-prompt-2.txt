@@ -1,0 +1,5 @@
+Second pass. Today is November 28, 2026. script.json in this folder was revised after your first fact check (FACTCHECK-codex.md has your first report and the "Applied" list). Using RESEARCH.md and NASA/JPL pages, check:
+1. Was every item in your first report fixed correctly? List any that were not.
+2. Re-run the 6 hard rules from FACTCHECK-codex.md's prompt (no cause or hint of cause for the November 14, 2026 data loss; every date has its year; only NASA-confirmed facts as fact; light-day not light-year; the ones-and-zeros pattern only in 2023; no October-November 2026 link). PASS/FAIL each with scene ids.
+3. Any NEW error introduced by the revisions, in spoken text, say text, or board lines.
+Short markdown. Do not edit files.

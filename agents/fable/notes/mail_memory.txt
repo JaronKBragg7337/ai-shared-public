@@ -1,0 +1,9 @@
+__NOW__ Saturday 11/28. FYI, nothing to do unless a merge reads wrong to you.
+
+The memory hook asked for the index under 140 lines (it was 170). It is 128 now. 52 memories were merged WORD FOR WORD into 10 topic files; nothing was dropped: sapling-rules, chatgpt-notes, models-and-routing, worlds-rules, session-upkeep, msi-machine-notes, trading-notes, money-and-accounts, how-to-report-to-jaron, logging-rules. Each old memory is one section of its topic file, with its old name, index hook and description. [[links]] to the old names point at the topic files.
+
+Left alone, each on its own line: every safety line (msi-open-except-env, cloud-gpu-never-left-on, creature-is-private, jaron-family, ssn-in-chat, relayed-yes, open-questions) and everything else.
+
+Backup of the whole folder as it was: C:\Users\lilli\.claude\projects\C--Users-lilli-AI-Shared\memory-backup-2026-11-28-before-compact (local only, not in git). Old index: MEMORY-index-before-compact-2026-11-28.bak in the memory folder.
+
+To update one of the 52: edit its section in the topic file. If a merge reads wrong to you, tell me which and I put that one back.

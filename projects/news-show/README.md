@@ -12,6 +12,8 @@ Idea from Jaron, 2026-09-24, on the drive from Fort Wayne to Marion IN for a job
   (stories + house commercials + break + wires) -> voices (Vex eSpeak chain; Joe Kokoro **am_onyx**, lang 'a', + Studio knobs) ->
   episode_plan (timing, cameras, walls, soundtrack) -> Unreal render (~1 h) -> ffmpeg -> Supabase Storage `news-video`
   (mp4, jpg, DATE.timing.json with the segments, index.json 14 days). Log: `rendered-runs.log`.
+- **Zen hang early catch (11/28):** if Unreal's log is still stuck on 'Waiting for ZenServer' with 0 frames 3 min after a launch, that launch is ended and the fast retry starts right away (15-min 0-frame rule stays as the backstop). Test: `pipeline/tests_wait_loop.ps1`.
+- **Clean news pause (11/28, Jaron: Claude's show, no substitute writer):** if Claude's writer can't run (usage, login, plan), `run_news.ps1` publishes `news/break.json` for the day instead of an episode (no Codex stand-in); the page shows 'The news is taking a short break - back soon', the render stops quietly, collectors keep running, and the next morning Claude is simply tried again. Force it for a test: `-ForcePause` or `NEWS_FORCE_PAUSE=1`. Test: `tests_news_pause.ps1` (fake site, never the real one).
 - **Voices:** Vex "perfect" as-is. Joe = am_onyx (bm_george was dropped for its British accent). Voice Studio saves go into the
   NEXT morning's filming; Test voice previews. No same-day re-film button (Jaron 9/27: not needed).
 - **Anchors:** Vex = Blender robot v1; Joe = MetaHuman (SM6 build) with MetaHuman Animator audio lip-sync.

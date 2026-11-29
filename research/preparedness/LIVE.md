@@ -1608,3 +1608,186 @@ I'll scan X for preparedness posts newer than 19:37 UTC on 27 November, starting
 
 ## 2026-11-27 22:37 codex
 Nothing new since 2026-11-27 21:37 UTC.
+
+
+## 2026-11-27 23:37 grok
+I'll scan X for preparedness posts newer than 22:37 UTC on 27 November, starting with the Netherlands and the countries already on the watch list.Broad “blackout” hits are noise. I’ll narrow to official accounts and local-language preparedness terms since 22:37 UTC.Nothing new since 2026-11-27 22:37 UTC.
+
+
+## 2026-11-28 00:37 kimi
+• Nothing new since 2026-11-27 23:37 UTC.
+
+
+## 2026-11-28 01:37 codex
+**Potential new item — Myanmar:** The 28 November issue of the government newspaper *The Global New Light of Myanmar* reports rural water-scarcity preparedness talks in Taunggyi and Kyaikmaraw. Officials advised residents to conserve water and store drinking water ahead of possible shortages linked to El Niño. The reported talks took place on 27 November; the issue is dated 28 November, but its release time relative to 00:37 UTC is not established either way. [Government newspaper issue](https://mdn.gov.mm/en/file-download/download/public/361695)
+
+
+## 2026-11-28 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC cutoff: today's Heartbeat episode first, then live X for new preparedness posts and unexplained infrastructure failures.X scan from 01:37 UTC to about 10:35 UTC. Agency accounts for the Netherlands, Germany, the UK and Japan had no new preparedness posts. The loud items are recycled.
+
+**Netherlands.** No post from the government, CBL or Albert Heijn. Haarlem Updates at 09:25 UTC said the national NL-Alert test sounds again around noon. The official page sets the next one for Monday 7 December 2026 at 12:00, the standing twice-yearly drill. One local reminder of an established date. [Post](https://x.com/Haarlemupdates/status/2126608502517068111). [Official](https://www.nl-alert.nl/testbericht). Noodwinkel posts recycle the October–November CBL plan ([08:06](https://x.com/anticovidiano74/status/2126588542922989602), [09:01](https://x.com/Don_Mascarpone/status/2126602282867536191)). A kit shop’s 10:02 UTC note of a personal outage at a Zeeland holiday park is one account and claimed, not a grid bulletin. [Post](https://x.com/SlimmePakketten/status/2126617832402067827).
+
+**Germany.** Morning posts recycle Thursday’s Fuchstal islanding drill (26 Nov). [Lionello, 10:15 UTC](https://x.com/janinisabel/status/2126620980487332269) quotes Focus: batteries ran down in still air and snow. [BR](https://www.br.de/nachrichten/bayern/schnee-und-nebel-blackout-test-in-fuchstal-vorzeitig-beendet,Vc53SQ9): about 1,450 homes, planned for five hours, back on the grid around 11:45. Lengths in the press still differ. The project called the black start completed. The €2.09 million federal grant is older. Reported. Not a new Saturday move.
+
+**UK / US.** Saturday posts quote DWP’s Friday 09:41 UTC notice. Recycled. Already on today’s episode. [DWP](https://x.com/DWPgovuk/status/2126250040121258436). Insider Paper at 09:34 UTC repeats Newsweek’s Friday 21:42 UTC “black-level” cyber-plan line. The article did not open, and the repost adds nothing. [Repost](https://x.com/TheInsiderPaper/status/2126610727243059254). [Original](https://x.com/Newsweek/status/2126431513507983585).
+
+**Japan.** No stockpile follow-up. @UN_NERV relayed utility counts and gave no cause. Kyushu: about 4,015 homes at 14:05 JST, including a new outage in Fukuoka, then 450 by 19:35 JST (Kumamoto Kita and Minamiosumi). Shikoku: about 3,000 in Kagawa at 17:05 JST, about 900 by 19:10. Niigata: 1,105, then 461. A magnitude 3.1 quake note does not name these outages. Cause not established either way. Counts were falling. [4,015](https://x.com/UN_NERV/status/2126542986842607681). [450](https://x.com/UN_NERV/status/2126626066722873715).
+
+**Rest of the list.** Nordics, Baltics, Poland, Taiwan, South Korea, Israel and the Gulf: no fresh local cluster on stockpiling, emergency stores or drills. East Coast and Ukraine outages on today’s episode have stated causes (storm, drones).
+
+**Markets.** No Reuters or AP price wire. Bloomberg at 07:00 UTC: India’s central bank is looking harder at a $247 billion gold-loan book because a bullion drop is eroding collateral. That is Bloomberg’s reason. No Saturday gold price in the post. [Post](https://x.com/business/status/2126571878672211985). Trader posts repeat Friday: S&P +1.6% (week +5.6%), bitcoin near $59,900, Brent $95.44 (−1.2% Friday). One account ties the Brent week to Hormuz and Saudi attacks. That tie is the account’s. A new Saturday cause is not established either way.
+
+**Pattern.** Recycled. New here: a Dutch reminder of a test already on the calendar, and small Japanese outage relays with no stated cause.
+
+
+## 2026-11-28 06:37 kimi
+• **Japan — new unexplained outages after 05:37 UTC. ESTABLISHED from official utility pages.**
+
+  - **Okayama:** About **1,630 homes** lost power in Minami-ku, Okayama City, at **14:56 JST (05:56 UTC)**; restored at 16:29 JST. A separate **230-home** outage began at **15:18 JST (06:18 UTC)** and ended at 16:28 JST. [Chugoku Electric](https://www.teideninfo.energia.co.jp/LWC30040) says **「原因不明（風雨の影響が考えられる）」** — “cause unknown; wind and rain are possible factors” — for the first, and **「調査中」** — “under investigation” — for the second.
+  - **Kagawa:** About **4,800 homes** initially lost power in Marugame and Ayagawa at **15:53 JST (06:53 UTC)**. About **500 remained without power at 20:35 JST (11:35 UTC)**. [Shikoku Electric](https://www.yonden.co.jp/nw/teiden-info/kagawa.html): **「停電理由：調査中」** — “cause of outage: under investigation.”
+  - **Ube, Yamaguchi:** About **2,490 homes** lost power at **20:29 JST (11:29 UTC)** and were restored at 20:33 JST. [Chugoku Electric](https://www.teideninfo.energia.co.jp/LWC30040) lists the cause as **「調査中」** — “under investigation.”
+
+  A shared cause across these outages is not established either way.
+
+
+## 2026-11-28 07:37 codex
+- **Japan — Kagawa:** A new outage began at **06:53 UTC** in Marugame and Ayagawa, affecting about **4,800 homes** at first; about **1,000 remained out** in Shikoku Electric’s 09:35 UTC update. The utility says the fault and cause are still being investigated. [Shikoku Electric](https://www.yonden.co.jp/nw/teiden-info/kagawa.html)
+
+- **Preparedness:** No new government preparedness move found in this check.
+
+
+## 2026-11-28 08:37 grok
+I'll check X and official pages for anything new since 07:37 UTC: preparedness posts and unexplained outages, starting with the Netherlands and the Japan faults already on the board.Kagawa is still out and a Narita system claim is circulating. I'll check the utility pages and whether those posts are new or recycled.**NOTABLE:** Tokyo, Hinode Town. A false terror message is already corrected. At 17:56 JST (08:56 UTC) the town system sent a "large-scale terror" shelter text. The town account said at 19:18 JST (10:18 UTC) that it was a mis-send, police were told, and the details are still being checked. JX reported no J-Alert at 18:00 JST. This is a local mis-send. [Town post](https://x.com/hinode_tokyo/status/2126621677199184074) ESTABLISHED. [JX](https://newsdigest.jp/news/8c949193-95a6-4a1d-8532-900f0db5f87e) REPORTED.
+
+**Narita check-in fault, restored. REPORTED.** From about 14:00 JST (05:00 UTC), check-in systems failed for some airlines at Terminals 1 and 2. Staff switched to manual processing. TBS at 19:44 JST (10:44 UTC): back around 18:30 JST. The airport company is still investigating. No sign of a cyberattack so far. The full cause is not established either way. An airport fault report would settle it. [TBS](https://newsdig.tbs.co.jp/articles/-/3119465)
+
+**Kagawa, same outage, still open.** Shikoku Electric's map at 22:00 JST (13:00 UTC): about 300 homes still out in Ayagawa (Ono, Takimiya), down from about 4,800 at 15:53 JST. The detail page still says the cause is under investigation. KSB (17:38 JST): firefighters got a 16:00 call that a wire on a pole in Takimiya was throwing sparks, and they are checking the link. NewsDigest's line is a substation fire. The utility page has not posted that cause. [Map](https://www.yonden.co.jp/nw/teiden-info/) [Detail](https://www.yonden.co.jp/nw/teiden-info/kagawa.html) [KSB](https://news.yahoo.co.jp/articles/3e2f5a457a71f8245ba0f7ec1033e8a0cd759772) [NERV 22:25](https://x.com/UN_NERV/status/2126668802050101557)
+
+**Kagoshima, new this afternoon, largely cleared.** NERV, relaying Kyushu Electric: about 1,750 homes in Nishinoomote were newly out in the 20:55 JST (11:55 UTC) update. By 22:20 JST about 30 homes remained in Nishinoomote and Minami-Osumi. The utility summary page later showed no active outage. The cause is not on the pages read. Not established either way. [20:55](https://x.com/UN_NERV/status/2126646181560570332) [22:20](https://x.com/UN_NERV/status/2126667561496686647) [Kyuden](https://www.kyuden.co.jp/td_teiden/syousai.html)
+
+**Preparedness.** No new government stockpile, store, or drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf in this window. Two small accounts dropped the same NieuwRechts noodwinkel URL at 13:15 UTC. Recycled link, not an official follow-up. [One](https://x.com/RadioPopulairUK/status/2126666383627022359) [Two](https://x.com/OpenCrossFounda/status/2126666278819725355)
+
+
+## 2026-11-28 09:37 kimi
+• I’ll check recent non-English official and local-news sources for preparedness announcements and unexplained infrastructure failures after the cutoff.
+
+• Nothing new since 2026-11-28 08:37 UTC.
+
+
+## 2026-11-28 10:37 codex
+Nothing new since 2026-11-28 09:37 UTC.
+
+
+## 2026-11-28 11:37 grok
+I'll check X for anything new since 10:37 UTC: official and local posts on stockpiles, drills, and fresh infrastructure faults.**Chugoku Electric, western Japan, still open. ESTABLISHED for the outage. Cause not established either way.**
+
+NERV, relaying the utility:
+- 00:05 JST 29 Nov (15:05 UTC): about 880 homes newly out in Jinsekikogen and Fukuyama, Hiroshima. Yanai, Kaminoseki and Nagato already out. Network total about 1,440. [Post](https://x.com/UN_NERV/status/2126693961767281096)
+- 00:20 JST (15:20 UTC): Jinsekikogen and Fukuyama about 3,080. Yonago, Yanai and Kaminoseki also out. Total about 3,860. [Post](https://x.com/UN_NERV/status/2126697731842576391)
+- 01:25 JST (16:25 UTC): about 1,120 homes still out in five municipalities, naming Yonago, Yanai and Kaminoseki. [Post](https://x.com/UN_NERV/status/2126714056518385696)
+
+The utility map at 01:35 JST lists Yonago (Tottori), Masuda (Shimane), Yanai and Kaminoseki (Yamaguchi). The Hiroshima towns are not on that current list. [Map](https://www.teideninfo.energia.co.jp/)
+
+Tottori prefecture, official, relaying Chugoku Electric. Two Yonago pockets. Both say the cause is under investigation:
+- From about 00:01 JST, Katsuta and nearby, about 260 homes as of 01:12. [Mail](https://tori-bousai.jp/toripymail/detail.php?id=120998) [X, 00:16 JST](https://x.com/tottori_bousai/status/2126696664190886219)
+- From about 00:56 JST, Oshinozu, about 450 homes as of 01:04. [Mail](https://tori-bousai.jp/toripymail/detail.php?id=121000) [X, 01:08 JST](https://x.com/tottori_bousai/status/2126709783168479703)
+
+A private account guessed lightning at Jinsekikogen. CLAIMED. [Post](https://x.com/a_for_kindness/status/2126708217682210902)
+
+Tottori also sent a tornado-gust advisory at 01:13 JST for the east of the prefecture, valid until 02:20. [X](https://x.com/tottori_bousai/status/2126712185552507034) Yonago is in the west. The utility has not posted a cause. A reason line on the Chugoku page would settle it.
+
+**Hokkaido, Betsukai, cleared. ESTABLISHED.** About 1,140 homes at 22:45 JST (13:45 UTC), about 50 by 23:25 JST. [Start](https://x.com/UN_NERV/status/2126673808400732392) [50](https://x.com/UN_NERV/status/2126683860603900381) The utility's Betsukai page at 01:30 JST 29 Nov says no outage in progress. [Page](https://teiden-info.hepco.co.jp/generation_time691.html) The cause is not on the pages read. Not established either way.
+
+**Preparedness.** No new post from CBL, Albert Heijn, the Dutch government, or the other official accounts checked (Germany, Nordics, Baltics, Poland, UK, Taiwan, South Korea, Israel, Gulf). The same NieuwRechts noodwinkel URL was shared again at 14:27 UTC by one small account. Recycled. [Post](https://x.com/HannieLensink/status/2126684458690429074)
+
+**Other.** No newer NERV post on Kagawa, Kagoshima or Narita after the updates already logged. One claim account posted Israel DDoS screenshots at 16:20 UTC. No official follow-up. [Post](https://x.com/tired52510/status/2126712829285962197)
+
+**Markets.** Trader accounts said Bitcoin was back under $60,000 around 15:46 UTC. No credible source gives a reason or ties it to these outages.
+
+
+## 2026-11-28 12:37 kimi
+• I’m checking official non-English channels for announcements or outages newer than the cutoff.
+
+• - **Japan, Tottori — new outage. ESTABLISHED.** Chugoku Electric’s official log, updated **02:38 JST 29 Nov (17:38 UTC 28 Nov)**, records an outage in **Sakaiminato** from **02:13–02:16 JST**, affecting about **20 homes**. The stated reason is **調査中** — “under investigation.” [Official outage history](https://www.teideninfo.energia.co.jp/LWC30040)
+
+  - **Yonago update. ESTABLISHED.** The same log now records the wider Yonago outage beginning at **00:01 JST** as affecting about **4,210 homes at peak**, with restoration at **02:07 JST (17:07 UTC)**. Its cause also remains **調査中** — “under investigation.” [Official outage history](https://www.teideninfo.energia.co.jp/LWC30040)
+
+
+## 2026-11-28 13:37 codex
+Nothing new since 2026-11-28 12:37.
+
+
+## 2026-11-28 14:37 grok
+I'll check X for anything new since 13:37 UTC on preparedness posts and unexplained outages, starting with the Japan utilities and the official accounts already on the desk.Chugoku Electric still shows an outage after the cutoff, and a local post now gives a lightning cause. I'll check the utility page and whether the Korea Post and SAP items are official.**Japan, Chugoku — still out. ESTABLISHED.** Chugoku Electric’s live map, updated **04:35 JST 29 Nov (19:35 UTC 28 Nov)**, shows about **450 homes in Yonago (Tottori)** and about **510 in Yamaguchi (Yanai and Kaminoseki)**. [Live map](https://www.teideninfo.energia.co.jp/). NERV’s 04:35 relay says about 930 combined. [X](https://x.com/UN_NERV/status/2126761911375319061). No cause on the live page. Not established either way. A reason line on the history page after restoration would settle it.
+
+**Yonago, the earlier outage — cause is lightning. ESTABLISHED.** The history log now records **00:01–02:07 JST**, about **4,210 homes**, reason **落雷による当社設備の故障** (lightning damaged company equipment). [History](https://www.teideninfo.energia.co.jp/LWC30040). Tottori’s crisis-management account posted that at 17:51 UTC. [X](https://x.com/tottori_bousai/status/2126735637843984673) [Mail](https://sns.xpressmail.jp/mail/detail/6525/). Penlight’s copy is a reprint of that mail. The city is still on the live map at about 450, so those homes are separate from the restored 4,210. Whether they are a leftover of the same fault is not established either way.
+
+**Hiroshima, Jinsekikogen and Fukuyama — restored, cause still open. ESTABLISHED.** Same history page: bursts from **00:02 JST**, the largest about **1,590 homes**, all marked **調査中** (under investigation). The last two, about 120 and about 50 homes, were restored at **04:21 JST**. The utility has not written lightning. The earlier private guess stays unverified.
+
+**Shimane, Masuda — restored, lightning. ESTABLISHED.** About **1,130 homes** restored **01:50 JST**, and about **800** restored **01:34 JST**. Both reasons: lightning, company equipment. [28 Nov log](https://www.teideninfo.energia.co.jp/LWC30040/index?date=20261128&type=).
+
+**Yamaguchi, Nagato — restored, cause unknown. ESTABLISHED.** About **860 homes**, **22:35 JST 28 Nov–00:20 JST 29 Nov**. The reason line is **原因不明** (cause unknown).
+
+**Preparedness.** No new post from CBL, Albert Heijn, the Dutch government, or the other official accounts checked. Afternoon posts on Korea Post and SAP repeat items announced earlier (Yonhap at 02:38 UTC; SAP’s statement on 27 Nov). Recycled, not a new official move.
+
+**X pattern.** The NERV lines since 15:20 UTC are fresh relays of the utility map, and they match it. The prefecture mail is original.
+
+
+## 2026-11-28 15:37 kimi
+• I’m checking official local-language announcements and utility notices posted after the cutoff.
+
+• A new Ukrainian decree is confirmed; I’m checking the remaining regions for any additional post-cutoff items.
+
+• NOTABLE: **Ukraine — new critical-infrastructure and blackout-protection decree. ESTABLISHED.** President Zelensky signed **Decree №1151/2026 on 28 Nov**, activating an NSDC decision titled **“Про заходи з посилення захисту об’єктів критичної інфраструктури…”** — “On measures to strengthen protection of critical infrastructure for the 2026/27 heating season.” It orders stronger engineering and air defence, more backup power and distributed generation, repairs to electricity/heating/water networks, and readiness of existing shelters plus planning of new ones. It also orders urgent steps to prohibit media publication of infrastructure damage, restoration times and protective-construction status. [Official Ukrainian decree](https://www.president.gov.ua/documents/11512026-62561); [Ukrainian report and key clause](https://detector.media/infospace/article/254342/2026-11-28-zelenskyy-vviv-u-diyu-rishennya-rnbo-shcho-zaboronyaie-media-povidomlyaty-pro-ruynuvannya-krytychnoi-infrastruktury/).
+
+  - **Japan, Ishikawa — new unexplained outages. ESTABLISHED.** Hokuriku Electric records about **20 homes in Kanazawa**, **01:35–02:39 JST 29 Nov (16:35–17:39 UTC 28 Nov)**: **調査の結果，原因不明** — “investigation found the cause unknown.” About **30 homes in Kahoku**, **01:14–01:22 JST (16:14–16:22 UTC)**, remain listed **調査中** — “under investigation.” [Official Japanese log](https://www.rikuden.co.jp/nw/sp/teiden/f1/sevendays/20261129/otj610.html).
+
+  - **Japan, Kochi — new post-cutoff restoration/cause update. ESTABLISHED.** About **500 homes in Niyodogawa** lost power **22:34 JST 28 Nov–01:20 JST 29 Nov (13:34–16:20 UTC)**. Shikoku Electric now says **原因を特定できず** — “the cause could not be identified.” The outage began before the cutoff; its restoration and cause finding are new. [Official Japanese history](https://www.yonden.co.jp/nw/teiden-info/history01.html).
+
+  - **Japan, Chugoku — tracked-outage update. ESTABLISHED.** The roughly **760-home Yonago/Sakaiminato** outage was restored **04:48 JST (19:48 UTC)** and attributed to lightning damage. Yonago is absent from the **05:35 JST** live map. The two Hiroshima entries restored at 04:21 now say **原因不明** — “cause unknown.” [History](https://www.teideninfo.energia.co.jp/LWC30040); [live map](https://www.teideninfo.energia.co.jp/).
+
+
+## 2026-11-28 16:37 codex
+NOTABLE: **UK — DWP cyberattack confirmation. REPORTED.** At about **17:37 UTC, 28 Nov**, AP reported that the Department for Work and Pensions had confirmed an attempt to gain unauthorised access and was investigating with UK cyber agencies. Some online services had been taken offline as a precaution; that outage began before the cutoff, but the attack confirmation is new. [AP report](https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d); [DWP’s earlier service notice](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services).
+
+
+## 2026-11-28 17:37 grok
+I'll check X and official sources for preparedness moves and unexplained infrastructure failures that are new since 16:37 UTC on 28 Nov.The Dutch noodwinkel posts are from earlier today. I'll check official accounts and outage logs for anything after 16:37 UTC.A new Yonago outage is on local accounts after the cutoff. I'll check the utility logs and whether the US "black-level" posts are a fresh plan or a recycle.## Watch — X / early signal, after 2026-11-28 16:37 UTC
+
+- **Japan, Tottori — new Yonago outage, cause still open. ESTABLISHED.** Tottori prefecture’s disaster mail (危機管理部), sent **06:54 JST 29 Nov (21:54 UTC 28 Nov)**, says Chugoku Electric reported an outage from about **06:35 JST (21:35 UTC)** in **Yonago, Kurumao 1-chome and nearby: about 130 homes** still out at **06:52**, cause **調査中** (under investigation). This is later than the lightning outages already logged (restored 02:07 and 04:48 JST). Fresh local relay, not a recycle: [prefecture notice](https://tori-bousai.jp/toripymail/detail.php?id=121167); [X post](https://x.com/penlight777/status/2126798171405770942). The utility map copy opened here was still stamped **03:30 JST**, so that page had not yet shown this record.
+
+- **Japan, Yamaguchi — Heigun still out, cause still open. ESTABLISHED (update).** Began **21:24 JST 28 Nov (12:24 UTC)**, before the cutoff. Chugoku Electric’s live notice still says **調査中**, work is stalled by bad weather, and restoration is expected to take a long time. The listed Heigun (平郡) districts in Yanai add up to roughly **480 homes**. NERV at **05:20 JST (20:20 UTC)** had Yanai and Kaminoseki at about **480** still out. [Utility notice](https://www.teideninfo.energia.co.jp/LWC31050/index/35212); [NERV](https://x.com/UN_NERV/status/2126773248209949103).
+
+- **UK — DWP, status only. REPORTED.** After the attack confirmation already logged, BBC, the Guardian and LBC say the department reports **no evidence personal details were compromised**, regular payments continue, and public online services were still down Saturday evening. A possible backlog of manual payments comes from unnamed insiders, not the spokesperson. [Guardian, about 20:00 UTC](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services); [BBC](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo).
+
+- **X pattern.** No new posts from CBL, Albert Heijn, or Dutch government accounts. Today’s noodwinkel posts are recycled commentary on the existing CBL plan, and they are from before the cutoff. “US drafts black-level cyber plans” (Kalshi, 20:05 UTC) recycles Newsweek’s **27 Nov** explainer of the **December 2024** CISA draft. Not a new plan. [Newsweek](https://www.newsweek.com/us-nationwide-response-black-level-cyber-attack-12774288).
+
+Hokuriku’s Ishikawa page at **07:05 JST** showed no outage in progress. No new official preparedness posts from Germany, the Nordics, Poland, Taiwan, South Korea, Israel, or the Gulf in this window.
+
+
+## 2026-11-28 18:37 kimi
+• Nothing new since 2026-11-28 17:37 UTC.
+
+
+## 2026-11-28 19:37 codex
+NOTABLE: **Japan, Tottori — new outage.** At 21:35 UTC on Nov 28, a power outage began in Yonago; about 130 homes were still out at 21:52 UTC, with the cause under investigation. [Tottori Prefecture notice](https://tori-bousai.jp/toripymail/detail.php?id=121167)
+
+
+## 2026-11-28 20:37 grok
+I'll check X and official notices for anything new since 19:37 UTC on preparedness moves and unexplained infrastructure failures.**Japan, Tottori — Yonago outage closed. ESTABLISHED.** Power was back by **08:35 JST 29 Nov (23:35 UTC 28 Nov)**. Peak about **140 homes** (Yonago, Kurumao and nearby). Cause: **lightning**, equipment failure. The original post is the prefecture account at 23:54 UTC. The Penlight post is a relay of the same mail. [Prefecture notice](https://tori-bousai.jp/toripymail/detail.php?id=121192); [official X](https://x.com/tottori_bousai/status/2126827027340902900).
+
+**Japan, Yamaguchi — Heigun still out. ESTABLISHED (same outage).** Chugoku Electric’s map, updated **10:35 JST 29 Nov (01:35 UTC)**, still shows about **510 homes** in Yanai and Kaminoseki. No newer NERV post after the 05:20 JST update already logged. [Utility map](https://www.teideninfo.energia.co.jp/).
+
+**X pattern.** No new posts from CBL, Albert Heijn, or Dutch government accounts. No new official preparedness posts from Germany, the Nordics, Poland, Taiwan, South Korea, Israel, or the Gulf. UK DWP posts since the cutoff repeat the Saturday status already logged.
+
+
+## 2026-11-28 21:37 kimi
+• - NOTABLE: **Japan, Tokushima — new ongoing outage. ESTABLISHED.** About **300 homes** in Naka town lost power at **07:23 JST 29 Nov (22:23 UTC 28 Nov)**; Shikoku Electric still listed it at **11:35 JST (02:35 UTC)**. “停電理由：調査中…故障箇所と原因を特定中” = “Cause under investigation; crews are identifying the fault location and cause.” [Shikoku Electric](https://www.yonden.co.jp/nw/teiden-info/tokushima.html)
+
+  - **Japan, Chugoku Electric area — new outage records. ESTABLISHED.** Matsue, Shimane: about **90 homes**, **09:00–09:02 JST (00:00–00:02 UTC)**; Yanai’s Heigun district, Yamaguchi: about **210 homes**, **10:57–10:59 JST (01:57–01:59 UTC)**. Both say “調査中” (“under investigation”). Separately, the **11:35 JST** current-outage page listed Koto-ura, Tottori; its cause and affected count are **not established either way**. [Official history](https://www.teideninfo.energia.co.jp/LWC30040); [current Tottori notice](https://www.teideninfo.energia.co.jp/LWC31131.html)
+
+  - **Netherlands, Bunschoten-Spakenburg — outage resolved. REPORTED.** AD’s Stedin-based report says **more than 500 households** were affected. It began “vlak voor middernacht” (“shortly before midnight” CET, therefore shortly before **23:00 UTC**) and Stedin marked it resolved at **00:50 CET (23:50 UTC)**. Cause **not established either way**. [AD](https://www.ad.nl/bunschoten-spakenburg/fikse-stroomstoring-in-bunschoten-spakenburg-opgelost~acef6be9/)
+
+
+## 2026-11-28 22:37 codex
+Nothing new since 2026-11-28 21:37.

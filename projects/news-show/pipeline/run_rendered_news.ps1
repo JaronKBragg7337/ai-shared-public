@@ -9,7 +9,8 @@ try { (Get-Process -Id $PID).ProcessorAffinity = [IntPtr]4294964223 } catch {}  
 # NEWS DEADLINE RULE (Jaron 10/18): the day's show must be live by 8 AM, never after noon. Running late = use the FASTEST way
 # we have (-Fast = fewer render samples, ~several x quicker), never the slow full-quality path. Fast is automatic after 5:15 AM.   # -RenderOnly: voices + plan already made, just render + publish
 $ErrorActionPreference = "Stop"
-$Log = "C:\Users\lilli\AI-Shared\projects\news-show\rendered-runs.log"
+$Log = if ($env:NEWS_RENDER_LOG) { $env:NEWS_RENDER_LOG } else { "C:\Users\lilli\AI-Shared\projects\news-show\rendered-runs.log" }   # override = tests only
+$SiteUrl = if ($env:NEWS_SITE_URL) { $env:NEWS_SITE_URL } else { "https://www.heartbeatobservatory.com" }   # override = tests only
 # 11/25: the 3:50 AM run died silently at 3:52: a log line failed to write (file briefly held by a reader), the error handler's
 # own log line failed too, and the show never rendered. Logging can never stop the show now: retry, then give up quietly.
 function Say($m) {
@@ -24,12 +25,29 @@ $Out = "C:/Users/lilli/Projects/necklace-unreal/NewsAudio/$Date"
 $Site = "C:\Users\lilli\Projects\heartbeat-observatory"
 $Pipe = "C:\Users\lilli\AI-Shared\projects\news-show\pipeline"
 $UE = "C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe"
+# 11/28 EARLY ZEN CATCH: 11/24-11/28 (5 nights) the FIRST Unreal launch sat at 'Waiting for ZenServer to be ready...' with 0 frames
+# until the 15-min stall rule ended it; the fast retry then got 'status: OK' in ~3 s. A healthy start logs that OK ~1 min in.
+# Test-ZenWait is true ONLY on a positive stuck sign: THIS launch's Unreal log (its 'Log file open' time is after the launch)
+# says it is waiting for ZenServer and has never said 'status: OK'. Missing/old/unreadable log = false (the 15-min rule stays).
+$UELog = "C:\Users\lilli\Projects\necklace-unreal\Saved\Logs\NecklaceFilm.log"
+function Test-ZenWait($since) {
+  try {
+    $fs = [System.IO.File]::Open($UELog, 'Open', 'Read', 'ReadWrite, Delete'); $sr = New-Object System.IO.StreamReader($fs); $txt = $sr.ReadToEnd(); $sr.Close()
+    $m = [regex]::Match($txt, 'Log file open, (\d\d/\d\d/\d\d \d\d:\d\d:\d\d)')
+    if (-not $m.Success) { return $false }
+    $opened = [datetime]::ParseExact($m.Groups[1].Value, 'MM/dd/yy HH:mm:ss', [Globalization.CultureInfo]::InvariantCulture)
+    if ($opened -lt $since.AddSeconds(-30)) { return $false }   # an earlier launch's log (the new Unreal hasn't opened its own yet)
+    return [bool](($txt -match 'Waiting for ZenServer to be ready') -and ($txt -notmatch 'ZenServer[^\r\n]*status: OK|Zen Storage Server[^\r\n]*status: OK'))
+  } catch { return $false }
+}
 try {
   if (-not $RenderOnly) {
   # 1. wait for the day's episode (up to 3 h)
   $deadline = (Get-Date).AddHours(3)
   while ($true) {
-    try { $r = Invoke-WebRequest "https://www.heartbeatobservatory.com/news/episodes/$Date.json" -UseBasicParsing -TimeoutSec 20; if ($r.StatusCode -eq 200) { break } } catch {}
+    try { $r = Invoke-WebRequest "$SiteUrl/news/episodes/$Date.json" -UseBasicParsing -TimeoutSec 20; if ($r.StatusCode -eq 200) { break } } catch {}
+    # 11/28 clean pause: Claude's writer couldn't run (run_news.ps1 published news/break.json for today) = nothing to film today
+    try { $br = Invoke-WebRequest "$SiteUrl/news/break.json" -UseBasicParsing -TimeoutSec 20; if ("$((($br.Content | ConvertFrom-Json)).date)" -eq $Date) { Say "news is on a short break today (Claude's writer could not run) - nothing to render"; exit 0 } } catch {}
     if ((Get-Date) -gt $deadline) { Say "no episode published - stopping"; exit 1 }
     Start-Sleep -Seconds 120
   }
@@ -84,6 +102,17 @@ try {
   # deadline rule by PACE (10/19: a 29-min show at full quality from 4:03 was heading for ~8:15). Every 5 min project the finish;
   # if the full-quality render would end after 7:15 AM, stop it - the fast retry below re-films it (~5x quicker).
   $planFrames = (Get-Content "$Out/plan.json" | ConvertFrom-Json).frames; $t0 = Get-Date; $lastDone = -1; $stuck = 0
+  # 11/28 early zen catch (see Test-ZenWait): for the first 5 min look every 30 s; from 3 min on, 0 frames + the log stuck on the
+  # ZenServer wait = end this launch now (Unreal + zen) so the fast retry below starts ~12 min sooner. After 5 min the loop below
+  # runs exactly as before (its 5-min checks stay at 10, 15, 20 min), so the 15-min 0-frame rule is still the backstop.
+  while (((Get-Date) - $t0).TotalMinutes -lt 5 -and -not $p.WaitForExit(30000)) {
+    $zm = ((Get-Date) - $t0).TotalMinutes
+    if ($zm -ge 3 -and (Get-ChildItem $Frames -Filter "f_*.png" -ErrorAction SilentlyContinue).Count -eq 0 -and (Test-ZenWait $t0)) {
+      Say "zen hang: Unreal still 'Waiting for ZenServer' with 0 frames $([math]::Round($zm, 1)) min after launch - ending it now for the fast retry (early catch)"
+      Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue; Get-Process zenserver -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 10; break
+    }
+  }
+  $lastDone = (Get-ChildItem $Frames -Filter "f_*.png" -ErrorAction SilentlyContinue).Count   # = what the loop's old 5-min check did
   while (-not $p.WaitForExit(300000)) {
     $done = (Get-ChildItem $Frames -Filter "f_*.png" -ErrorAction SilentlyContinue).Count
     $mins = ((Get-Date) - $t0).TotalMinutes
@@ -120,9 +149,17 @@ try {
     $p = Start-Process $UE -ArgumentList "`"C:\Users\lilli\Projects\necklace-unreal\NecklaceFilm.uproject`" -ExecCmds=`"py C:/Users/lilli/Projects/necklace-unreal/episode_render.py`"" -PassThru
     # 11/24: the retry itself hung 55 min at 'Waiting for ZenServer' with 0 frames (it only had the 2 h cap). Same stall rule
     # as the first attempt: 0 frames after 15 min = restart Unreal + zen ONCE; 0 again = give up so the failure is reported early.
-    $t1 = Get-Date; $relaunched = $false
+    $t1 = Get-Date; $relaunched = $false; $zenRelaunch = 0
     while (-not $p.WaitForExit(60000)) {
       $rm = ((Get-Date) - $t1).TotalMinutes; $rc = (Get-ChildItem $Frames -Filter "f_*.png" -ErrorAction SilentlyContinue).Count
+      # 11/28 early zen catch here too: stuck on the ZenServer wait 3+ min after launch = relaunch now (up to 2 times; own count,
+      # so the 15-min rule below still gets its one restart as the backstop)
+      if ($rc -eq 0 -and $rm -ge 3 -and $zenRelaunch -lt 2 -and (Test-ZenWait $t1)) {
+        Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue; Get-Process zenserver -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 10
+        $zenRelaunch++; Say "fast retry: zen hang ($([math]::Round($rm, 1)) min, 0 frames) - relaunching Unreal (early catch $zenRelaunch of 2)"
+        $p = Start-Process $UE -ArgumentList "`"C:\Users\lilli\Projects\necklace-unreal\NecklaceFilm.uproject`" -ExecCmds=`"py C:/Users/lilli/Projects/necklace-unreal/episode_render.py`"" -PassThru
+        $t1 = Get-Date; continue
+      }
       if ($rc -eq 0 -and $rm -gt 15) {
         Stop-Process -Id $p.Id -Force; Get-Process zenserver -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Seconds 10
         if ($relaunched) { Say "fast retry: 0 frames again after 15 min - giving up"; break }

@@ -1,0 +1,20 @@
+You are the second-AI fact checker for a science TV episode script (one narrator) about Voyager 1. Read-only: do not edit files; print your findings.
+
+Files:
+- Script: C:\Users\lilli\AI-Shared\projects\science-channel\ep11-voyager-one-light-day\script.json (each segment: "text" is spoken, "screen" is on-screen cards, "source" is the on-screen source line)
+- Fact sheet (the ONLY allowed fact base): C:\Users\lilli\AI-Shared\projects\heartbeat-tv\voyager-episode\RESEARCH.md
+Today is Saturday 11/28/2026.
+
+Check every factual claim in "text" and "screen" against RESEARCH.md (and, if you can, the NASA/JPL pages it cites). For each claim write one bullet:
+- **nXX - claim: OK / UNSURE / WRONG.** one-sentence reason. If not OK, give a fix line written for speech (numbers as words).
+
+Also check these HARD rules from the producer and flag any breach as WRONG:
+1. Never say or hint WHY Voyager 1 stopped sending data on 11/14/2026. The cause is unknown; nothing may be ruled in or ruled out. No "likely the data computer", no "the radio/pointing still works so it must be X", no link (or non-link) to the October 2026 silence, no comparison that implies the 2026 fault is or is not the 2023 one.
+2. Every date says its year (2023/2024 old story vs 2026 new story share dates).
+3. Only NASA-confirmed facts are stated as fact; press-only items (RESEARCH.md marks them PRESS/UNVERIFIED) must be left out or clearly hedged.
+4. "light-day", never light-year as the distance.
+5. The repeating pattern of ones and zeros belongs ONLY to 2023.
+6. Voyager 2 is mentioned once, clearly separate.
+Also flag anything stated that RESEARCH.md does not support at all (general knowledge), and anything said as present-tense status that is really "as of NASA's 11/19/2026 update".
+
+End with a one-line overall verdict.

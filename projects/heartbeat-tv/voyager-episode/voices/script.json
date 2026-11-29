@@ -1,0 +1,352 @@
+{
+ "date": "voyager",
+ "segments": [
+  {
+   "id": "s01",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Good evening. I'm Alien Joe."
+    },
+    {
+     "who": "vex",
+     "text": "And I'm Robot Vex. This is Heartbeat News."
+    },
+    {
+     "who": "joe",
+     "text": "And once again, tonight this is a science show. Last time they sent us out to Pioneer. Apparently it went well, because they gave us another one."
+    },
+    {
+     "who": "vex",
+     "text": "Tonight: Voyager one. On November eighteenth, twenty twenty-six, it became the first spacecraft ever to reach one light-day from Earth."
+    },
+    {
+     "who": "joe",
+     "text": "A light-day. Not a light-year. We checked. Twice."
+    },
+    {
+     "who": "vex",
+     "text": "And there is a second story. On November nineteenth, twenty twenty-six, NASA said it had received no science or engineering data from Voyager one since November fourteenth, twenty twenty-six. We will tell you what NASA knows, and what it does not know yet."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "Our ride is back from the shop. New roof dish."
+    },
+    {
+     "who": "joe",
+     "text": "The live truck. Last time, the old dish came home smoking."
+    },
+    {
+     "who": "vex",
+     "text": "Engineering says this one is better. Engineering also says the coffee machine works."
+    },
+    {
+     "who": "joe",
+     "text": "Seat belts on, please. Field trip rules."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "There it is. Voyager one. NASA launched it on September fifth, nineteen seventy-seven."
+    },
+    {
+     "who": "joe",
+     "text": "Look at that dish. Three point seven meters across. Ours is the size of a pizza."
+    },
+    {
+     "who": "vex",
+     "text": "Quick note so nobody mixes them up. Voyager one has a twin, Voyager two. It launched first, on August twentieth, nineteen seventy-seven. Tonight's trouble is Voyager one only."
+    },
+    {
+     "who": "joe",
+     "text": "Voyager two left first. Please don't ask us about the names."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Voyager one flew past Jupiter in March nineteen seventy-nine, and past Saturn in November nineteen eighty."
+    },
+    {
+     "who": "vex",
+     "text": "Then it kept going. On August twenty-fifth, twenty twelve, it became the first spacecraft to leave the heliosphere. That is the giant bubble the Sun's wind blows around our solar system."
+    },
+    {
+     "who": "joe",
+     "text": "Outside the bubble is interstellar space. The space between the stars."
+    },
+    {
+     "who": "vex",
+     "text": "It has been out there for fourteen years now."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "On the side is a golden record. A gold-plated copper disc, thirty centimeters across."
+    },
+    {
+     "who": "vex",
+     "text": "Greetings in fifty-five languages. Sounds of Earth. One hundred fifteen pictures. And ninety minutes of music."
+    },
+    {
+     "who": "joe",
+     "text": "A mixtape for the galaxy."
+    },
+    {
+     "who": "vex",
+     "text": "With a better playlist than our break room."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "Here is the big number. On November eighteenth, twenty twenty-six, at two sixteen in the morning Pacific time, Voyager one reached one light-day from Earth. About sixteen billion miles."
+    },
+    {
+     "who": "joe",
+     "text": "Light is the fastest thing there is. And it still needs a whole day to get there."
+    },
+    {
+     "who": "vex",
+     "text": "NASA confirmed it the next day, November nineteenth, twenty twenty-six, when that signal arrived. They used its plain radio tone and the math of its path, because no data was coming down."
+    },
+    {
+     "who": "joe",
+     "text": "And for anyone at home writing an angry letter: a light-day, not a light-year. A light-year is three hundred sixty-five times farther."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Talking to Voyager is slow. A message from Earth takes about a day to get there. The answer takes another day to come back."
+    },
+    {
+     "who": "vex",
+     "text": "So say good morning on Monday, and the earliest an answer could come back is Wednesday."
+    },
+    {
+     "who": "joe",
+     "text": "Still faster than my cousin."
+    },
+    {
+     "who": "vex",
+     "text": "And it is not slowing down much. It moves about thirty-eight thousand miles an hour."
+    },
+    {
+     "who": "joe",
+     "text": "NASA says its main radio sends with about twenty-two watts. Less than a lot of old light bulbs. From sixteen billion miles away."
+    },
+    {
+     "who": "vex",
+     "text": "NASA's team listens for it every day, and sends it commands about once a week."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Now an old story. Please note the year. In November twenty twenty-three, Voyager one started sending home nonsense."
+    },
+    {
+     "who": "vex",
+     "text": "A repeating pattern of ones and zeros. It still followed commands. But what it sent back made no sense."
+    },
+    {
+     "who": "joe",
+     "text": "In December twenty twenty-three, engineers restarted the computer that packs up its data. That didn't fix it."
+    },
+    {
+     "who": "vex",
+     "text": "In March twenty twenty-four, they sent a command they called a poke. What came back was a readout of that computer's whole memory."
+    },
+    {
+     "who": "joe",
+     "text": "And that showed them where the trouble was."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "The cause, back then: one memory chip had failed."
+    },
+    {
+     "who": "joe",
+     "text": "And you can't send a repair truck. Not even ours."
+    },
+    {
+     "who": "vex",
+     "text": "So in April twenty twenty-four, they moved the code around the broken chip, in pieces that still worked together. Every command took about twenty-two and a half hours to get there."
+    },
+    {
+     "who": "joe",
+     "text": "On April twentieth, twenty twenty-four, readable data came home for the first time in five months."
+    },
+    {
+     "who": "vex",
+     "text": "By June twenty twenty-four, all four of its instruments were sending science again."
+    },
+    {
+     "who": "joe",
+     "text": "That was twenty twenty-three and twenty twenty-four. Hold on to those years."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Quick check-in with the newsroom. The van is fine. The coffee is not."
+    },
+    {
+     "who": "vex",
+     "text": "So far: the old problem started in twenty twenty-three and was fixed in twenty twenty-four. Now the new story. This one is from this year, twenty twenty-six."
+    },
+    {
+     "who": "joe",
+     "text": "Some of the dates repeat. So we will say the year every time. Every. Time."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "First, October twenty twenty-six. Voyager one went quiet. Nothing at two planned check-ins, on October eighteenth and October nineteenth, twenty twenty-six."
+    },
+    {
+     "who": "joe",
+     "text": "Then on October twentieth, twenty twenty-six, it came back on its own, before anybody sent a fix."
+    },
+    {
+     "who": "vex",
+     "text": "Mission manager Kareem Badaruddeen said: this is the first time we've seen the spacecraft do something like this."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Then, November fourteenth, twenty twenty-six. A big dish in Canberra, Australia, heard Voyager one. Its radio tone was there. But no data came with it."
+    },
+    {
+     "who": "vex",
+     "text": "That tone is some good news. It means Voyager is still pointed at Earth, and its antenna and radio still work."
+    },
+    {
+     "who": "joe",
+     "text": "Why the data stopped, NASA has not said. It has not named a cause, and we are not going to guess."
+    },
+    {
+     "who": "vex",
+     "text": "Each command takes about a day to get there, and any answer takes about a day to come back. NASA says working it out may take weeks or longer."
+    },
+    {
+     "who": "joe",
+     "text": "As of November twenty-eighth, twenty twenty-six, NASA has not announced a cause or a fix, or reported any data coming back."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Voyager runs on three nuclear power units. They lose about four watts of power every year."
+    },
+    {
+     "who": "vex",
+     "text": "So NASA has been switching instruments off to save power. One in February twenty twenty-five, another in April twenty twenty-six."
+    },
+    {
+     "who": "joe",
+     "text": "NASA's last report lists two still on: the magnetometer, which measures magnetic fields, and the plasma wave instrument. But NASA's latest report, on November 19, 2026, says no science data is reaching Earth."
+    },
+    {
+     "who": "vex",
+     "text": "In early September twenty twenty-six, engineers turned off three devices and turned on three that use less power."
+    },
+    {
+     "who": "joe",
+     "text": "NASA expects that to keep both instruments running until at least summer twenty twenty-seven. Voyager's fiftieth birthday."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "lines": [
+    {
+     "who": "vex",
+     "text": "Someday, Voyager one will go quiet for good."
+    },
+    {
+     "who": "joe",
+     "text": "And it will keep flying anyway. Carrying the Golden Record, long after."
+    },
+    {
+     "who": "vex",
+     "text": "Take us home, Joe. It is a long drive."
+    },
+    {
+     "who": "joe",
+     "text": "About a day. At the speed of light."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "lines": [
+    {
+     "who": "joe",
+     "text": "Welcome back to the desk. Tonight's headline: Voyager one reached one light-day from Earth on November eighteenth, twenty twenty-six."
+    },
+    {
+     "who": "vex",
+     "text": "And NASA's latest report, on November nineteenth, twenty twenty-six, said no science or engineering data had come home since November fourteenth, twenty twenty-six. No cause has been announced. Engineers were working on it, one day out and one day back."
+    },
+    {
+     "who": "joe",
+     "text": "When NASA tells us more, we will tell you."
+    },
+    {
+     "who": "vex",
+     "text": "One light-day from home, and still the farthest thing we have ever built."
+    },
+    {
+     "who": "joe",
+     "text": "Good night."
+    }
+   ]
+  }
+ ]
+}

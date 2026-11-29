@@ -1,0 +1,21 @@
+You are fact-checking a Heartbeat TV science episode script, "One Light-Day Home" (Voyager 1), hosted by two cartoon news anchors, Alien Joe and Robot Vex. Today is Saturday November 28, 2026.
+
+Files in this folder: script.json (the script: each scene has spoken lines "text" = captions, optional "say" = how the voice reads numbers, and an optional on-screen "board" with title, lines and source), RESEARCH.md (our fact sheet, NASA-first, with how sure each fact is), EPISODE-PLAN.md (the approved plan and its RULES).
+
+Check EVERY factual claim in script.json, in spoken lines AND board lines AND board sources, against RESEARCH.md, and use web search on NASA/JPL pages (science.nasa.gov, jpl.nasa.gov, nasa.gov) where you can. Also check that the "say" text says the same thing as "text".
+
+Hard rules from the producer, flag ANY line that breaks them:
+1. Never say or hint WHY the November 14, 2026 data loss happened. NASA has named no cause. Nothing is ruled in or out. Flag anything that suggests a cause or suggests it is the same as the 2023 problem.
+2. Every date must carry its year (2023/2024 and 2026 events share dates: 11/14 and 10/18-19).
+3. Only NASA-confirmed facts may be said as fact. Press-only facts must be left out or said as "about".
+4. "light-day", never light-year for Voyager's distance.
+5. The repeating pattern of ones and zeros belongs ONLY to 2023. It must not appear in or near the 2026 story.
+6. Any link between the October 2026 and November 2026 events must not be claimed.
+
+Fictional staging and jokes (the flying news van, coffee, the cousin, the pizza-size dish) are not facts; skip them unless a joke implies a false fact or a cause.
+
+Output format, plain markdown:
+- One bullet per scene, s01 to s15: "**sNN, OK/WRONG/UNSURE:** what is wrong or uncertain. Fix: exact replacement wording." plus source links.
+- Then a section "Board lines" with one bullet per board line that is WRONG or UNSURE (skip OK ones).
+- Then "Rule check": one line per hard rule, PASS or FAIL with the scene ids.
+Be strict. Do not edit any file.

@@ -957,7 +957,7 @@
           "size_pct": 8,
           "story": "Kuwait, Bahrain face new Iran attacks after US strike on Qeshm Island — bbc https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o?at_medium=RSS&at_campaign=rss · aljazeera https://www.aljazeera.com/news/2026/11/18/kuwait-bahrain-face-new-iran-attacks-after-us-strike-on-qeshm-island?traffic_source=rss",
           "reason": "Escalating Houthi and Iranian strikes on Gulf infrastructure threaten oil supply chains, potentially driving crude prices higher.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-19",
           "decision_at": "2026-11-19T09:06:12-05:00",
           "entry_not_before": "2026-11-19",
@@ -965,11 +965,12 @@
           "entry_close": 60.88999938964844,
           "spy_entry_close": 715.8699951171875,
           "due_date": "2026-11-26",
-          "mark_date": "2026-11-25",
-          "mark_close": 60.900001525878906,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": -0.13,
-          "spy_pnl": 0.93
+          "mark_date": "2026-11-27",
+          "mark_close": 61.66999816894531,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -10.25,
+          "spy_pnl": 13.91,
+          "result": "loss"
         },
         {
           "etf": "TLT",
@@ -978,7 +979,7 @@
           "size_pct": 6,
           "story": "EU proposes fresh $49 billion loan for Ukraine as war costs mount — abc https://abcnews.com/International/wireStory/eu-proposes-fresh-49-billion-loan-ukraine-war-138249084 · france24 https://www.france24.com/en/europe/20261118-eu-proposes-new-%E2%82%AC45-billion-ukraine-loan-to-be-repaid-by-russia",
           "reason": "Increased sovereign debt issuance to fund war efforts may push yields down, supporting bond prices.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-19",
           "decision_at": "2026-11-19T09:06:12-05:00",
           "entry_not_before": "2026-11-19",
@@ -986,11 +987,12 @@
           "entry_close": 80.3499984741211,
           "spy_entry_close": 715.8699951171875,
           "due_date": "2026-11-26",
-          "mark_date": "2026-11-25",
-          "mark_close": 82.23999786376953,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 14.11,
-          "spy_pnl": 0.7
+          "mark_date": "2026-11-27",
+          "mark_close": 81.2699966430664,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 6.87,
+          "spy_pnl": 10.43,
+          "result": "win"
         },
         {
           "etf": "QQQ",
@@ -999,7 +1001,7 @@
           "size_pct": 7,
           "story": "Anthropic sets share price at $83 for stock market debut, above expected range — guardian https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo · france24 https://www.france24.com/en/tv-shows/business/20261119-ai-lab-anthropic-sets-stock-market-record-with-81-billion-ipo",
           "reason": "A massive AI IPO success could signal a bubble or excessive valuation in the sector, prompting profit-taking.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-19",
           "decision_at": "2026-11-19T09:06:12-05:00",
           "entry_not_before": "2026-11-19",
@@ -1007,11 +1009,12 @@
           "entry_close": 645.0399780273438,
           "spy_entry_close": 715.8699951171875,
           "due_date": "2026-11-26",
-          "mark_date": "2026-11-25",
-          "mark_close": 633.9299926757812,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 12.06,
-          "spy_pnl": 0.81
+          "mark_date": "2026-11-27",
+          "mark_close": 650.989990234375,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -6.46,
+          "spy_pnl": 12.17,
+          "result": "loss"
         }
       ]
     },
@@ -1077,11 +1080,11 @@
           "entry_close": 651.030029296875,
           "spy_entry_close": 722.2899780273438,
           "due_date": "2026-11-30",
-          "mark_date": "2026-11-25",
-          "mark_close": 633.9299926757812,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 21.01,
-          "spy_pnl": -6.19
+          "mark_date": "2026-11-27",
+          "mark_close": 650.989990234375,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 0.05,
+          "spy_pnl": 6.68
         },
         {
           "etf": "XLE",
@@ -1098,11 +1101,11 @@
           "entry_close": 59.869998931884766,
           "spy_entry_close": 722.2899780273438,
           "due_date": "2026-11-30",
-          "mark_date": "2026-11-25",
-          "mark_close": 60.900001525878906,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": -8.6,
-          "spy_pnl": -3.87
+          "mark_date": "2026-11-27",
+          "mark_close": 61.66999816894531,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -15.03,
+          "spy_pnl": 4.17
         }
       ]
     },
@@ -1168,11 +1171,11 @@
           "entry_close": 133.36000061035156,
           "spy_entry_close": 722.2899780273438,
           "due_date": "2026-11-30",
-          "mark_date": "2026-11-25",
-          "mark_close": 139.88999938964844,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 34.28,
-          "spy_pnl": -5.42
+          "mark_date": "2026-11-27",
+          "mark_close": 137.77000427246094,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 23.15,
+          "spy_pnl": 5.84
         },
         {
           "etf": "GLD",
@@ -1189,11 +1192,11 @@
           "entry_close": 333.0199890136719,
           "spy_entry_close": 722.2899780273438,
           "due_date": "2026-11-30",
-          "mark_date": "2026-11-25",
-          "mark_close": 327.45001220703125,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": -8.36,
-          "spy_pnl": -3.87
+          "mark_date": "2026-11-27",
+          "mark_close": 334.3999938964844,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 2.07,
+          "spy_pnl": 4.17
         }
       ]
     },
@@ -1259,11 +1262,11 @@
           "entry_close": 333.0199890136719,
           "spy_entry_close": 722.2899780273438,
           "due_date": "2026-11-30",
-          "mark_date": "2026-11-25",
-          "mark_close": 327.45001220703125,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": -8.36,
-          "spy_pnl": -3.87
+          "mark_date": "2026-11-27",
+          "mark_close": 334.3999938964844,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 2.07,
+          "spy_pnl": 4.17
         },
         {
           "etf": "USO",
@@ -1403,11 +1406,11 @@
           "entry_close": 139.88999938964844,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-11-25",
-          "mark_close": 139.88999938964844,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-11-27",
+          "mark_close": 137.77000427246094,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -12.12,
+          "spy_pnl": 12.97
         },
         {
           "etf": "GLD",
@@ -1424,11 +1427,11 @@
           "entry_close": 327.45001220703125,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-11-25",
-          "mark_close": 327.45001220703125,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-11-27",
+          "mark_close": 334.3999938964844,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 12.73,
+          "spy_pnl": 9.73
         },
         {
           "etf": "QQQ",
@@ -1445,11 +1448,11 @@
           "entry_close": 633.9299926757812,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-11-25",
-          "mark_close": 633.9299926757812,
-          "spy_mark_close": 716.7000122070312,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-11-27",
+          "mark_close": 650.989990234375,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -10.76,
+          "spy_pnl": 6.49
         }
       ]
     },
@@ -1507,10 +1510,19 @@
           "size_pct": 5,
           "story": "S&P Global places Nvidia rating on 'CreditWatch Negative' on rising management and governance risks",
           "reason": "Downgrade risk suggests potential short-term volatility for tech-heavy QQQ.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-11-26",
           "decision_at": "2026-11-26T09:05:51-05:00",
-          "entry_not_before": "2026-11-26"
+          "entry_not_before": "2026-11-26",
+          "entry_date": "2026-11-27",
+          "entry_close": 650.989990234375,
+          "spy_entry_close": 728.3200073242188,
+          "due_date": "2026-12-04",
+          "mark_date": "2026-11-27",
+          "mark_close": 650.989990234375,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "TLT",
@@ -1519,10 +1531,19 @@
           "size_pct": 5,
           "story": "Trump proposing new tariffs on 14 partners including China and European Union",
           "reason": "New trade barriers typically increase inflationary pressure, prompting investors to seek safe-haven bonds.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-11-26",
           "decision_at": "2026-11-26T09:05:51-05:00",
-          "entry_not_before": "2026-11-26"
+          "entry_not_before": "2026-11-26",
+          "entry_date": "2026-11-27",
+          "entry_close": 81.2699966430664,
+          "spy_entry_close": 728.3200073242188,
+          "due_date": "2026-12-27",
+          "mark_date": "2026-11-27",
+          "mark_close": 81.2699966430664,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         }
       ]
     },
@@ -1580,10 +1601,80 @@
           "size_pct": 5,
           "story": "UN warns hunger will deepen in the Middle East — bbc https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss · abc https://abcnews.com/International/wireStory/warns-hunger-deepen-middle-east-war-fuel-costs-138477712 SAFETY WORDS: nuclear.",
           "reason": "Escalating geopolitical conflict in the Middle East combined with food insecurity warnings typically drives capital toward gold as a hedge against regional instability.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-11-27",
           "decision_at": "2026-11-27T09:06:03-05:00",
-          "entry_not_before": "2026-11-27"
+          "entry_not_before": "2026-11-27",
+          "entry_date": "2026-11-27",
+          "entry_close": 334.3999938964844,
+          "spy_entry_close": 728.3200073242188,
+          "due_date": "2026-12-04",
+          "mark_date": "2026-11-27",
+          "mark_close": 334.3999938964844,
+          "spy_mark_close": 728.3200073242188,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "at": "2026-11-28T09:05:46-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-11-28-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-11-27",
+            "close": 728.3200073242188
+          },
+          "QQQ": {
+            "date": "2026-11-27",
+            "close": 650.989990234375
+          },
+          "XLE": {
+            "date": "2026-11-27",
+            "close": 61.66999816894531
+          },
+          "USO": {
+            "date": "2026-11-27",
+            "close": 137.77000427246094
+          },
+          "GLD": {
+            "date": "2026-11-27",
+            "close": 334.3999938964844
+          },
+          "ITA": {
+            "date": "2026-11-27",
+            "close": 70.36000061035156
+          },
+          "TLT": {
+            "date": "2026-11-27",
+            "close": 81.2699966430664
+          },
+          "UUP": {
+            "date": "2026-11-27",
+            "close": 29.719999313354492
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "XLE",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "A powerful storm disrupted Thanksgiving travel across the US East Coast, causing flooding, damaging winds, power outages and flight disruptions.",
+          "reason": "Severe weather on the East Coast disrupts logistics and supply chains for energy companies.",
+          "status": "pending",
+          "decision_date": "2026-11-28",
+          "decision_at": "2026-11-28T09:05:46-05:00",
+          "entry_not_before": "2026-11-28"
         }
       ]
     }

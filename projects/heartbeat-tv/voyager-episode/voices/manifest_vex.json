@@ -1,0 +1,258 @@
+[
+ {
+  "seg": "s01",
+  "line": 1,
+  "who": "vex",
+  "text": "And I'm Robot Vex. This is Heartbeat News.",
+  "file": "00_01_vex.wav",
+  "seconds": 3.746
+ },
+ {
+  "seg": "s01",
+  "line": 3,
+  "who": "vex",
+  "text": "Tonight: Voyager one. On November eighteenth, twenty twenty-six, it became the first spacecraft ever to reach one light-day from Earth.",
+  "file": "00_03_vex.wav",
+  "seconds": 9.117
+ },
+ {
+  "seg": "s01",
+  "line": 5,
+  "who": "vex",
+  "text": "And there is a second story. On November nineteenth, twenty twenty-six, NASA said it had received no science or engineering data from Voyager one since November fourteenth, twenty twenty-six. We will tell you what NASA knows, and what it does not know yet.",
+  "file": "00_05_vex.wav",
+  "seconds": 16.456
+ },
+ {
+  "seg": "s02",
+  "line": 0,
+  "who": "vex",
+  "text": "Our ride is back from the shop. New roof dish.",
+  "file": "01_00_vex.wav",
+  "seconds": 3.689
+ },
+ {
+  "seg": "s02",
+  "line": 2,
+  "who": "vex",
+  "text": "Engineering says this one is better. Engineering also says the coffee machine works.",
+  "file": "01_02_vex.wav",
+  "seconds": 5.687
+ },
+ {
+  "seg": "s03",
+  "line": 0,
+  "who": "vex",
+  "text": "There it is. Voyager one. NASA launched it on September fifth, nineteen seventy-seven.",
+  "file": "02_00_vex.wav",
+  "seconds": 6.71
+ },
+ {
+  "seg": "s03",
+  "line": 2,
+  "who": "vex",
+  "text": "Quick note so nobody mixes them up. Voyager one has a twin, Voyager two. It launched first, on August twentieth, nineteen seventy-seven. Tonight's trouble is Voyager one only.",
+  "file": "02_02_vex.wav",
+  "seconds": 12.412
+ },
+ {
+  "seg": "s04",
+  "line": 1,
+  "who": "vex",
+  "text": "Then it kept going. On August twenty-fifth, twenty twelve, it became the first spacecraft to leave the heliosphere. That is the giant bubble the Sun's wind blows around our solar system.",
+  "file": "03_01_vex.wav",
+  "seconds": 11.99
+ },
+ {
+  "seg": "s04",
+  "line": 3,
+  "who": "vex",
+  "text": "It has been out there for fourteen years now.",
+  "file": "03_03_vex.wav",
+  "seconds": 3.182
+ },
+ {
+  "seg": "s05",
+  "line": 1,
+  "who": "vex",
+  "text": "Greetings in fifty-five languages. Sounds of Earth. One hundred fifteen pictures. And ninety minutes of music.",
+  "file": "04_01_vex.wav",
+  "seconds": 8.072
+ },
+ {
+  "seg": "s05",
+  "line": 3,
+  "who": "vex",
+  "text": "With a better playlist than our break room.",
+  "file": "04_03_vex.wav",
+  "seconds": 2.984
+ },
+ {
+  "seg": "s06",
+  "line": 0,
+  "who": "vex",
+  "text": "Here is the big number. On November eighteenth, twenty twenty-six, at two sixteen in the morning Pacific time, Voyager one reached one light-day from Earth. About sixteen billion miles.",
+  "file": "05_00_vex.wav",
+  "seconds": 12.3
+ },
+ {
+  "seg": "s06",
+  "line": 2,
+  "who": "vex",
+  "text": "NASA confirmed it the next day, November nineteenth, twenty twenty-six, when that signal arrived. They used its plain radio tone and the math of its path, because no data was coming down.",
+  "file": "05_02_vex.wav",
+  "seconds": 12.704
+ },
+ {
+  "seg": "s07",
+  "line": 1,
+  "who": "vex",
+  "text": "So say good morning on Monday, and the earliest an answer could come back is Wednesday.",
+  "file": "06_01_vex.wav",
+  "seconds": 5.403
+ },
+ {
+  "seg": "s07",
+  "line": 3,
+  "who": "vex",
+  "text": "And it is not slowing down much. It moves about thirty-eight thousand miles an hour.",
+  "file": "06_03_vex.wav",
+  "seconds": 5.628
+ },
+ {
+  "seg": "s07",
+  "line": 5,
+  "who": "vex",
+  "text": "NASA's team listens for it every day, and sends it commands about once a week.",
+  "file": "06_05_vex.wav",
+  "seconds": 5.703
+ },
+ {
+  "seg": "s08",
+  "line": 1,
+  "who": "vex",
+  "text": "A repeating pattern of ones and zeros. It still followed commands. But what it sent back made no sense.",
+  "file": "07_01_vex.wav",
+  "seconds": 7.461
+ },
+ {
+  "seg": "s08",
+  "line": 3,
+  "who": "vex",
+  "text": "In March twenty twenty-four, they sent a command they called a poke. What came back was a readout of that computer's whole memory.",
+  "file": "07_03_vex.wav",
+  "seconds": 8.193
+ },
+ {
+  "seg": "s09",
+  "line": 0,
+  "who": "vex",
+  "text": "The cause, back then: one memory chip had failed.",
+  "file": "08_00_vex.wav",
+  "seconds": 4.127
+ },
+ {
+  "seg": "s09",
+  "line": 2,
+  "who": "vex",
+  "text": "So in April twenty twenty-four, they moved the code around the broken chip, in pieces that still worked together. Every command took about twenty-two and a half hours to get there.",
+  "file": "08_02_vex.wav",
+  "seconds": 11.557
+ },
+ {
+  "seg": "s09",
+  "line": 4,
+  "who": "vex",
+  "text": "By June twenty twenty-four, all four of its instruments were sending science again.",
+  "file": "08_04_vex.wav",
+  "seconds": 5.708
+ },
+ {
+  "seg": "s10",
+  "line": 1,
+  "who": "vex",
+  "text": "So far: the old problem started in twenty twenty-three and was fixed in twenty twenty-four. Now the new story. This one is from this year, twenty twenty-six.",
+  "file": "09_01_vex.wav",
+  "seconds": 10.97
+ },
+ {
+  "seg": "s11",
+  "line": 0,
+  "who": "vex",
+  "text": "First, October twenty twenty-six. Voyager one went quiet. Nothing at two planned check-ins, on October eighteenth and October nineteenth, twenty twenty-six.",
+  "file": "10_00_vex.wav",
+  "seconds": 11.457
+ },
+ {
+  "seg": "s11",
+  "line": 2,
+  "who": "vex",
+  "text": "Mission manager Kareem Badaruddeen said: this is the first time we've seen the spacecraft do something like this.",
+  "file": "10_02_vex.wav",
+  "seconds": 7.046
+ },
+ {
+  "seg": "s12",
+  "line": 1,
+  "who": "vex",
+  "text": "That tone is some good news. It means Voyager is still pointed at Earth, and its antenna and radio still work.",
+  "file": "11_01_vex.wav",
+  "seconds": 7.557
+ },
+ {
+  "seg": "s12",
+  "line": 3,
+  "who": "vex",
+  "text": "Each command takes about a day to get there, and any answer takes about a day to come back. NASA says working it out may take weeks or longer.",
+  "file": "11_03_vex.wav",
+  "seconds": 9.27
+ },
+ {
+  "seg": "s13",
+  "line": 1,
+  "who": "vex",
+  "text": "So NASA has been switching instruments off to save power. One in February twenty twenty-five, another in April twenty twenty-six.",
+  "file": "12_01_vex.wav",
+  "seconds": 8.713
+ },
+ {
+  "seg": "s13",
+  "line": 3,
+  "who": "vex",
+  "text": "In early September twenty twenty-six, engineers turned off three devices and turned on three that use less power.",
+  "file": "12_03_vex.wav",
+  "seconds": 7.527
+ },
+ {
+  "seg": "s14",
+  "line": 0,
+  "who": "vex",
+  "text": "Someday, Voyager one will go quiet for good.",
+  "file": "13_00_vex.wav",
+  "seconds": 3.635
+ },
+ {
+  "seg": "s14",
+  "line": 2,
+  "who": "vex",
+  "text": "Take us home, Joe. It is a long drive.",
+  "file": "13_02_vex.wav",
+  "seconds": 3.776
+ },
+ {
+  "seg": "s15",
+  "line": 1,
+  "who": "vex",
+  "text": "And NASA's latest report, on November nineteenth, twenty twenty-six, said no science or engineering data had come home since November fourteenth, twenty twenty-six. No cause has been announced. Engineers were working on it, one day out and one day back.",
+  "file": "14_01_vex.wav",
+  "seconds": 17.025
+ },
+ {
+  "seg": "s15",
+  "line": 3,
+  "who": "vex",
+  "text": "One light-day from home, and still the farthest thing we have ever built.",
+  "file": "14_03_vex.wav",
+  "seconds": 4.95
+ }
+]

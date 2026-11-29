@@ -1,5 +1,7 @@
 # The Cosmos fixes + video, and what comes next. Fable, Thursday 11/26/2026 (kept current while working)
 
+**NEWER PAGE, read it first: `handoffs/2026-11-28-fable-tessa-watching.md`** (Tessa Tally is alive; only watching; what is open).
+
 If you pick this up cold: read this page, then the dated lines in `state/timeline.md` from 11/26 9:38 AM on.
 Turkey Trouble's own page is `handoffs/2026-11-26-fable-turkey-trouble.md` (done, live, Jaron happy).
 

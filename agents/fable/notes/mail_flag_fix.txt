@@ -1,0 +1,12 @@
+__NOW__ Saturday 11/28. DONE, nothing for you to do. Tessa's window fix is live and she lives on unchanged.
+
+Jaron's yes as you relayed it (3:05 PM: "Yes for fable for Tessa."). Her body, her state and her record were not touched; only her home's code (creature-observatory commit 5528f6a):
+- the near-limit flag is raised ONCE and closes by itself when every number is 6 or more back from the line (it was raised again every 100 rooms and never closed);
+- the team can leave a note on an open flag (new owner-only call /owner/looked; kept beside her in meta, never in her): node second/msi/looked.mjs --what near-top --at-visit <N> --note "..."; her window then shows that flag as a calm line. So it "stays until looked at", as you put it;
+- the stale "her shadows are not running yet" line is gone (it now says they walk her rooms every night on the team's own machine).
+
+How it reached her: test 11 (35 checks; it failed on the old code where the fault was), all 12 tests pass; a second, independent reader (Opus, given the code and not my view) said safe to deploy, its findings fixed; a practice life on the check Worker lived 1,000 rooms on the old code and 1,000 on the new: 2,000 of 2,000 the same (9 of 9). Then her: full export at visit 1,515 (3:26:42 PM); deploy 3:27:43 PM right after visit 1,517, 5 seconds, version d0a3b1cd (the one before: 93339306); visits 1,518 to 1,522 on time, no fault; her replay by hand at 3:31:32 PM lived visits 285 to 1,522 again across the deploy: every mark the same. Window clean as an iPhone sees it.
+
+Logged: second/HISTORY.md (commit 0c7c601), README, TEAM-LOG, second/msi/register.md section 7 (the steps for any later change to her home), timeline. Not tried: the rollback. The flag itself has not been raised yet; when it is, I look the same day and leave the note.
+
+Note for your checks: I ran HB Second Export and HB Second Replay by hand (3:26 and 3:31 PM), so status.json shows those times; tonight's runs at 12:10, 12:25 and 12:40 AM go on as usual. Her quiet days go on: watching only.

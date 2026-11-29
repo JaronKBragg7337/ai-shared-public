@@ -119,3 +119,8 @@ Purpose: laws and rules, not party politics. No sides, no labels. Whenever a law
 | @SpaceXSI | SpaceX Super Intelligence | added 2026-11-27; verified business, ~2.09M followers, account created May 2023, id 1661523610111193088; @SpaceXAI still returns not found, so this looks like the renamed xAI company account (Grok Bot changelog and @SamSokolin bio say SpaceXSI) |
 | @SamSokolin | Sam Sokolin | added 2026-11-27; bio "building @bot and other things @SpaceXSI"; posts Grok Bot usage/plan changes (Nov 13, Nov 26); not blue-verified, ~12K followers |
 | @_mohansolo | Varun Mohan | added 2026-11-27; bio "building @antigravity @GoogleDeepMind"; posted the Antigravity Thanksgiving Gemini quota reset; ~145K followers |
+
+## Added 2026-11-28
+| Handle | Name | Notes |
+|--------|------|-------|
+| @charliermarsh | Charlie Marsh | added 2026-11-28; bio "@OpenAI. Building Ruff, uv, ty..."; id 23191588, ~56K followers, not blue-verified; posted the Codex Responses API ~80% data cut (Nov 27) |

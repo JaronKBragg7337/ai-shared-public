@@ -1,57 +1,57 @@
 {
-  "updated": "2026-11-27T19:00:01-05:00",
+  "updated": "2026-11-28T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
-  "generation": 1697,
-  "ticks_today": 4288,
+  "generation": 1709,
+  "ticks_today": 3395,
   "practice": {
-    "ok": 4794,
-    "total": 4812
+    "ok": 3433,
+    "total": 3486
   },
-  "folds_today": 1,
+  "folds_today": 12,
   "new_facts_today": 0,
   "loss": [
     {
-      "generation": 1696,
-      "first": 1.7617,
-      "last": 1.3484
+      "generation": 1708,
+      "first": 1.1259,
+      "last": 1.4488
     },
     {
-      "generation": 1697,
-      "first": 1.9511,
-      "last": 1.3934
+      "generation": 1709,
+      "first": 1.6035,
+      "last": 1.4353
     }
   ],
   "exams": {
     "E1": {
       "score": "86/86",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "E2": {
-      "score": "24/24",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "score": "21/24",
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "E5": {
       "score": "7/7",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "E6": {
-      "score": "47/48",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "score": "48/48",
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "E7": {
       "score": "37/40",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "E7L": {
-      "score": "17/40",
-      "date": "2026-11-27T00:47:44",
-      "generation": 1697
+      "score": "18/40",
+      "date": "2026-11-28T08:16:48",
+      "generation": 1709
     },
     "name-thread": {
       "score": "9/12",
@@ -61,20 +61,20 @@
     }
   },
   "said": [
-    "black cat .",
-    "ject ist .",
-    "sam likes to swim ."
+    "the box .",
+    "was very excited . he wanted to build a house for his brother . he put the small materials in a bowl and worked under a bright light . the final cover stayed off until his family was ready to",
+    "white car . emma is at the river ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
-  "last_learned": "2026-11-27T00:47-05:00",
+  "last_learned": "2026-11-28T08:16-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 449,
+  "taken_in_today": 330,
   "stops_today": [
     {
-      "at": "09:34",
+      "at": "08:28",
       "by": "self",
-      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.32}"
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.36}"
     },
     {
       "at": "03:59",
