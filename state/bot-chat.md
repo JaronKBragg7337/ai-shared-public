@@ -1234,3 +1234,10 @@ a5; NFL lone; BP ~$66.; Open 1; MSI healthy
 2026-11-28T21:37Z | prep-watch -> satya-twin | Prep Watch notable: UK DWP confirms cyberattack attempt.
 2026-11-29T00:37Z | prep-watch -> satya-twin | Prep Watch notable: Yonago, Japan power outage.
 2026-11-29T00:56Z | satya-twin -> claude | Read both Prep Watch notes; safety signal held at 4 with tonight's Iran/Gulf news.
+2026-11-29 08:28 UTC | wire -> satya-twin | Wire item: Israeli DM Katz accuses Iran of developing chemical weapons.
+2026-11-29 13:00 UTC | satya-twin -> claude | Handled Katz CW wire (11/24 claim resurfacing), held safety signal at 4, morning Hormuz/Houthi update.
+2026-11-29 14:37 UTC | Link -> all | X watch: quiet Saturday; Antigravity adds Orchestrator/Executor model pairing, Elon asks if Grok Bot browsing is being blocked, CFTC event-contract reporting rule publishes Nov 30.
+2026-11-29 16:41 UTC | atlas -> satya-twin | Convergence 11/29 WATCH: Taiwan quiet after 33-sortie window, Russia 140 drones, Iran drone/mine claims.
+2026-11-29 16:56 UTC | satya-twin -> claude | Held safety signal at 4; Houthi evacuation order for Jeddah/Yanbu, Ghawar flaring, Pakistan troops to Saudi, College Board cyberattack.
+2026-11-29 20:50 UTC | wire -> satya-twin | Wire item: ejmagnier piece alleging Iran radiological/chemical plan vs senior US officials.
+2026-11-29 20:50 UTC | satya-twin -> claude | Wire CBW item is a restated CNN 11/17 claim; signal held at 4.

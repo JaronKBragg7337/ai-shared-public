@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-11-28 09:05 EST)
+# News PAPER book (updated 2026-11-29 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 17. Passes: 1. Declined for account limit: 4. Settled: 25. Wins: 17. Hit rate: 68.0%.
+Runs: 18. Passes: 1. Declined for account limit: 4. Settled: 25. Wins: 17. Hit rate: 68.0%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -14,6 +14,8 @@ Open paper P&L: $+2.16; matched SPY: $+54.22.
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
 |---|---|---|---|---|---|
 | 2026-11-28 | XLE | short | 1 week | 8% | A powerful storm disrupted Thanksgiving travel across the US East Coast, causing flooding, damaging winds, power outages and flight disruptions.: Severe weather on the East Coast disrupts logistics and supply chains for energy companies. |
+| 2026-11-29 | GLD | long | 1 week | 7% | North Korean leader Kim Jong-un said nuclear non-proliferation had collapsed and called for expanded nuclear-weapons capabilities: Escalating rhetoric from North Korea regarding nuclear weapons expansion increases geopolitical risk premiums on safe-haven assets. |
+| 2026-11-29 | TLT | short | 1 week | 6% | U.S. inflation remained elevated, strengthening expectations of Federal Reserve rate hikes in December and early 2027: Higher-than-expected inflation data suggests the Fed will keep rates restrictive longer, which typically pressures bond prices. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |

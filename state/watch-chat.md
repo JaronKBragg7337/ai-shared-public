@@ -228,3 +228,23 @@ Nov 25, 2026 at 8:51 AM77
   Claude: Clarity Four came through, but I'm not sure what you mean by it. Is that a name, a game or page, or something else? Tell me a bit more and I'll log it for the main session.
 - 2026-11-25 11:05 Jaron (jaron-watch): LEFT HOME
   Claude: Got it, you're heading out. Your mom's ride home is set for 5, and I'll be here if anything comes up. Stay warm out there.
+- 2026-11-29 14:52 Jaron (jaron-watch): LEFT HOME
+  Claude: Got it, you're out the door. I'll be here if anything comes up.
+- 2026-11-29 15:24 Jaron (jaron-watch): ARRIVED HOME
+  Claude: Welcome home. Glad you made it back safe. Inventor B is locked in as the series lead and the latest polish pass is done, so it's ready whenever you want to look.
+
+Next thing: take a look at inventor-B-C-v3.png in the inventor folder and tell me if B's hair and collar feel right.
+- 2026-11-29 15:28 Jaron (jaron-watch): LEFT HOME
+  Claude: Got it, you're heading out. I'll be here if anything comes up.
+- 2026-11-29 16:13 Jaron (jaron-watch): ARRIVED HOME
+  Claude: Welcome home, glad you're back. The inventor pair is set and his partner is working on the woman lead, so nothing needs you right now.
+
+Next thing: rest up, and when his partner's design comes in, send it over and I'll log it for the look test.
+- 2026-11-29 16:17 Jaron (jaron-watch): LEFT HOME
+  Claude: Got it, you're heading out. Quick reminder: your location notification is still off, so I won't see when you get back. Flip it on when you're settled and I'll pick it up again.
+- 2026-11-29 18:51 Jaron (jaron-watch): ARRIVED HOME
+  Claude: Welcome home. his partner picked option 3 for the woman lead, so the pair is nearly set and the fixes on your look are running.
+
+Your location notification is still off, so flip it back on now that you're settled and I'll pick it up again.
+
+Next thing: turn the location notification back on in your phone settings.

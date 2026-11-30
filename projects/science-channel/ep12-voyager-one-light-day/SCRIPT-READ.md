@@ -1,8 +1,6 @@
-# Science ep11: One Light-Day Home (Voyager 1)
+# Science 8.12 (ep12; folder was ep11 by mistake): One Light-Day Home (Voyager 1)
 
-Read-through for Jaron. **About 1,147 words, roughly 7 minutes 7 seconds** at the ep8-ep10 voice pace (about 161 words a minute). One narrator, normal Science-channel episode (no news desk, no Joe or Vex). Written Sat 11/28/2026; Codex fact-check fixes applied the same night (see FACTCHECK-codex.md).
-
-NASA re-check, Sat 11/28/2026: science.nasa.gov/blogs/voyager newest post is still 11/18/2026; jpl.nasa.gov/news newest Voyager item is still the 11/19/2026 release. Nothing newer, so the November 2026 part stays as written: tone heard, no data, cause not known.
+Read-through for Jaron. **1153 words; voiced by Kokoro bm_george; the episode runs 8:12 with the end card.** One narrator, normal Science-channel episode (no news desk, no Joe or Vex). Written Sat 11/28/2026; Codex fact-check fixes applied that night; outside cross-check by Codex + Kimi on Sun 11/29/2026 (CROSSCHECK.md) changed n02 (card), n04, n08, n11, n15, n16; Codex re-checked the changed lines (FACTCHECK-codex-2.md).
 
 Rules kept: no cause or hint for 11/14/2026; every date says its year; only NASA-confirmed facts said as fact; light-day, never light-year as the distance; the repeating ones and zeros only in 2023; Voyager 2 once (section 02).
 
@@ -16,7 +14,7 @@ On November eighteenth, twenty twenty-six, at two sixteen in the morning, Pacifi
 
 ## 02. Launch, 1977, and the twin
 
-**On screen:** Real NASA launch photo (check usage terms). Card: VOYAGER 1 - launched Sep 5, 1977. Small side card, greyed, shown once: Twin (Voyager 2) - Aug 20, 1977 - separate spacecraft, not in this story.
+**On screen:** Real NASA launch photo (check usage terms). Card: VOYAGER 1 - launched Sep 5, 1977. Small side card, greyed, shown once: Twin - launched Aug 20, 1977 - a separate spacecraft, not in this story.
 
 NASA launched Voyager 1 on September fifth, nineteen seventy-seven, with ten science instruments on board. It has a twin, Voyager 2, launched about two weeks earlier, on August twentieth, nineteen seventy-seven, on a different, slower path. That twin is a separate spacecraft, still running three instruments at NASA's last report, and it is not part of this story. From here on, everything is Voyager 1.
 
@@ -32,9 +30,9 @@ First came the giants. Voyager 1 swept past Jupiter on March fifth, nineteen sev
 
 ## 04. The Golden Record
 
-**On screen:** Real NASA/JPL photo of the Golden Record cover (check usage terms). Four number cards: 55 languages, 35 sounds, 90 min music, 115 images.
+**On screen:** Real NASA/JPL photo of the Golden Record cover (check usage terms). Four number cards: 55 languages, 35 sounds from life on Earth, 90 min music, 115 images.
 
-It carries a message. The Golden Record is a gold-plated copper disc, about thirty centimeters across. It holds greetings in fifty-five languages, thirty-five sounds of nature, ninety minutes of music, and one hundred fifteen pictures. It is a message from Earth, for anyone who might find it, someday.
+It carries a message. The Golden Record is a gold-plated copper disc, about thirty centimeters across. It holds greetings in fifty-five languages, thirty-five sounds from life on Earth, ninety minutes of music, and one hundred fifteen pictures. It is a message from Earth, for anyone who might find it, someday.
 
 *Source: NASA Voyager 1 mission page.*
 
@@ -66,7 +64,7 @@ It is still moving, about thirty-eight thousand miles an hour, compared with the
 
 **On screen:** Big year stamp: 2023 (old story). Screen of scrolling 1010 pattern labelled '2023 only'.
 
-To see how the team works, go back to an older story, from twenty twenty-three. On November fourteenth, twenty twenty-three, Voyager 1 stopped sending readable data. It still heard commands. But what came back was nonsense: a repeating pattern of ones and zeros, as if something were stuck. In December twenty twenty-three, engineers restarted the computer that packs up its data, called the flight data subsystem. It did not help.
+To see how the team works, go back to an older story, from twenty twenty-three. On November fourteenth, twenty twenty-three, Voyager 1 stopped sending readable data. It still heard commands. But what came back was nonsense: a repeating pattern of ones and zeros, as if something were stuck. In December twenty twenty-three, engineers tried restarting the computer that packs up its data, called the flight data subsystem. It did not help.
 
 *Sources: NASA Voyager blog (Dec 12, 2023 post; Mar 15, 2024); JPL news.*
 
@@ -88,9 +86,9 @@ The chip could not be replaced. So on April eighteenth, twenty twenty-four, engi
 
 ## 11. Tricks to keep it going
 
-**On screen:** Diagram: a fuel tube cross-section shrinking 0.25 mm -> 0.035 mm. Cards: Aug 27, 2024 - thruster swap; 2025 - roll thrusters dead since 2004 revived.
+**On screen:** Diagram: a fuel tube cross-section shrinking 0.25 mm -> 0.035 mm. Cards: Aug 27, 2024 - thruster swap; 2025 - roll thrusters out of use since 2004 brought back.
 
-Keeping it alive takes tricks like that, again and again. In twenty twenty-four, tiny fuel tubes in its thrusters were clogging. One had narrowed from a quarter of a millimeter to about thirty-five thousandths of a millimeter. The team switched to another set of thrusters, confirmed on August twenty-seventh, twenty twenty-four. In twenty twenty-five, they brought back roll thrusters that had been dead since two thousand four, by flipping what they believed was a stuck heater switch.
+Keeping it alive takes tricks like that, again and again. In twenty twenty-four, tiny fuel tubes in its thrusters were clogging. One had narrowed from a quarter of a millimeter to about thirty-five thousandths of a millimeter. The team switched to another set of thrusters, confirmed on August twenty-seventh, twenty twenty-four. In twenty twenty-five, they brought back roll thrusters that had been out of use since two thousand four, by getting power back to their heaters.
 
 *Sources: JPL news, 'Voyager 1 Team Accomplishes Tricky Thruster Swap' (Sep 10, 2024); NASA Voyager blog (May 14, 2025).*
 
@@ -118,20 +116,18 @@ Now the new story. This is twenty twenty-six. At two planned contacts, on Octobe
 
 *Source: NASA Voyager blog, 'NASA's Voyager 1 Conserves Power, Resolves Brief Communications Pause' (Oct 29, 2026).*
 
-(Voice reads the name as "Kareem Bah-dah-roo-deen".)
-
 ## 15. November 14, 2026
 
-**On screen:** Year stamp: 2026. Canberra dish render; a flat steady tone line, an empty data panel. Cards: Nov 14, 2026 - tone, no data. CAUSE: NOT KNOWN. Status as of Nov 19, 2026 (checked Nov 28, 2026).
+**On screen:** Year stamp: 2026. Canberra dish render; a flat steady tone line, an empty data panel. Cards: Nov 14, 2026 - tone, no data. CAUSE: NOT KNOWN. Status as of Nov 19, 2026 (checked Nov 29, 2026).
 
-Then, on November fourteenth, twenty twenty-six, the team learned Voyager 1 had stopped sending its science and engineering data. A dish in Canberra, Australia, could still hear its basic radio tone, the carrier signal. But no data came with it. The cause is not known. As of NASA's last update, on November nineteenth, twenty twenty-six, no science or engineering data had come back, and engineers were still working on it. With about a day each way for every command and every answer, NASA says figuring it out could take weeks or longer. When we checked again, on November twenty-eighth, twenty twenty-six, NASA had posted nothing newer.
+Then, on November fourteenth, twenty twenty-six, the team learned Voyager 1 had stopped sending its science and engineering data. A dish in Canberra, Australia, could still hear its basic radio tone, the carrier signal. But no data came with it. The cause is not known. As of NASA's last update, on November nineteenth, twenty twenty-six, no science or engineering data had come back, and engineers were still working on it. With about a day each way for every command and every answer, NASA says figuring it out could take weeks or longer. When we checked again, on November twenty-ninth, twenty twenty-six, we found no newer NASA status update.
 
-*Sources: NASA Voyager blog (Nov 18, 2026); NASA release (Nov 19, 2026). Checked science.nasa.gov/blogs/voyager and jpl.nasa.gov/news on Nov 28, 2026: no newer post.*
+*Sources: NASA Voyager blog (Nov 18, 2026); NASA release (Nov 19, 2026). Checked NASA's Voyager blog and NASA news releases on Nov 29, 2026: no newer status update found.*
 
 ## 16. Close
 
 **On screen:** Render: the small spacecraft drifting into the dark, Golden Record catching faint light. End card with sources.
 
-So Voyager 1 is out there, one light-day from home, still moving about thirty-eight thousand miles an hour. Someday it will go quiet for good. After the last instrument is switched off, NASA plans to keep only its basic systems running, for as long as the power allows. Even after it goes quiet, it will keep traveling, carrying the Golden Record. One light-day from home, and still the farthest thing we have ever built. Heartbeat Observatory.
+So Voyager 1 is out there, one light-day from home, still moving about thirty-eight thousand miles an hour. Someday it will go quiet for good. After the last instrument is switched off, NASA has said the spacecraft could keep running its basic systems, for as long as the power allows. Even after it goes quiet, it will keep traveling, carrying the Golden Record. One light-day from home, and still the farthest thing we have ever built. Heartbeat Observatory.
 
 *Sources: NASA release (Nov 19, 2026); NASA Voyager blog (Mar 5, 2025).*

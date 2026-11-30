@@ -1,67 +1,5 @@
 {
  "_last_desk": "watchdesk",
- "2026-11-21": {
-  "poland": {
-   "desk": "firstlight",
-   "at": "2026-11-21 07:05"
-  },
-  "markets": {
-   "desk": "wiredesk",
-   "at": "2026-11-21 08:05"
-  },
-  "iran": {
-   "desk": "firstlight",
-   "at": "2026-11-21 09:05"
-  },
-  "ai": {
-   "desk": "wiredesk",
-   "at": "2026-11-21 10:05"
-  },
-  "gulf": {
-   "desk": "firstlight",
-   "at": "2026-11-21 11:05"
-  },
-  "cyber": {
-   "desk": "wiredesk",
-   "at": "2026-11-21 12:05"
-  },
-  "us-politics": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 13:05"
-  },
-  "world-2": {
-   "desk": "firstlight",
-   "at": "2026-11-21 14:05"
-  },
-  "us-cities": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 15:05"
-  },
-  "business": {
-   "desk": "wiredesk",
-   "at": "2026-11-21 16:05"
-  },
-  "europe": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 17:05"
-  },
-  "weather": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 18:05"
-  },
-  "health": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 19:05"
-  },
-  "sports": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 20:05"
-  },
-  "culture": {
-   "desk": "watchdesk",
-   "at": "2026-11-21 21:05"
-  }
- },
  "2026-11-22": {
   "hormuz": {
    "desk": "wiredesk",
@@ -482,6 +420,68 @@
   "people": {
    "desk": "watchdesk",
    "at": "2026-11-28 21:05"
+  }
+ },
+ "2026-11-29": {
+  "asia": {
+   "desk": "firstlight",
+   "at": "2026-11-29 07:05"
+  },
+  "iran": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 08:05"
+  },
+  "quake": {
+   "desk": "wiredesk",
+   "at": "2026-11-29 09:05"
+  },
+  "gulf": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 10:05"
+  },
+  "cyber": {
+   "desk": "wiredesk",
+   "at": "2026-11-29 11:05"
+  },
+  "ukraine": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 12:05"
+  },
+  "tech": {
+   "desk": "wiredesk",
+   "at": "2026-11-29 13:05"
+  },
+  "israel": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 14:05"
+  },
+  "markets": {
+   "desk": "wiredesk",
+   "at": "2026-11-29 15:05"
+  },
+  "elections": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 16:05"
+  },
+  "india": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 17:05"
+  },
+  "usnews": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 18:05"
+  },
+  "uspol": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 19:05"
+  },
+  "weather": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 20:05"
+  },
+  "sports": {
+   "desk": "watchdesk",
+   "at": "2026-11-29 21:05"
   }
  }
 }

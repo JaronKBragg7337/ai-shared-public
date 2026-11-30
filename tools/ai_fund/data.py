@@ -6,6 +6,9 @@ sleeve; nothing is ever traded on a prediction market - company policy P-0112).
 
 Look-ahead rules live here (Codex, team-ideas-2026-11-15.md):
   * a daily ETF bar is "complete" only 15 min after its 16:00 ET close; a crypto UTC-day bar only after 00:00 UTC next day
+    AND only once its close is final: Yahoo's just-ended crypto bar is still moving at 00:17 UTC (weekly review 11/29:
+    off on 11 of 13 days, up to 1%), so the last 5 finished crypto days take Coinbase's own daily close (marked
+    "final"). If Coinbase does not answer, the day waits; 24h after the day ended it books from Yahoo, with a flag.
   * the still-forming bar Yahoo returns for today is never used for a signal
 Cache: state/ai-fund/cache/<symbol>.json (full 5y history refreshed once a day, 5-day tail refreshed every run).
 """
@@ -71,7 +74,9 @@ def _bar_date(t, symbol):
 
 def bar_complete(bar, symbol, now_ts):
     if symbol in CRYPTO:
-        return now_ts >= bar["t"] + 86400
+        if now_ts < bar["t"] + 86400:
+            return False                              # day not over
+        return bool(bar.get("final")) or now_ts >= bar["t"] + 2 * 86400   # final close, or Yahoo has had 24h
     return now_ts >= bar["t"] + ETF_SESSION_SECONDS
 
 
@@ -97,6 +102,8 @@ def load(symbol, now_ts=None, refresh=True):
     except Exception as e:   # noqa: BLE001
         if cached:
             cached["error"] = str(e)[:200]
+            if symbol in CRYPTO:
+                _finalize_crypto(cached, symbol)
             return cached
         raise
     if full_due or not cached:
@@ -114,8 +121,54 @@ def load(symbol, now_ts=None, refresh=True):
         # adjusted closes are back-adjusted on each new dividend: when the tail's adj ratio drifts, take a full refresh next run
     out["fetched_at"] = time.time()
     out.pop("error", None)
+    if symbol in CRYPTO:
+        _finalize_crypto(out, symbol)
     json.dump(out, open(path, "w", encoding="utf-8"))
     return out
+
+
+FINAL_DAYS = 5     # finished crypto days that take Coinbase's close (older Yahoo bars are already final)
+
+
+def coinbase_daily(symbol):
+    """Coinbase Exchange public daily candles (free, no key) -> {UTC date: close} for days that have ENDED.
+    Rows are [time, low, high, open, close, volume], time = start of the UTC day. None when Coinbase does not answer."""
+    try:
+        rows = _get(f"https://api.exchange.coinbase.com/products/{urllib.parse.quote(symbol)}/candles?granularity=86400",
+                    timeout=15)
+    except Exception:   # noqa: BLE001
+        return None
+    now = time.time()
+    out = {}
+    for r in rows or []:
+        try:
+            t, c = int(r[0]), float(r[4])
+        except (TypeError, ValueError, IndexError):
+            continue
+        if t % 86400 == 0 and t + 86400 <= now and c > 0:
+            out[datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d")] = c
+    return out
+
+
+def _finalize_crypto(s, symbol):
+    """Overwrite the last FINAL_DAYS finished crypto bars with Coinbase's daily close and mark them final.
+    Yahoo's own close is kept as yahoo_close for the cross-source check in run.data_checks."""
+    cb = coinbase_daily(symbol)
+    if cb is None:
+        s["final_error"] = "Coinbase daily candles unavailable"
+        return
+    s.pop("final_error", None)
+    now = time.time()
+    for b in s["bars"]:
+        if b["t"] + 86400 > now or b["t"] + 86400 < now - FINAL_DAYS * 86400:
+            continue
+        c = cb.get(b["date"])
+        if c is None:
+            continue
+        b.setdefault("yahoo_close", b["close"])
+        b["close"] = b["adj"] = c                    # crypto has no dividends: Yahoo's adj == close
+        b["high"], b["low"] = max(b["high"], c), min(b["low"], c)
+        b["final"] = True
 
 
 def coinbase_spot(symbol):

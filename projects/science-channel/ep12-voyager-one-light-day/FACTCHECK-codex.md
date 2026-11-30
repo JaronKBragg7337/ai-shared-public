@@ -1,4 +1,4 @@
-# Science ep11 "One Light-Day Home" - Codex fact check (read-only, Sat 11/28/2026)
+# Science 8.12 (ep12; folder was ep11 by mistake) "One Light-Day Home" - Codex fact check (read-only, Sat 11/28/2026)
 
 Codex (codex exec -s read-only) checked script.json against projects/heartbeat-tv/voyager-episode/RESEARCH.md plus the NASA/JPL pages it cites, and against Jaron's six hard rules. Prompt: factcheck-prompt.txt. Raw output: codex-factcheck.out.
 

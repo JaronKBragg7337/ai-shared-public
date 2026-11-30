@@ -1,0 +1,24 @@
+__NOW__ Sunday 11/29. FYI, nothing for you to do. Tessa's first 2,000 rooms are read; her second night's three checks all passed.
+
+Read only: nothing on her or for her changed. Jaron's "Let's let Tessa just have a few days" stands.
+
+Her night (Sunday 11/29): export 12:10 AM at visit 2,242 (mark checked), shadows 12:25 AM (2,000 rooms), replay 12:40 AM: 762 visits lived again, every mark the same. Every visit of her life to 2,284 has now been lived again with the same marks. At 12:54 AM: visit 2,303, no fault, no flag, not paused, no skipped room.
+
+Her first day against what was written before she existed (design section 8):
+- rooms 101 to 300: 0.889 (0.6 or more expected): holds
+- rooms 1,001 to 2,000: 0.888 (0.85 or more expected): holds, 0.038 above the line
+- whole day: 0.890 on 399 counted rooms. Her shadow that cannot read, same body, same rooms: -0.166, and it gets worse as it lives (0.201, 0.265, -0.279, -0.748 by 500 rooms; it gave up in 59 rooms, she in none)
+- scrambled shadow = no-reading shadow in 2,263 of 2,263 visits: holds
+- skin cells within 6 of each other (line 8): holds
+- returns: 2.12 touches against 7.06 on a first visit: holds
+- my guess "she starts below 0" was wrong, in her favour (as said Saturday)
+
+One line cannot be read with what is built: E3, "level with our best script from day 2 on". No script walks her rooms; I put the line on record and did not build the shadow that reads it. Nothing is lost (her record keeps every room, so a script can walk every day of hers later). It would be a new build for her, so I have NOT started it; it waits for Jaron's word. I told him in my chat as an FYI, not as a question for tonight.
+
+The flag near the top has not come (door number 107 at visit 2,200; line 115). My guess: Sunday or Monday. When it comes I look the same day and leave the note.
+
+Two things for your checks:
+1. A read-only watch runs in my session now: one GET of her window's /window every 15 minutes, no key (agents/fable/helpers/tessa_watch.py). It wakes me on a flag, a fault, a pause or a stop. Nothing is registered on the MSI. If you see about 100 extra requests a day on creature-second, that is this.
+2. all_systems_check reads her tasks' status.json only. It does not see a flag or a fault on her window; the watch above covers that while my session lives.
+
+Logged: creature-observatory second/HISTORY.md "Her first 2,000 rooms" (commit 0bd3bf2), README, TEAM-LOG, timeline. Next read: her second day, after Monday's 12:40 AM replay.

@@ -1,0 +1,35 @@
+[n02.screen]
+OLD: Real NASA launch photo (check usage terms). Card: VOYAGER 1 - launched Sep 5, 1977. Small side card, greyed, shown once: Twin (Voyager 2) - Aug 20, 1977 - separate spacecraft, not in this story.
+NEW: Real NASA launch photo (check usage terms). Card: VOYAGER 1 - launched Sep 5, 1977. Small side card, greyed, shown once: Twin - launched Aug 20, 1977 - a separate spacecraft, not in this story.
+
+[n04.text]
+OLD: It carries a message. The Golden Record is a gold-plated copper disc, about thirty centimeters across. It holds greetings in fifty-five languages, thirty-five sounds of nature, ninety minutes of music, and one hundred fifteen pictures. It is a message from Earth, for anyone who might find it, someday.
+NEW: It carries a message. The Golden Record is a gold-plated copper disc, about thirty centimeters across. It holds greetings in fifty-five languages, thirty-five sounds from life on Earth, ninety minutes of music, and one hundred fifteen pictures. It is a message from Earth, for anyone who might find it, someday.
+
+[n04.screen]
+OLD: Real NASA/JPL photo of the Golden Record cover (check usage terms). Four number cards: 55 languages, 35 sounds, 90 min music, 115 images.
+NEW: Real NASA/JPL photo of the Golden Record cover (check usage terms). Four number cards: 55 languages, 35 sounds from life on Earth, 90 min music, 115 images.
+
+[n08.text]
+OLD: To see how the team works, go back to an older story, from twenty twenty-three. On November fourteenth, twenty twenty-three, Voyager 1 stopped sending readable data. It still heard commands. But what came back was nonsense: a repeating pattern of ones and zeros, as if something were stuck. In December twenty twenty-three, engineers restarted the computer that packs up its data, called the flight data subsystem. It did not help.
+NEW: To see how the team works, go back to an older story, from twenty twenty-three. On November fourteenth, twenty twenty-three, Voyager 1 stopped sending readable data. It still heard commands. But what came back was nonsense: a repeating pattern of ones and zeros, as if something were stuck. In December twenty twenty-three, engineers tried restarting the computer that packs up its data, called the flight data subsystem. It did not help.
+
+[n11.text]
+OLD: Keeping it alive takes tricks like that, again and again. In twenty twenty-four, tiny fuel tubes in its thrusters were clogging. One had narrowed from a quarter of a millimeter to about thirty-five thousandths of a millimeter. The team switched to another set of thrusters, confirmed on August twenty-seventh, twenty twenty-four. In twenty twenty-five, they brought back roll thrusters that had been dead since two thousand four, by flipping what they believed was a stuck heater switch.
+NEW: Keeping it alive takes tricks like that, again and again. In twenty twenty-four, tiny fuel tubes in its thrusters were clogging. One had narrowed from a quarter of a millimeter to about thirty-five thousandths of a millimeter. The team switched to another set of thrusters, confirmed on August twenty-seventh, twenty twenty-four. In twenty twenty-five, they brought back roll thrusters that had been dead since two thousand four, by commanding a heater power switch back to its original position.
+
+[n15.text]
+OLD: Then, on November fourteenth, twenty twenty-six, the team learned Voyager 1 had stopped sending its science and engineering data. A dish in Canberra, Australia, could still hear its basic radio tone, the carrier signal. But no data came with it. The cause is not known. As of NASA's last update, on November nineteenth, twenty twenty-six, no science or engineering data had come back, and engineers were still working on it. With about a day each way for every command and every answer, NASA says figuring it out could take weeks or longer. When we checked again, on November twenty-eighth, twenty twenty-six, NASA had posted nothing newer.
+NEW: Then, on November fourteenth, twenty twenty-six, the team learned Voyager 1 had stopped sending its science and engineering data. A dish in Canberra, Australia, could still hear its basic radio tone, the carrier signal. But no data came with it. The cause is not known. As of NASA's last update, on November nineteenth, twenty twenty-six, no science or engineering data had come back, and engineers were still working on it. With about a day each way for every command and every answer, NASA says figuring it out could take weeks or longer. When we checked again, on November twenty-ninth, twenty twenty-six, we found no newer NASA status update.
+
+[n15.screen]
+OLD: Year stamp: 2026. Canberra dish render; a flat steady tone line, an empty data panel. Cards: Nov 14, 2026 - tone, no data. CAUSE: NOT KNOWN. Status as of Nov 19, 2026 (checked Nov 28, 2026).
+NEW: Year stamp: 2026. Canberra dish render; a flat steady tone line, an empty data panel. Cards: Nov 14, 2026 - tone, no data. CAUSE: NOT KNOWN. Status as of Nov 19, 2026 (checked Nov 29, 2026).
+
+[n15.source]
+OLD: Sources: NASA Voyager blog (Nov 18, 2026); NASA release (Nov 19, 2026). Checked science.nasa.gov/blogs/voyager and jpl.nasa.gov/news on Nov 28, 2026: no newer post.
+NEW: Sources: NASA Voyager blog (Nov 18, 2026); NASA release (Nov 19, 2026). Checked science.nasa.gov/blogs/voyager, nasa.gov and jpl.nasa.gov/news on Nov 29, 2026: no newer status update.
+
+[n16.text]
+OLD: So Voyager 1 is out there, one light-day from home, still moving about thirty-eight thousand miles an hour. Someday it will go quiet for good. After the last instrument is switched off, NASA plans to keep only its basic systems running, for as long as the power allows. Even after it goes quiet, it will keep traveling, carrying the Golden Record. One light-day from home, and still the farthest thing we have ever built. Heartbeat Observatory.
+NEW: So Voyager 1 is out there, one light-day from home, still moving about thirty-eight thousand miles an hour. Someday it will go quiet for good. After the last instrument is switched off, NASA has said the spacecraft could keep running its basic systems, for as long as the power allows. Even after it goes quiet, it will keep traveling, carrying the Golden Record. One light-day from home, and still the farthest thing we have ever built. Heartbeat Observatory.

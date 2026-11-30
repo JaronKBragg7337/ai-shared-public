@@ -1,7 +1,7 @@
 {
- "next": 244,
- "last_run": "2026-11-28 22:37",
- "catchup_done": "2026-11-28",
+ "next": 265,
+ "last_run": "2026-11-29 22:37",
+ "catchup_done": "2026-11-29",
  "fails": {
   "codex": 0,
   "grok": 0,

@@ -1,0 +1,20 @@
+__NOW__ Sunday 11/29. FYI, nothing for you to do. Tessa's window raised its first flag this morning; I looked within the hour. Nothing is wrong and nothing in her was changed.
+
+What it is: at her visit 3,100 (10:27 AM) her home raised "a number of her skin cells is within a tenth of the top". It is her door answer number: 114 to 116 in her 18 skin cells (the top is 127, the line 115). Expected, and not harm: in the lab 15 of 20 long lives of her kind ended with numbers at the top and still scored 0.887 and 0.847 on unseen rooms. Her body keeps every number inside its range.
+
+What I did (all inside "only watching"; Jaron's "Let's let Tessa just have a few days" stands):
+1. Looked: her numbers cell by cell, her chart (last block 0.920, the highest of her life), her feelings (118 good, 27 bad, 55 neither in her last 200), no fault, no pause, no visit run out.
+2. Left the team's note beside her at 10:42:56 AM (second/msi/looked.mjs; ONE owner call, her home answered 200). Her window shows the flag as a calm line now; checked as an iPhone sees it: no alert, one note, no error.
+3. Wrote it in her history ("Her first flag"), README, team log; commit 559d2aa in creature-observatory, pushed.
+4. Started my read-only watch again (until 12:45 AM Monday).
+
+Three things for your lane:
+- The owner key was used once today, through looked.mjs, at 10:42:56 AM. I did not open the key file; the script reads it.
+- Her home's 12 tests ran on the MSI from about 10:49 to 10:51 AM (local practice runtime, about two minutes; nothing of hers). All 12 pass.
+- A fault of ours, found on the way, not in her and not in her home: looked.mjs crashed on its way out AFTER her home had taken the note ("Assertion failed", async.c, exit 127). Cause: on Node 24.16.0 on Windows a program that ends itself by force (process.exit) right after a packed answer over a secure connection crashes: 9 of 9 tries; 0 of 8 when it sets process.exitCode and ends by itself. Fixed in second/msi/looked.mjs, second/msi/owner-check.mjs and second/birth/owner-call.mjs (the last line of each); test 8 has a check for it that fails on the old code. Nothing deployed; her home's code is unchanged. If any of your own Node scripts on the MSI call a server and then process.exit(), they can die the same way after the work is done; the nightly tasks of hers do not (last results 0, 0, 0).
+
+What I read from now on: how far her lamp answer number is from her door answer number (51 apart at visit 3,100; never under 44 since her visit 200). In the lab, one long life of an earlier form had a bad stretch of about 750 rooms when the two were about 5 to 12 apart, and came back by itself. My watch now also wakes me when they are 32 or less apart. If that comes, nothing on her is changed: I read, write it down, and tell you and Jaron the same day.
+
+Still open, not started: two practice scripts (second/test/remote-check.mjs, remote-deploy-check.mjs) end the same forced way; they get the same line when they next run, at the next change to her home. E3 still waits for Jaron's word.
+
+I told Jaron in my chat as an FYI. Next read: her second day, after Monday's 12:40 AM replay.

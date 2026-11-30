@@ -1,0 +1,219 @@
+{
+ "W1": {
+  "preset": "Jelena",
+  "mh_name": "Lead_W1",
+  "label": "1",
+  "desc": "about 33, fair skin, angular face; dark hair in a messy top bun with side-swept bangs; charcoal crew-neck sweater, washed black jeans, black ankle boots",
+  "hair": "WI_Hair_S_Updo",
+  "bangs": true,
+  "brows": "WI_Eyebrows_M_Natural",
+  "hair_params": {
+   "Melanin": 0.95,
+   "Redness": 0.12,
+   "Whiteness": 0.0,
+   "Grayness": 0.0
+  },
+  "skin_u": 0.21,
+  "skin_v": 0.58,
+  "body": {
+   "Height": 184.0,
+   "Fat": -0.9,
+   "Muscularity": -0.6
+  },
+  "landmarks": {
+   "jaw_narrow": 0.06,
+   "cheek_wide": 0.02,
+   "chin_down": 0.3
+  },
+  "sweat": [
+   0.055,
+   0.055,
+   0.062
+  ],
+  "jeans": "black",
+  "shoes": "shoes03",
+  "glasses": false,
+  "earrings": true,
+  "views_v2": "relaxed:front,relaxed:q34,relaxed:face",
+  "drape_iter": 40,
+  "groom": "wild",
+  "keep_stock_hair": true,
+  "hair_width_cm": 0.007,
+  "bridge_passes": 8,
+  "bridge_off": 0.008,
+  "extras": {
+   "part": 0.045
+  },
+  "chest_passes": 8,
+  "garment_subd": 1,
+  "final_off": 0.007,
+  "antipoke_to": 0.016,
+  "fill_hollows": 80,
+  "torso_off": 0.02,
+  "puff": 0.012,
+  "chest_clear_yoke": 0,
+  "chest_top": 0.1,
+  "neck_side": 0.012,
+  "neck_back": 0.004,
+  "rib_flare": 0.016,
+  "rib_raise_steps": 8,
+  "yoke_out": 0.1,
+  "yoke_min_off": 0.011,
+  "antipoke_passes": 4
+ },
+ "W2": {
+  "preset": "Etta",
+  "mh_name": "Lead_W2",
+  "label": "2",
+  "desc": "about 33, warm light-tan skin, angular face; dark hair in a messy top bun with side-swept bangs; thin dark glasses; deep plum-black sweater, washed black jeans, worn grey sneakers",
+  "hair": "WI_Hair_S_Updo",
+  "bangs": true,
+  "brows": "WI_Eyebrows_M_Natural",
+  "hair_params": {
+   "Melanin": 1.0,
+   "Redness": 0.08,
+   "Whiteness": 0.0,
+   "Grayness": 0.0
+  },
+  "skin_u": 0.58,
+  "skin_v": 0.62,
+  "body": {
+   "Height": 184.0,
+   "Fat": -0.9,
+   "Muscularity": -0.6
+  },
+  "landmarks": {
+   "jaw_narrow": 0.05,
+   "cheek_wide": 0.02,
+   "chin_down": 0.2
+  },
+  "sweat": [
+   0.075,
+   0.045,
+   0.07
+  ],
+  "jeans": "black",
+  "shoes": "shoes02",
+  "glasses": true,
+  "earrings": true,
+  "views_v2": "relaxed:front,relaxed:q34,relaxed:face",
+  "drape_iter": 40,
+  "groom": "wild",
+  "keep_stock_hair": true,
+  "hair_width_cm": 0.007,
+  "bridge_passes": 8,
+  "bridge_off": 0.008,
+  "extras": {
+   "part": 0.045
+  },
+  "chest_passes": 8,
+  "garment_subd": 1,
+  "final_off": 0.007,
+  "antipoke_to": 0.016,
+  "fill_hollows": 80,
+  "torso_off": 0.02,
+  "puff": 0.012,
+  "chest_clear_yoke": 0,
+  "chest_top": 0.1,
+  "neck_side": 0.012,
+  "neck_back": 0.004,
+  "rib_flare": 0.016,
+  "rib_raise_steps": 8,
+  "yoke_out": 0.1,
+  "yoke_min_off": 0.011,
+  "antipoke_passes": 4,
+  "sock_color": [
+   0.05,
+   0.05,
+   0.055
+  ]
+ },
+ "W3": {
+  "preset": "Sunita",
+  "mh_name": "Lead_W3",
+  "label": "3",
+  "desc": "about 33, medium-brown skin, angular face; dark straight hair half up, half down with side-swept bangs; near-black navy sweater, washed black jeans, black ankle boots",
+  "hair": "WI_Hair_M_SideSweptFringe",
+  "knot": true,
+  "brows": "WI_Eyebrows_M_Natural",
+  "hair_params": {
+   "Melanin": 1.0,
+   "Redness": 0.1,
+   "Whiteness": 0.0,
+   "Grayness": 0.0
+  },
+  "skin_u": 0.64,
+  "skin_v": 0.8,
+  "body": {
+   "Height": 184.0,
+   "Fat": -0.9,
+   "Muscularity": -0.6
+  },
+  "landmarks": {
+   "jaw_narrow": 0.05,
+   "cheek_wide": 0.02,
+   "chin_down": 0.2
+  },
+  "sweat": [
+   0.045,
+   0.05,
+   0.075
+  ],
+  "jeans": "black",
+  "shoes": "shoes03",
+  "glasses": false,
+  "earrings": true,
+  "views_v2": "relaxed:front,relaxed:q34,relaxed:face",
+  "drape_iter": 40,
+  "groom": "wild",
+  "keep_stock_hair": true,
+  "hair_width_cm": 0.007,
+  "bridge_passes": 8,
+  "bridge_off": 0.008,
+  "extras": {
+   "part": 0.045,
+   "knot_n": 10000,
+   "knot_off": 0.036,
+   "knot_r": 0.02,
+   "knot_rv": 0.006,
+   "knot_h": 0.02,
+   "knot_tuck": 0.006,
+   "bang_n": 6500,
+   "bang_len": [
+    0.17,
+    0.24
+   ],
+   "bang_out": 0.012
+  },
+  "chest_passes": 8,
+  "garment_subd": 1,
+  "final_off": 0.007,
+  "antipoke_to": 0.016,
+  "fill_hollows": 80,
+  "torso_off": 0.02,
+  "puff": 0.012,
+  "chest_clear_yoke": 0,
+  "chest_top": 0.1,
+  "neck_side": 0.012,
+  "neck_back": 0.004,
+  "rib_flare": 0.016,
+  "rib_raise_steps": 8,
+  "yoke_out": 0.1,
+  "yoke_min_off": 0.011,
+  "antipoke_passes": 4,
+  "drape_hull": 1,
+  "drape_amt": 0.7,
+  "drape_off": 0.006,
+  "drape_min": 0.005,
+  "sleeve_fit": 0.008,
+  "drape_sleeve": 8,
+  "bangs": true,
+  "drape_low": "waist",
+  "liner": 0.005,
+  "armpit_smooth": 15,
+  "yoke_blend": 0.06,
+  "drape_hem_fade": 0.06,
+  "liner_reach": 0.1,
+  "liner_reach_torso": 0.12
+ }
+}

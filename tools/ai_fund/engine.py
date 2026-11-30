@@ -47,6 +47,14 @@ class View:
             self.idx[sym] = {b["date"]: i for i, b in enumerate(bars)}
             self.divs[sym] = s.get("divs", {})
             self.splits[sym] = s.get("splits", {})
+        # Crypto days are booked from a final close (data.bar_complete). If one coin's close is final and the other's is
+        # still waiting, cut both to the common last day so the crypto sleeve never reads a coin as "missing" (= sell it).
+        last = [self.bars[c][-1]["date"] for c in CRYPTO if self.bars.get(c)]
+        if len(last) == len(CRYPTO) and len(set(last)) > 1:
+            cut = min(last)
+            for c in CRYPTO:
+                self.bars[c] = [b for b in self.bars[c] if b["date"] <= cut]
+                self.idx[c] = {b["date"]: i for i, b in enumerate(self.bars[c])}
 
     def bar(self, sym, d):
         i = self.idx.get(sym, {}).get(d)

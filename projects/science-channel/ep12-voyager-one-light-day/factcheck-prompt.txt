@@ -1,7 +1,7 @@
 You are the second-AI fact checker for a science TV episode script (one narrator) about Voyager 1. Read-only: do not edit files; print your findings.
 
 Files:
-- Script: C:\Users\lilli\AI-Shared\projects\science-channel\ep11-voyager-one-light-day\script.json (each segment: "text" is spoken, "screen" is on-screen cards, "source" is the on-screen source line)
+- Script: C:\Users\lilli\AI-Shared\projects\science-channel\ep12-voyager-one-light-day\script.json (each segment: "text" is spoken, "screen" is on-screen cards, "source" is the on-screen source line)
 - Fact sheet (the ONLY allowed fact base): C:\Users\lilli\AI-Shared\projects\heartbeat-tv\voyager-episode\RESEARCH.md
 Today is Saturday 11/28/2026.
 

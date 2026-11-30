@@ -1,0 +1,5 @@
+You are the second-AI fact checker for Heartbeat TV Science 8.12 "One Light-Day Home" (Voyager 1). Read-only: do not edit files; print findings only. Today is Sunday 11/29/2026. Use web search on NASA/JPL pages.
+Some script lines changed after an outside research cross-check. The changed lines (OLD and NEW) are in C:\Users\lilli\AI-Shared\projects\science-channel\ep12-voyager-one-light-day\changed-lines.txt ; the full script is script.json in the same folder; the fact sheet is C:\Users\lilli\AI-Shared\projects\heartbeat-tv\voyager-episode\RESEARCH.md.
+Check ONLY the NEW versions. For each: **nXX.field - OK / UNSURE / WRONG** + one-sentence reason + NASA/JPL URL. If not OK, give a fix line written for speech.
+Also check the producer's HARD rules on the new lines: never say or hint why Voyager 1 stopped sending data on 11/14/2026; every date says its year; only NASA-confirmed facts as fact; light-day (not light-year) as the distance; the repeating ones-and-zeros only in 2023; Voyager 2 named once.
+End with a one-line verdict.

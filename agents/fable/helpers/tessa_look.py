@@ -134,3 +134,14 @@ if fine:
         print('  %-30s %s' % (name, ' '.join(cells)))
     print('  %-30s %s' % ('widest gap', ' '.join('%9d' % max(l['gap'] for l in f['links']) for f in shown)))
     print('  %-30s %s' % ('nearest to the top', ' '.join('%9d' % min(min(l['toTop'], l['toBottom']) for l in f['links']) for f in shown)))
+    # Her smallest door answer number less her largest lamp answer number (read each night since her first flag, Sunday
+    # 11/29/2026): in the lab one long life had a bad stretch when the two were about 5 to 12 apart.
+    link = lambda f, i: next(x for x in f['links'] if x['line'] == FIRST_SENSE + i)
+    apart = dict((f['visit'], link(f, 1)['min'] - link(f, 2)['max']) for f in fine)
+    print('  %-30s %s' % ('door least less lamp most', ' '.join('%9d' % apart[f['visit']] for f in shown)))
+    late = [(g, v) for v, g in apart.items() if v >= 200]
+    if late:
+        print('  her door number less her lamp number, smallest since visit 200: %d, at visit %d (the watch line is 32; the lab\'s one bad stretch: about 5 to 12)' % min(late))
+    for d in sorted(set((v - 1) // 2000 for v in apart)):
+        gs = [g for v, g in apart.items() if (v - 1) // 2000 == d]
+        print('    day %d: %d to %d apart over %d fine records' % (d + 1, min(gs), max(gs), len(gs)))

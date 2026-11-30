@@ -1,0 +1,23 @@
+You are an independent outside research checker for a science TV episode about Voyager 1 (Heartbeat TV Science 8.12, "One Light-Day Home"). Read-only: do not edit any files; print your findings only.
+
+Today is Sunday 11/29/2026. Use the web (search + fetch), NASA/JPL pages first.
+
+Files to read:
+- Fact sheet: C:\Users\lilli\AI-Shared\projects\heartbeat-tv\voyager-episode\RESEARCH.md
+- Script: C:\Users\lilli\AI-Shared\projects\science-channel\ep12-voyager-one-light-day\script.json (each segment: "text" is spoken, "screen" is on-screen card text, "source" is the on-screen source line)
+
+Job 1 - LATEST NEWS: check NASA's newest Voyager posts AFTER 11/19/2026: https://science.nasa.gov/blogs/voyager/ , https://www.jpl.nasa.gov/news/ , https://science.nasa.gov/mission/voyager/ , https://www.nasa.gov/news/ . Report the title, date and URL of every Voyager post dated 11/19/2026 or later, and whether Voyager 1's science/engineering data has come back, any cause named, or any command/fix announced. If there is nothing newer than 11/19/2026, say so plainly and list the newest post you found with its date.
+
+Job 2 - WEB-CHECK EACH DATED CLAIM in script.json (text and screen) against live NASA/JPL pages. One bullet per claim:
+- **nXX - claim: OK / UNSURE / WRONG** - one-sentence reason + the URL you checked. If WRONG, give the corrected fact and its NASA source.
+Key numbers to confirm: 11/18/2026 2:16 a.m. PST one light-day (16.1 billion mi / 25.9 billion km); launch 9/5/1977 with 10 instruments; Voyager 2 launch 8/20/1977; Jupiter 3/5/1979 ~174,000 mi; Saturn 11/12/1980 ~78,000 mi; Golden Record 30 cm, 55 languages, 35 sounds, 90 min music, 115 images; heliosphere exit 8/25/2012; ~38,000 mph; ~22 W radio; DSN Goldstone/Madrid/Canberra; daily listening, weekly commands; 11/14/2023 repeating 1s-and-0s; Dec 2023 FDS restart; 3/1, 3/3, 3/10/2024 poke and memory readout; failed memory chip; 4/18/2024 code moved, 22.5 h one-way; 4/20/2024 engineering data back; May 2024 two instruments; by 6/13/2024 four instruments; fuel tube 0.25 mm -> 0.035 mm, thruster swap confirmed 8/27/2024; roll thrusters dead since 2004 revived 2025; RTGs ~158 W each at launch, lose ~4 W/year; cameras off 2/14/1990; cosmic ray off 2/25/2025; LECP off 4/17/2026; two instruments on (MAG, PWS); Big Bang early Sep 2026, would otherwise lose an instrument as early as summer 2027, plan to keep two on until at least summer 2027, hope one into the 2030s; 10/18 and 10/19/2026 missed contacts, signal back on its own 10/20/2026, Kareem Badaruddin mission manager quote; 11/14/2026 carrier-only from a Canberra dish, no science/engineering data, cause not known, "weeks or longer".
+
+Job 3 - producer's HARD rules; flag any breach as WRONG:
+1. Never say or hint WHY Voyager 1 stopped sending data on 11/14/2026 (no cause ruled in or out, no link or non-link to October 2026, no comparison to 2023).
+2. Every date says its year.
+3. Only NASA-confirmed facts stated as fact (press-only must be cut or hedged).
+4. "light-day", never light-year as the distance.
+5. The repeating pattern of ones and zeros belongs only to 2023.
+6. Voyager 2 is mentioned once.
+
+End with: (a) a list of every WRONG item with the fix, (b) anything where press and NASA disagree, (c) a one-line verdict.

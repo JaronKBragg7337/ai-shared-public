@@ -1677,6 +1677,79 @@
           "entry_not_before": "2026-11-28"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "at": "2026-11-29T09:05:55-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-11-29-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-11-27",
+            "close": 728.3200073242188
+          },
+          "QQQ": {
+            "date": "2026-11-27",
+            "close": 650.989990234375
+          },
+          "XLE": {
+            "date": "2026-11-27",
+            "close": 61.66999816894531
+          },
+          "USO": {
+            "date": "2026-11-27",
+            "close": 137.77000427246094
+          },
+          "GLD": {
+            "date": "2026-11-27",
+            "close": 334.3999938964844
+          },
+          "ITA": {
+            "date": "2026-11-27",
+            "close": 70.36000061035156
+          },
+          "TLT": {
+            "date": "2026-11-27",
+            "close": 81.2699966430664
+          },
+          "UUP": {
+            "date": "2026-11-27",
+            "close": 29.719999313354492
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "GLD",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 7,
+          "story": "North Korean leader Kim Jong-un said nuclear non-proliferation had collapsed and called for expanded nuclear-weapons capabilities",
+          "reason": "Escalating rhetoric from North Korea regarding nuclear weapons expansion increases geopolitical risk premiums on safe-haven assets.",
+          "status": "pending",
+          "decision_date": "2026-11-29",
+          "decision_at": "2026-11-29T09:05:55-05:00",
+          "entry_not_before": "2026-11-29"
+        },
+        {
+          "etf": "TLT",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 6,
+          "story": "U.S. inflation remained elevated, strengthening expectations of Federal Reserve rate hikes in December and early 2027",
+          "reason": "Higher-than-expected inflation data suggests the Fed will keep rates restrictive longer, which typically pressures bond prices.",
+          "status": "pending",
+          "decision_date": "2026-11-29",
+          "decision_at": "2026-11-29T09:05:55-05:00",
+          "entry_not_before": "2026-11-29"
+        }
+      ]
     }
   ]
 }

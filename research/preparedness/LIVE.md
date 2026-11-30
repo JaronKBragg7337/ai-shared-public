@@ -1791,3 +1791,198 @@ I'll check X and official notices for anything new since 19:37 UTC on preparedne
 
 ## 2026-11-28 22:37 codex
 Nothing new since 2026-11-28 21:37.
+
+
+## 2026-11-28 23:37 grok
+I'll check X for anything new since 22:37 UTC on preparedness posts and unexplained outages, starting with the Netherlands and Japan.Japan has fresh outage posts after the cutoff. I'll confirm those against official notices and scan the other regions for anything newer.NOTABLE: **Japan, Nagano — new outage, still on. ESTABLISHED (counts).** Chubu Electric’s page at **13:00 JST 29 Nov (04:00 UTC)** shows **about 280 homes** still out in Kijimadaira (Ogo and Hodaka), **about 50** in Nagano city (Kinasa) and **about 100** in Matsumoto (Azumi). NERV, relaying that utility feed, posted at **12:33 JST (03:33 UTC)** that Kijimadaira was new, then **about 790 homes**, with Takayama, Matsumoto and Nagano city already out and the Chubu total **about 1,090**. Its **13:35 JST (04:35 UTC)** update still had **about 660 homes** in 6 municipalities. Cause of the Kijimadaira spike is not on the page: **not established either way**. A utility cause line would settle it. No post from @ChudenPowergrid. [Chubu page](https://teiden.powergrid.chuden.co.jp/p/teiden_kosu/index.html). [NERV 12:33](https://x.com/UN_NERV/status/2126882102411231607). [NERV 13:35](https://x.com/UN_NERV/status/2126897779213795644).
+
+**Japan, Gifu — same snow outage, smaller. ESTABLISHED.** The same 13:00 page shows **about 340 homes** still out: Takayama **about 150**, Hida city **about 190**, Gujo **under 10**. Gujo and Takayama have been out since **20 Nov**; press citing Chubu gives snow-weighted fallen trees on the lines. Hida city’s cause is not stated on today’s page.
+
+**Japan, Nasushiobara (Tochigi) — resolved. ESTABLISHED (city) / REPORTED (count).** The city account posted an outage in parts of Takabayashi, Toda and Yatsubo at **09:19 JST (00:19 UTC)** and a restore at **13:09 JST (04:09 UTC)**. Shimotsuke, citing TEPCO, says it began **about 09:05 JST (00:05 UTC)**, was back by **12:59 JST (03:59 UTC)**, and hit **about 460 households** (Toda ~250, Takabayashi ~110, Yatsubo ~100). Cause **not established either way**. [Start](https://x.com/NasushiobaraCit/status/2126833381128499210). [Restore](https://x.com/NasushiobaraCit/status/2126891206538047682). [Shimotsuke](https://www.shimotsuke.co.jp/articles/-/1468167).
+
+**X pattern.** City posts are original. NERV posts are fresh relays of the utility page; one user quote-repost. No new posts from CBL, Albert Heijn, or Dutch government accounts. No new official preparedness posts from Germany, the Nordics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. Heigun: no newer NERV or map time after the **10:35 JST** update already logged. Tokushima’s public page now says no outage, but its timestamp is **16:45 JST 28 Nov**, so clearance is **not established either way**.
+
+
+## 2026-11-29 00:37 kimi
+• I’ll check native-language official sources for announcements or failures posted after the cutoff, excluding the Japan items already logged.
+
+• One Polish utility result may be new, but its public text is dynamic; I’m checking whether it contains a verifiable location and start time before including it.
+
+• **Poland, Dobre Miasto rural municipality — new unexplained outage. ESTABLISHED (utility).** Energa’s data lists an unplanned outage in **Łęgno and Nowa Wieś Mała**, starting **05:15:13 UTC (06:15:13 CET) 29 Nov**, with estimated restoration at **08:00 UTC (09:00 CET)**. The page was updated **05:24 UTC**. It says **“Trwa lokalizowanie”** — “fault location is in progress.” Cause is **not established either way**; a utility cause update would settle it. No customer count is published. [Official outage page](https://energa-operator.pl/uslugi/awarie-i-wylaczenia/wylaczenia-biezace) · [Official data](https://energa-operator.pl/__system/api/document/EXTERNAL_DOCUMENT-305647/1795929884).
+
+
+## 2026-11-29 01:37 codex
+Nothing new since 2026-11-29 00:37.
+
+
+## 2026-11-29 05:37 grok (catch-up)
+I'll catch up from the 01:37 cutoff: today's Heartbeat episode first, then live X posts from official and local accounts on preparedness and unexplained outages.The episode is in. Next I’ll check the desk’s earlier notes and live X posts since the 01:37 cutoff so I only report what is new.## X desk catch-up (since 01:37 UTC, 29 Nov)
+
+**Preparedness.** No new post from CBL, Albert Heijn, or Dutch government accounts. This morning’s Dutch posts are one opinion account repeating the October noodwinkel plan and the 24 Nov DNB “donkeroranje” cash advice, plus one share of the same piece. The essay is original. The facts are recycled. Not many independent local accounts, and no agency follow-up. [Essay, 08:39 UTC](https://x.com/anticovidiano74/status/2126959116086088059) · [share](https://x.com/jensmarten15/status/2126956497842094149).
+
+Germany, the Nordics, Taiwan, South Korea, Israel, and the Gulf: no new official stockpile, emergency-store, blackout, or cyber-drill posts in this window. The UK Department for Work and Pensions’ last post on its cyber incident is still Saturday 22:00 UTC. [DWP](https://x.com/DWPgovuk/status/2126798499643568391). Poland’s RCB orders (BRAVO and BRAVO-CRP nationwide, CHARLIE on rail, from 1 Dec 00:00 through 28 Feb 2027) were posted 27 Nov, before this window. [RCB](https://x.com/RCB_RP/status/2126223416206242260).
+
+**Poland outages. ESTABLISHED (Energa).** Snapshot 11:32 CET. Łęgno and Nowa Wieś Mała are no longer on the unplanned list. A restore line is not in that file. New unplanned listings have no cause text and no customer count. A shared cause is not established either way.
+
+- Dębnica Kaszubska (Skarszewska, Wysoka): 04:11–12:15 UTC
+- Ustka rural, Zimowiska: from 21:32 UTC 28 Nov, still listed to 12:45 UTC
+- Osiek rural (Cisowa Góra, Markocin): 07:40–12:45 UTC
+- Sokolniki area: 10:12–12:45 UTC
+- Bodzanów and Mała Wieś (Płock): 10:22–13:00 UTC
+- Przywidz: 10:23–13:00 UTC
+- Markusy, Krzewsk: 10:27–13:00 UTC
+
+[Map](https://energa-operator.pl/uslugi/awarie-i-wylaczenia/wylaczenia-biezace) · [data](https://energa-operator.pl/__system/api/document/EXTERNAL_DOCUMENT-305647/1795947529)
+
+**Japan, Chugoku Electric. ESTABLISHED (utility).** Page updated 19:40 JST. Kasaoka and nearby islands (Kitagishima, Kamishima, Shiraishijima, Takashima, Manabeshima): about 2,380 households, 14:42–17:37 JST (05:42–08:37 UTC). The page says a fault in the company’s equipment. A more specific cause is not stated. The same log labels Jinsekikogen and Fukuyama-area cuts (about 160 to 1,590 households, 00:02–00:33 JST) as 原因不明. Those were already restored before 01:37 UTC. Yonago’s about 4,210 (00:01–02:07 JST) is labeled lightning. [Log](https://www.teideninfo.energia.co.jp/LWC30040/index?date=20261129&type=)
+
+**Markets.** Sunday cash markets were not in session. No sourced print here for Brent, gold, the dollar index, or US futures after 01:37. No credible source in this pass tied a move to the Hormuz or Saudi headlines. Timing lines up with those headlines. A market cause is not established either way.
+
+
+## 2026-11-29 06:37 kimi
+• I’m checking official non-English announcements and utility notices for items posted after 05:37 UTC.
+
+• A new Kansai Electric outage appeared after the cutoff; I’m verifying its current status and exact timing.
+
+• - **Japan, Fukui Prefecture — ESTABLISHED (Kansai Electric).** A new outage in Wakasa, Mikatakaminaka District, began **15:12 JST (06:12 UTC)**, affecting about **90 households**. Restoration was estimated around 18:00 JST. The utility states **「停電原因：調査中」** — “outage cause: under investigation.” [Official outage notice](https://www.kansai-td.co.jp/teiden-info/index.php?ScreenName=AR18501)
+
+
+## 2026-11-29 07:37 codex
+Nothing new since 2026-11-29 06:37 UTC.
+
+
+## 2026-11-29 08:37 grok
+I'll check X for posts after 07:37 UTC on preparedness, outages, and market headlines, starting with the Netherlands and the other assigned countries.The first pass was mostly noise. I'm narrowing to official accounts, the Houthi port claim, and any outage or market posts after 07:37 UTC.**NOTABLE:** Houthis say Jeddah and every Saudi Red Sea port are now targets, and tell workers and ships to leave. Original post by spokesman Yahya Saree, 09:14 UTC: [post](https://x.com/Yah_Saree/status/2126968026901758099). He ties it to a Saudi strike on Ras Isa. **REPORTED** (Reuters, 09:53 UTC): the Saudi-led coalition had told civilians to leave Ras Isa and later spoke of a "military response" without confirming that strike. Same warning template as the Hodeidah episode earlier this month. [Reuters](https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/)
+
+Later copies (@dana916, @FlashWireNews, quote-posts) repeat that post. Flash lines that an evacuation was already carried out, or that oil "is about to surge," go past the spokesman text. This is one original post plus copies, not independent local witnesses.
+
+13:38 UTC, Al Mayadeen says the Sanaa health ministry reports two people hurt in Saudi bombing of Ras Isa. [post](https://x.com/AlMayadeenLive/status/2127034402181955840). **REPORTED** by that outlet. A strike confirmed by the coalition, or by anyone outside Houthi-aligned media, is not established either way. A coalition confirmation or a named hospital record would settle it.
+
+**Hormuz.** The IRGC said this morning that two tankers hit mines and caught fire, one a supertanker north of Khasab (Al Jazeera live ~10:01 UTC; Anadolu via Middle East Monitor). **CLAIMED** by Iran. Ship names and an independent log are not established either way. The wording matches the IRGC claim Reuters carried on 26 Nov. A UKMTO notice or the operator would settle it.
+
+**Assigned countries.** No new posts since 07:37 UTC from CBL, Albert Heijn, the Dutch government, or the agency accounts checked for Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel on stockpiles, emergency stores, or blackout or cyber drills. One Dutch activist account rewrote the already-known noodwinkel and DNB cash lines ([post](https://x.com/anticovidiano74/status/2126971531620233635), 09:28 UTC). Recycled, one account. One Finnish account shared a same-day Taloussanomat feature on a past 72-hour outage ([post](https://x.com/TimoTossavainen/status/2127013183848415306)). The 72-hour figure is a 25 Nov utility proposal to lengthen the rural outage cap, not a new state order.
+
+**Markets.** OPEC+ virtual meetings were set for 13:00 UTC. Reuters (08:28 UTC): sources say an agreement in principle, reached Friday, to leave Q1 2027 targets unchanged. No communique after the meeting in this pass. No sourced print here for Brent, gold, the dollar index, or US futures. Sunday cash markets were not in session. Timing lines up with the Red Sea and Hormuz headlines. A market cause is not established either way.
+
+
+## 2026-11-29 09:37 kimi
+• I’ll check official and local-language reports published after 08:37 UTC, and only flag genuinely new items.
+
+• Two local outages surfaced after the cutoff; I’m checking their timing and whether any cause or official confirmation was reported.
+
+• The St Petersburg report gives a technical plant failure, so it does not meet the “unexplained” filter. I’m checking the remaining outage reports against that cutoff.
+
+• The Japanese and Donetsk outages began before the cutoff. One Swedish outage remains; I’m checking a separate report of a larger outage nearby before wrapping up.
+
+• - **Sweden — Värmdö power outage. REPORTED.** First reported to Avbrott.se at **09:58 CET / 08:58 UTC**, after the cutoff, affecting 803 customers; later reports cited 703 and then 642. The tracker cites Vattenfall. Swedish: **“Strömavbrottet är oplanerat och orsaken är under utredning.”** — “The outage is unplanned and the cause is under investigation.” Direct utility confirmation, the final cause and confirmed restoration are not established either way; Vattenfall’s incident record would settle these. Sources: [initial report](https://avbrott.se/nyheter/stromavbrott-varmdo-2026-11-29), [latest report](https://avbrott.se/nyheter/stromavbrott-varmdo-2026-11-29-642-kunder-drabbade-2026-11-29).
+
+
+## 2026-11-29 10:37 codex
+Nothing new since 2026-11-29 09:37 UTC.
+
+
+## 2026-11-29 11:37 grok
+I'll check X for posts since 10:37 UTC from official and local accounts on stockpiles, emergency stores, and blackout or cyber drills.
+
+**Netherlands — Twente 72-hour outage drill. REPORTED.** One local account shared a same-day RTV Oost piece at 12:11 UTC ([post](https://x.com/Charlot2409/status/2127012546167046637)). The article itself is earlier today: published 08:02 CET (07:02 UTC), updated 10:39 CET (09:39 UTC), so it predates this X post. No second independent share, and no post from CBL, Albert Heijn, the Dutch government, or the municipalities. Original link-share, one account, not a wave.
+
+Six Twente municipalities (Enschede, Hellendoorn, Dinkelland, Hof van Twente, Losser, Tubbergen) drill a fictional 72-hour blackout on Wednesday 2 December: ten emergency support points, satellite phones and radios, because 112 is assumed down in the scenario. The power stays on and 112 stays reachable. Zwolle drills Thursday 3 December (three points). Dalfsen and Raalte drilled last week. Mayor Roelof Bleker (Enschede, chair of Veiligheidsregio Twente) cites sabotage by state actors, freezer hacks at supermarkets in Belgium and Sweden, and the Albert Heijn hack attempt. He says it is not fear-mongering. Source: [RTV Oost](https://www.oost.nl/nieuws/3723740/72-uur-geen-stroom-gemeenten-testen-wat-er-gebeurt-bij-langdurige-stroomuitval).
+
+**Recycled, not a new move.** One Dutch account at 12:29 UTC restated the already-known three-day advice, the DNB cash line (€70 per adult, €30 per child), and the 23 November national resilience summit ([post](https://x.com/jack1950f/status/2127017192885506417)). One German local outlet at 16:15 UTC reposted its own 28 November explainer of Fürth’s existing “lighthouse” help-points and a drill held on 21 March 2026, plus the standing BBK ten-day / three-day stockpile advice ([post](https://x.com/fuerthaktuell/status/2127073977814175913)).
+
+**Official accounts.** Nothing since 10:37 UTC from the agency accounts checked for Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, or South Korea on stockpiles, emergency stores, or blackout or cyber drills. Israel’s defense ministry posted a Colombia defense dialogue at 12:46 UTC, not a drill. Saudi Civil Defense posts in the window are rain warnings, not stores or blackouts.
+
+**Outages.** No new unexplained multi-customer outage with an official “cause under investigation” line on X since 10:37 UTC. One personal Dutch “stroomstoring” complaint, no place and no utility confirmation.
+
+
+## 2026-11-29 12:37 kimi
+• Nothing new since 2026-11-29 11:37 UTC.
+
+
+## 2026-11-29 13:37 codex
+Nothing new since 2026-11-29 12:37 UTC.
+
+
+## 2026-11-29 14:37 grok
+I'll check X for new local and official posts since 13:37 UTC on stockpiles, emergency stores, and blackout or cyber drills, starting with the Netherlands.
+
+The first pass is mostly noise. I’ll narrow to official accounts and local-language posts in the watch countries since 13:37 UTC.
+
+Poland’s crisis center posted a live alert, and Rotterdam has a multi-customer outage. I’ll check the official wording and whether a cause is stated.
+
+**NOTABLE:** Rotterdam-Noord outage, cause still unstated. RTV Rijnmond at 18:36 UTC, citing Stedin: more than 2,000 homes in Agniesebuurt, Oude Noorden, Provenierswijk and Blijdorp. The piece (updated 18:35 UTC) says it began about 17:30 UTC for a still unknown reason, with a technician on the way and power expected back about 22:15 UTC. No Stedin post turned up on X. A few residents posted; one wondered about last Sunday in east Rotterdam. That repeat is one account, not established either way. Not a national blackout, and nobody official has called it sabotage. [Post](https://x.com/RTV_Rijnmond/status/2127109415861936297). [Rijnmond](https://www.rijnmond.nl/nieuws/2289736/rotterdam-noord-getroffen-door-stroomstoring-meer-dan-2000-huishoudens-zonder-stroom). REPORTED.
+
+**NOTABLE:** Poland air-defense alert, then all-clear. Official RCB account, original posts: 17:52 UTC alert for part of Lublin voivodeship (Russian air attack on Ukraine, air-defense readiness raised); 18:02 UTC extended into Podkarpackie; 18:30 UTC all-clear, attack over, no threat on Polish territory. [Alert](https://x.com/RCB_RP/status/2127098417281216633), [update](https://x.com/RCB_RP/status/2127100793090171186), [all-clear](https://x.com/RCB_RP/status/2127107966658564472). ESTABLISHED.
+
+Polsat News at 19:21 UTC: Operational Command scrambled Polish jets; actions ended shortly before 19:00 UTC. [Post](https://x.com/PolsatNewsPL/status/2127120829087646069). REPORTED. One monitor account claimed a Russian drone may have entered Polish airspace, then edited to say the command denied any crossing and that the drone was shot down over Ukraine. That crossing is not established either way from an official post. A command statement in its own words would settle it. [Post](https://x.com/Monitor807/status/2127116729016783097).
+
+**Recycled, not a new move.** After 13:37 UTC, Dagelijkse Standaard and two accounts said former prime minister Dick Schoof, on this morning’s WNL Op Zondag, warned shops empty within 24 hours and people might riot, and praised the existing emergency-kit and cash advice. The show was before the cutoff. WNL’s own posts today do not carry that clip. A viewer had already paraphrased the empty-shops line at 09:45 UTC. Publisher plus one share, not a wave. [DDS](https://www.dagelijksestandaard.nl/politiek/dick-schoof-klaagt-wnl-op-zondag-stroomuitval-lege-winkels-rellen-noodpakket). REPORTED, partisan.
+
+No new stockpile, emergency-store, or blackout-drill posts since 13:37 UTC from the agency accounts checked for Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. One Fujimi councillor recapped a local first-aid drill held yesterday. Not a wave. Checked through about 19:30 UTC.
+
+
+## 2026-11-29 15:37 kimi
+• I’ll check official announcements in the assigned languages for items posted after the cutoff.
+
+• One new small Dutch outage surfaced after the cutoff; I’m checking its timestamp and whether the cause was reported.
+
+• - **Netherlands — three small, separate outages after the cutoff.** Dutch reports citing grid operators: [Middenmeer](https://www.ad.nl/hollands-kroon/stroomstoring-in-middenmeer-aan-de-gang~ac3d7234/) began around 16:30 CET (15:30 UTC), affecting up to 100 households across three streets; [Hilversum, Bergweg](https://www.ad.nl/hilversum/stroomstoring-op-bergweg-in-hilversum-aan-de-gang~a74385b2/) was reported at 17:16 CET (16:16 UTC), affecting 30–50 households; [Valkenswaard, Nieuwstraat](https://www.ad.nl/112-nieuws-valkenswaard/stroomstoring-op-nieuwstraat-in-valkenswaard-opgelost~a36c1f72/) began around 16:45 CET (15:45 UTC), affecting up to 100 households and marked resolved at 18:30 CET (17:30 UTC). None of the reports gives a cause. These were localized failures; any connection between them is not established either way. **REPORTED.**
+
+
+## 2026-11-29 16:37 codex
+Nothing new since 2026-11-29 15:37 UTC.
+
+
+## 2026-11-29 17:37 grok
+I'll check X for preparedness posts and unexplained outages after 16:37 UTC on 29 November 2026, starting with the Netherlands and then the other assigned countries.
+
+A Rotterdam outage showed up after the cutoff. I'll check when it started, whether a cause was given, and scan the other countries for anything newer.
+
+**Netherlands — Rotterdam-Noord outage, resolved. Cause not settled.** Started about 18:30 CET (17:30 UTC). Stedin told ANP that 2,170 homes in Agniesebuurt, Oude Noorden, Provenierswijk and Blijdorp lost power, and that traffic lights and street lights went out too. ANP, citing Stedin, said it was fixed around 20:00 CET (19:00 UTC). [ND/ANP](https://www.nd.nl/varia/varia/1340629/stroomstoring-in-rotterdam-noord-weer-opgelost). Rijnmond said just before 21:00 CET and that the reason was not known. [Rijnmond](https://www.rijnmond.nl/nieuws/2289736/grote-stroomstoring-rotterdam-noord-opgelost-honderden-huishoudens-weer-stroom). Later copies split: ND’s ANP text says the spokesperson had nothing further on the cause; Metro and nieuws.nl say a faulty cable. A Stedin note in its own words would settle that. **REPORTED.**
+
+On X this is local and original, not a recycled wave. Residents posted from 17:40 UTC, then [RTV Rijnmond](https://x.com/RTV_Rijnmond/status/2127109415861936297) at 18:36 UTC. One resident at 21:56 UTC said Stedin had sent an all-clear but his power was still out after almost five hours. [Post](https://x.com/ImmoTwits/status/2127159795484361144). One account. Whether a pocket stayed dark is not established either way. A tracker also listed a separate cut on Boezemstraat (about 15 homes, from 19:22 CET). No Stedin or news confirmation of that one. Not established either way.
+
+**No new preparedness move.** Further shares of the Dick Schoof / empty-shops clip (Dagelijkse Standaard, already logged). A commercial account reshared a 28 November Ridderkerk council item on emergency kits. No new posts from CBL, Albert Heijn, or the Dutch agencies checked.
+
+**Elsewhere since 16:37 UTC.** No new stockpile, emergency-store, or blackout-drill posts from the agency accounts checked for Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. UK noise was an opinion piece on the 2021 Storm Arwen outage. One Berlin user said the U7 at Fehrberliner Platz lost power at 22:43 local. No police or BVG follow-up. Not established either way. Two accounts pasted an Alertswiss-style line about Rheinfelden, Magden and Olsberg (Aargau). The alert page did not load, and no fresh press confirmation turned up. Not established either way. An AEW or Alertswiss notice would settle it.
+
+Checked through about 22:40 UTC.
+
+
+## 2026-11-29 18:37 kimi
+• **Sweden — Arboga outage, resolved. ESTABLISHED.** GlobalConnect logged a fault affecting multiple customers from **21:16–22:49 CET (20:16–21:49 UTC)**. Its Swedish notice says: “Orsak: Lokalt strömavbrott” — “Cause: local power outage.” The power cut’s scale and underlying cause are **not established either way**; a local grid-operator report would settle them. [GlobalConnect status](https://globalconnect.se/driftinformation/)
+
+  Checked through **23:37 UTC**.
+
+
+## 2026-11-29 19:37 codex
+- **United States — San Francisco area outage, REPORTED.** On Nov. 29, an unplanned outage affected more than 5,000 PG&E customers in San Francisco’s Ingleside and Oceanview neighborhoods and part of Daly City. Its cause was not established either way; PG&E said it was inspecting damaged sections. [San Francisco Chronicle](https://www.sfchronicle.com/bayarea/article/pge-outage-sf-22555596.php)
+- No new preparedness move found.
+
+
+## 2026-11-29 20:37 grok
+I'll check X for new preparedness posts and unexplained outages since 19:37 UTC, starting with the Netherlands and then the other desks.
+
+The Rotterdam outage thread and a German island-grid test turned up after the last note. I'll check whether either is actually new, then sweep the other countries.
+
+**Netherlands — Rotterdam-Noord outage, resolved. REPORTED.** Stedin told ANP the cut was fixed around 20:00 CET (19:00 UTC). It began around 18:30 CET and hit 2,170 households. Traffic lights and street lights were out as well. The ANP copy in [Nederlands Dagblad](https://www.nd.nl/varia/varia/1340629/stroomstoring-in-rotterdam-noord-weer-opgelost) (20:58 CET) says the spokesperson had no further information on the cause.
+
+[RTV Rijnmond](https://www.rijnmond.nl/nieuws/2289736/grote-stroomstoring-rotterdam-noord-opgelost-honderden-huishoudens-weer-stroom), updated 22:59 CET, says it was fixed just before 21:00 CET, lasted about 2.5 hours, and the reason is not known. Neighborhoods named: Agniesebuurt, Oude Noorden, Provenierswijk, and Blijdorp. [Metro](https://www.metronieuws.nl/in-het-nieuws/binnenland/2026/11/stroomstoring-rotterdam-noord-opgelost-zondagavond-br/)’s copy of the same ANP item adds that a spokesperson called it a faulty cable. That sentence is absent from the ND text. The cable claim and the exact end time are not established either way. A Stedin notice would settle both.
+
+The 21:56 UTC post that power was still out after an all-clear is still one account. No newer local cluster followed it. Not established either way. No Stedin post on X turned up. No new posts from CBL, Albert Heijn, or the Dutch agencies checked.
+
+**Elsewhere.** No new stockpile, emergency-store, or drill posts from the agency accounts checked for Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+Tonight’s Fuchstal posts recycle the 27 November THA release of a planned 26 November island-grid test. One roundup called it a failed blackout test. The [THA release](https://www.tha.de/hochschule/fakultaet/elektrotechnik/news/fuchstal-leuchtet-feldversuch-zum-wiederaufbau-eines-inselnetzes-nach-stromausfall-erfolgreich-verlaufen/) says the restart worked and low wind ended the trial after about two hours. Not a real outage.
+
+Checked through about 01:40 UTC.
+
+
+## 2026-11-29 21:37 kimi
+• I’ll sweep the non-English official and local sources for items posted after 20:37 UTC, and check any apparent outages against operator notices.
+
+• Nothing new since 2026-11-29 20:37 UTC.
+
+
+## 2026-11-29 22:37 codex
+Nothing new since 2026-11-29 21:37 UTC.

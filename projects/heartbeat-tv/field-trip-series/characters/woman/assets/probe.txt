@@ -1,0 +1,1405 @@
+== subsystem
+acquire_editor_element_handle :: x.acquire_editor_element_handle(allow_create=True) -> ScriptTypedElementHandle
+ Acquire Editor Object Element Handle
+ 
+ Args:
+     allow_create (bool): 
+ 
+ Returns:
+     ScriptTypedElementHandle:
+align_to_target_meshes :: x.align_to_target_meshes(meta_human_character, target_mesh_key, conform_target_params) -> bool
+ Synchronously aligns tthe body and head meshes to target meshes Python/Blueprint-friendly wrapper that calls AlignToTargetMeshesAsync in blocking mode.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     target_mesh_key (MetaHumanCharacterTargetMeshKey): 
+     conform_target_params (ConformTargetParams): 
+ 
+ Returns:
+     bool:
+assemble_for_preview :: x.assemble_for_preview(character) -> None
+ Runs the editor pipeline (Preview quality) for the given character. Use whenever changes are made that should be reflected in the preview
+ 
+ Args:
+     character (MetaHumanCharacter):
+build_meta_human :: x.build_meta_human(character, params) -> None
+ 
+ brief: Assemble a MetaHuman Character. Which type of assembly and configuration options can be set using InParams
+ 
+ Args:
+     character (MetaHumanCharacter): The character to be assembled. The character must be opened for edit or the build will fail
+     params (MetaHumanCharacterEditorBuildParameters): Parameter that determine which type of build to make
+call_method :: call_method(self, name: str, *args: Tuple[object, ...], **kwargs: Mapping[str, object]) -> Any -- call a method on this object via Unreal reflection using the given ordered (a tuple passed as args) or named (a dict passed as kwargs) argument data - allows calling methods that don't have Python glue
+can_build_meta_human :: x.can_build_meta_human(character, log_error=False) -> bool
+ 
+ brief: Checks if MetaHuman character is ready for assembly. If the character is not ready a message with the reason why can be printed in the logs using bInLogError.
+ 
+ Args:
+     character (MetaHumanCharacter): The character to verify
+     log_error (bool): Set to log an error message if the character can't be built
+ 
+ Returns:
+     bool: true if the character can be built and false otherwise
+cast :: cast(cls: Type[_T], object: object) -> _T -- cast the given object to this Unreal object type or raise an exception if the cast is not possible
+commit_body_state :: x.commit_body_state(character) -> None
+ Commits the Body State of the given Character to be serialized. This needs to be done after after using the sculpting or blending APIs to persist the changes Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter):
+commit_eyes_settings :: x.commit_eyes_settings(character, eyes_settings) -> None
+ 
+ brief: Commits the eyes settings to the character and updates the associated actors
+ 
+ Args:
+     character (MetaHumanCharacter): The character in which the eyes settings are going to be committed
+     eyes_settings (MetaHumanCharacterEyesSettings): the eyes settings to commit to the character
+commit_face_state :: x.commit_face_state(character) -> None
+ Commits the Face State of the given Character to be serialized. This needs to be done after after using the sculpting or blending APIs to persist the changes Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter):
+commit_head_model_settings :: x.commit_head_model_settings(meta_human_character, head_model_settings) -> None
+ Set all the Head Model settings to the character and apply the changes to all the registered actors.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     head_model_settings (MetaHumanCharacterHeadModelSettings):
+commit_makeup_settings :: x.commit_makeup_settings(character, makeup_settings) -> None
+ 
+ brief: Commits the makeup settings to the character and updates the associated actors
+ 
+ Args:
+     character (MetaHumanCharacter): The character in which the makeup settings are going to be commited
+     makeup_settings (MetaHumanCharacterMakeupSettings): the makeup settings to commit to the character
+commit_posed_state_as_a_pose :: x.commit_posed_state_as_a_pose(meta_human_character, target_mesh_key) -> None
+ After conforming body state in pose, finalizes body and face states by evaluating solved body state in MetaHuman A Pose, and updating face state from it.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     target_mesh_key (MetaHumanCharacterTargetMeshKey):
+commit_skin_settings :: x.commit_skin_settings(character, skin_settings) -> None
+ Set all the skin settings to the character and apply the changes to all registered actors. This will synthesize textures if needed based on skin settings. This will also discard any high resolution textures currently stored in the Character
+ 
+ Args:
+     character (MetaHumanCharacter): 
+     skin_settings (MetaHumanCharacterSkinSettings):
+commit_target_mesh_keypoints :: x.commit_target_mesh_keypoints(meta_human_character, target_mesh_key, target_mesh_key_points, key_point_types) -> None
+ Commit the target mesh keypoints to the character (filters out preset keypoints, only commits Custom)
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     target_mesh_key (MetaHumanCharacterTargetMeshKey): 
+     target_mesh_key_points (MetaHumanCharacterTargetKeyPoints): 
+     key_point_types (Map[Name, KeyPointType]):
+compare_body_state :: x.compare_body_state(character1, character2, tolerance) -> bool
+ Evaluate the body state for each of the supplied characters, and compare the vertices and vertex normals Requires the characters to have been added for edit using TryAddObjectToEdit Returns true if all corresponding vertices and vertex normals are within InTolerance of each other in terms of vector norm
+ 
+ Args:
+     character1 (MetaHumanCharacter): 
+     character2 (MetaHumanCharacter): 
+     tolerance (float): 
+ 
+ Returns:
+     bool:
+compare_face_state :: x.compare_face_state(character1, character2, tolerance) -> bool
+ Evaluate the face state for each of the supplied characters, and compare the vertices and vertex normals Requires the characters to have been added for edit using TryAddObjectToEdit Returns true if all corresponding vertices and vertex normals are within InTolerance of each other in terms of vector norm
+ 
+ Args:
+     character1 (MetaHumanCharacter): 
+     character2 (MetaHumanCharacter): 
+     tolerance (float): 
+ 
+ Returns:
+     bool:
+compare_face_textures :: X.compare_face_textures(character1, character2, pixel_tolerance) -> bool
+ Compare the face textures for the two supplied characters Does NOT require the characters to have been added for edit Returns true if face textures are identical to within the specified tolerance for each channel of each pixel, false otherwise
+ 
+ Args:
+     character1 (MetaHumanCharacter): 
+     character2 (MetaHumanCharacter): 
+     pixel_tolerance (int32): 
+ 
+ Returns:
+     bool:
+conform_body :: x.conform_body(meta_human_character, vertices, joint_rotations, repose, estimate_joints_from_mesh) -> bool
+ Conform Body
+ deprecated: Use ConformBodyToTarget instead.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     vertices (Array[Vector]): 
+     joint_rotations (Array[Vector]): 
+     repose (bool): 
+     estimate_joints_from_mesh (bool): 
+ 
+ Returns:
+     bool:
+conform_body_to_target :: x.conform_body_to_target(meta_human_character, vertices, joint_rotations, target_is_in_a_pose, estimate_joints_from_mesh) -> bool
+ Conform Body to Target
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     vertices (Array[Vector3f]): 
+     joint_rotations (Array[Vector3f]): 
+     target_is_in_a_pose (bool): 
+     estimate_joints_from_mesh (bool): 
+ 
+ Returns:
+     bool:
+conform_to_target_meshes :: x.conform_to_target_meshes(meta_human_character, target_mesh_key, conform_target_params) -> bool
+ Synchronously conforms the body and head meshes to target parameters. Python/Blueprint-friendly wrapper around ConformTargetMeshesAsync that runs with bBlocking=true and returns the solver result.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): The character to conform. Must be open for editing.
+     target_mesh_key (MetaHumanCharacterTargetMeshKey): Identifies which target mesh slot (body / head / combined) the conform applies to. Used as the per-mesh key for target-pose state storage so
+fit_face_state_from_body_with_eyes_teeth_dna :: x.fit_face_state_from_body_with_eyes_teeth_dna(meta_human_character, face_dna_file_path) -> bool
+ Updates the face state to fit the current body state, then re-fits teeth and eyes using vertex positions read from a face DNA file. The head shape is driven by the body, not the DNA — only teeth (mesh index 1), left eye (3), and right eye (4) are taken from the DNA. Call this after ConformBody.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): The character whose face state will be updated.
+     face_dna_file_path (str): Path to the face DNA file to extract teeth and eye vertices from.
+ 
+ R
+fit_face_state_from_body_with_eyes_teeth_template :: x.fit_face_state_from_body_with_eyes_teeth_template(meta_human_character, teeth_mesh, left_eye_mesh, right_eye_mesh, match_vertices_by_u_vs) -> bool
+ Updates the face state to fit the current body state, and optionally re-fits teeth and/or eyes using vertices extracted from the supplied template mesh objects. Call this after ConformBody.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): The character whose face state will be updated.
+     teeth_mesh (Object): Optional static or skeletal mesh in MetaHuman teeth topology. Pass null to skip.
+     left_eye_mesh (Object): Optional static or 
+fit_state_to_target_vertices :: x.fit_state_to_target_vertices(character, params) -> bool
+ 
+ brief: Fit the character to the supplied vertices. Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to be fitted
+     params (MetaHumanCharacterFitToVerticesParams): Parameters to control the fitting process as well as the meshes
+ 
+ Returns:
+     bool: true if successful, false otherwise
+get_body_constraints :: x.get_body_constraints(character, scale_measurement_ranges_with_height=False) -> Array[MetaHumanCharacterBodyConstraint]
+ 
+ brief: Gets the list of body constrains from the underlying parametric body model Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): the character to retrieve the body constraints for
+     scale_measurement_ranges_with_height (bool): scale the measurement ranges by height to help stay within realistic model proportions
+ 
+ Returns:
+     Array[MetaHumanCharacterBodyConstraint]: the list of body constraints prov
+get_class :: get_class(self) -> Class -- get the Unreal class of this instance
+get_default_object :: get_default_object(cls: Type[_T]) -> _T -- get the Unreal class default object (CDO) of this type
+get_editor_property :: get_editor_property(self, name: str) -> object -- get the value of any property visible to the editor
+get_face_landmarks :: x.get_face_landmarks(character) -> Array[Vector]
+ 
+ brief: Gets the positions of the face landmarks for a given character. Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to obtain the landmarks for
+ 
+ Returns:
+     Array[Vector]: 
+ 
+     out_face_landmarks (Array[Vector]): the list with the face landmarks positions
+get_face_model_coefficients :: x.get_face_model_coefficients(character) -> Array[float]
+ 
+ brief: Gets the coefficients of the underlying face model for the given character. Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to obtain the coefficients for
+ 
+ Returns:
+     Array[float]: 
+ 
+     out_coefficients (Array[float]): The coefficients array to fill
+get_fname :: get_fname(self) -> Name -- get the name of this instance
+get_full_name :: get_full_name(self) -> str -- get the full name (class name + full path) of this instance
+get_joints_for_body_conforming :: x.get_joints_for_body_conforming(template_mesh) -> (ImportErrorCode, out_joint_world_translations=Array[Vector], out_joint_rotations=Array[Vector])
+ Get Joints for Body Conforming
+ deprecated: Use GetJointsForBodyConformingFromTemplate instead.
+ 
+ Args:
+     template_mesh (SkeletalMesh): 
+ 
+ Returns:
+     tuple: 
+ 
+     out_joint_world_translations (Array[Vector]): 
+ 
+     out_joint_rotations (Array[Vector]):
+get_joints_for_body_conforming_from_dna :: x.get_joints_for_body_conforming_from_dna(body_dna_file_path) -> (ImportErrorCode, out_joint_world_translations=Array[Vector3f], out_joint_rotations=Array[Vector3f])
+ Get the body joint data for conforming, from a DNA file path. Suitable for use from Python and Blueprints.
+ 
+ Args:
+     body_dna_file_path (str): Absolute file path to the body DNA file
+ 
+ Returns:
+     tuple: EImportErrorCode::Success on success, otherwise an error code describing the failure
+ 
+     out_joint_world_translations (Array[Vector3f]): On success, contains the body joint world translations
+ 
+     out_joint_rotations 
+get_joints_for_body_conforming_from_template :: x.get_joints_for_body_conforming_from_template(template_mesh) -> (ImportErrorCode, out_joint_world_translations=Array[Vector3f], out_joint_rotations=Array[Vector3f])
+ Get Joints for Body Conforming from Template
+ 
+ Args:
+     template_mesh (SkeletalMesh): 
+ 
+ Returns:
+     tuple: 
+ 
+     out_joint_world_translations (Array[Vector3f]): 
+ 
+     out_joint_rotations (Array[Vector3f]):
+get_mesh_data_for_conforming :: X.get_mesh_data_for_conforming(mesh) -> (out_vertices=Array[Vector3f], out_triangle_indices=Array[int32]) or None
+ Extract topology vertices and triangle indices from a static or skeletal mesh. Uses the MeshDescription to return the same data that the interactive conform tool uses internally.
+ 
+ Args:
+     mesh (Object): The source mesh (UStaticMesh or USkeletalMesh)
+ 
+ Returns:
+     tuple or None: true if extraction succeeded
+ 
+     out_vertices (Array[Vector3f]): Topology vertex positions
+ 
+     out_triangle_indices (Array[int32]): Triangle indices (3 per triangle, referencing OutVertices)
+get_mesh_for_body_conforming :: x.get_mesh_for_body_conforming(meta_human_character, body_template_mesh, head_template_mesh, match_vertices_by_u_vs) -> (ImportErrorCode, out_vertices=Array[Vector])
+ Get Mesh for Body Conforming
+ deprecated: Use GetMeshForBodyConformingFromTemplate instead.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     body_template_mesh (Object): 
+     head_template_mesh (Object): 
+     match_vertices_by_u_vs (bool): 
+ 
+ Returns:
+     Array[Vector]: 
+ 
+     out_vertices (Array[Vector]):
+get_mesh_for_body_conforming_from_dna :: x.get_mesh_for_body_conforming_from_dna(meta_human_character, body_dna_file_path, head_dna_file_path) -> (ImportErrorCode, out_vertices=Array[Vector3f])
+ Get the body mesh vertices for conforming, from DNA file paths.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): The character to conform
+     body_dna_file_path (str): Absolute file path to the body DNA file
+     head_dna_file_path (str): Absolute file path to the head DNA file (optional, pass empty string to omit)
+ 
+ Returns:
+     Array[Vector3f]: EImportErrorCode::Success on success, otherwise an error code describing the failure
+ 
+get_mesh_for_body_conforming_from_template :: x.get_mesh_for_body_conforming_from_template(meta_human_character, body_template_mesh, head_template_mesh, match_vertices_by_u_vs) -> (ImportErrorCode, out_vertices=Array[Vector3f])
+ Get Mesh for Body Conforming from Template
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     body_template_mesh (Object): 
+     head_template_mesh (Object): 
+     match_vertices_by_u_vs (bool): 
+ 
+ Returns:
+     Array[Vector3f]: 
+ 
+     out_vertices (Array[Vector3f]):
+get_name :: get_name(self) -> str -- get the name of this instance
+get_outer :: get_outer(self) -> Any -- get the outer object from this instance (if any)
+get_outermost :: get_outermost(self) -> Package -- get the outermost object (the package) from this instance
+get_package :: get_package(self) -> Package -- get the package directly associated with this instance
+get_path_name :: get_path_name(self) -> str -- get the path name of this instance
+get_preset_body_key_points :: x.get_preset_body_key_points(character) -> Map[Name, int32]
+ Get preset keypoints from MetaHumanCreator API (body or head) without committing them
+ 
+ Args:
+     character (MetaHumanCharacter): 
+ 
+ Returns:
+     Map[Name, int32]:
+get_preview_collection :: x.get_preview_collection(character) -> MetaHumanCollection
+ Returns the Collection used to build the Character's preview.  If the Character is not being actively edited (i.e. TryAddObjectToEdit hasn't been called) this will return nullptr, otherwise it will always return a valid Collection.
+ 
+ Args:
+     character (MetaHumanCharacter): The character whose preview Collection is requested.
+ 
+ Returns:
+     MetaHumanCollection: The preview Collection, or nullptr if InCharacter is null or has not been added for editing.
+get_typed_outer :: get_typed_outer(self, type: Union[Class, type]) -> Any -- get the first outer object of the given type from this instance (if any)
+get_world :: get_world(self) -> Optional[World] -- get the world associated with this instance (if any)
+import_body_whole_rig :: x.import_body_whole_rig(meta_human_character, body_dna_file_path, head_dna_file_path) -> ImportErrorCode
+ Import body as a fully rigged Character from DNA file paths, sets character to a fixed body type
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     body_dna_file_path (str): 
+     head_dna_file_path (str): 
+ 
+ Returns:
+     ImportErrorCode:
+import_from_face_dna :: x.import_from_face_dna(character, dna_file_path, import_params) -> ImportErrorCode
+ 
+ brief: Either fits the Character face state to the input face DNA, or imports the DNA as-is, depending on options Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to import the DNA to
+     dna_file_path (str): Path to the DNA file to be imported
+     import_params (ImportFromDNAParams): Options for how to perform the import operation
+ 
+ Returns:
+     ImportErrorCode: code indicating success or failure
+import_from_identity :: x.import_from_identity(meta_human_character, meta_human_identity, import_params) -> ImportErrorCode
+ Fits the Character face state to the conformed mesh of the input Identity asset. Suitable for use from Python and Blueprints.
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): The character to import into
+     meta_human_identity (MetaHumanIdentity): The MetaHuman Identity asset to import from
+     import_params (ImportFromIdentityParams): Options controlling the import
+ 
+ Returns:
+     ImportErrorCode: EImportErrorCode::Success on success, otherwise an error code describing the failure
+import_from_template :: x.import_from_template(character, template_mesh, template_left_eye_mesh, template_right_eye_mesh, template_teeth_mesh, import_params) -> ImportErrorCode
+ 
+ brief: Fits the Character face state to the conformed mesh of the input asset, which must be a SkelMesh or Static Mesh which has the correct number of vertices. In addition, the user can (optionally) in the case of a StaticMesh pass in up to three additional meshes for left eye, right eye and teeth, which if not null will be used in the fitting. Note that for the StaticMesh, if the extra meshes are present, they will be used and the flags i
+is_editor_property_overridden :: x.is_editor_property_overridden(property_name) -> EditorPropertyValueState
+ Attempts to query whether the value of a named property on the given object overrides the value of its archetype (ie, would ResetEditorProperty do anything?).
+ 
+ Args:
+     property_name (Name): The name of the object property to query the value of.
+ 
+ Returns:
+     EditorPropertyValueState: What state the requested property is in.
+is_object_added_for_editing :: x.is_object_added_for_editing(character) -> bool
+ Returns true if the object is registered for editing
+ 
+ Args:
+     character (MetaHumanCharacter): 
+ 
+ Returns:
+     bool:
+is_package_external :: is_package_external(self) -> bool -- returns true if this instance has a different package than its outer's package
+modify :: modify(self, always_mark_dirty: bool = True) -> bool -- inform that this instance is about to be modified (tracks changes for undo/redo if transactional)
+on_edit_preview_collection :: x.on_edit_preview_collection(character) -> None
+ Any code that modifies the preview collection for a Character must call this function afterwards, in order to propagate the edits back to the Character asset.
+ 
+ Args:
+     character (MetaHumanCharacter): The character whose preview Collection was edited.
+remove_face_rig :: x.remove_face_rig(character) -> None
+ Remove the face rig from InCharacter, reverting the face mesh back to the archetype DNA and unregistering any morph targets.
+ 
+ Args:
+     character (MetaHumanCharacter): Character to remove the face rig from. No-op if null.
+remove_object_to_edit :: x.remove_object_to_edit(character) -> None
+ Tells the subsystem that a character is no longer being edited. Unloads the texture synthesis model when the last object being edited is removed from the subsystem
+ 
+ Args:
+     character (MetaHumanCharacter):
+rename :: rename(self, name: Union[Name, str]="None", outer: Optional[Object]=None) -> bool -- rename this instance and/or change its outer
+request_auto_rigging :: x.request_auto_rigging(character, params=[MetaHumanRigType.JOINTS_ONLY, True, False]) -> None
+ 
+ brief: Make a request to auto-rig a character Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to be auto-rigged
+     params (MetaHumanCharacterAutoRiggingRequestParams): Parameters to control the auto-rigging process
+request_texture_sources :: x.request_texture_sources(character, params=[True, False]) -> None
+ 
+ brief: Request high resolution textures for the given character. This function does nothing if there is already a pending request
+ 
+ Args:
+     character (MetaHumanCharacter): The character to request the textures for
+     params (MetaHumanCharacterTextureRequestParams): Parameters to control the request
+reset_editor_property :: x.reset_editor_property(property_name, change_notify_mode=PropertyAccessChangeNotifyMode.DEFAULT) -> bool
+ Attempts to reset the value of a named property on the given object so that it matches the value of the archetype.
+ 
+ Args:
+     property_name (Name): The name of the object property to reset the value of.
+     change_notify_mode (PropertyAccessChangeNotifyMode): When to emit property change notifications.
+ 
+ Returns:
+     bool: Whether the property value was found and correctly reset.
+set_body_constraints :: x.set_body_constraints(character, body_constraints) -> None
+ 
+ brief: Set body constraints and evaluate the parametric body Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to update the constraints
+     body_constraints (Array[MetaHumanCharacterBodyConstraint]):
+set_body_joints :: x.set_body_joints(meta_human_character, component_joint_translations, joint_rotations, import_helper_joints) -> bool
+ Set custom body joints
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     component_joint_translations (Array[Vector3f]): 
+     joint_rotations (Array[Vector3f]): 
+     import_helper_joints (bool): 
+ 
+ Returns:
+     bool:
+set_body_mesh :: x.set_body_mesh(meta_human_character, vertices, reposition_helper_joints) -> bool
+ Set custom body neutral mesh
+ 
+ Args:
+     meta_human_character (MetaHumanCharacter): 
+     vertices (Array[Vector3f]): 
+     reposition_helper_joints (bool): 
+ 
+ Returns:
+     bool:
+set_editor_properties :: set_editor_properties(self, properties: Mapping[str, object]) -> None -- set the value of any properties visible to the editor (from a name->value dict), ensuring that the pre/post change notifications are called
+set_editor_property :: set_editor_property(self, name: str, value: object, notify_mode: PropertyAccessChangeNotifyMode=PropertyAccessChangeNotifyMode.DEFAULT) -> None -- set the value of any property visible to the editor, ensuring that the pre/post change notifications are called
+set_face_model_coefficients :: x.set_face_model_coefficients(character, coefficients) -> None
+ 
+ brief: Sets the coefficients of the underlying face model for the given character. Requires the character to be added for edit using TryAddObjectToEdit
+ 
+ Args:
+     character (MetaHumanCharacter): The character to update
+     coefficients (Array[float]): The coefficients to apply
+spawn_meta_human_actor :: x.spawn_meta_human_actor(character, keep_transient=False) -> Actor
+ 
+ brief: Spawns a MetaHuman Editor Actor in the main editor level The spawned actor will reflect any changes made to the character while its added to the subsystem
+ 
+ Args:
+     character (MetaHumanCharacter): 
+     keep_transient (bool): If true, the spawned actor retains its RF_Transient flag and will not persist in the level
+ 
+ Returns:
+     Actor:
+static_class :: static_class(cls) -> Class -- get the Unreal class of this type
+track_face_landmarks_from_image :: x.track_face_landmarks_from_image(image_data, width, height) -> Map[str, TrackingPoints] or None
+ Run face landmark detection on an image and return tracking contour curves. Use with a front-facing portrait of the target mesh — typically a SceneCapture2D render. The first call after editor start synchronously loads the face contour tracker NNE models (the default tracker asset), so it can take several seconds; subsequent calls hit the cached models and are fast.
+ 
+ Args:
+     image_data (Array[Color]): Raw pixel data (BGRA8); length must equal InWidth * InHeight.
+     width (int32): Image widt
+translate_face_landmarks :: x.translate_face_landmarks(character, landmark_indices, deltas) -> None
+ 
+ brief: Translates the face landmarks by the given deltas Requires the character to be added for edit using TryAddObjectToEdit The number of landmark indices and deltas must match
+ 
+ Args:
+     character (MetaHumanCharacter): the character to translate the landmarks for
+     landmark_indices (Array[int32]): The index of each landmark to be translated
+     deltas (Array[Vector]): the list of translation deltas to apply to each landmark
+try_add_object_to_edit :: x.try_add_object_to_edit(character) -> bool
+ Registers an object to be edited. The first object registered will also load the Texture Synthesis model to make it to be used  Most functions taking a Character on this class require the Character to be registered for editing first.  Call RemoveObjectToEdit when done editing. If TryAddObjectToEdit returns false, the Character is not registered, so there's no need to call RemoveObjectToEdit.
+ 
+ Args:
+     character (MetaHumanCharacter): 
+ 
+ Returns:
+     bool:
+
+== classes
+
+# MetaHumanBodyDriverActorInterface
+MetaHuman Body Driver Actor Interface
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCoreTech
+
+- **Module**: MetaHumanBodyTrackerInterface
+
+- **File**: MetaHumanBodyTrackerInterface.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``actor_guid`` (Guid):  [Read-Write] The GUID for this actor; this guid will be the same for actors from instanced streaming levels.
+
+  see: ActorInstanceGuid, FActorInstanceGuidMapper
+
+  note: Don't use VisibleAnywhere here to avoid getting the CPF_Edit flag and get this property reset when resetting to defaults. See FActorDetails::AddActorCategory and EditorUtilities::CopySingleProperty for details.
+
+- ``actor_instance_guid`` (Guid):  [Read-Write] The instance GUID for this actor; this guid will be unique for actors from instanced streaming levels.
+
+  see: ActorGuid
+
+  note: This is not guaranteed to be valid during PostLoad, but safe to access from RegisterAllComponents.
+
+- ``allow_tick_before_begin_play`` (bool):  [Read-Write] Whether we allow this Actor to tick before it receives the BeginPlay event.
+
+  Normally we don't tick actors until after BeginPlay; this setting allows this behavior to be overridden.
+
+  This Actor must be able to tick for this setting to be relevant.
+
+- ``always_relevant`` (bool):  [Read-Write] Always relevant for network (overrides bOnlyRelevantToOwner).
+
+- ``async_physics_tick_enabled`` (bool):  [Read-Write] Whether to use use the async physics tick with this actor.
+
+- ``auto_destroy_when_finished`` (bool):  [Read-Write] If true then destroy self when "finished", meaning all relevant components report that they are done and no timelines or timers are in flight.
+
+- ``auto_receive_input`` (AutoReceiveInput):  [Read-Write] Automatically registers this actor to receive input from a player.
+
+- ``block_input`` (bool):  [Read-Write] If true, all input on the stack below this actor will not be considered
+
+- ``call_pre_replication`` (bool):  [Read-Write]
+
+- ``call_pre_replication_for_replay`` (bool):  [Read-Write]
+
+- ``can_be_damaged`` (bool):  [Read-Write] Whether this actor can take damage. Must be true for damage events (e.g. ReceiveDamage()) to be called.
+
+  see: https://www.unrealengine.com/blog/damage-in-ue4
+
+  see: TakeDamage(), ReceiveDamage()
+
+- ``can_be_in_cluster`` (bool):  [Read-Write] If true, this actor can be put inside of a GC Cluster to improve Garbage Collection performance
+
+- ``content_bundle_guid`` (Guid):  [Read-Write] The GUID for this actor's content bundle.
+
+
+# MetaHumanCharacterBodyConstraint
+MetaHuman Character Body Constraint
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCoreTech
+
+- **Module**: MetaHumanCoreTechLib
+
+- **File**: MetaHumanCharacterBodyIdentity.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``is_active`` (bool):  [Read-Write]
+
+- ``max_measurement`` (float):  [Read-Only]
+
+- ``min_measurement`` (float):  [Read-Only]
+
+- ``name`` (Name):  [Read-Only]
+
+- ``target_measurement`` (float):  [Read-Write]
+
+# MetaHumanCharacterBodyFitOptions
+EMeta Human Character Body Fit Options
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCoreTech
+
+- **Module**: MetaHumanCoreTechLib
+
+- **File**: MetaHumanCharacterBodyIdentity.h
+
+# MetaHumanCharacterEyesBlendMethod
+EMeta Human Character Eyes Blend Method
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterEyes.h
+
+# MetaHumanCharacterFaceEvaluationSettings
+MetaHuman Character Face Evaluation Settings
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacter.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``global_delta`` (float):  [Read-Write]
+
+- ``head_scale`` (float):  [Read-Write]
+
+- ``high_frequency_delta`` (float):  [Read-Write]
+
+# MetaHumanCharacterHeadModelSettings
+MetaHuman Character Head Model Settings
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacter.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``eyelashes`` (MetaHumanCharacterEyelashesProperties):  [Read-Write]
+
+- ``teeth`` (MetaHumanCharacterTeethProperties):  [Read-Write]
+
+# MetaHumanCharacterSkinMaterialOverrideRow
+MetaHuman Character Skin Material Override Row
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacterEditor
+
+- **File**: MetaHumanCharacterSkinMaterials.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``scalar_parameter_values`` (Map[Name, float]):  [Read-Write]
+
+# MetaHumanCharacterSkinMaterialSlot
+EMeta Human Character Skin Material Slot
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterMaterialSet.h
+
+# MetaHumanCharacterSkinPreviewMaterial
+EMeta Human Character Skin Preview Material
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterSkin.h
+
+# MetaHumanCharacterSkinProperties
+MetaHuman Character Skin Properties
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterSkin.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``body_bias`` (Vector3f):  [Read-Only]
+
+- ``body_gain`` (Vector3f):  [Read-Only]
+
+- ``body_texture_index`` (int32):  [Read-Write]
+
+- ``face_texture_index`` (int32):  [Read-Write]
+
+- ``fingernail_metallic`` (float):  [Read-Write]
+
+- ``fingernail_roughness`` (float):  [Read-Write]
+
+- ``fingernail_tint_color`` (LinearColor):  [Read-Write] Fingernail Props
+
+- ``fingernail_tint_intensity`` (float):  [Read-Write]
+
+- ``palm_cavity_darkness`` (float):  [Read-Write]
+
+- ``palm_lightness`` (float):  [Read-Write] Palm Props
+
+- ``palm_tint`` (float):  [Read-Write]
+
+- ``roughness`` (float):  [Read-Write] Roughness UI Multiply. Range from 0.85 to 1.15
+
+- ``show_top_underwear`` (bool):  [Read-Write]
+
+- ``toenail_metallic`` (float):  [Read-Write]
+
+- ``toenail_roughness`` (float):  [Read-Write]
+
+- ``toenail_tint_color`` (LinearColor):  [Read-Write] Toenail Props
+
+- ``toenail_tint_intensity`` (float):  [Read-Write]
+
+- ``u`` (float):  [Read-Write]
+
+- ``v`` (float):  [Read-Write]
+
+# MetaHumanCharacterSkinSettings
+MetaHuman Character Skin Settings
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterSkin.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``accents`` (MetaHumanCharacterAccentRegions):  [Read-Write]
+
+- ``desired_texture_sources_resolutions`` (MetaHumanCharacterTextureSourceResolutions):  [Read-Write] Desired resolutions to request when Downloading Source Textures
+
+- ``enable_texture_overrides`` (bool):  [Read-Write]
+
+  deprecated: bEnableTextureOverrides is deprecated, use TextureMaterialOverrides instead.
+
+- ``freckles`` (MetaHumanCharacterFrecklesProperties):  [Read-Write]
+
+- ``skin`` (MetaHumanCharacterSkinProperties):  [Read-Write]
+
+- ``texture_material_overrides`` (MetaHumanCharacterTextureMaterialOverrides):  [Read-Write]
+
+- ``texture_overrides`` (MetaHumanCharacterSkinTextureSoftSet):  [Read-Write]
+
+  deprecated: TextureOverrides is deprecated, use TextureMaterialOverrides instead.
+
+# MetaHumanCharacterSkinTextureSoftSet
+Struct used to hold soft references to a skin texture set. This is
+used to store override textures in the MetaHuman Character object
+which are not loaded by default.
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacterSkin.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``body`` (Map[BodyTextureType, Texture2D]):  [Read-Write]
+
+- ``face`` (Map[FaceTextureType, Texture2D]):  [Read-Write]
+
+# MetaHumanCustomizableBodyPart
+MetaHuman Customizable Body Part
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanSDK
+
+- **Module**: MetaHumanSDKRuntime
+
+- **File**: MetaHumanComponentBase.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``component_name`` (str):  [Read-Write]
+
+- ``control_rig_class`` (type(Class)):  [Read-Write] Control rig to run on the body part. Evaluation happens after the base skeleton.
+
+- ``control_rig_lod_threshold`` (int32):  [Read-Write] Max LOD level to evaluate the assigned control rig for the body part.
+
+  For example if you have the threshold set to 2, the control rig will be evaluated for LOD 0, 1, and 2. Setting it to -1 will always evaluate it and disable LODing.
+
+- ``physics_asset`` (PhysicsAsset):  [Read-Write] Physics asset used for rigid body simulation on the body part. Evaluation happens after the base skeleton.
+
+- ``rigid_body_lod_threshold`` (int32):  [Read-Write] Max LOD level to simulate the rigid bodies of the assigned physics asset.
+
+  For example if you have the threshold set to 2, simulation will be enabled for LOD 0, 1, and 2. Setting it to -1 will make it simulate always and disable LODing.
+
+# MetaHumanFaceAnimationSolver
+MetaHuman Face Animation Solver
+
+ Holds configuration info used by the solver.
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceAnimationSolver
+
+- **File**: MetaHumanFaceAnimationSolver.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``depth_map_influence`` (DepthMapInfluenceValue):  [Read-Write] The amount by which the depth-map is used to influence the solve result
+
+- ``device_config`` (MetaHumanConfig):  [Read-Write]
+
+- ``eye_solve_smoothness`` (float):  [Read-Write] The amount of smoothing to be applied to the eye gaze control results
+
+- ``override_depth_map_influence`` (bool):  [Read-Write]
+
+- ``override_device_config`` (bool):  [Read-Write]
+
+- ``override_eye_solve_smoothness`` (bool):  [Read-Write]
+
+- ``override_teeth_mode`` (bool):  [Read-Write]
+
+- ``teeth_mode`` (TeethMode):  [Read-Write] Whether teeth tracking points are used or teeth position is estimated
+
+# MetaHumanFaceAnimationSolverFactoryNew
+UMetaHumanFaceAnimationSolverFactoryNew
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceAnimationSolverEditor
+
+- **File**: MetaHumanFaceAnimationSolverFactoryNew.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``asset_import_task`` (AssetImportTask):  [Read-Write] Task for importing file via script interfaces
+
+- ``automated_import_data`` (AutomatedAssetImportData):  [Read-Write] Data for how to import files via the automated command line importing interface
+
+- ``context_class`` (type(Class)):  [Read-Write] Class of the context object used to help create the object.
+
+- ``create_new`` (bool):  [Read-Write] The default value to return from CanCreateNew()
+
+- ``edit_after_new`` (bool):  [Read-Write] true if the associated editor should be opened after creating a new object.
+
+- ``editor_import`` (bool):  [Read-Write] true if the factory imports objects from files.
+
+- ``formats`` (Array[str]):  [Read-Write] List of formats supported by the factory. Each entry is of the form "ext;Description" where ext is the file extension.
+
+- ``supported_class`` (type(Class)):  [Read-Write] The class manufactured by this factory.
+
+- ``supported_workflows`` (uint8):  [Read-Write] Which workflows are supported.
+
+- ``text`` (bool):  [Read-Write] true if the factory imports objects from text.
+
+# MetaHumanFaceContourTrackerAsset
+Face Contour Tracker Asset
+
+ Contains trackers for different facial features
+ Used in MetaHuman Identity and Performance assets
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceContourTracker
+
+- **File**: MetaHumanFaceContourTrackerAsset.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``brows_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``chin_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``eyes_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``face_detector_model_data`` (NNEModelData):  [Read-Write]
+
+- ``full_face_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``lipzip_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``mouth_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``nasio_labials_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``teeth_confidence_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+- ``teeth_dense_tracker_model_data`` (NNEModelData):  [Read-Write]
+
+# MetaHumanFaceContourTrackerAssetFactoryNew
+Implements a factory for UMetaHumanFaceContourTrackerAsset objects from new
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceContourTrackerEditor
+
+- **File**: MetaHumanFaceContourTrackerAssetFactoryNew.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``asset_import_task`` (AssetImportTask):  [Read-Write] Task for importing file via script interfaces
+
+- ``automated_import_data`` (AutomatedAssetImportData):  [Read-Write] Data for how to import files via the automated command line importing interface
+
+- ``context_class`` (type(Class)):  [Read-Write] Class of the context object used to help create the object.
+
+- ``create_new`` (bool):  [Read-Write] The default value to return from CanCreateNew()
+
+- ``edit_after_new`` (bool):  [Read-Write] true if the associated editor should be opened after creating a new object.
+
+- ``editor_import`` (bool):  [Read-Write] true if the factory imports objects from files.
+
+- ``formats`` (Array[str]):  [Read-Write] List of formats supported by the factory. Each entry is of the form "ext;Description" where ext is the file extension.
+
+- ``supported_class`` (type(Class)):  [Read-Write] The class manufactured by this factory.
+
+- ``supported_workflows`` (uint8):  [Read-Write] Which workflows are supported.
+
+- ``text`` (bool):  [Read-Write] true if the factory imports objects from text.
+
+# MetaHumanFaceFittingSolver
+MetaHuman Face Fitting Solver
+
+ Holds configuration info used by the solver.
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceFittingSolver
+
+- **File**: MetaHumanFaceFittingSolver.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``device_config`` (MetaHumanConfig):  [Read-Write]
+
+- ``override_device_config`` (bool):  [Read-Write]
+
+- ``predictive_solver`` (MetaHumanConfig):  [Read-Write]
+
+# MetaHumanFaceFittingSolverFactoryNew
+UMetaHumanFaceFittingSolverFactoryNew
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanFaceFittingSolverEditor
+
+- **File**: MetaHumanFaceFittingSolverFactoryNew.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``asset_import_task`` (AssetImportTask):  [Read-Write] Task for importing file via script interfaces
+
+- ``automated_import_data`` (AutomatedAssetImportData):  [Read-Write] Data for how to import files via the automated command line importing interface
+
+- ``context_class`` (type(Class)):  [Read-Write] Class of the context object used to help create the object.
+
+- ``create_new`` (bool):  [Read-Write] The default value to return from CanCreateNew()
+
+- ``edit_after_new`` (bool):  [Read-Write] true if the associated editor should be opened after creating a new object.
+
+- ``editor_import`` (bool):  [Read-Write] true if the factory imports objects from files.
+
+- ``formats`` (Array[str]):  [Read-Write] List of formats supported by the factory. Each entry is of the form "ext;Description" where ext is the file extension.
+
+- ``supported_class`` (type(Class)):  [Read-Write] The class manufactured by this factory.
+
+- ``supported_workflows`` (uint8):  [Read-Write] Which workflows are supported.
+
+- ``text`` (bool):  [Read-Write] true if the factory imports objects from text.
+
+# MetaHumanIdentityBody
+UMetaHumanIdentityBody
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanIdentity
+
+- **File**: MetaHumanIdentityParts.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``body_type_index`` (int32):  [Read-Write]
+
+- ``height`` (int32):  [Read-Write]
+
+# MetaHumanIdentityFace
+MetaHuman Identity Face
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHuman
+
+- **Module**: MetaHumanIdentity
+
+- **File**: MetaHumanIdentityParts.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``default_solver`` (MetaHumanFaceFittingSolver):  [Read-Write] The default solver
+
+- ``dna_pivot`` (Vector):  [Read-Write] Holds the DNA Pivot as returned from the autorigging service
+
+  deprecated: The new autorigging service doesn't provide DNA Pivot
+
+- ``dna_scale`` (float):  [Read-Write] Holds the DNA Scale as returned from the autorigging service
+
+  deprecated: The new autorigging service doesn't provide DNATo Scale
+
+- ``dna_to_scan_transform`` (Transform):  [Read-Write] Holds the DNAToScan transform as returned from the autorigging service
+
+  deprecated: The new autorigging service doesn't provide DNAToScan transform matrix
+
+- ``has_fitted_eyes`` (bool):  [Read-Only] True if data-driven eyes was used during mesh conformation
+
+- ``is_auto_rigged`` (bool):  [Read-Only] True if this face has autorigged DNA applied either through AutoRig Service or if it was imported manually through Import functionality
+
+- ``is_conformed`` (bool):  [Read-Only] True if this face was conformed at least once
+
+- ``maximum_invalid_brow_annotations`` (float):  [Read-Write] The maximum percentage of the brow annotations which may be outside the brows region of the head mesh. Above this value a diagnostic warning will be flagged.
+
+- ``maximum_scale_difference_from_average`` (float):  [Read-Write] The maximum percentage difference an autorigged face result is allowed to differ from an average MetaHuman. Above this value a diagnostic warning will be flagged.
+
+- ``minimum_depth_map_face_coverage`` (float):  [Read-Write] The minimum percentage of the face region which should have valid depth-map pixels. Below this value a diagnostic warning will be flagged.
+
+- ``minimum_depth_map_face_width`` (float):  [Read-Write] The minimum required width of the face region on the depth-map in pixels. Below this value a diagnostic warning will be flagged.
+
+- ``poses`` (Array[MetaHumanIdentityPose]):  [Read-Only] An array of poses that will be used to fit the conformal mesh to the input data. See UMetaHumanIdentityPose
+
+- ``rig_component`` (SkeletalMeshComponent):  [Read-Only] The result of the auto-rigging process. This is the conformal mesh with a proper rig able to control the face
+
+- ``should_update_rig_component`` (bool):  [Read-Only]
+
+- ``skip_diagnostics`` (bool):  [Read-Writ
+
+== character props
+The MetaHuman Character Asset holds all the information required build a MetaHuman.
+Any data that needs to be serialized for a MetaHuman should be stored in this class
+This class relies on the UMetaHumanCharacterEditorSubsystem to have its properties
+initialized and its basically a container for data associated with a MetaHuman
+
+
+
+**C++ Source:**
+
+
+
+- **Plugin**: MetaHumanCharacter
+
+- **Module**: MetaHumanCharacter
+
+- **File**: MetaHumanCharacter.h
+
+
+
+**Editor Properties:** (see get_editor_property/set_editor_property)
+
+
+
+- ``assembly_settings`` (MetaHumanCharacterAssemblySettings):  [Read-Only]
+
+- ``body_textures`` (Map[BodyTextureType, Texture2D]):  [Read-Only] Transient body textures, can be created from the data stored in HighResBodyTexturesData
+
+- ``character_individual_assets`` (Map[Name, MetaHumanCharacterIndividualAssets]):  [Read-Only] Character individual assets for blend tool and presets library
+
+- ``eyes_settings`` (MetaHumanCharacterEyesSettings):  [Read-Write]
+
+- ``face_evaluation_settings`` (MetaHumanCharacterFaceEvaluationSettings):  [Read-Only]
+
+- ``fixed_body_type`` (bool):  [Read-Only] Fixed body types are either imported from dna as a whole rig, or a fixed compatibility body
+
+- ``has_face_dna_blendshapes`` (bool):  [Read-Only] Stores whether the face DNA contains blendshapes
+
+- ``has_high_resolution_textures`` (bool):  [Read-Only]
+
+- ``head_model_settings`` (MetaHumanCharacterHeadModelSettings):  [Read-Only]
+
+- ``high_res_body_textures_info`` (Map[BodyTextureType, MetaHumanCharacterTextureInfo]):  [Read-Only] Information about each of the high res body textures used to build the UTexture assets when the character is loaded
+
+- ``internal_collection`` (MetaHumanCollection):  [Read-Write] The Character's built-in palette that is used for the build. Determines which build pipeline to use
+
+  and contains all of the prepared assets that will be built for the platform.
+
+- ``last_target_mesh_key`` (MetaHumanCharacterTargetMeshKey):  [Read-Only]
+
+- ``makeup_settings`` (MetaHumanCharacterMakeupSettings):  [Read-Write]
+
+- ``pipelines_per_class`` (Map[type(Class), MetaHumanCollectionPipeline]):  [Read-Only] A list of Collection pipelines that have been instanced for this character, used to track pipeline properties.
+
+  There should be only a single instance of a pipeline class. Stored in a map for convenience.
+
+- ``preview_material_type`` (MetaHumanCharacterSkinPreviewMaterial):  [Read-Write] Serialized preview material, so that the editor can load the last used one
+
+- ``skin_settings`` (MetaHumanCharacterSkinSettings):  [Read-Only]
+
+- ``synthesized_face_textures`` (Map[FaceTextureType, Texture2D]):  [Read-Only] Transient face textures created from the data stored in SynthesizedFaceTexturesData
+
+- ``synthesized_face_textures_info`` (Map[FaceTextureType, MetaHumanCharacterTextureInfo]):  [Read-Only] Information about each of the face textures used to build the UTexture assets when the character is loaded
+
+- ``target_mesh_key_points_collection`` (MetaHumanCharacterTargetKeyPointCollection):  [Read-Only]
+
+- ``target_mesh_tracking_results_collection`` (MetaHumanCharacterTargetTrackingResultsCollection):  [Read-Only]
+
+- ``template_type`` (MetaHumanCharacterTemplateType):  [Read-Only] The character type used to load the appropriate identity template model
+
+- ``thumbnail_info`` (ThumbnailInfo):  [Read-Only] Information for thumbnail rendering
+
+- ``viewport_settings`` (MetaHumanCharacterViewportSettings):  [Read-Write]
+
+- ``wardrobe_individual_assets`` (Map[Name, MetaHumanCharacterWardrobeIndividualAssets]):  [Read-Only] Wardrobe individual assets per slot name
+
+- ``wardrobe_paths`` (Array[MetaHumanCharacterAssetsSection]):  [Read-Only] Character defined wardrobe paths
+
+== presets
+/MetaHumanCharacter/Optional/Presets/Ada.Ada
+/MetaHumanCharacter/Optional/Presets/Aera.Aera
+/MetaHumanCharacter/Optional/Presets/Aoi.Aoi
+/MetaHumanCharacter/Optional/Presets/Asha.Asha
+/MetaHumanCharacter/Optional/Presets/Bo.Bo
+/MetaHumanCharacter/Optional/Presets/Bruce.Bruce
+/MetaHumanCharacter/Optional/Presets/Cameron.Cameron
+/MetaHumanCharacter/Optional/Presets/Celeste.Celeste
+/MetaHumanCharacter/Optional/Presets/Dominic.Dominic
+/MetaHumanCharacter/Optional/Presets/Etta.Etta
+/MetaHumanCharacter/Optional/Presets/Grace.Grace
+/MetaHumanCharacter/Optional/Presets/Isaiah.Isaiah
+/MetaHumanCharacter/Optional/Presets/Jelena.Jelena
+/MetaHumanCharacter/Optional/Presets/Jorge.Jorge
+/MetaHumanCharacter/Optional/Presets/Kelvin.Kelvin
+/MetaHumanCharacter/Optional/Presets/Lani.Lani
+/MetaHumanCharacter/Optional/Presets/Lorenzo.Lorenzo
+/MetaHumanCharacter/Optional/Presets/Mateo.Mateo
+/MetaHumanCharacter/Optional/Presets/Mikel.Mikel
+/MetaHumanCharacter/Optional/Presets/Omari.Omari
+/MetaHumanCharacter/Optional/Presets/Orlando.Orlando
+/MetaHumanCharacter/Optional/Presets/Sook-ja.Sook-ja
+/MetaHumanCharacter/Optional/Presets/Sunita.Sunita
+/MetaHumanCharacter/Optional/Presets/Trey.Trey
+/MetaHumanCharacter/Optional/Presets/Tuya.Tuya
+/MetaHumanCharacter/Optional/Presets/Victor.Victor
+/MetaHumanCharacter/Optional/Presets/Vivian.Vivian
+/MetaHumanCharacter/Optional/Presets/Walter.Walter
+/MetaHumanCharacter/Optional/Presets/Zuri.Zuri
+
+== grooms
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_L_Full.WI_Beard_L_Full
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_L_Messy.WI_Beard_L_Messy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_M_Curly.WI_Beard_M_Curly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_M_MuttonChops.WI_Beard_M_MuttonChops
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_M_Stubble.WI_Beard_M_Stubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_S_Curly.WI_Beard_S_Curly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_S_Full.WI_Beard_S_Full
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_S_PencilThin.WI_Beard_S_PencilThin
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_S_Stubble.WI_Beard_S_Stubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Beard_S_Uneven.WI_Beard_S_Uneven
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_L_Scraggly.WI_Goatee_L_Scraggly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_L_Wavy.WI_Goatee_L_Wavy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_M_Pointed.WI_Goatee_M_Pointed
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_M_Soulpatch.WI_Goatee_M_Soulpatch
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_S_ChinStrap.WI_Goatee_S_ChinStrap
+/MetaHumanCharacter/Optional/Grooms/Bindings/Beards/WI_Goatee_S_SoulpatchStrip.WI_Goatee_S_SoulpatchStrip
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_L_Scraggly.WI_Eyebrows_L_Scraggly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_L_Shaded.WI_Eyebrows_L_Shaded
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Dense.WI_Eyebrows_M_Dense
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Fine.WI_Eyebrows_M_Fine
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_FlatThick.WI_Eyebrows_M_FlatThick
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Full.WI_Eyebrows_M_Full
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Messy.WI_Eyebrows_M_Messy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Natural.WI_Eyebrows_M_Natural
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Shaded.WI_Eyebrows_M_Shaded
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_SlightArch.WI_Eyebrows_M_SlightArch
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Slit.WI_Eyebrows_M_Slit
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Swept.WI_Eyebrows_M_Swept
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Thick.WI_Eyebrows_M_Thick
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Thin.WI_Eyebrows_M_Thin
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Unruly.WI_Eyebrows_M_Unruly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_M_Wide.WI_Eyebrows_M_Wide
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_S_FlatThin.WI_Eyebrows_S_FlatThin
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyebrows/WI_Eyebrows_S_Shaded.WI_Eyebrows_S_Shaded
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_Curl.WI_Eyelashes_L_Curl
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_SlightCurl.WI_Eyelashes_L_SlightCurl
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_L_ThickCurl.WI_Eyelashes_L_ThickCurl
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_S_Fine.WI_Eyelashes_S_Fine
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_S_Sparse.WI_Eyelashes_S_Sparse
+/MetaHumanCharacter/Optional/Grooms/Bindings/Eyelashes/WI_Eyelashes_S_Thin.WI_Eyelashes_S_Thin
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_L_AfroCurly.WI_Hair_L_AfroCurly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_L_MessyClumps.WI_Hair_L_MessyClumps
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_L_Straight.WI_Hair_L_Straight
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_L_StraightBangs.WI_Hair_L_StraightBangs
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_BobBangs.WI_Hair_M_BobBangs
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_BobCurly.WI_Hair_M_BobCurly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_BobMessy.WI_Hair_M_BobMessy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_BobSlick.WI_Hair_M_BobSlick
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_BobStraight.WI_Hair_M_BobStraight
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_FauxMohawk.WI_Hair_M_FauxMohawk
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_Layered.WI_Hair_M_Layered
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_Mohawk.WI_Hair_M_Mohawk
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_SideSweptFringe.WI_Hair_M_SideSweptFringe
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_M_TwistedBraids.WI_Hair_M_TwistedBraids
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_360Waves.WI_Hair_S_360Waves
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_AfroFade.WI_Hair_S_AfroFade
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_BaldingStubble.WI_Hair_S_BaldingStubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_BobLayered.WI_Hair_S_BobLayered
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_BrushCut.WI_Hair_S_BrushCut
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_BuzzCut.WI_Hair_S_BuzzCut
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Casual.WI_Hair_S_Casual
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Clean.WI_Hair_S_Clean
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Coil.WI_Hair_S_Coil
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_CoilBuzzCut.WI_Hair_S_CoilBuzzCut
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Cornrows.WI_Hair_S_Cornrows
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_CurlyFade.WI_Hair_S_CurlyFade
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_HairLoss.WI_Hair_S_HairLoss
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_LowPonytail.WI_Hair_S_LowPonytail
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Messy.WI_Hair_S_Messy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Pixie.WI_Hair_S_Pixie
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_PulledBack.WI_Hair_S_PulledBack
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_RecedeMessy.WI_Hair_S_RecedeMessy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_SideSweptFringe.WI_Hair_S_SideSweptFringe
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_SlickBack.WI_Hair_S_SlickBack
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_SweptUp.WI_Hair_S_SweptUp
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_Updo.WI_Hair_S_Updo
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_UpdoBraids.WI_Hair_S_UpdoBraids
+/MetaHumanCharacter/Optional/Grooms/Bindings/Hair/WI_Hair_S_UpdoBuns.WI_Hair_S_UpdoBuns
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Full.WI_Mustache_L_Full
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Handlebar.WI_Mustache_L_Handlebar
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Messy.WI_Mustache_L_Messy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Scraggly.WI_Mustache_L_Scraggly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Stubble.WI_Mustache_L_Stubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_L_Wavy.WI_Mustache_L_Wavy
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_M_Curly.WI_Mustache_M_Curly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_M_Gunslinger.WI_Mustache_M_Gunslinger
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_M_Stubble.WI_Mustache_M_Stubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_ChinStrap.WI_Mustache_S_ChinStrap
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_Curly.WI_Mustache_S_Curly
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_Full.WI_Mustache_S_Full
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_Horseshoe.WI_Mustache_S_Horseshoe
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_PencilThin.WI_Mustache_S_PencilThin
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_Stubble.WI_Mustache_S_Stubble
+/MetaHumanCharacter/Optional/Grooms/Bindings/Mustaches/WI_Mustache_S_Uneven.WI_Mustache_S_Uneven
+/MetaHumanCharacter/Optional/Grooms/Bindings/Peachfuzz/WI_Peachfuzz_M_Thin.WI_Peachfuzz_M_Thin
+
+== clothing
+/MetaHumanCharacter/Optional/Clothing/WI_DefaultGarment.WI_DefaultGarment

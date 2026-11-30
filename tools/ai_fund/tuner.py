@@ -11,6 +11,7 @@ change -> projects/ai-fund/CHANGELOG.md + state/ai-fund/changes.jsonl. Claude is
 watch/CLI-SEATS.md); Claude only built the harness. The frozen twin (untuned copy) is the control: if the tuned fund
 does not beat it after 6 months, the weekly review should switch the tuner off.
 """
+import hashlib
 import json
 import os
 import subprocess
@@ -170,12 +171,26 @@ def hourly(summary, cfg_loaded=None):
     today = now.strftime("%Y-%m-%d")
     calls = [r for r in _jsonl(TLOG) if r.get("at", "").startswith(today) and r.get("called")]
     rec = {"at": now.isoformat(timespec="seconds"), "called": False}
+    # Weekly review 11/22 #3 (applied 11/29): every number the tuner sees comes from daily closes, so asking again about
+    # the same numbers adds no information, only another chance for a random change. Skip the paid call when nothing it
+    # sees changed since the last real call (new close, data flag, risk event or config change all change the hash).
+    # The hourly run, checks, risk rules and dashboard stay hourly. Turn off with config tuner.skip_unchanged = false.
+    state = compact(summary, cfg)
+    sig = hashlib.sha1(json.dumps({k: v for k, v in state.items() if k != "now"}, sort_keys=True,
+                                  default=str).encode()).hexdigest()[:16]
+    if tc.get("skip_unchanged", True):
+        last = next((r for r in reversed(_jsonl(TLOG)) if r.get("called") and r.get("sig")), None)
+        if last and last["sig"] == sig:
+            rec.update({"decision": "hold", "sig": sig,
+                        "note": f"nothing new since {last['at'][:16].replace('T', ' ')} UTC; last judgement stands"})
+            _append(TLOG, rec)
+            return rec
     if len(calls) >= tc["max_calls_per_day"]:
         rec.update({"decision": "skip", "note": f"daily AI call cap ({tc['max_calls_per_day']}) reached"})
         _append(TLOG, rec)
         return rec
     prompt = PROMPT.format(keys=cfg["tunable"], bounds=json.dumps(cfg["bounds"]), mdm=json.dumps(cfg["max_daily_move"]),
-                           cap=1 - cfg["min_reserve"], state=json.dumps(compact(summary, cfg), separators=(",", ":")))
+                           cap=1 - cfg["min_reserve"], state=json.dumps(state, separators=(",", ":")))
     try:
         text, usage, who = ask_deepseek(prompt, tc["model"])
     except Exception as e:   # noqa: BLE001
@@ -186,10 +201,11 @@ def hourly(summary, cfg_loaded=None):
             rec.update({"decision": "error", "note": f"no AI reachable: {e2}"[:200]})
             _append(TLOG, rec)
             return rec
-    rec.update({"called": True, "by": who, "tokens": usage.get("total_tokens")})
+    rec.update({"called": True, "by": who, "tokens": usage.get("total_tokens"), "sig": sig})
     try:
         prop = parse(text)
     except Exception:   # noqa: BLE001
+        rec.pop("sig", None)          # a failed answer is not a judgement: ask again next hour
         rec.update({"decision": "error", "note": "reply was not JSON", "raw": text[:300]})
         _append(TLOG, rec)
         return rec

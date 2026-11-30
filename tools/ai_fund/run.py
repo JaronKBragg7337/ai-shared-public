@@ -125,6 +125,22 @@ def data_checks(series, now_ts):
                 flags.append(f"{sym}: {jump:.0%} one-day move on {b['date']} (check for a bad print)")
         if s.get("error"):
             flags.append(f"{sym}: fetch error, using cache ({s['error'][:80]})")
+    # crypto day-end close (weekly review 11/29 change 1): booked only from a final close
+    for sym in D.CRYPTO:
+        s = series.get(sym) or {}
+        if s.get("final_error"):
+            flags.append(f"{sym}: {s['final_error']} - the crypto day-end waits (books from Yahoo 24h after the day ends)")
+        ended = [b for b in s.get("bars", []) if now_ts >= b["t"] + 86400]
+        if ended and not ended[-1].get("final"):
+            b = ended[-1]
+            flags.append(f"{sym}: {b['date']} " + ("waits for a final close" if now_ts < b["t"] + 2 * 86400
+                                                   else "booked from Yahoo without a Coinbase final close"))
+        # cross-source check on the newest day Yahoo has had 24h to finish
+        old = [b for b in ended if now_ts >= b["t"] + 2 * 86400 and b.get("final") and b.get("yahoo_close")]
+        if old and abs(old[-1]["yahoo_close"] / old[-1]["close"] - 1) > 0.002:
+            b = old[-1]
+            flags.append(f"{sym}: {b['date']} day-end close Yahoo {b['yahoo_close']:,.0f} vs Coinbase {b['close']:,.0f} "
+                         f"differ by {abs(b['yahoo_close'] / b['close'] - 1):.2%}")
     live = {}
     for sym in D.CRYPTO:
         cb = D.coinbase_spot(sym)
@@ -163,17 +179,23 @@ def advance_forward(st, view, cfg, broker):
 
 
 # ------------------------------------------------------------------------------------------------------------ backtest
-def run_backtest(view, cfg_base, last_etf):
+def run_backtest(view, cfg_base, last_etf, last_crypto=None):
+    # Reuse the saved file only when nothing it depends on moved: last ETF session, last crypto day (a session is only
+    # booked once that day's crypto bar is finished, hours after the ETF close - weekly review 11/22 #1), the config,
+    # and the code itself (a code change must never be answered from an old saved backtest).
+    code = _code_hash()
     if os.path.exists(BACKTEST):
         try:
             old = json.load(open(BACKTEST, encoding="utf-8"))
-            if old.get("through_etf") == last_etf and old.get("cfg_hash") == _hash(cfg_base):
+            if (old.get("through_etf") == last_etf and old.get("through_crypto") == last_crypto
+                    and old.get("cfg_hash") == _hash(cfg_base) and old.get("code_hash") == code):
                 return old
         except ValueError:
             pass
     t0 = time.time()
     dates = E.calendar(view, BACKTEST_START)
-    out = {"through_etf": last_etf, "cfg_hash": _hash(cfg_base), "start": BACKTEST_START,
+    out = {"through_etf": last_etf, "through_crypto": last_crypto, "cfg_hash": _hash(cfg_base), "code_hash": code,
+           "start": BACKTEST_START,
            "label": "BACKTEST - same engine and costs, but the rules were picked by AIs who already know this history. "
                     "Not evidence; only the forward paper book counts."}
     res = {}
@@ -210,6 +232,14 @@ def run_backtest(view, cfg_base, last_etf):
     out["seconds"] = round(time.time() - t0, 1)
     json.dump(out, open(BACKTEST, "w", encoding="utf-8"))
     return out
+
+
+def _code_hash():
+    import hashlib
+    h = hashlib.sha1()
+    for f in ("engine.py", "data.py", "execution.py"):
+        h.update(open(os.path.join(HERE, f), "rb").read())
+    return h.hexdigest()[:12]
 
 
 def _hash(cfg):
@@ -320,17 +350,21 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
                    "live_value": round(st["twin"]["reserve"] + sum(live_value(b, series, live_crypto) for b in st["twin"]["sleeves"].values()), 2)}
     out["bench"] = {n: {"label": E.BENCHES[n][1], **E.metrics(b["eq"]), "live_value": round(live_value(b, series, live_crypto), 2)}
                     for n, b in bench.items()}
+    # verdict clock (weekly review 11/22 #2): DESIGN.md says 126 TRADING days, so count finished SPY sessions since the
+    # build - one clock for all six sleeves, crypto included - not calendar days (weekends + pre-build days counted before)
+    sessions = {x["date"] for x in series["SPY"]["bars"] if x["t"] >= st["not_before"] and D.bar_complete(x, "SPY", now_ts)}
+    out["sessions"] = len(sessions)
     sl = []
     for n, b in fund["sleeves"].items():
         m = E.metrics(b["eq"])
         t = b["trades"]
         pb = E.p_beat(b["eq"], bench[SLEEVE_BENCH[n]]["eq"])
-        days = len(b["eq"])
+        days = sum(1 for e in b["eq"] if e[0] in sessions)    # finished trading days, not calendar days
         v = cfg["verdict"]
         if b["status"] == "retired":
             verdict = "retired"
         elif days < v["min_days"] or pb is None:
-            verdict = f"unproven ({days} of {v['min_days']} days)"
+            verdict = f"unproven ({days} of {v['min_days']} trading days)"
         elif pb >= v["p_beat"]:
             verdict = f"beating its benchmark (p={pb:.2f})"
         else:
@@ -475,7 +509,7 @@ def main():
             for d_, who, msg in new:
                 fh.write(f"- {d_} (close) | engine | {who} | {msg}\n")
         st["events_logged"] = len(ev)
-    bt = run_backtest(view, st["config_frozen"], fresh.get("SPY"))
+    bt = run_backtest(view, st["config_frozen"], fresh.get("SPY"), fresh.get("BTC-USD"))
     ief = series["IEF"].get("live")
     fed_shadow(st, ief)
     tmp = FORWARD + ".tmp"

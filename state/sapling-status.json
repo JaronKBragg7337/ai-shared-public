@@ -1,57 +1,57 @@
 {
-  "updated": "2026-11-28T19:00:01-05:00",
+  "updated": "2026-11-29T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
-  "generation": 1709,
-  "ticks_today": 3395,
+  "generation": 1712,
+  "ticks_today": 3296,
   "practice": {
-    "ok": 3433,
-    "total": 3486
+    "ok": 3268,
+    "total": 3288
   },
-  "folds_today": 12,
+  "folds_today": 3,
   "new_facts_today": 0,
   "loss": [
     {
-      "generation": 1708,
-      "first": 1.1259,
-      "last": 1.4488
+      "generation": 1711,
+      "first": 1.4315,
+      "last": 1.5651
     },
     {
-      "generation": 1709,
-      "first": 1.6035,
-      "last": 1.4353
+      "generation": 1712,
+      "first": 1.5746,
+      "last": 1.3506
     }
   ],
   "exams": {
     "E1": {
-      "score": "86/86",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "score": "83/86",
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "E2": {
-      "score": "21/24",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "score": "23/24",
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "E5": {
       "score": "7/7",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "E6": {
       "score": "48/48",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "E7": {
       "score": "37/40",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "E7L": {
-      "score": "18/40",
-      "date": "2026-11-28T08:16:48",
-      "generation": 1709
+      "score": "19/40",
+      "date": "2026-11-29T01:46:06",
+      "generation": 1712
     },
     "name-thread": {
       "score": "9/12",
@@ -61,23 +61,23 @@
     }
   },
   "said": [
-    "the box .",
-    "was very excited . he wanted to build a house for his brother . he put the small materials in a bowl and worked under a bright light . the final cover stayed off until his family was ready to",
-    "white car . emma is at the river ."
+    "ex vis .",
+    "bio ed .",
+    "vis ing ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
-  "last_learned": "2026-11-28T08:16-05:00",
+  "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 330,
+  "taken_in_today": 366,
   "stops_today": [
     {
-      "at": "08:28",
+      "at": "08:04",
       "by": "self",
-      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.36}"
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.32}"
     },
     {
-      "at": "03:59",
+      "at": "04:02",
       "by": "owner",
       "why": "stop file written by the owner"
     }

@@ -16,6 +16,8 @@ beside script.json."""
 import argparse, difflib, json, re, subprocess, sys, os, tempfile
 
 NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion trillion percent point oh and half quarter".split())
+# ordinals are numbers too (whisper writes "March 1st", "October 18"; scripts say "first", "eighteenth") - added 11/29/2026 for Science 8.12
+NUMW |= set("first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth thirtieth".split())
 
 def norm_words(text):
     text = text.lower().replace("’", "'").replace("-", " ").replace("–", " ").replace("—", " ")

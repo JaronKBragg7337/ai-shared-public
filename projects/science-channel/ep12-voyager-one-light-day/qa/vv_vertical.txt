@@ -1,0 +1,18 @@
+science-ep12-voyager-one-light-day-vertical.mp4 vs ep12-voyager-one-light-day  (threshold 5% missing words)
+  n01    70 words  missing   0 ( 0.0%)  ok
+  n02    52 words  missing   1 ( 1.9%)  ok
+  n03    28 words  missing   0 ( 0.0%)  ok
+  n04    43 words  missing   0 ( 0.0%)  ok
+  n05    25 words  missing   0 ( 0.0%)  ok
+  n06    75 words  missing   0 ( 0.0%)  ok
+  n07    48 words  missing   0 ( 0.0%)  ok
+  n08    62 words  missing   1 ( 1.6%)  ok
+  n09    46 words  missing   0 ( 0.0%)  ok
+  n10    70 words  missing   0 ( 0.0%)  ok
+  n11    62 words  missing   1 ( 1.6%)  ok
+  n12    90 words  missing   0 ( 0.0%)  ok
+  n13    81 words  missing   1 ( 1.2%)  ok
+  n14    47 words  missing   0 ( 0.0%)  ok
+  n15    95 words  missing   0 ( 0.0%)  ok
+  n16    74 words  missing   0 ( 0.0%)  ok
+RESULT: PASS
