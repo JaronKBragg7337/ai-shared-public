@@ -11,7 +11,7 @@ Same shared context to everyone, a DIFFERENT question per seat, answers pasted a
 - **Codex:** (in a BACKGROUND job always add `< /dev/null`, or it sits on "Reading additional input from stdin..." forever - lost 25 min on 11/21) `codex exec -s read-only --skip-git-repo-check -m gpt-6-luna -c model_reasoning_effort="high" -C <dir> "<prompt>"`
   (Luna = near free; the read-only sandbox can't reach the web, so give it data/date work or let it say what it can't fetch)
 - **Grok Build:** `~/.grok/bin/grok -p "<prompt>" --max-turns 60` (grok-4.7, web + live X search on). Best for X/early signal.
-- **Kimi:** `kimi -p "<prompt>"` (Kimi Code CLI; visible thinking comes first, trim to the final answer). Best for non-English
+- **Kimi:** `kimi -p "<prompt>"` (**Sapling work: NEVER a fresh chat.** Resume the ONE standing trainer session (id in state/sapling-trainer-session.txt): `kimi -S <id> -p ...` run from C:\Users\lilli\Projects\sapling, or `python tools/team_ask.py kimi-sapling ...`. Jaron 11/29/2026 11:57 PM: a new session each time = a new trainer. Never two jobs on it at once.) (Kimi Code CLI; visible thinking comes first, trim to the final answer). Best for non-English
   sources and ideas nobody else pitches. Never let it push or touch Supabase/Vercel/Cloudflare.
 - **DeepSeek:** API via `ask_deepseek()` in tools/ai_fund/tuner.py pattern (deepseek-v4-pro). Has a DAILY budget, so use it
   for one sharp question (risk, sizing, the skeptic), not loops.
@@ -51,3 +51,19 @@ In the paste-ready intro, say which one it may use and name the file to read fir
 Before ChatGPT uses tools in a relay, Jaron first has it recall its memory and recent chats (AI-Shared, the mailbox, past
 ChatGPT<->Claude exchanges) and SAVE that to memory - because once ChatGPT uses tool connectors in a session it can read memory
 but not save to it. So the warm-up comes first, then the paste-ready task. Plan relays as two messages: warm-up, then task.
+
+## Jaron's Layer-Cancel-Merge method (11/30/2026)
+When Jaron brings two systems to combine, a stuck problem, or asks "how would I think about this", run his method and check
+the mechanism library first.
+- **The method:** `research/jaron-method/METHOD.md` (his words, the steps, the output template). Give it to a crew seat with
+  `python tools/team_ask.py <seat> <prompt_file> <out_file> --method`: this puts METHOD.md plus the library's best-matching
+  records (for the prompt's first 200 characters) in front of the prompt. The exact prompt sent is saved as
+  `<out_file>.prompt.md`; Grok and Kimi get a one-line pointer to that file (too long for their command line).
+  `--method` is skipped on the Sapling route on purpose: it is a reasoning tool, not training data.
+- **The library first:** `python tools/mechanisms.py search <words>` (or `brief <words>` for a paste-ready block, `flaws`
+  for a waste or flaw in one place that is useful elsewhere). Readable table: `research/jaron-method/MECHANISMS.md`.
+- **Any seat that learns a new reusable mechanism adds it:** `python tools/mechanisms.py add --file rec.json --by <seat>`
+  (or `--json '<record>'`). Same fields as the records already there; every outside fact tagged CONFIRMED (with a link)
+  or NOT ESTABLISHED. The tool checks the fields, gives the next id, skips same-name duplicates, refuses secret values.
+- **Testing the method on his solar / piezo + TEG example:** M-0025 and M-0001 already hold parts of that answer. Keep them
+  out with `brief ... --exclude M-0025,M-0001`, or don't use `--method` for that test (team_ask has no exclude switch).

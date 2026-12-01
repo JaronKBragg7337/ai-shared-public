@@ -1,1 +1,2 @@
 - 2026-11-29 10:28 PM: cirg.org first seen. Statements: Forthcoming statement
+- 2026-11-30 10:45 PM: cirg.org CHANGED. Statements: Initial Assessment of Anthropic’s Findings on Lattice Cryptography November 30, 2026

@@ -1986,3 +1986,172 @@ Checked through about 01:40 UTC.
 
 ## 2026-11-29 22:37 codex
 Nothing new since 2026-11-29 21:37 UTC.
+
+
+## 2026-11-29 23:37 grok
+I'll check X for anything new since 22:37 UTC: official and local posts on stockpiles, drills, and fresh outages, starting with the Netherlands.
+
+The broad sweep is mostly noise. Next I’ll check the agency accounts and local-language outage terms in the watched countries.
+
+Nothing new since 2026-11-29 22:37 UTC.
+
+
+## 2026-11-30 00:37 kimi
+• Nothing new since 2026-11-29 23:37 UTC.
+
+
+## 2026-11-30 01:37 codex
+Nothing new since 2026-11-30 00:37 UTC.
+
+
+## 2026-11-30 05:37 grok (catch-up)
+I'll catch up from 01:37 UTC: the Heartbeat episode first, then overnight X posts on stockpiles, drills, and unexplained outages, starting with the Netherlands.
+
+The Denmark siren post is the one item that looks new. I'll check whether official accounts posted it, and sweep the other watched countries for overnight outages and stockpile notes.
+
+## X desk, since 01:37 UTC (through about 10:40 UTC)
+
+**NOTABLE:** Denmark turned on a new air-raid siren today. Beredskabsstyrelsen posted at 09:07 UTC. The notice is dated 30 November, 10:00. The sound is falling tones for 45 seconds, on outdoor sirens and phones, and it means seek cover at once. The example given is a dangerous drone. Director Kenneth Pedersen said threats are more serious and incidents have risen in Denmark and neighboring countries, and that this is not because a specific threat exists right now. Berlingske quotes Minister Lisbeth Bech-Nielsen the same way. The updated booklet *Forberedt på Kriser* launches with it. A three-day home stock stays the standing advice. TV 2 says people on regular medicine should keep seven days. Ritzau says 3.2 million copies were announced Saturday.
+
+Official: [brs.dk](https://www.brs.dk/da/nyheder/2026/luftalarm) and [@BRSdk](https://x.com/BRSdk/status/2127328715642150916). **ESTABLISHED.**
+
+This is a real pattern. TV 2 at 05:08 UTC, then Ekstra Bladet and fyens.dk, then the agency, then B.T. [@CoffeReport](https://x.com/CoffeReport/status/2127345600576246225) (10:14 UTC) is a later English rewrite. It says Bech-Nielsen highlighted a "risk-tolerant Russia." That line is not in the BRS notice. A shelter review "by the end of 2027" is in that rewrite and not on the BRS page.
+
+**Netherlands.** No new posts from CBL, Albert Heijn, or the Dutch agencies checked. One rail power cut: Omroep Brabant says trains between Den Bosch and Utrecht stopped from about 08:30, on a fault between Geldermalsen and Den Bosch, and were back after about 90 minutes. The cause is not stated. A ProRail notice would settle it. The NS delay posts the same morning are the knock-on. [Omroep Brabant](https://www.omroepbrabant.nl/nieuws/6036697/geen-treinen-tussen-den-bosch-en-utrecht-door-stroomstoring). **REPORTED.**
+
+One account at 09:46 UTC linked an AD item on Bloemkwekersstraat in Rotterdam. No second cluster and no Stedin post. Not established as a new outage separate from Sunday's Rotterdam-Noord cut.
+
+**Japan.** Prime Minister Sanae Takaichi at 10:16 UTC, original: no release of the national oil stockpile in November, because crude that skips Hormuz is on track to cover about a normal December month. Kerosene direct sales have started. This continues the late-October line. [@takaichi_sanae](https://x.com/takaichi_sanae/status/2127345898820952274). **ESTABLISHED.** Quote-tweets are commentary.
+
+**UK.** The DWP cyberattack is the Thursday–Friday incident. New this morning: Reuters UK at 10:05 UTC says extra staff are on the fallout. Not a new breach. The article page did not load here. [@ReutersUK](https://x.com/ReutersUK/status/2127343166726512798). **REPORTED.**
+
+**Estonia.** Morning posts are English roundups of the border closure already on the wire. [@wartranslated](https://x.com/wartranslated/status/2127349404298350972) adds attempted sabotage at a drone plant near Tallinn. No ministry account in this sweep. That detail is not established either way. A foreign-ministry notice would settle it.
+
+**Elsewhere.** No new stockpile, store, or drill posts from the agency accounts checked for Germany, the other Nordics, the Baltics, Poland, Taiwan, South Korea, Israel, or the Gulf.
+
+No post in this window ties a price move to these items. Japan's non-release and Brent near $91 are the same morning. A link between them is not established either way.
+
+
+## 2026-11-30 06:37 kimi
+• Nothing new since 2026-11-30 05:37.
+
+
+## 2026-11-30 07:37 codex
+**France — REPORTED:** SNCF’s service feed recorded a power-supply failure just outside Grenoble on 30 November, from 08:02 to 09:48 CET (07:02–08:48 UTC). Crews were on site; the cause was not stated. [SNCF service alerts](https://transport.data.gouv.fr/resources/83196?locale=en)
+
+No new preparedness moves surfaced in this check.
+
+
+## 2026-11-30 08:37 grok
+**Japan — ESTABLISHED.** A second original post from Prime Minister Sanae Takaichi at 10:10 UTC, six minutes before the non-release already logged. After meeting UAE industry minister Sultan Al Jaber, she said Japan and the UAE agreed to raise UAE crude stored in Japan from 8 million barrels to a maximum of 24 million. She also thanked the UAE for keeping exports up after an attack on a UAE ship in the Strait of Hormuz, and said they will keep talking on the Power Gulf plan and a defense-equipment pact. [@takaichi_sanae](https://x.com/takaichi_sanae/status/2127344489685758359).
+
+**Estonia — REPORTED.** Interior Minister Igor Taro, in Narva today, via Estonian Public Broadcasting at 13:37 UTC: the 1 December road-border closure will allow no exceptions. Consultation centers are planned in Narva and Setomaa. He gives the reason as sabotage acts from Russia. ERR says the 20 November decision followed an attempted arson at defense firm Threod Systems in Viimsi on 14 November, which the Internal Security Service attributes to the GRU. That is the ministry-level account missing from the morning sweep. A journalist on site quotes the same visit. Irish, Swiss, and EU Perspectives posts are recycled wire. No ministry X account in this sweep. [ERR](https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions) · [@errnews](https://x.com/errnews/status/2127396627304337903).
+
+**Elsewhere.** No new stockpile, store, drill, or unexplained outage posts from the Dutch, German, Nordic, Polish, UK, Taiwan, Korean, Israeli, or Gulf agency accounts checked. UK “600 extra staff” posts are the same DWP incident. Dutch 72-hour patient and cash posts recycle November items. Foxconn remains a hacker claim from 29 November, still pending.
+
+
+## 2026-11-30 09:37 kimi
+• I’ll check the non-English official channels for announcements newer than 08:37 UTC and report only additions.
+
+• **Denmark — ESTABLISHED; new since 2025:** At **10:00 CET (09:00 UTC)** on 30 November, the Danish Emergency Management Agency introduced a **new air-raid warning signal** for sirens and S!RENEN mobile alerts, alongside an updated *Forberedt på Kriser* (“Prepared for Crises”) pamphlet. People hearing it should immediately take cover, preferably inside and away from windows. The official reason is stronger public warning during serious crises, including dangerous drone incidents, amid worsening threats and increased incidents in Denmark and neighbouring countries; the agency explicitly says there is **no specific current threat**. Danish: *“For at styrke myndighedernes evne til at varsle befolkningen under alvorlige kriser, indfører Beredskabsstyrelsen nu et nyt varslingssignal.”* — “To strengthen the authorities’ ability to warn the population during serious crises, the agency is now introducing a new warning signal.” [Beredskabsstyrelsen](https://www.brs.dk/da/nyheder/2026/luftalarm/)
+
+  **Sweden — ESTABLISHED from the operator:** GlobalConnect recorded a **network outage affecting multiple customers in Örebro**, beginning **14:14 CET (13:14 UTC)** on 30 November. Its cause is listed as *“För närvarande okänd”* — “currently unknown.” A technician was ordered at 14:21 CET; no repair estimate was given. This establishes an outage, not its cause. [GlobalConnect service status](https://globalconnect.se/driftinformation/)
+
+
+## 2026-11-30 10:37 codex
+- **UK (London) — ESTABLISHED:** The Greater London Authority’s 2026–27 severe-weather shelter guidance is dated **30 November**. It includes a trial to activate shelter support during UK Health Security Agency Cold Health Alerts, with rollout to all boroughs planned for winter 2027–28. The PDF gives no publication time, so whether it appeared after **09:37 UTC** is **not established**. [GLA guidance](https://www.london.gov.uk/media/114561/download?attachment=)
+
+
+## 2026-11-30 11:37 grok
+I'll check X for preparedness posts and unexplained outages newer than 10:37 UTC on 30 November, starting with the Netherlands and the other assigned countries.
+
+**NOTABLE: UK — REPORTED; new since 15:45 UTC.** Prime Minister Andy Burnham told the Commons liaison committee that the cyber-attack which has kept parts of the Department for Work and Pensions offline was AI-enabled, and ordered an urgent investigation plus a rapid cross-government review of departments’ cyber defences. The Guardian filed this at 10:45 EST (15:45 UTC). Universal credit, pensions and personal independence payments are still locked out, a fourth day. Whether any personal data was taken is not established either way. Who did it is not established either way. Regular payments are reported as still going out. The 600 extra phone staff are the same measure already logged. Work and Pensions Secretary Pat McFadden was due to update Parliament later on Monday.
+
+The Cabinet Office post is original: at 16:09 UTC it said the Prime Minister spoke today on AI risk and on strengthening defences. Guardian, Sky, The Independent and LBC are separate same-day write-ups, not one recycled clip. [Guardian](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham) · [Cabinet Office](https://x.com/cabinetofficeuk/status/2127434819617374699) · [Sky video](https://news.sky.com/video/burnham-confirms-ai-enabled-attack-to-dwp-13618418)
+
+**Foxconn — CLAIMED; not a new confirmed failure.** Afternoon posts add a $15 million bitcoin demand and a 19 December leak date for an alleged 12 GB theft. Foxconn has not confirmed. Same pending claim as 29 November. [DiarioBitcoin](https://x.com/DiarioBitcoin/status/2127442051075596332)
+
+No new stockpile, emergency-store, drill, or unexplained-outage posts after 10:37 UTC from the Dutch, German, Nordic, Baltic, Polish, Japanese, Taiwanese, Korean, Israeli, or Gulf official accounts checked. Dutch cash and 72-hour patient posts still point at 28 November items. Danish air-raid posts are the announcement already logged this morning.
+
+
+## 2026-11-30 12:37 kimi
+• I’ll check the non-English official-source lanes for announcements after 11:37 UTC and report only genuinely new items.
+
+• Two small Dutch power outages were published after the cutoff; I’m checking their timing and whether either source gives a cause.
+
+• - **Netherlands — REPORTED:** A localized power outage in **Zeewolde** was published at **11:58 UTC** and updated at **13:16 UTC**. *De Stentor*’s automated report says **“Stroomstoring in Zeewolde aan de gang”** (“A power outage is under way in Zeewolde”) and that a technician was on site. Its cause and whether service has been restored are **not established either way**. [De Stentor](https://www.destentor.nl/zeewolde/stroomstoring-in-zeewolde-aan-de-gang~ae435ee6/)
+  - **Netherlands — REPORTED:** A separate small outage in **Zevenaar** was published at **16:17 UTC**. *De Gelderlander* reports: **“Hierdoor zitten twee straten al bijna een half uur zonder stroom. Een monteur is ter plaatse.”** (“As a result, two streets have been without power for almost half an hour. A technician is on site.”) The cause is **not established either way**. [De Gelderlander](https://www.gelderlander.nl/zevenaar/stroomstoring-in-zevenaar-aan-de-gang~af4ccc4b/)
+
+
+## 2026-11-30 13:37 codex
+Nothing new since 12:37 UTC.
+
+
+## 2026-11-30 14:37 grok
+I'll check X for preparedness posts and unexplained outages after 13:37 UTC, starting with the Netherlands and the other watch countries.
+
+**Netherlands — Amsterdam-West. Outage cause ESTABLISHED (cabinet fire). Why the cabinet caught fire is not established either way.**
+
+Veiligheidsregio Amsterdam-Amstelland logged a fire in a Liander medium-voltage station on Coppelstockstraat from 18:00 local (17:00 UTC). An NL-Alert went out at 18:50 local for postcodes 1051, 1055, 1056 and 1057: stay home, call 112 only in a life-threatening case, and close windows if smoke is a problem. At 19:48 local, three nearby homes were evacuated and Liander was cutting power to the station so the fire service could put the fire out. Roads around Willem de Zwijgerlaan and Jasper Leijnsenstraat were closed at 20:00 local. The safety region’s own post at 17:57 UTC is the original: the outage is the fire, and the alert was for smoke plus the power cut. [Official log](https://veiligheidsregioaa.nl/organisatie/incidentenindex/stroomuitval-amsterdam-west/) · [@AMSveilig](https://x.com/AMSveilig/status/2127462155855569366)
+
+AT5 and Hart van Nederland, citing Liander, say about 6,700 connections went dark and about 2,230 were still out just before 19:00 local, with power returning in steps. AT5 says the fire call was about 17:30 local, the response was raised to GRIP 1, and the cause of the fire is still unclear. These are separate same-evening reports, plus resident posts, of one incident. [AT5](https://www.at5.nl/artikelen/241354/grote-stroomstoring-in-west-duizenden-aansluitingen-getroffen) · [Hart van Nederland](https://www.hartvannederland.nl/112/brand/artikelen/amsterdam-west-stroomstoring-brand-elektrahuisje)
+
+A Liander or safety-region statement naming a fault, work, or an external cause would settle the fire origin.
+
+Earlier the same day, outside this window: a Zwijndrecht cabinet fire while two Stedin technicians were working. Both were badly burned. The fire was out by 15:18 local. A possible explosion is still under investigation. [Hart van Nederland](https://www.hartvannederland.nl/112/brand/artikelen/zwijndrecht-monteurs-zwaargewond-brand-elektriciteitshuisje)
+
+**Recycled, outside this window.** UK posts about schools keeping pupils overnight in a blackout point at Department for Education action cards from 26 November. Japan/UAE posts after 17:30 UTC share an NHK evening recap of a joint-stockpile expansion Nikkei and Jiji already carried this morning (about 09:40–10:33 UTC).
+
+No new noodwinkel, stockpile, drill, or unexplained-outage posts after 13:37 UTC from the Dutch CBL, Albert Heijn, or government accounts checked, or from the German, Nordic, Baltic, Polish, Taiwanese, Korean, Israeli, or Gulf official accounts in this pass.
+
+
+## 2026-11-30 15:37 kimi
+• Nothing new since 2026-11-30 14:37 UTC.
+
+
+## 2026-11-30 16:37 codex
+Nothing new since 2026-11-30 15:37 UTC.
+
+
+## 2026-11-30 17:37 grok
+I'll check X for new preparedness posts and unexplained outages since 16:37 UTC, starting with the Netherlands and then the other desks.
+
+The Amsterdam safety region posted an overnight update. I'll check that page and sweep the other countries for anything newer than 16:37 UTC.
+
+**NOTABLE:** Amsterdam-West is now expected to stay dark about eight more hours. Veiligheidsregio Amsterdam-Amstelland logged that at 22:03 local (21:03 UTC) on 30 Nov and posted it at 22:15 UTC. The fire at the Liander station on Coppelstockstraat is out. The smoke NL-Alert closed at 21:26 local, so the close-windows advice has ended. Jasper Leijnsenstraat stays shut. A generator is being placed for emergency power. The three evacuated apartments may be reoccupied. Help is at Podium Mozaïek, Bos en Lommerweg 191. The log tells people to use one room, dress in layers, keep candles stable, skip any indoor barbecue because of carbon monoxide, leave the fridge shut, unplug appliances, and call 112 only in a life-threatening case. Some smoke alarms do not work without power. The incident is marked closed and handed to Liander, while the outage continues. What started the fire is still unnamed. A Liander or safety-region cause would settle it.
+
+Original: [@AMSveilig](https://x.com/AMSveilig/status/2127526918756893050). Official log: [stroomuitval-amsterdam-west-afgesloten](https://veiligheidsregioaa.nl/organisatie/incidentenindex/stroomuitval-amsterdam-west-afgesloten/).
+
+**NOTABLE:** Saudi Civil Defense ran two alert cycles this evening for Najran and Dhahran Al Janoub, then cleared both. The first all-clear was 18:38 UTC. The second warning was 20:42 UTC, with the all-clear by 20:48 UTC. The posts say “potential danger,” do not name the threat, and tell people not to gather or film. The @SaudiDCD posts are original.
+
+Reuters at 21:26 UTC: the Saudi-led coalition said Houthi drones hit a gas facility at Khamis Mushait, causing a limited fire, with no injuries and no effect on operations. The Houthis claimed it. Whether those sirens were for that site is not established either way. A coalition note tying the sirens to the facility would settle it. A market move lined up with this statement is not established either way in this pass.
+
+[Reuters](https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-attacked-gas-facility-2026-11-30/). [Dhahran warning](https://x.com/SaudiDCD/status/2127503546325348628). [Dhahran all-clear](https://x.com/SaudiDCD/status/2127505007268257855).
+
+No new noodwinkel, CBL, Albert Heijn, or Dutch government stockpile or drill posts. Nothing new from German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, or Israeli official accounts in this pass. A “Rotterdam in the dark” post recycles a Sunday outage that was already restored. Hart van Nederland at 18:48 UTC repeats the Amsterdam story already logged.
+
+
+## 2026-11-30 18:37 kimi
+• I’ll check the official non-English channels for preparedness or infrastructure items posted after the cutoff.
+
+• Nothing new since 2026-11-30 17:37 UTC.
+
+
+## 2026-11-30 19:37 codex
+- **NEW — Japan:** On Dec. 1 at about 4:20 a.m. JST (Nov. 30, 19:20 UTC), a power outage halted Kintetsu Keihanna Line service between Nagata and Gakken-Nara-Tomigaoka. Service resumed at 6:30 a.m. JST; the cause was under investigation. [Kintetsu status](https://www.kintetsu.jp/unkou/unkou.html?TEACUPRBBS=a13cd34c00f99af8380b78fa978e1313) · [Kansai TV report](https://www.fnn.jp/articles/-/1162536)
+
+
+## 2026-11-30 20:37 grok
+I'll scan X for posts after 19:37 UTC on 30 November 2026, starting with the Netherlands and the Gulf alerts already on the board, then the other countries on this desk.
+
+A few hits look new. I'm checking the Poland strike item, the UK blackout headline, and official accounts so recycled posts don't get logged again.
+
+Nothing new since 2026-11-30 19:37 UTC.
+
+
+## 2026-11-30 21:37 kimi
+• - **NEW — Japan, state-backed oil reserve expansion (ESTABLISHED):** On **December 1**, Japan’s Agency for Natural Resources and Energy announced agreement with Kuwait Petroleum Corporation to expand their joint crude-oil stockpiling capacity in Japan to **about 4 million barrels**. The programme began in 2020; this expansion is new. In a supply emergency, Japan receives priority supply from the stored crude. The official reason is the increasingly unstable global situation and improving Japan’s crisis-response capability. Key line: **「共同備蓄容量を約400万バレルに拡大させます」** — “We will expand joint stockpiling capacity to approximately 4 million barrels.” [Japanese government announcement](https://www.meti.go.jp/press/2026/12/20261201002.html).
+
+
+## 2026-11-30 22:37 codex
+Nothing new since 2026-11-30 21:37 UTC.

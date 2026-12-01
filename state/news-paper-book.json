@@ -1750,6 +1750,67 @@
           "entry_not_before": "2026-11-29"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "at": "2026-11-30T09:06:01-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-11-30-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-11-27",
+            "close": 728.3200073242188
+          },
+          "QQQ": {
+            "date": "2026-11-27",
+            "close": 650.989990234375
+          },
+          "XLE": {
+            "date": "2026-11-27",
+            "close": 61.66999816894531
+          },
+          "USO": {
+            "date": "2026-11-27",
+            "close": 137.77000427246094
+          },
+          "GLD": {
+            "date": "2026-11-27",
+            "close": 334.3999938964844
+          },
+          "ITA": {
+            "date": "2026-11-27",
+            "close": 70.36000061035156
+          },
+          "TLT": {
+            "date": "2026-11-27",
+            "close": 81.2699966430664
+          },
+          "UUP": {
+            "date": "2026-11-27",
+            "close": 29.719999313354492
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "XLE",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 7,
+          "story": "Houthis say they targeted Saudi gas facilities and port of Jeddah — bbc https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss · cnbc https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+          "reason": "Direct attacks on Saudi energy infrastructure and port logistics threaten global oil supply chains, supporting crude prices.",
+          "status": "pending",
+          "decision_date": "2026-11-30",
+          "decision_at": "2026-11-30T09:06:01-05:00",
+          "entry_not_before": "2026-11-30"
+        }
+      ]
     }
   ]
 }

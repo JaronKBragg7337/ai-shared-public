@@ -1,14 +1,22 @@
 # team_ask.py - ask one crew seat one question, save its answer as returned.
-#   python tools/team_ask.py <seat> <prompt_file> <out_file>
+#   python tools/team_ask.py <seat> <prompt_file> <out_file> [--method]
 #   seats: codex (gpt-6.2-sol), codex-luna, grok (grok-4.7, web + X), kimi (K3.1 Pro), deepseek (v4-pro),
 #          qwen (local), fable (claude-fable-5-2, high effort)
 # Keys are read inside from ~/.secrets/keys.env and never printed. All seats run read-only / no-push.
+# --method (11/30/2026): put Jaron's Layer-Cancel-Merge method in front of the prompt: the text of
+#   research/jaron-method/METHOD.md + `mechanisms.py brief` records for the prompt's first 200 characters.
+#   The exact prompt sent is saved as <out_file>.prompt.md. Grok and Kimi take the prompt on the command line, which
+#   Windows caps (~32K chars; ~8K through cmd for kimi), so with --method they get a one-line pointer to that file.
+#   Skipped on the Sapling route: METHOD.md is a reasoning tool, not training data (Sapling: no Claude/OpenAI text).
 import os, subprocess, sys, json, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SECRETS = os.path.join(os.path.expanduser("~"), ".secrets", "keys.env")
 CLAUDE = os.path.join(os.path.expanduser("~"), ".local", "bin", "claude.exe")
 GROK = os.path.join(os.path.expanduser("~"), ".grok", "bin", "grok")
+METHOD_MD = os.path.join(ROOT, "research", "jaron-method", "METHOD.md")
+MECHANISMS = os.path.join(ROOT, "tools", "mechanisms.py")
+ARGV_SAFE = {"grok": 30000, "kimi": 7000}  # longest prompt passed as a command-line argument (Windows limits)
 
 
 def key(name):
@@ -23,8 +31,37 @@ def run(cmd, prompt, env=None, timeout=3000, stdin_prompt=True, cwd=ROOT):
     return r.stdout.strip() or ("[no stdout] exit %s: %s" % (r.returncode, r.stderr[-600:]))
 
 
-def main(seat, pfile, out):
+def method_preamble(prompt):
+    """METHOD.md + the mechanism library's top matches for the prompt's first 200 characters."""
+    method = open(METHOD_MD, encoding="utf-8-sig").read()
+    words = " ".join(prompt[:200].split()) or "method"
+    r = subprocess.run([sys.executable, MECHANISMS, "brief", "--no-method", words], text=True, encoding="utf-8",
+                       errors="replace", capture_output=True, timeout=120, cwd=ROOT,
+                       env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+    if r.returncode == 0 and r.stdout.strip():
+        brief = r.stdout.strip()
+    else:
+        brief = "[mechanism library brief failed, exit %s: %s]" % (r.returncode, (r.stderr or "")[-300:].strip())
+    return ("=== Use Jaron's Layer-Cancel-Merge method for this task (research/jaron-method/METHOD.md) ===\n\n"
+            + method.strip() + "\n\n" + brief + "\n\n=== The task ===\n\n")
+
+
+def main(seat, pfile, out, method=False):
     prompt = open(pfile, encoding="utf-8").read()
+    sapling = seat == "kimi-sapling" or (seat == "kimi" and "sapling" in os.path.basename(pfile).lower())
+    if method and sapling:
+        print("--method skipped: Sapling route (METHOD.md is not training data; no Claude/OpenAI text for Sapling)",
+              file=sys.stderr)
+        method = False
+    if method:
+        prompt = method_preamble(prompt) + prompt
+        pmd = os.path.abspath(out + ".prompt.md")
+        with open(pmd, "w", encoding="utf-8") as f:
+            f.write(prompt)
+        print("--method: prompt with the method is %d chars, saved to %s" % (len(prompt), pmd))
+        if seat in ARGV_SAFE and len(prompt) > ARGV_SAFE[seat]:
+            prompt = ("Your full task is in this file: %s\nRead the whole file first (it is long: the method, then "
+                      "mechanism records, then the task at the end), then do the task. Answer as plain text." % pmd)
     if seat in ("codex", "codex-luna"):
         model = "gpt-6.2-sol" if seat == "codex" else "gpt-6-luna"
         tmp = out + ".raw"
@@ -33,6 +70,11 @@ def main(seat, pfile, out):
         ans = open(tmp, encoding="utf-8", errors="replace").read() if os.path.exists(tmp) else "[codex wrote no answer]"
     elif seat == "grok":
         ans = run([GROK, "-p", prompt, "--max-turns", "60"], "", stdin_prompt=False)
+    elif sapling:
+        # Jaron 11/29/2026 11:57 PM: a fresh Kimi chat each time = "a new trainer every session". Sapling work always
+        # resumes ONE standing trainer session (state/sapling-trainer-session.txt), run from Sapling's own folder.
+        sid = open(os.path.join(ROOT, "state", "sapling-trainer-session.txt"), encoding="utf-8").read().strip()
+        ans = run(["kimi", "-S", sid, "-p", prompt], "", stdin_prompt=False, cwd=r"C:\Users\lilli\Projects\sapling")
     elif seat == "kimi":
         ans = run(["kimi", "-p", prompt], "", stdin_prompt=False)
     elif seat == "qwen":
@@ -59,4 +101,7 @@ def main(seat, pfile, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    argv = sys.argv[1:]
+    use_method = "--method" in argv
+    argv = [a for a in argv if a != "--method"]
+    main(*argv[:3], method=use_method)

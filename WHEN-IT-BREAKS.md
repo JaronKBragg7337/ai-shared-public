@@ -201,3 +201,18 @@ Cause seen so far: a Windows update restarts the MSI and it waits at the sign-in
 11/22 = 3 hours dark). The off-MSI alarm `hb-msi-watch` (projects/msi-watch/) buzzes after 20 quiet minutes and again when it's back.
 Fix for now: someone signs in; the everything check runs at sign-in and restarts every part. Lasting fix: RECONNECT.md section 12.
 Check the alarm itself: `python tools/msi_beat.py status`.
+
+## Disk alert at ~1:20 AM (seen 11/30/2026)
+The nightly Integrity Test runs 1:15-1:45 AM. It writes about 34 GB of temp files and deletes them when it ends, so most of a 1:20 AM low-disk buzz is that test. Check again after 1:45.
+
+The number that matters is free space at about 2 AM, compared with the render's peak use (about 86 GB on 11/29).
+Cleanup is automatic now: `tools/daily_cleanup.py` (task "HB Daily Cleanup" 12:30 PM; task "HB News Disk Guard" 2:00 AM clears deeper if under 100 GB before the news; never `Temp\claude`). What it deleted and why: `state/cleanup-log.md`; what it would clear and what waits: `state/disk-plan.md`; rules: `projects/msi-cleanup/RULES.md`; safe look: `python tools/daily_cleanup.py` (dry run).
+
+Safe to clear, because these come back on their own:
+- items in %LOCALAPPDATA%\Temp older than 2 days
+- installers in Ollama\updates_v2
+- .pch build files in Google DriveFS lost_and_found
+
+Also keep an eye on pagefile.sys. It was 66 GB on 11/30. Windows manages it and it usually shrinks on restart.
+
+Ask Jaron before deleting old render frame folders in necklace-unreal\Saved\MovieRenders (Pio*, Pioneer*, MoveTest*).

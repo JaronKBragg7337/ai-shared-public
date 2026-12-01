@@ -50,8 +50,10 @@ SETS = {
     "sapling": {"kind": "sapling", "root": P + r"\sapling"},
     "necklace": {"kind": "walk", "root": P + r"\necklace-unreal",
                  "skip_dirs": {"DerivedDataCache", "Intermediate", "Saved", ".vs", "Binaries"}},
+    # 11/30: the finished daily news shows (Supabase's public bucket drops them after ~2 weeks; this was the only copy).
+    "news": {"kind": "glob", "root": P + r"\necklace-unreal\Saved\MovieRenders", "pattern": r"Ep_\d{8}\.mp4"},
 }
-ORDER = ["code", "sapling", "necklace"]
+ORDER = ["code", "sapling", "necklace", "news"]
 
 
 # ---------- small helpers ----------
@@ -327,6 +329,12 @@ def gather(name, tmpdir):
     elif cfg["kind"] == "walk":
         for rel in list_walk(cfg["root"], cfg["skip_dirs"]):
             files[rel] = os.path.join(cfg["root"], rel)
+    elif cfg["kind"] == "glob":
+        import re as _re
+        for fn in sorted(os.listdir(cfg["root"])):
+            a = os.path.join(cfg["root"], fn)
+            if _re.fullmatch(cfg["pattern"], fn, _re.I) and os.path.isfile(a):
+                files[fn] = a
     elif cfg["kind"] == "sapling":
         res = os.path.join(cfg["root"], "results")
         for dp, dns, fns in os.walk(res):
@@ -699,7 +707,7 @@ def main():
     t = sub.add_parser("restore")
     t.add_argument("--test", action="store_true")
     t.add_argument("--n", type=int, default=6)
-    t.add_argument("--sets", default="code,sapling,necklace")
+    t.add_argument("--sets", default="code,sapling,necklace,news")
     t.add_argument("--set")
     t.add_argument("--to")
     t.add_argument("--prefix")

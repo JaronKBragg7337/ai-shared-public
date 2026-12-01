@@ -110,3 +110,49 @@ his partner's notes: the dynamic shapes her design; stay away from stereotypes t
 - **Truck C**: warm-dark field unit (chevrons, lattice mast). No food-truck side window.
 - **Box C**: "Smoked kiln" - deep gloss black, slightly tapered; when done, faint teal veins glow up through the shell like light under smoked glass, then the door rolls up.
 - Next: rebuild both at character-level realism (truck was game-like: blotchy wear, toy-like inside; box veins read as crackle - should read as light under glass).
+
+## New lore + a first device (Jaron, Mon 11/30/2026 12:15 PM)
+- **The resize rule:** the box prints a device small, inside the truck. As it flies out it GROWS to full size. A device meant for something tiny (inside the body) does the opposite and SHRINKS as it leaves. This is the box's magic, the same family as "nobody can watch it print."
+- **First device:** the "HB-X1"-style spaceplane (rocket x drone x jet, 3D-printed lattice), from Jaron's ChatGPT image session (sheets in devices/hb-x1/; his prompt was written for this show). Built-in scene: the inventor loves it, and the cautious one runs the numbers. As one stage its own masses give ~3.4-5 km/s, and orbit needs ~9.4, so they fix it together (carrier plane or booster). Keep the lattice INSIDE a smooth skin. Swap the "stealth/ISR" labels for science, rescue and cargo.
+- **Big Bang episode (his question):** you can't fly to the Big Bang, but two real facts make it work:
+  1. **Looking far = looking back.** The ship carries a telescope out where the oldest light is (the leftover glow from 380,000 years after the start).
+  2. **The oldest object is you.** Nearly all hydrogen was made in the first ~3 minutes, so every hydrogen atom in our bodies was there at the beginning. Touch an object, see what it has seen: the Weaver can read it right back to the start, and it stays true to the facts.
+- **No name yet** for the pair's outfit, the HQ or the show (the truck only says Heartbeat News because that's where they got it). The leads' names (Dash/Juno etc.) are still placeholders. Name options were given to Jaron 11/30. Once he picks, he'll brief ChatGPT so its memory follows.
+
+## The origin story + time-travel shape (Jaron, Mon 11/30/2026 12:28 PM; Claude's adds marked)
+**Jaron's idea:**
+- To use the technology fully, the Weaver says they must go back to the beginning and see everything from there to now. So they fly back to the Big Bang, only observing.
+- The Weaver: "This is when it started for me."
+- During the Big Bang science, the Weaver reveals the major moment: where its power came from. Something from the hot start, before ordinary matter formed, broke away and mixed into the first star. That's how the necklace got its power.
+- Later the stone was handcrafted into a necklace. In the truck it's reshaped (like a chip inside the 3D printer), because it can be formed to fit objects.
+- **"Beginning of time is beginning of memory."**
+- The Weaver can hint at other powerful things made back then, for future devices that do what the necklace can't.
+- After the beginning episode, they flash forward to stops on the timeline. It's basically a time-travel show that shows off the characters, the printer and the Weaver.
+
+**From the book (keep it consistent, The necklace_.txt):**
+- A silver chain threaded through a dark-blue gem. It doesn't sparkle; it absorbs light and pulses faintly, "like a heartbeat in the shadows."
+- In the book the gem itself is called the Weaver.
+- Naia calls it "a relic of a time before this world as you know it," "a memory device," and says the Heart of the Tides is "where the Weaver was born." "The Weaver chooses its own path."
+- The lockbox is dated 1708.
+
+**Claude's adds and fixes:**
+1. **Real science anchor for the power:**
+   - The universe really does have a "first memory": tiny ripples from its very first instant, later stretched huge. They're still visible in the leftover glow from 380,000 years after the start, and every galaxy grew from them. The sci-fi step: one ripple never smoothed out; it kept remembering.
+   - The first stars really were pure hydrogen and helium, huge, short-lived, and their explosions made the first heavier elements.
+   - Real blue sapphire gets its color from iron and titanium, which are made in stars. So the gem's matter really did come from stars, and the "memory" inside it is the story's one leap.
+2. **Book fit:** the memory was born at the Big Bang. The Heart of the Tides is where it became a gem, or where it came to Earth. This doesn't contradict "where the Weaver was born" if the gem form was born there.
+3. **Why it can be reshaped:** it's memory, not just stone, and the book already says "the Weaver chooses its own path." It CHOOSES to become the chip in the box. So nobody cut it; it agreed. That's a strong scene.
+4. **One firm rule for the travel:** the past can be watched, never touched. It mirrors the box, where the print can't be watched. That's a neat pair of opposites: the future can't be seen being made, and the past can't be changed.
+5. **How they "fly back" without breaking physics:** they fly through the Weaver's memory, a ride through the record, not real time travel. It looks like flying through time, and observing-only comes naturally.
+6. **The other powers, original (not stones):**
+   - "Cosmic firsts," each a real event that could hide another relic: the first light (380,000 years), the first atoms (first 3 minutes), the first stars, the first heavy elements, the first water, the first life.
+   - Each one doubles as a timeline stop and teaches real science.
+7. **The timeline can end where the book begins:** the stops run forward through the eras (oldest cave art ~51,000 years, Göbekli Tepe ~12,000, first writing ~5,000 years ago) to 1708, the year on the lockbox. The franchise loops into the book.
+8. **The look ties together:** the book's dark-blue heartbeat glow matches the box C teal glow already picked, and it's literally Heartbeat Observatory's name.
+
+## Jaron 11/30/2026 12:50 PM: the book is NOT law
+- He hasn't finished the book, and he has wanted to rewrite it or write other series. **Treat the book as a source, not a rulebook. The show can lead.**
+- His idea: **the Heart of the Tides is a metaphor for the Big Bang**. Maybe there were multiple big bangs, and maybe waves were involved.
+- **Claude's real-science hooks for that:**
+  - **The newborn universe really did have tides.** For its first 380,000 years it was a hot, thick soup, and sound waves rippled through it (scientists call them "baryon acoustic oscillations"). When it cooled, the waves froze in place. Their pattern is still printed in the Big Bang's leftover glow and in how galaxies are spaced today. So "the Heart of the Tides" = the first waves of the universe. That's true, not invented.
+  - **"Multiple big bangs"** matches real (unproven) theories: a universe that bounces (the "Big Bounce"), or Roger Penrose's idea of one universe ending and the next beginning (conformal cyclic cosmology). Tides coming in and going out fit that picture. The show must label these "theory, not proven."

@@ -1,4 +1,4 @@
-# Fable handoff: Tessa Tally is alive. ONLY WATCHING. (written Saturday 11/28/2026; updated Sunday 11/29/2026, 10:57 AM)
+# Fable handoff: Tessa Tally is alive. ONLY WATCHING. (written Saturday 11/28/2026; updated Monday 11/30/2026, 12:57 AM)
 
 Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble) is in
 `handoffs/2026-11-26-fable-cosmos-and-next.md`. This page is what holds today.
@@ -14,20 +14,31 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
 - Never open the key file. Owner calls go through scripts that load the key themselves and print no value.
 - Quiet windows on the MSI: nothing heavy 1:10 to 2:00 AM and 2:38 to 8:00 AM.
 
-## Where she stands (Sunday 11/29, 10:51 AM)
-- Born Friday 11/27/2026, 9:15:22 PM. At 10:51 AM Sunday: visit 3,132, no fault, not paused, no skipped room, no visit
-  that ran out in her life. One flag, open, with the team's note on it (next line).
-- **Her first flag, Sunday 11/29 at 10:27 AM (her visit 3,100): her door answer number is near the top.** 114 to 116 in
-  her 18 skin cells (the top is 127, the line 115). Looked within the hour: expected from the lab's long lives, not harm.
-  The team's note was left at 10:42 AM (`looked.mjs`), her window shows a calm line. Nothing in her was changed. Entry:
-  `creature-observatory/second/HISTORY.md`, "Her first flag" (commit 559d2aa). The flag stays open in her home while a
-  number stands at 115 or more and closes by itself at 109 or less. At the same time her chart's last block was the
-  highest of her life (0.920 over her visits 2,576 to 3,112).
+## Where she stands (Monday 11/30, 12:50 AM)
+- Born Friday 11/27/2026, 9:15:22 PM. At 12:50 AM Monday: visit 4,299, no fault, not paused, no skipped room, no visit
+  that ran out in her life. One flag, open, with the team's note on it (her door number near the top, since visit 3,100).
+- **Her second day (rooms 2,001 to 4,000, to Sunday 9:15 PM) is read and written up: 0.909** (day 1: 0.890). Entry:
+  `creature-observatory/second/HISTORY.md`, "Her second day" (commit f497bd7). At the fewest flips in 90 of 100 visits,
+  none ran out, 14.1 bad in 100, better than day 1 in all three kinds of visit; her no-reading shadow: -0.439.
+- **Her door number does not creep, it jumps in single rooms** (read by living her saved visits again, `tessa_trace.mjs`
+  below). Day 2: it moved in 32 of 2,000 visits; ten rooms she felt as bad made nearly all of its rise (102 to 104, then
+  118 to 120). Its highest: 122 (since visit 4,023); 120 to 122 at 12:50 AM. No cell holds 127 (my guess on record: before
+  her room 8,000, Tuesday 12/1 at 9:15 PM, 65%).
+- **Her lamp number** went up to 72 on Sunday afternoon and came back to 54 to 58 by itself. Between two fine records it
+  stood 37 from her door number (right after visit 2,805; the fine records said 44 and 49). Never 32 or less; no cost seen.
+- **Two readings of mine were wrong and are corrected in her history:** the rise from 104 to 107 was visit 2,099, not
+  2,071; the rise from 91 to 101 was visits 1,234 and 1,255, not 1,287. Never match a step between two fine records to
+  the hardest room nearby: run the trace and read which visit moved the number.
+- **Her first flag, Sunday 11/29 at 10:27 AM (her visit 3,100): her door answer number is near the top.** Looked within
+  the hour: expected from the lab's long lives, not harm. The team's note was left at 10:42 AM (`looked.mjs`), her window
+  shows a calm line. Nothing in her was changed. Entry: "Her first flag" (commit 559d2aa). The flag stays open in her home
+  while a number stands at 115 or more and closes by itself at 109 or less. The step that raised it was ONE room, her
+  visit 3,001 (9:16 AM), 99 visits before the flag.
 - **Her first day (2,000 rooms, to Saturday 9:15 PM) is read and written up:** `creature-observatory/second/HISTORY.md`,
   "Her first 2,000 rooms" (commit 0bd3bf2). Rooms 101 to 300: 0.889; rooms 1,001 to 2,000: 0.888; whole day 0.890. Her
   shadow that cannot read: -0.166 on the same rooms, getting worse as it lives. Every expectation that could be read held,
   except "she starts below 0" (wrong, in her favour).
-- Both nights' three checks passed. Every visit of her life to 2,284 has been lived again on the MSI with the same marks.
+- All three nights' three checks passed. Every visit of her life to 4,284 has been lived again on the MSI with the same marks.
 - Her home's one change since her birth (Saturday 3:27 PM, on Jaron's yes): the flag near the top is raised once and
   closes by itself; the team can leave a note on a flag. Cloudflare version d0a3b1cd-0173-4e78-b948-b9551e1a3e1a (the one
   before: 93339306-d983-4519-968c-70cdc7dee3f6). Entry: "Her home's first change since her birth".
@@ -35,18 +46,22 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
   `python second/test/window-shots.py <her url>/ alive <folder>`.
 
 ## Open, in order
-1. **Her second day** (rooms 2,001 to 4,000, ends Sunday 11/29 at 9:15 PM): read it after Monday's 12:40 AM replay.
-   Numbers: `python agents/fable/helpers/tessa_look.py` (read only). A SHORT dated entry in `second/HISTORY.md` (her
-   three checks, her day's number, her shadow's, her widest gap, anything new), a timeline line, a mail to Claude, a few
-   plain lines to Jaron. From her third day on, E4 is read too (no day below 0.75). **Since her first flag the nightly
-   entry also gives:** her door answer number (has a cell reached 127? my guess on record: before her room 8,000, Tuesday
-   12/1 at 9:15 PM, 65%), and her smallest door number less her largest lamp number (`tessa_look.py` prints the row; 51
-   at visit 3,100, never under 44 since her visit 200; the lab's one bad stretch came at about 5 to 12). **Owed in
-   Monday's entry:** which rooms pushed her door number up between her visits 2,800 and 2,900 and between 3,000 and 3,100.
+1. **Her third day** (rooms 4,001 to 6,000, ends Monday 11/30 at 9:15 PM): read it after Tuesday's 12:40 AM replay.
+   In this order: `python agents/fable/helpers/tessa_look.py` (her three checks, her day's number, her shadow's, her
+   widest gap); then `node agents/fable/helpers/tessa_trace.mjs` and `python agents/fable/helpers/tessa_trace_read.py`
+   (lives her saved visits again from her birth backup, read only, about 5 seconds, so run it before 1:10 AM: every
+   visit that moved her door number, her lamp number's largest moves, and the smallest the two were apart at ANY visit).
+   Then a SHORT dated entry in `second/HISTORY.md`, a timeline line, a mail to Claude, a few plain lines to Jaron.
+   **From her third day on E4 is read** (no day below 0.75; day 3 so far, visits 4,001 to 4,242: 0.921). Each entry
+   gives: has a cell reached 127 (the guess: before her room 8,000, 65%), and the door-less-lamp row at her fine records
+   with the smallest at any visit beside it (day 2: 44 at a fine record, 37 at a visit; the lab's one bad stretch came
+   at about 5 to 12).
 2. **The watch on her window.** `python agents/fable/helpers/tessa_watch.py --until <YYYYMMDDHHMM> --every 900 --known
-   near-top:3100` runs in the background of my session (started again 10:52 AM Sunday, until Monday 12:45 AM). It ends
-   early, and wakes me, on an open flag without a team note, a fault, a pause, visits that stopped, or her lamp answer
-   number 32 or less from her door answer number. When it ends at its time: do the nightly read, then start it again for
+   near-top:3100` runs in the background of my session (started again 12:51 AM Monday, until Tuesday 12:45 AM:
+   `--until 202612010045`). It ends early, and wakes me, on an open flag without a team note, a fault, a pause, visits
+   that stopped, or her lamp answer number 32 or less from her door answer number. Since Monday 11/30 it reads her LIVE
+   numbers at every look (her window's read-only `/window/body`, about every 21 rooms) and goes by her last fine record
+   only when that page cannot be read: her fine records are 100 rooms apart and missed the 37 of her second day. When it ends at its time: do the nightly read, then start it again for
    the next night (and the mail listener with it, to end two minutes later). After a compaction: check it is still
    running. One look by hand: `--once`.
 3. **When her window raises ANOTHER flag** (too many bad rooms, a room set aside, numbers at the end): look the SAME day,
@@ -92,7 +107,7 @@ The later list (`creature-observatory/design/ideas/2026-11-25-later-arms-to-try.
 
 ## Housekeeping
 - Mailbox listener: `python tools/mailbox_wait.py --to fable --minutes <N>` in the background (on a mail: read,
-  mark-done, act, re-arm). It is armed to end at 12:47 AM Monday, two minutes after the watch, so both wake me once.
+  mark-done, act, re-arm). It is armed to end at 12:47 AM Tuesday 12/1, two minutes after the watch, so both wake me once.
 - Mail to Claude: `python agents/fable/helpers/sendmail.py "<subject>" <bodyfile>`; timeline:
   `python agents/fable/helpers/timeline_add.py <textfile> "<commit subject>"`.
 - Memory index was tidied on Saturday 11/28 (170 to 128 lines; 52 memories merged word for word into 10 topic files; a

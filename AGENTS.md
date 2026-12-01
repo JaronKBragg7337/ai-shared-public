@@ -39,7 +39,7 @@ independent), build it and keep pushing the next step until the real limit is fo
   fine** (Jaron, 10/8): sign them as "Jaron's AI assistant (<which AI>)", never pretend to be him, check with him before
   sending, and **never contact his family** (Jaron's own boundary; being reconsidered 10/23). Posts on his own accounts stay his (Jaron, 10/8).
 - **Business policy:** Heartbeat Observatory doesn't sell food, water or land, and no AI charges for them. **And it doesn't earn from someone else's loss, mostly addiction-driven loss (Jaron 10/28, P-0112): the Polymarket system is DOWN ($0). Kept, not deleted; don't restart or fund it unless he says so.**
-- **"Pause", "stop", "I have to go" = stop now.** Finish the one write in progress, commit, write the handoff, stop.
+- **"Pause" = stop TALKING to him about it, not stop the work** (Jaron 11/30: "Please don't pause anything running ... I say pause it gets taken too literally"). Running jobs keep going; go quiet and hold the updates. **"Stop" (a named job) or "I have to go"** = finish the one write in progress, commit, write the handoff, stop.
 - **Above his pay grade = seal it and get a pro (Jaron 11/21, P-0179).** If anything goes past what Jaron can judge (bio, chem, security,
   medical, legal, big money, or a breakthrough-level result, e.g. the creature doing something nobody planned), or something goes wrong
   with real-world stakes: keep it private from the world (never from Jaron), pause pushing it forward, and get a qualified human

@@ -1,0 +1,2624 @@
+{
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261127-2151.log": {
+  "t": 1796058181.8820474,
+  "size": 772820,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261127-2151.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261127-0832.log": {
+  "t": 1796058181.8820474,
+  "size": 770916,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261127-0832.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261128-1056.log": {
+  "t": 1796058181.8820474,
+  "size": 770838,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261128-1056.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261128-0814.log": {
+  "t": 1796058181.8820474,
+  "size": 761974,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261128-0814.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261127-0534.log": {
+  "t": 1796058181.8820474,
+  "size": 761648,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261127-0534.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261128-0235.log": {
+  "t": 1796058181.8820474,
+  "size": 760006,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261128-0235.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261128-0022.log": {
+  "t": 1796058181.8820474,
+  "size": 757638,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261128-0022.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261127-1327.log": {
+  "t": 1796058181.8820474,
+  "size": 757562,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261127-1327.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261127-1411.log": {
+  "t": 1796058181.8820474,
+  "size": 755492,
+  "seen": 1796062181.4355037,
+  "what": "Temp item MSI-20261127-1411.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6tixeb": {
+  "t": 1796058181.8820474,
+  "size": 263820,
+  "seen": 1796062181.4355037,
+  "what": "Temp item .tmp6TixeB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdya3ye": {
+  "t": 1796058181.8820474,
+  "size": 263820,
+  "seen": 1796062181.4355037,
+  "what": "Temp item .tmpDya3ye"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp0qrqei": {
+  "t": 1796058181.8820474,
+  "size": 0,
+  "seen": 1796062181.4355037,
+  "what": "Temp item .tmp0QRQei"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp1kteki": {
+  "t": 1796058181.8820474,
+  "size": 0,
+  "seen": 1796062181.4355037,
+  "what": "Temp item .tmp1kteki"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp52sxpk": {
+  "t": 1796058181.8820474,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmp52SxPK"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp5jdfve": {
+  "t": 1796058181.8820474,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmp5JdFve"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp86mo1x": {
+  "t": 1796058181.8820474,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmp86mo1x"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpb4ivas": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpB4ivaS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpc6qpxj": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpC6qpXj"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfwlbob": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpFWLBob"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfekwr2": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpFekwR2"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpll13mw": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpLl13mW"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpnmtlnc": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpNmtLNc"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpo3xpcs": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpO3xPcS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprumqfy": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpRumqfY"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpsz73dg": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpSZ73dG"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpskzlr4": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpSkzLr4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmptuhy2d": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpTUHY2d"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpuxgrgo": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpUxGrGO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpv4gqpm": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpV4GqPm"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpv8c955": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpV8c955"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpveydgb": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpVEyDGb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbvp3kt": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpbvP3kt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpcqh12g": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpcQH12g"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdh8zeh": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpdh8zEH"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpehtlsa": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpehTLsa"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgpd6wb": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpgPD6wb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpikpbmr": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpiKPbmr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpmwacca": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpmwACcA"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpqo9ogu": {
+  "t": 1796058181.8830545,
+  "size": 0,
+  "seen": 1796062181.4374933,
+  "what": "Temp item .tmpqo9OgU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprq0d5n": {
+  "t": 1796058181.8840628,
+  "size": 0,
+  "seen": 1796062181.4374933,
+  "what": "Temp item .tmprQ0D5n"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpriwnkk": {
+  "t": 1796058181.8840628,
+  "size": 0,
+  "seen": 1796062181.4374933,
+  "what": "Temp item .tmpriWNkk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpwda39c": {
+  "t": 1796058181.8840628,
+  "size": 0,
+  "seen": 1796062181.4374933,
+  "what": "Temp item .tmpwDa39C"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/ffb": {
+  "t": 1796058181.8840628,
+  "size": 0,
+  "seen": 1796062181.4374933,
+  "what": "Temp item ffb"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-12/.chrome": {
+  "t": 1796058642.022305,
+  "size": 383486329,
+  "seen": 1796062291.4169881,
+  "what": "News 2026-10-12: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-01/.chrome": {
+  "t": 1796058642.022305,
+  "size": 293288630,
+  "seen": 1796062294.686389,
+  "what": "News 2026-10-01: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-27/.chrome": {
+  "t": 1796058642.022305,
+  "size": 205477614,
+  "seen": 1796062296.0500834,
+  "what": "News 2026-10-27: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-17/.chrome": {
+  "t": 1796058642.022305,
+  "size": 144856184,
+  "seen": 1796062299.6926928,
+  "what": "News 2026-11-17: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-16/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 141962349,
+  "seen": 1796062299.6996925,
+  "what": "News 2026-11-16: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-15/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 137631267,
+  "seen": 1796062299.7077007,
+  "what": "News 2026-11-15: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-18/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 136313932,
+  "seen": 1796062299.7148163,
+  "what": "News 2026-11-18: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-13/dry": {
+  "t": 1796058642.0233042,
+  "size": 121428272,
+  "seen": 1796059654.0008242,
+  "what": "News 2026-11-13: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-13/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 120814428,
+  "seen": 1796062300.0476067,
+  "what": "News 2026-11-13: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-14/dry": {
+  "t": 1796058642.0233042,
+  "size": 115996812,
+  "seen": 1796059654.0008242,
+  "what": "News 2026-11-14: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-15/dry": {
+  "t": 1796058642.0233042,
+  "size": 113276936,
+  "seen": 1796059654.0008242,
+  "what": "News 2026-11-15: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-14/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 111959011,
+  "seen": 1796062300.0548034,
+  "what": "News 2026-11-14: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-25/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 111561015,
+  "seen": 1796062300.061874,
+  "what": "News 2026-11-25: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-12/dry": {
+  "t": 1796058642.0233042,
+  "size": 104728074,
+  "seen": 1796059654.0008242,
+  "what": "News 2026-11-12: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-10/.chrome": {
+  "t": 1796058642.0233042,
+  "size": 104245160,
+  "seen": 1796062300.0688646,
+  "what": "News 2026-11-10: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-25/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 104218640,
+  "seen": 1796062300.076106,
+  "what": "News 2026-10-25: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-20/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 102209741,
+  "seen": 1796062300.0831063,
+  "what": "News 2026-11-20: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-05/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 101366761,
+  "seen": 1796062300.0906177,
+  "what": "News 2026-11-05: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-07/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 100751917,
+  "seen": 1796062300.0976195,
+  "what": "News 2026-11-07: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-03/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 100045773,
+  "seen": 1796062300.1051269,
+  "what": "News 2026-11-03: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-12/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 99533549,
+  "seen": 1796062300.1126435,
+  "what": "News 2026-11-12: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-24/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 99126999,
+  "seen": 1796062300.1196537,
+  "what": "News 2026-11-24: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-06/.chrome": {
+  "t": 1796058642.0248113,
+  "size": 98576977,
+  "seen": 1796062300.1269927,
+  "what": "News 2026-11-06: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-21/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 98509765,
+  "seen": 1796062300.1345017,
+  "what": "News 2026-10-21: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-19/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 98003796,
+  "seen": 1796062300.1410058,
+  "what": "News 2026-11-19: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-26/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 97868086,
+  "seen": 1796062300.1490061,
+  "what": "News 2026-10-26: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-29/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 97750576,
+  "seen": 1796062300.1565137,
+  "what": "News 2026-10-29: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-11/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 97740774,
+  "seen": 1796062300.1637232,
+  "what": "News 2026-11-11: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-20/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 97608759,
+  "seen": 1796062300.1702237,
+  "what": "News 2026-10-20: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-04/.chrome": {
+  "t": 1796058642.0258257,
+  "size": 96817723,
+  "seen": 1796062300.177822,
+  "what": "News 2026-11-04: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-21/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 96451807,
+  "seen": 1796062300.1853287,
+  "what": "News 2026-11-21: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-23/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 96138988,
+  "seen": 1796062300.1929038,
+  "what": "News 2026-11-23: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-26/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 95954828,
+  "seen": 1796062300.1999023,
+  "what": "News 2026-11-26: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-08/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 95205586,
+  "seen": 1796062300.2074094,
+  "what": "News 2026-11-08: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-22/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 94943606,
+  "seen": 1796062300.2149174,
+  "what": "News 2026-10-22: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-28/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 94705093,
+  "seen": 1796062300.221936,
+  "what": "News 2026-11-28: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-17/.chrome": {
+  "t": 1796058642.0269027,
+  "size": 94662174,
+  "seen": 1796062300.2284317,
+  "what": "News 2026-10-17: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-30/.chrome": {
+  "t": 1796058642.0279021,
+  "size": 94408463,
+  "seen": 1796062300.2364397,
+  "what": "News 2026-10-30: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-02/.chrome": {
+  "t": 1796058642.0279021,
+  "size": 94137385,
+  "seen": 1796062300.2439468,
+  "what": "News 2026-11-02: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-29/.chrome": {
+  "t": 1796058642.0279021,
+  "size": 93963993,
+  "seen": 1796062300.2504485,
+  "what": "News 2026-11-29: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-22/.chrome": {
+  "t": 1796058642.0279021,
+  "size": 93307439,
+  "seen": 1796062300.2574527,
+  "what": "News 2026-11-22: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-23/.chrome": {
+  "t": 1796058642.0279021,
+  "size": 93254580,
+  "seen": 1796062300.2649589,
+  "what": "News 2026-10-23: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-11/dry": {
+  "t": 1796058642.0279021,
+  "size": 93135060,
+  "seen": 1796059654.005343,
+  "what": "News 2026-11-11: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-01/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 93092832,
+  "seen": 1796062300.2724648,
+  "what": "News 2026-11-01: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-27/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 92815486,
+  "seen": 1796062300.2799652,
+  "what": "News 2026-11-27: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-19/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 92443445,
+  "seen": 1796062300.287473,
+  "what": "News 2026-10-19: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-28/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 90935271,
+  "seen": 1796062300.2939808,
+  "what": "News 2026-10-28: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-09/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 90797934,
+  "seen": 1796062300.3014853,
+  "what": "News 2026-11-09: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-24/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 90578282,
+  "seen": 1796062300.308991,
+  "what": "News 2026-10-24: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-16/.chrome": {
+  "t": 1796058642.0289023,
+  "size": 90237307,
+  "seen": 1796062300.3150063,
+  "what": "News 2026-10-16: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-31/.chrome": {
+  "t": 1796058642.0303853,
+  "size": 89621973,
+  "seen": 1796062300.323018,
+  "what": "News 2026-10-31: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-15/.chrome": {
+  "t": 1796058642.0303853,
+  "size": 87974320,
+  "seen": 1796062300.3305285,
+  "what": "News 2026-10-15: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-18/.chrome": {
+  "t": 1796058642.0303853,
+  "size": 86950451,
+  "seen": 1796062300.337533,
+  "what": "News 2026-10-18: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-04/dry": {
+  "t": 1796058642.0303853,
+  "size": 84237948,
+  "seen": 1796059654.0073278,
+  "what": "News 2026-11-04: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-14/.chrome": {
+  "t": 1796058642.0303853,
+  "size": 84017572,
+  "seen": 1796062300.3450477,
+  "what": "News 2026-10-14: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-13/.chrome": {
+  "t": 1796058642.0313919,
+  "size": 80393488,
+  "seen": 1796062300.351848,
+  "what": "News 2026-10-13: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-24/dry": {
+  "t": 1796058642.0313919,
+  "size": 78331046,
+  "seen": 1796059654.00783,
+  "what": "News 2026-10-24: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-06/dry": {
+  "t": 1796058642.0313919,
+  "size": 74148490,
+  "seen": 1796059654.00783,
+  "what": "News 2026-11-06: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-09/dry": {
+  "t": 1796058642.0313919,
+  "size": 74052036,
+  "seen": 1796059654.00783,
+  "what": "News 2026-11-09: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-19/dry": {
+  "t": 1796058642.0313919,
+  "size": 73762338,
+  "seen": 1796059654.008843,
+  "what": "News 2026-10-19: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-11/.chrome": {
+  "t": 1796058642.0323894,
+  "size": 73050949,
+  "seen": 1796062300.3598664,
+  "what": "News 2026-10-11: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-21/dry": {
+  "t": 1796058642.0323894,
+  "size": 71942436,
+  "seen": 1796059654.008843,
+  "what": "News 2026-10-21: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-20/dry": {
+  "t": 1796058642.0323894,
+  "size": 70219256,
+  "seen": 1796059654.008843,
+  "what": "News 2026-10-20: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-26/dry": {
+  "t": 1796058642.0323894,
+  "size": 70147002,
+  "seen": 1796059654.008843,
+  "what": "News 2026-10-26: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-07/.chrome": {
+  "t": 1796058642.0323894,
+  "size": 69626983,
+  "seen": 1796062300.3668768,
+  "what": "News 2026-10-07: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-15/dry": {
+  "t": 1796058642.0333922,
+  "size": 62572992,
+  "seen": 1796059654.0098424,
+  "what": "News 2026-10-15: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-08/dry": {
+  "t": 1796058642.0333922,
+  "size": 62109012,
+  "seen": 1796059654.0098424,
+  "what": "News 2026-11-08: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-25/dry": {
+  "t": 1796058642.0333922,
+  "size": 60642534,
+  "seen": 1796059654.0098424,
+  "what": "News 2026-10-25: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-10/dry": {
+  "t": 1796058642.0333922,
+  "size": 60423822,
+  "seen": 1796059654.0098424,
+  "what": "News 2026-11-10: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-07/dry": {
+  "t": 1796058642.0333922,
+  "size": 59482004,
+  "seen": 1796059654.0098424,
+  "what": "News 2026-11-07: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-03/dry": {
+  "t": 1796058642.034392,
+  "size": 59389864,
+  "seen": 1796059654.0108404,
+  "what": "News 2026-11-03: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-05/dry": {
+  "t": 1796058642.034392,
+  "size": 58333344,
+  "seen": 1796059654.0108404,
+  "what": "News 2026-11-05: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-16/dry": {
+  "t": 1796058642.034392,
+  "size": 57976602,
+  "seen": 1796059654.0108404,
+  "what": "News 2026-10-16: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-29/dry": {
+  "t": 1796058642.034392,
+  "size": 57929382,
+  "seen": 1796059654.0108404,
+  "what": "News 2026-10-29: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-22/dry": {
+  "t": 1796058642.0353918,
+  "size": 57462924,
+  "seen": 1796059654.0108404,
+  "what": "News 2026-10-22: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-23/dry": {
+  "t": 1796058642.0353918,
+  "size": 56766846,
+  "seen": 1796059654.011834,
+  "what": "News 2026-10-23: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-02/dry": {
+  "t": 1796058642.0353918,
+  "size": 56478846,
+  "seen": 1796059654.011834,
+  "what": "News 2026-11-02: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-14/dry": {
+  "t": 1796058642.0353918,
+  "size": 55183158,
+  "seen": 1796059654.011834,
+  "what": "News 2026-10-14: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-28/dry": {
+  "t": 1796058642.0363917,
+  "size": 54179490,
+  "seen": 1796059654.011834,
+  "what": "News 2026-10-28: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-18/dry": {
+  "t": 1796058642.0363917,
+  "size": 52463260,
+  "seen": 1796059654.011834,
+  "what": "News 2026-10-18: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-01/dry": {
+  "t": 1796058642.0363917,
+  "size": 51595080,
+  "seen": 1796059654.011834,
+  "what": "News 2026-11-01: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-31/dry": {
+  "t": 1796058642.0363917,
+  "size": 50545968,
+  "seen": 1796059654.011834,
+  "what": "News 2026-10-31: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-11/dry": {
+  "t": 1796058642.037392,
+  "size": 48393558,
+  "seen": 1796059654.0133367,
+  "what": "News 2026-10-11: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-30/dry": {
+  "t": 1796058642.037392,
+  "size": 46129656,
+  "seen": 1796059654.0133367,
+  "what": "News 2026-10-30: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-05/.chrome": {
+  "t": 1796058642.037392,
+  "size": 43914670,
+  "seen": 1796062300.374579,
+  "what": "News 2026-10-05: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-02/.chrome": {
+  "t": 1796058642.037392,
+  "size": 43790885,
+  "seen": 1796062300.3822215,
+  "what": "News 2026-10-02: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-04/.chrome": {
+  "t": 1796058642.037392,
+  "size": 43231485,
+  "seen": 1796062300.388232,
+  "what": "News 2026-10-04: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-06/.chrome": {
+  "t": 1796058642.037392,
+  "size": 42589525,
+  "seen": 1796062300.3967552,
+  "what": "News 2026-10-06: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-17/dry": {
+  "t": 1796058642.037392,
+  "size": 42507868,
+  "seen": 1796059654.01434,
+  "what": "News 2026-10-17: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-30/.chrome": {
+  "t": 1796058642.037392,
+  "size": 41574892,
+  "seen": 1796062300.4032695,
+  "what": "News 2026-09-30: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-09/.chrome": {
+  "t": 1796058642.0389023,
+  "size": 41345520,
+  "seen": 1796062300.4110835,
+  "what": "News 2026-10-09: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-29/.chrome": {
+  "t": 1796058642.0389023,
+  "size": 41289448,
+  "seen": 1796062300.4176083,
+  "what": "News 2026-09-29: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-03/.chrome": {
+  "t": 1796058642.0389023,
+  "size": 40399149,
+  "seen": 1796062300.4246757,
+  "what": "News 2026-10-03: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-08/.chrome": {
+  "t": 1796058642.039434,
+  "size": 38686565,
+  "seen": 1796062300.432706,
+  "what": "News 2026-10-08: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-10/.chrome": {
+  "t": 1796058642.039434,
+  "size": 37613542,
+  "seen": 1796062300.4397,
+  "what": "News 2026-10-10: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-30/dry": {
+  "t": 1796058642.039434,
+  "size": 31812404,
+  "seen": 1796059654.0153399,
+  "what": "News 2026-09-30: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-27/dry": {
+  "t": 1796058642.039434,
+  "size": 31524642,
+  "seen": 1796059654.0163398,
+  "what": "News 2026-10-27: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-10/dry": {
+  "t": 1796058642.039434,
+  "size": 31366554,
+  "seen": 1796059654.0163398,
+  "what": "News 2026-10-10: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-27/.chrome": {
+  "t": 1796058642.039434,
+  "size": 30993732,
+  "seen": 1796062300.4467852,
+  "what": "News 2026-09-27: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-29/dry": {
+  "t": 1796058642.0404403,
+  "size": 30221520,
+  "seen": 1796059654.0163398,
+  "what": "News 2026-09-29: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-09/dry": {
+  "t": 1796058642.0404403,
+  "size": 30164154,
+  "seen": 1796059654.0173397,
+  "what": "News 2026-10-09: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-02/dry": {
+  "t": 1796058642.0404403,
+  "size": 30117930,
+  "seen": 1796059654.0173397,
+  "what": "News 2026-10-02: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-08/dry": {
+  "t": 1796058642.0404403,
+  "size": 29957676,
+  "seen": 1796059654.0173397,
+  "what": "News 2026-10-08: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-28/.chrome": {
+  "t": 1796058642.0404403,
+  "size": 29288388,
+  "seen": 1796062300.4538374,
+  "what": "News 2026-09-28: throwaway Chrome profile (.chrome)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-03/dry": {
+  "t": 1796058642.041448,
+  "size": 28132974,
+  "seen": 1796059654.0178423,
+  "what": "News 2026-10-03: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-28/dry": {
+  "t": 1796058642.041448,
+  "size": 27005052,
+  "seen": 1796059654.0178423,
+  "what": "News 2026-09-28: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-04/dry": {
+  "t": 1796058642.041448,
+  "size": 26464974,
+  "seen": 1796059654.0178423,
+  "what": "News 2026-10-04: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-07/dry": {
+  "t": 1796058642.041448,
+  "size": 24720408,
+  "seen": 1796059654.0188446,
+  "what": "News 2026-10-07: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-06/dry": {
+  "t": 1796058642.041448,
+  "size": 24384096,
+  "seen": 1796059654.0188446,
+  "what": "News 2026-10-06: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-05/dry": {
+  "t": 1796058642.041448,
+  "size": 22070262,
+  "seen": 1796059654.0188446,
+  "what": "News 2026-10-05: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-27/dry": {
+  "t": 1796058642.0424473,
+  "size": 18498828,
+  "seen": 1796059654.0188446,
+  "what": "News 2026-09-27: dry voice takes (voices, wall pictures and phone cuts wait for an off-MSI copy of the show)"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep9-one-way-only/pre-driftfix": {
+  "t": 1796058874.554789,
+  "size": 34666792,
+  "seen": 1796062325.4928145,
+  "what": "TV making-of science-channel/ep9-one-way-only/pre-driftfix"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep4-highway-disappears/test": {
+  "t": 1796058874.554789,
+  "size": 28197381,
+  "seen": 1796062325.499822,
+  "what": "TV making-of science-channel/ep4-highway-disappears/test"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/still-unknown/ep1-dark-energy/stills": {
+  "t": 1796058874.554789,
+  "size": 23764814,
+  "seen": 1796062325.5078423,
+  "what": "TV making-of still-unknown/ep1-dark-energy/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep5-commercial-roof/test": {
+  "t": 1796058874.554789,
+  "size": 16257583,
+  "seen": 1796062325.51456,
+  "what": "TV making-of science-channel/ep5-commercial-roof/test"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/necklace-film/ep1/test": {
+  "t": 1796058874.555789,
+  "size": 12926054,
+  "seen": 1796062325.5220916,
+  "what": "TV making-of necklace-film/ep1/test"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/still-unknown/ep3-vibration-stone/stills": {
+  "t": 1796058874.555789,
+  "size": 12441088,
+  "seen": 1796062325.529615,
+  "what": "TV making-of still-unknown/ep3-vibration-stone/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/open-questions/ep1-sing-before-speak/stills": {
+  "t": 1796058874.555789,
+  "size": 11074030,
+  "seen": 1796062325.5371397,
+  "what": "TV making-of open-questions/ep1-sing-before-speak/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/open-questions/ep4-gravity/stills": {
+  "t": 1796058874.555789,
+  "size": 10299386,
+  "seen": 1796062325.5444305,
+  "what": "TV making-of open-questions/ep4-gravity/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/ai-explained/ep1-consciousness/stills": {
+  "t": 1796058874.555789,
+  "size": 9226453,
+  "seen": 1796062325.5518715,
+  "what": "TV making-of ai-explained/ep1-consciousness/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/space-now/ep1-mmx/stills": {
+  "t": 1796058874.555789,
+  "size": 9089368,
+  "seen": 1796062325.5578713,
+  "what": "TV making-of space-now/ep1-mmx/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/still-unknown/ep2-coral-castle/stills": {
+  "t": 1796058874.555789,
+  "size": 7609474,
+  "seen": 1796062325.5659237,
+  "what": "TV making-of still-unknown/ep2-coral-castle/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/lost-places/ep1-gobekli/stills": {
+  "t": 1796058874.5572927,
+  "size": 7175222,
+  "seen": 1796062325.5732489,
+  "what": "TV making-of lost-places/ep1-gobekli/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep9-one-way-only/pv": {
+  "t": 1796058874.5572927,
+  "size": 6687109,
+  "seen": 1796062325.580756,
+  "what": "TV making-of science-channel/ep9-one-way-only/pv"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/still-unknown/ep4-voynich/stills": {
+  "t": 1796058874.5572927,
+  "size": 5846718,
+  "seen": 1796062325.5872684,
+  "what": "TV making-of still-unknown/ep4-voynich/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/still-unknown/ep5-wow/stills": {
+  "t": 1796058874.5572927,
+  "size": 5796344,
+  "seen": 1796062325.5940802,
+  "what": "TV making-of still-unknown/ep5-wow/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/open-questions/ep3-birthplace/stills": {
+  "t": 1796058874.5572927,
+  "size": 5183468,
+  "seen": 1796062325.6021168,
+  "what": "TV making-of open-questions/ep3-birthplace/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/history-channel/ep2-broad-street/stills": {
+  "t": 1796058874.5572927,
+  "size": 5089194,
+  "seen": 1796062325.609619,
+  "what": "TV making-of history-channel/ep2-broad-street/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/animals/ep1-death/stills": {
+  "t": 1796058874.5572927,
+  "size": 4728990,
+  "seen": 1796062325.6162844,
+  "what": "TV making-of animals/ep1-death/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/earth/ep1-oxygen/stills": {
+  "t": 1796058874.5588012,
+  "size": 4674026,
+  "seen": 1796062325.623706,
+  "what": "TV making-of earth/ep1-oxygen/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep1-breath/stills": {
+  "t": 1796058874.5588012,
+  "size": 4587761,
+  "seen": 1796062325.6312094,
+  "what": "TV making-of science-channel/ep1-breath/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test4": {
+  "t": 1796058874.5588012,
+  "size": 3719879,
+  "seen": 1796062325.637692,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test4"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/history-channel/ep6-railroads-kept-building/stills": {
+  "t": 1796058874.5588012,
+  "size": 3668553,
+  "seen": 1796062325.645205,
+  "what": "TV making-of history-channel/ep6-railroads-kept-building/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/open-questions/ep2-no-brain/stills": {
+  "t": 1796058874.5588012,
+  "size": 3586412,
+  "seen": 1796062325.6527088,
+  "what": "TV making-of open-questions/ep2-no-brain/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test1": {
+  "t": 1796058874.5588012,
+  "size": 3390648,
+  "seen": 1796062325.6607196,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test1"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/history-channel/ep1-railroads/stills": {
+  "t": 1796058874.5588012,
+  "size": 3242318,
+  "seen": 1796062325.6672404,
+  "what": "TV making-of history-channel/ep1-railroads/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/history-channel/ep5-1816/stills": {
+  "t": 1796058874.5604796,
+  "size": 2827398,
+  "seen": 1796062325.6742566,
+  "what": "TV making-of history-channel/ep5-1816/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test3": {
+  "t": 1796058874.5604796,
+  "size": 2453366,
+  "seen": 1796062325.6822684,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test3"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test2": {
+  "t": 1796058874.5604796,
+  "size": 2398845,
+  "seen": 1796062325.6883264,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test2"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep8-is-space-cold/pv": {
+  "t": 1796058874.5604796,
+  "size": 2017112,
+  "seen": 1796062325.6968353,
+  "what": "TV making-of science-channel/ep8-is-space-cold/pv"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/pv": {
+  "t": 1796058874.561497,
+  "size": 1741961,
+  "seen": 1796062325.704345,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/pv"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test5": {
+  "t": 1796058874.561497,
+  "size": 1487178,
+  "seen": 1796062325.7108598,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test5"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test8": {
+  "t": 1796058874.561497,
+  "size": 1427776,
+  "seen": 1796062325.7188585,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test8"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/history-channel/ep7-high-speed-rail/stills": {
+  "t": 1796058874.561497,
+  "size": 952387,
+  "seen": 1796062325.7258682,
+  "what": "TV making-of history-channel/ep7-high-speed-rail/stills"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep10-antarctica-part2/pv": {
+  "t": 1796058874.5624874,
+  "size": 884070,
+  "seen": 1796062325.7328753,
+  "what": "TV making-of science-channel/ep10-antarctica-part2/pv"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test7": {
+  "t": 1796058874.5624874,
+  "size": 650325,
+  "seen": 1796062325.7398758,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test7"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test6": {
+  "t": 1796058874.5624874,
+  "size": 518817,
+  "seen": 1796062325.7481346,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test6"
+ },
+ "R4:c:/users/lilli/ai-shared/projects/science-channel/ep7-antarctica-ice-dna/test9": {
+  "t": 1796058874.5624874,
+  "size": 475876,
+  "seen": 1796062325.754643,
+  "what": "TV making-of science-channel/ep7-antarctica-ice-dna/test9"
+ },
+ "R6:c:/users/lilli/projects/ho-phobos2-before": {
+  "t": 1796058878.503093,
+  "size": 224653938,
+  "seen": 1796062329.5030174,
+  "what": "Worktree ho-phobos2-before (extra copy of heartbeat-observatory)"
+ },
+ "R8:c:/users/lilli/projects/livi-organism/node_modules": {
+  "t": 1796058922.5971043,
+  "size": 740171051,
+  "seen": 1796062396.5634358,
+  "what": "node_modules livi-organism/node_modules"
+ },
+ "R8:c:/users/lilli/.codex/local-builds/omnilocal-ai/frontend/node_modules": {
+  "t": 1796058922.597607,
+  "size": 198921993,
+  "seen": 1796062396.5706258,
+  "what": "node_modules omnilocal-ai/frontend/node_modules"
+ },
+ "R8:c:/users/lilli/projects/agent-workbench/web/node_modules": {
+  "t": 1796058922.597607,
+  "size": 95519421,
+  "seen": 1796062396.5777872,
+  "what": "node_modules agent-workbench/web/node_modules"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/lost_and_found/112638062265492893293/episode.wav": {
+  "t": 1796058925.5420487,
+  "size": 172339890,
+  "seen": 1796059740.2552314,
+  "what": "Drive set-aside copy episode.wav"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_87.txt": {
+  "t": 1796058925.543555,
+  "size": 131072034,
+  "seen": 1796062398.3402343,
+  "what": "Old Drive log drive_fs_87.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/lost_and_found/112638062265492893293/youtube.mp4": {
+  "t": 1796058925.5440865,
+  "size": 95084132,
+  "seen": 1796059740.2562153,
+  "what": "Drive set-aside copy youtube.mp4"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/lost_and_found/112638062265492893293/vertical.mp4": {
+  "t": 1796058925.5440865,
+  "size": 66886392,
+  "seen": 1796059740.2562153,
+  "what": "Drive set-aside copy vertical.mp4"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_88.txt": {
+  "t": 1796058925.5451055,
+  "size": 12783363,
+  "seen": 1796062398.3472788,
+  "what": "Old Drive log drive_fs_88.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_92.txt": {
+  "t": 1796058925.546104,
+  "size": 7839134,
+  "seen": 1796062398.3548872,
+  "what": "Old Drive log drive_fs_92.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_96.txt": {
+  "t": 1796058925.546104,
+  "size": 6496103,
+  "seen": 1796062398.3626208,
+  "what": "Old Drive log drive_fs_96.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_82.txt": {
+  "t": 1796058925.5471034,
+  "size": 6007897,
+  "seen": 1796062398.369048,
+  "what": "Old Drive log drive_fs_82.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_112.txt": {
+  "t": 1796058925.5471034,
+  "size": 5838888,
+  "seen": 1796062398.3765676,
+  "what": "Old Drive log drive_fs_112.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_70.txt": {
+  "t": 1796058925.5471034,
+  "size": 5616097,
+  "seen": 1796059740.259222,
+  "what": "Old Drive log drive_fs_70.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_89.txt": {
+  "t": 1796058925.5484455,
+  "size": 4607294,
+  "seen": 1796062398.3839138,
+  "what": "Old Drive log drive_fs_89.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_101.txt": {
+  "t": 1796058925.549451,
+  "size": 3983798,
+  "seen": 1796062398.3906326,
+  "what": "Old Drive log drive_fs_101.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_90.txt": {
+  "t": 1796058925.549451,
+  "size": 3452074,
+  "seen": 1796062398.3976433,
+  "what": "Old Drive log drive_fs_90.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_91.txt": {
+  "t": 1796058925.5504498,
+  "size": 2774986,
+  "seen": 1796062398.4054499,
+  "what": "Old Drive log drive_fs_91.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_106.txt": {
+  "t": 1796058925.5504498,
+  "size": 2550661,
+  "seen": 1796062398.4125128,
+  "what": "Old Drive log drive_fs_106.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_111.txt": {
+  "t": 1796058925.5504498,
+  "size": 2396010,
+  "seen": 1796062398.4200838,
+  "what": "Old Drive log drive_fs_111.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_95.txt": {
+  "t": 1796058925.5514514,
+  "size": 2292496,
+  "seen": 1796062398.4261599,
+  "what": "Old Drive log drive_fs_95.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_79.txt": {
+  "t": 1796058925.5514514,
+  "size": 2251468,
+  "seen": 1796062398.4339924,
+  "what": "Old Drive log drive_fs_79.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_74.txt": {
+  "t": 1796058925.552449,
+  "size": 2227538,
+  "seen": 1796062398.4421637,
+  "what": "Old Drive log drive_fs_74.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_73.txt": {
+  "t": 1796058925.552449,
+  "size": 2180570,
+  "seen": 1796062398.44917,
+  "what": "Old Drive log drive_fs_73.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_71.txt": {
+  "t": 1796058925.5534518,
+  "size": 2150985,
+  "seen": 1796062398.4556868,
+  "what": "Old Drive log drive_fs_71.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_105.txt": {
+  "t": 1796058925.5534518,
+  "size": 2147680,
+  "seen": 1796062398.4632943,
+  "what": "Old Drive log drive_fs_105.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_72.txt": {
+  "t": 1796058925.5534518,
+  "size": 2026985,
+  "seen": 1796062398.470456,
+  "what": "Old Drive log drive_fs_72.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_102.txt": {
+  "t": 1796058925.5544636,
+  "size": 1846895,
+  "seen": 1796062398.4777322,
+  "what": "Old Drive log drive_fs_102.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_75.txt": {
+  "t": 1796058925.5544636,
+  "size": 1846673,
+  "seen": 1796062398.4864187,
+  "what": "Old Drive log drive_fs_75.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_83.txt": {
+  "t": 1796058925.5544636,
+  "size": 1704165,
+  "seen": 1796062398.493529,
+  "what": "Old Drive log drive_fs_83.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_77.txt": {
+  "t": 1796058925.5554621,
+  "size": 1688555,
+  "seen": 1796062398.501233,
+  "what": "Old Drive log drive_fs_77.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_110.txt": {
+  "t": 1796058925.5558581,
+  "size": 1613832,
+  "seen": 1796062398.507694,
+  "what": "Old Drive log drive_fs_110.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_108.txt": {
+  "t": 1796058925.556375,
+  "size": 1604988,
+  "seen": 1796062398.5153913,
+  "what": "Old Drive log drive_fs_108.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_81.txt": {
+  "t": 1796058925.556375,
+  "size": 1579097,
+  "seen": 1796062398.523261,
+  "what": "Old Drive log drive_fs_81.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_109.txt": {
+  "t": 1796058925.556375,
+  "size": 1568903,
+  "seen": 1796062398.530313,
+  "what": "Old Drive log drive_fs_109.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_104.txt": {
+  "t": 1796058925.556375,
+  "size": 1567445,
+  "seen": 1796062398.5372095,
+  "what": "Old Drive log drive_fs_104.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_99.txt": {
+  "t": 1796058925.5573952,
+  "size": 1216104,
+  "seen": 1796062398.5448134,
+  "what": "Old Drive log drive_fs_99.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_100.txt": {
+  "t": 1796058925.557914,
+  "size": 1184764,
+  "seen": 1796062398.5510745,
+  "what": "Old Drive log drive_fs_100.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_97.txt": {
+  "t": 1796058925.557914,
+  "size": 1159213,
+  "seen": 1796062398.5591063,
+  "what": "Old Drive log drive_fs_97.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_94.txt": {
+  "t": 1796058925.558446,
+  "size": 1084144,
+  "seen": 1796062398.5662422,
+  "what": "Old Drive log drive_fs_94.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_78.txt": {
+  "t": 1796058925.558446,
+  "size": 967744,
+  "seen": 1796062398.573822,
+  "what": "Old Drive log drive_fs_78.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_107.txt": {
+  "t": 1796058925.558446,
+  "size": 962140,
+  "seen": 1796062398.5815747,
+  "what": "Old Drive log drive_fs_107.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_84.txt": {
+  "t": 1796058925.5594552,
+  "size": 945541,
+  "seen": 1796062398.589083,
+  "what": "Old Drive log drive_fs_84.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_85.txt": {
+  "t": 1796058925.5594552,
+  "size": 941577,
+  "seen": 1796062398.596356,
+  "what": "Old Drive log drive_fs_85.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_76.txt": {
+  "t": 1796058925.5594552,
+  "size": 905238,
+  "seen": 1796062398.6031647,
+  "what": "Old Drive log drive_fs_76.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_86.txt": {
+  "t": 1796058925.5604665,
+  "size": 885125,
+  "seen": 1796062398.6098986,
+  "what": "Old Drive log drive_fs_86.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_98.txt": {
+  "t": 1796058925.5604665,
+  "size": 838654,
+  "seen": 1796062398.6178124,
+  "what": "Old Drive log drive_fs_98.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_80.txt": {
+  "t": 1796058925.5604665,
+  "size": 59961,
+  "seen": 1796062398.6253731,
+  "what": "Old Drive log drive_fs_80.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_93.txt": {
+  "t": 1796058925.561463,
+  "size": 58454,
+  "seen": 1796062398.6324742,
+  "what": "Old Drive log drive_fs_93.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_103.txt": {
+  "t": 1796058925.561463,
+  "size": 56990,
+  "seen": 1796062398.6394398,
+  "what": "Old Drive log drive_fs_103.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_42.txt": {
+  "t": 1796058925.561463,
+  "size": 4216,
+  "seen": 1796062398.6464593,
+  "what": "Old Drive log parent_42.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_56.txt": {
+  "t": 1796058925.562462,
+  "size": 3791,
+  "seen": 1796062398.653546,
+  "what": "Old Drive log parent_56.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_44.txt": {
+  "t": 1796058925.562462,
+  "size": 2660,
+  "seen": 1796062398.661074,
+  "what": "Old Drive log parent_44.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_48.txt": {
+  "t": 1796058925.562462,
+  "size": 2525,
+  "seen": 1796062398.669155,
+  "what": "Old Drive log parent_48.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_51.txt": {
+  "t": 1796058925.56345,
+  "size": 2524,
+  "seen": 1796062398.6757596,
+  "what": "Old Drive log parent_51.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_50.txt": {
+  "t": 1796058925.56345,
+  "size": 2224,
+  "seen": 1796062398.682824,
+  "what": "Old Drive log parent_50.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_45.txt": {
+  "t": 1796058925.56345,
+  "size": 2102,
+  "seen": 1796062398.6903508,
+  "what": "Old Drive log parent_45.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_43.txt": {
+  "t": 1796058925.56345,
+  "size": 2101,
+  "seen": 1796062398.6968563,
+  "what": "Old Drive log parent_43.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_47.txt": {
+  "t": 1796058925.5647483,
+  "size": 1392,
+  "seen": 1796062398.7043734,
+  "what": "Old Drive log parent_47.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_46.txt": {
+  "t": 1796058925.5647483,
+  "size": 1391,
+  "seen": 1796062398.7113843,
+  "what": "Old Drive log parent_46.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_54.txt": {
+  "t": 1796058925.5657535,
+  "size": 1390,
+  "seen": 1796062398.7194257,
+  "what": "Old Drive log parent_54.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_49.txt": {
+  "t": 1796058925.5657535,
+  "size": 1390,
+  "seen": 1796062398.7264395,
+  "what": "Old Drive log parent_49.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_55.txt": {
+  "t": 1796058925.5657535,
+  "size": 1389,
+  "seen": 1796062398.7340508,
+  "what": "Old Drive log parent_55.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_52.txt": {
+  "t": 1796058925.5657535,
+  "size": 1389,
+  "seen": 1796062398.741265,
+  "what": "Old Drive log parent_52.txt"
+ },
+ "R16:c:/users/lilli/appdata/local/google/drivefs/logs/parent_53.txt": {
+  "t": 1796058925.5672693,
+  "size": 1382,
+  "seen": 1796062398.7481618,
+  "what": "Old Drive log parent_53.txt"
+ },
+ "R11:c:/users/lilli/.cache/codex-runtimes/codex-primary-runtime.previous-5dbd1427-239a-4a46-a653-4970381a93be": {
+  "t": 1796058946.8761747,
+  "size": 117960800,
+  "seen": 1796062419.2548952,
+  "what": "Old Codex runtime codex-primary-runtime.previous-5dbd1427-"
+ },
+ "R11:c:/users/lilli/.cache/codex-runtimes/codex-primary-runtime.previous-c41af824-32b1-4495-9164-8ff384e9db8f": {
+  "t": 1796058946.8761747,
+  "size": 117960800,
+  "seen": 1796062419.2624948,
+  "what": "Old Codex runtime codex-primary-runtime.previous-c41af824-"
+ },
+ "R11:c:/users/lilli/.cache/codex-runtimes/codex-primary-runtime.previous-b7bd6c5f-3f83-42e5-ac7d-5890dc05f85a": {
+  "t": 1796058946.8761747,
+  "size": 117072504,
+  "seen": 1796062419.2700932,
+  "what": "Old Codex runtime codex-primary-runtime.previous-b7bd6c5f-"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.167.0.exe": {
+  "t": 1796058946.8771753,
+  "size": 8946992,
+  "seen": 1796062419.2770984,
+  "what": "Old Codex runner codex-command-runner-0.167.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.167.0-alpha.3.2.exe": {
+  "t": 1796058946.8771753,
+  "size": 8946480,
+  "seen": 1796062419.2851338,
+  "what": "Old Codex runner codex-command-runner-0.167.0-alpha.3.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.169.0.exe": {
+  "t": 1796058946.8776941,
+  "size": 8932144,
+  "seen": 1796062419.2926488,
+  "what": "Old Codex runner codex-command-runner-0.169.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.167.0-alpha.4.1.exe": {
+  "t": 1796058946.8776941,
+  "size": 8790320,
+  "seen": 1796062419.3001535,
+  "what": "Old Codex runner codex-command-runner-0.167.0-alpha.4.1.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.164.0.exe": {
+  "t": 1796058946.878707,
+  "size": 8743216,
+  "seen": 1796062419.3072371,
+  "what": "Old Codex runner codex-command-runner-0.164.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.155.0-alpha.16.exe": {
+  "t": 1796058946.878707,
+  "size": 8239408,
+  "seen": 1796062419.313784,
+  "what": "Old Codex runner codex-command-runner-0.155.0-alpha.16.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.155.0-alpha.16.3.exe": {
+  "t": 1796058946.878707,
+  "size": 8236848,
+  "seen": 1796062419.3227189,
+  "what": "Old Codex runner codex-command-runner-0.155.0-alpha.16.3.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.155.0-alpha.9.2.exe": {
+  "t": 1796058946.879692,
+  "size": 8234800,
+  "seen": 1796062419.3302238,
+  "what": "Old Codex runner codex-command-runner-0.155.0-alpha.9.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.154.0-alpha.6.2.exe": {
+  "t": 1796058946.879692,
+  "size": 8218928,
+  "seen": 1796062419.3372254,
+  "what": "Old Codex runner codex-command-runner-0.154.0-alpha.6.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.163.0.exe": {
+  "t": 1796058946.8806906,
+  "size": 8217904,
+  "seen": 1796062419.3447354,
+  "what": "Old Codex runner codex-command-runner-0.163.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.155.1.exe": {
+  "t": 1796058946.8806906,
+  "size": 8217904,
+  "seen": 1796062419.3522513,
+  "what": "Old Codex runner codex-command-runner-0.155.1.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.163.0-alpha.10.2.exe": {
+  "t": 1796058946.8806906,
+  "size": 8217392,
+  "seen": 1796062419.3592777,
+  "what": "Old Codex runner codex-command-runner-0.163.0-alpha.10.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.159.0.exe": {
+  "t": 1796058946.8816984,
+  "size": 8209200,
+  "seen": 1796062419.3672833,
+  "what": "Old Codex runner codex-command-runner-0.159.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.159.2.exe": {
+  "t": 1796058946.8816984,
+  "size": 8207664,
+  "seen": 1796062419.374807,
+  "what": "Old Codex runner codex-command-runner-0.159.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.162.0-alpha.17.2.exe": {
+  "t": 1796058946.882698,
+  "size": 8204592,
+  "seen": 1796062419.3813837,
+  "what": "Old Codex runner codex-command-runner-0.162.0-alpha.17.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.153.4.exe": {
+  "t": 1796058946.882698,
+  "size": 8204592,
+  "seen": 1796062419.3894181,
+  "what": "Old Codex runner codex-command-runner-0.153.4.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.153.3.exe": {
+  "t": 1796058946.882698,
+  "size": 8204592,
+  "seen": 1796062419.3966815,
+  "what": "Old Codex runner codex-command-runner-0.153.3.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.158.0-alpha.2.exe": {
+  "t": 1796058946.8836915,
+  "size": 8201008,
+  "seen": 1796062419.4032094,
+  "what": "Old Codex runner codex-command-runner-0.158.0-alpha.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.157.0.exe": {
+  "t": 1796058946.8836915,
+  "size": 8198960,
+  "seen": 1796062419.410791,
+  "what": "Old Codex runner codex-command-runner-0.157.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.151.0-alpha.7.1.exe": {
+  "t": 1796058946.8836915,
+  "size": 8197936,
+  "seen": 1796062419.4182923,
+  "what": "Old Codex runner codex-command-runner-0.151.0-alpha.7.1.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.151.0-alpha.7.2.exe": {
+  "t": 1796058946.8846982,
+  "size": 8196912,
+  "seen": 1796062419.4253013,
+  "what": "Old Codex runner codex-command-runner-0.151.0-alpha.7.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.150.0-alpha.12.2.exe": {
+  "t": 1796058946.8846982,
+  "size": 8172336,
+  "seen": 1796062419.4328077,
+  "what": "Old Codex runner codex-command-runner-0.150.0-alpha.12.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.150.0-alpha.8.exe": {
+  "t": 1796058946.885699,
+  "size": 8162096,
+  "seen": 1796062419.4404004,
+  "what": "Old Codex runner codex-command-runner-0.150.0-alpha.8.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.149.0-alpha.4.exe": {
+  "t": 1796058946.885699,
+  "size": 8160048,
+  "seen": 1796062419.4475932,
+  "what": "Old Codex runner codex-command-runner-0.149.0-alpha.4.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.148.0-alpha.21.exe": {
+  "t": 1796058946.885699,
+  "size": 7808304,
+  "seen": 1796062419.455492,
+  "what": "Old Codex runner codex-command-runner-0.148.0-alpha.21.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.148.0-alpha.9.exe": {
+  "t": 1796058946.885699,
+  "size": 1302832,
+  "seen": 1796062419.4621687,
+  "what": "Old Codex runner codex-command-runner-0.148.0-alpha.9.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.147.0-alpha.1.2.exe": {
+  "t": 1796058946.887211,
+  "size": 1302320,
+  "seen": 1796062419.4700198,
+  "what": "Old Codex runner codex-command-runner-0.147.0-alpha.1.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.146.0-alpha.9.2.exe": {
+  "t": 1796058946.887211,
+  "size": 1302320,
+  "seen": 1796062419.478019,
+  "what": "Old Codex runner codex-command-runner-0.146.0-alpha.9.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.146.0-alpha.3.1.exe": {
+  "t": 1796058946.8882194,
+  "size": 1302320,
+  "seen": 1796062419.4845638,
+  "what": "Old Codex runner codex-command-runner-0.146.0-alpha.3.1.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.147.0-alpha.6.6.exe": {
+  "t": 1796058946.8882194,
+  "size": 1301296,
+  "seen": 1796062419.4928026,
+  "what": "Old Codex runner codex-command-runner-0.147.0-alpha.6.6.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.147.0-alpha.6.5.exe": {
+  "t": 1796058946.8882194,
+  "size": 1301296,
+  "seen": 1796062419.49982,
+  "what": "Old Codex runner codex-command-runner-0.147.0-alpha.6.5.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.142.5.exe": {
+  "t": 1796058946.8892324,
+  "size": 1293104,
+  "seen": 1796062419.5068235,
+  "what": "Old Codex runner codex-command-runner-0.142.5.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.142.0.exe": {
+  "t": 1796058946.8892324,
+  "size": 1291056,
+  "seen": 1796062419.5143476,
+  "what": "Old Codex runner codex-command-runner-0.142.0.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.142.0-alpha.1.exe": {
+  "t": 1796058946.89023,
+  "size": 1286448,
+  "seen": 1796062419.5213847,
+  "what": "Old Codex runner codex-command-runner-0.142.0-alpha.1.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.140.0-alpha.19.exe": {
+  "t": 1796058946.89023,
+  "size": 1285424,
+  "seen": 1796062419.5294714,
+  "what": "Old Codex runner codex-command-runner-0.140.0-alpha.19.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.144.2.exe": {
+  "t": 1796058946.89023,
+  "size": 1271600,
+  "seen": 1796062419.536612,
+  "what": "Old Codex runner codex-command-runner-0.144.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.144.0-alpha.4.exe": {
+  "t": 1796058946.8912306,
+  "size": 1271600,
+  "seen": 1796062419.544126,
+  "what": "Old Codex runner codex-command-runner-0.144.0-alpha.4.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.145.0-alpha.18.exe": {
+  "t": 1796058946.8912306,
+  "size": 1270576,
+  "seen": 1796062419.5507026,
+  "what": "Old Codex runner codex-command-runner-0.145.0-alpha.18.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.138.0-alpha.7.exe": {
+  "t": 1796058946.8922231,
+  "size": 1212208,
+  "seen": 1796062419.5587182,
+  "what": "Old Codex runner codex-command-runner-0.138.0-alpha.7.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.140.0-alpha.2.exe": {
+  "t": 1796058946.8922231,
+  "size": 1211184,
+  "seen": 1796062419.565853,
+  "what": "Old Codex runner codex-command-runner-0.140.0-alpha.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.136.0-alpha.2.exe": {
+  "t": 1796058946.8932228,
+  "size": 1209648,
+  "seen": 1796062419.5741713,
+  "what": "Old Codex runner codex-command-runner-0.136.0-alpha.2.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.137.0-alpha.4.exe": {
+  "t": 1796058946.8932228,
+  "size": 1208624,
+  "seen": 1796062419.581415,
+  "what": "Old Codex runner codex-command-runner-0.137.0-alpha.4.exe"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.135.0-alpha.1.exe": {
+  "t": 1796058946.8932228,
+  "size": 1204016,
+  "seen": 1796062419.5889215,
+  "what": "Old Codex runner codex-command-runner-0.135.0-alpha.1.exe"
+ },
+ "R15:c:/users/lilli/projects/necklace-unreal/saved/autosaves/game": {
+  "t": 1796058960.7709508,
+  "size": 1834096833,
+  "seen": 1796062430.148967,
+  "what": "Unreal autosave Game"
+ },
+ "R15:c:/users/lilli/projects/necklace-unreal/saved/crashes/uecc-windows-da891256450a58ad29b6b7882d27c878_0000": {
+  "t": 1796058960.7709508,
+  "size": 1913044,
+  "seen": 1796062430.156669,
+  "what": "Unreal crash report UECC-Windows-DA891256450A58AD29B6B7882D27C878_0000"
+ },
+ "R15:c:/users/lilli/projects/necklace-unreal/saved/crashes/uecc-windows-d3238a364a891da8dd8fe4b636849f00_0000": {
+  "t": 1796058960.7709508,
+  "size": 1898195,
+  "seen": 1796062430.1641777,
+  "what": "Unreal crash report UECC-Windows-D3238A364A891DA8DD8FE4B636849F00_0000"
+ },
+ "R15:c:/users/lilli/projects/necklace-unreal/saved/logs/necklacefilm_3.log": {
+  "t": 1796058960.7719488,
+  "size": 242460,
+  "seen": 1796062430.1716797,
+  "what": "Old Unreal log NecklaceFilm_3.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/2026-11-27-short.mp4": {
+  "t": 1796059068.2837543,
+  "size": 7734232,
+  "seen": 1796059642.811137,
+  "what": "Temp item 2026-11-27-short.mp4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/2026-11-28-short.mp4": {
+  "t": 1796059068.2837543,
+  "size": 6541142,
+  "seen": 1796059642.811137,
+  "what": "Temp item 2026-11-28-short.mp4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/adobevulcan": {
+  "t": 1796059068.2847548,
+  "size": 268648,
+  "seen": 1796059642.811137,
+  "what": "Temp item AdobeVulcan"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/act6.json": {
+  "t": 1796059068.2847548,
+  "size": 50521,
+  "seen": 1796059642.811137,
+  "what": "Temp item act6.json"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cells-pool23.log": {
+  "t": 1796059068.2847548,
+  "size": 15852,
+  "seen": 1796059642.811137,
+  "what": "Temp item cells-pool23.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/asc.txt": {
+  "t": 1796059068.2847548,
+  "size": 5583,
+  "seen": 1796059642.811137,
+  "what": "Temp item asc.txt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/patch_second.py": {
+  "t": 1796059068.2847548,
+  "size": 1708,
+  "seen": 1796059642.811137,
+  "what": "Temp item patch_second.py"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/heartbeat-news-run.log.check": {
+  "t": 1796059068.2847548,
+  "size": 356,
+  "seen": 1796059642.811137,
+  "what": "Temp item heartbeat-news-run.log.check"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/rp.txt": {
+  "t": 1796059068.2847548,
+  "size": 222,
+  "seen": 1796059642.811137,
+  "what": "Temp item rp.txt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/heartbeat-news-run.log.codex": {
+  "t": 1796059068.2847548,
+  "size": 54,
+  "seen": 1796059642.811137,
+  "what": "Temp item heartbeat-news-run.log.codex"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/waitloop_55996": {
+  "t": 1796059068.2847548,
+  "size": 19,
+  "seen": 1796059642.811137,
+  "what": "Temp item waitloop_55996"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpepbt9l": {
+  "t": 1796059068.2918053,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpePbt9l"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpkbod1o": {
+  "t": 1796059068.2928061,
+  "size": 0,
+  "seen": 1796062181.4365003,
+  "what": "Temp item .tmpkBoD1O"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/chrome_chrome_unpacker_beginunzipping55236_40866241": {
+  "t": 1796059068.294806,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item chrome_chrome_Unpacker_BeginUnzipping55236_40866241"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-callisto-8i09xo": {
+  "t": 1796059068.294806,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-callisto-8i09xo"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-callisto-b0vxul": {
+  "t": 1796059068.294806,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-callisto-B0VXuL"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-callisto-uqknzb": {
+  "t": 1796059068.2963173,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-callisto-uQKnZb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-callisto-xvtizs": {
+  "t": 1796059068.2963173,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-callisto-xVtIzs"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-earth-xd5m6c": {
+  "t": 1796059068.2973344,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-earth-XD5m6c"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-f2-uj2hyd": {
+  "t": 1796059068.2973344,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-f2-Uj2hYD"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-long-rhw5qb": {
+  "t": 1796059068.2973344,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-long-rhW5QB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-moon-brkz98": {
+  "t": 1796059068.2983253,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-moon-bRKz98"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-moons-ecnwsy": {
+  "t": 1796059068.2983253,
+  "size": 0,
+  "seen": 1796059642.813331,
+  "what": "Temp item cosmos-moons-EcnwsY"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-moons-bpj8nv": {
+  "t": 1796059068.2993317,
+  "size": 0,
+  "seen": 1796059642.8143373,
+  "what": "Temp item cosmos-moons-bpj8NV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-multiplayer-cmx6jr": {
+  "t": 1796059068.2993317,
+  "size": 0,
+  "seen": 1796059642.8143373,
+  "what": "Temp item cosmos-multiplayer-cmX6Jr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-station-uelbs4": {
+  "t": 1796059068.300332,
+  "size": 0,
+  "seen": 1796059642.8143373,
+  "what": "Temp item cosmos-station-uELBS4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-world2-sgomki": {
+  "t": 1796059068.300332,
+  "size": 0,
+  "seen": 1796059642.8143373,
+  "what": "Temp item cosmos-world2-SgoMKi"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/cosmos-worlds-i722c1": {
+  "t": 1796059068.300332,
+  "size": 0,
+  "seen": 1796059642.8143373,
+  "what": "Temp item cosmos-worlds-I722C1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/playwright_chromiumdev_profile-ntra1p": {
+  "t": 1796059068.3025231,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item playwright_chromiumdev_profile-NTrA1P"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/playwright_chromiumdev_profile-mpvh21": {
+  "t": 1796059068.3025231,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item playwright_chromiumdev_profile-mPvH21"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/tmpabhsumkp": {
+  "t": 1796059068.3035228,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item tmpabhsumkp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/tmpr6968n07": {
+  "t": 1796059068.3035228,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item tmpr6968n07"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/tmprj13n1a3": {
+  "t": 1796059068.3045225,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item tmprj13n1a3"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/tmpwuc7e6as": {
+  "t": 1796059068.3045225,
+  "size": 0,
+  "seen": 1796059642.814841,
+  "what": "Temp item tmpwuc7e6as"
+ },
+ "R7:c:/users/lilli/ai-shared/scratch/highway-after-us-site-20261027": {
+  "t": 1796059227.573592,
+  "size": 23277424,
+  "seen": 1796062387.860995,
+  "what": "Second copy scratch/highway-after-us-site-20261027 (main copy: heartbeat-observatory)"
+ },
+ "R9:c:/users/lilli/appdata/local/npm-cache/_cacache": {
+  "t": 1796059241.2554529,
+  "size": 6125804163,
+  "seen": 1796062413.712357,
+  "what": "npm download cache"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-framing-study": {
+  "t": 1796059574.24931,
+  "size": 179146,
+  "seen": 1796062387.9931748,
+  "what": "Second copy accumulation-sort/clones-b/ai-framing-study (main copy: AI-Framing-Study)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/accumulation-sort": {
+  "t": 1796059574.24931,
+  "size": 178406,
+  "seen": 1796062388.0001628,
+  "what": "Second copy accumulation-sort/clones-b/accumulation-sort (main copy: accumulation-sort)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/heartbeat-observatory": {
+  "t": 1796059733.7672803,
+  "size": 2251278290,
+  "seen": 1796062387.8464582,
+  "what": "Second copy accumulation-sort/clones-b/heartbeat-observatory (main copy: heartbeat-observatory)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/rustfall": {
+  "t": 1796059733.7672803,
+  "size": 82976864,
+  "seen": 1796062387.8539646,
+  "what": "Second copy accumulation-sort/clones-b/rustfall (main copy: rustfall)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/the-free-online-neighborhood-": {
+  "t": 1796059733.7682955,
+  "size": 17394523,
+  "seen": 1796062387.8682094,
+  "what": "Second copy accumulation-sort/clones-b/the-free-online-neighborhood- (main copy: The-Free-Online-Neighborhood-)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/atlas-field-unit": {
+  "t": 1796059733.7690153,
+  "size": 17260532,
+  "seen": 1796062387.875219,
+  "what": "Second copy accumulation-sort/clones-b/atlas-field-unit (main copy: atlas-field-unit)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/robot-evolution-lab": {
+  "t": 1796059733.7690153,
+  "size": 14148039,
+  "seen": 1796062387.8827262,
+  "what": "Second copy accumulation-sort/clones-b/robot-evolution-lab (main copy: robot-evolution-lab)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/the-current": {
+  "t": 1796059733.7690153,
+  "size": 12277492,
+  "seen": 1796062387.890737,
+  "what": "Second copy accumulation-sort/clones-b/the-current (main copy: the-current)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/unfinished-island": {
+  "t": 1796059733.7700264,
+  "size": 9361097,
+  "seen": 1796062387.8977375,
+  "what": "Second copy accumulation-sort/clones-b/unfinished-island (main copy: unfinished-island)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/fly-school": {
+  "t": 1796059733.7700264,
+  "size": 7278632,
+  "seen": 1796062387.9047763,
+  "what": "Second copy accumulation-sort/clones-b/fly-school (main copy: fly-school)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/machinemanager": {
+  "t": 1796059733.7705498,
+  "size": 5161831,
+  "seen": 1796062387.9122906,
+  "what": "Second copy accumulation-sort/clones-b/machinemanager (main copy: MachineManager)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/livi-organism": {
+  "t": 1796059733.7705498,
+  "size": 4869367,
+  "seen": 1796062387.920006,
+  "what": "Second copy accumulation-sort/clones-b/livi-organism (main copy: livi-organism)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/parkworks-tycoon": {
+  "t": 1796059733.7705498,
+  "size": 3568545,
+  "seen": 1796062387.9270122,
+  "what": "Second copy accumulation-sort/clones-b/parkworks-tycoon (main copy: parkworks-tycoon)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/watch": {
+  "t": 1796059733.7715533,
+  "size": 3008632,
+  "seen": 1796062387.9345295,
+  "what": "Second copy accumulation-sort/clones-b/watch (main copy: watch)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/origin-works": {
+  "t": 1796059733.7715533,
+  "size": 1568180,
+  "seen": 1796062387.941849,
+  "what": "Second copy accumulation-sort/clones-b/origin-works (main copy: origin-works)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/summary-of-repos-memory-linker": {
+  "t": 1796059733.7715533,
+  "size": 1338900,
+  "seen": 1796062387.9493604,
+  "what": "Second copy accumulation-sort/clones-b/summary-of-repos-memory-linker (main copy: Summary-Of-repos-Memory-linker)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/orchestra": {
+  "t": 1796059733.7725527,
+  "size": 1176396,
+  "seen": 1796062387.9563708,
+  "what": "Second copy accumulation-sort/clones-b/orchestra (main copy: orchestra)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ashgrove-npc-online": {
+  "t": 1796059733.7725527,
+  "size": 817977,
+  "seen": 1796062387.963659,
+  "what": "Second copy accumulation-sort/clones-b/ashgrove-npc-online (main copy: ashgrove-npc-online)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/official-watch-briefs": {
+  "t": 1796059733.7730646,
+  "size": 671606,
+  "seen": 1796062387.971183,
+  "what": "Second copy accumulation-sort/clones-b/official-watch-briefs (main copy: official-watch-briefs)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/machinemanager-revenuelab": {
+  "t": 1796059733.7730646,
+  "size": 496708,
+  "seen": 1796062387.977686,
+  "what": "Second copy accumulation-sort/clones-b/machinemanager-revenuelab (main copy: MachineManager-RevenueLab)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/frontier-empires": {
+  "t": 1796059733.7730646,
+  "size": 185262,
+  "seen": 1796062387.9856567,
+  "what": "Second copy accumulation-sort/clones-b/frontier-empires (main copy: Frontier-Empires)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-workforce": {
+  "t": 1796059733.7740796,
+  "size": 116943,
+  "seen": 1796062388.0086496,
+  "what": "Second copy accumulation-sort/clones-b/ai-workforce (main copy: ai-workforce)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/atomic-chronicle-v4.0-a-world-you-want-or-a-world-of-worlds": {
+  "t": 1796059733.7750797,
+  "size": 113986,
+  "seen": 1796062388.0156896,
+  "what": "Second copy accumulation-sort/clones-b/atomic-chronicle-v4.0-a-world-you-want-or-a-world-of-worlds (main copy: ATOMIC-CH"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/memory-as-spatial-arrangement": {
+  "t": 1796059733.7750797,
+  "size": 106477,
+  "seen": 1796062388.0234573,
+  "what": "Second copy accumulation-sort/clones-b/memory-as-spatial-arrangement (main copy: memory-as-spatial-arrangement)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/atomic-world-chronicle-3.7": {
+  "t": 1796059733.7750797,
+  "size": 105033,
+  "seen": 1796062388.0305212,
+  "what": "Second copy accumulation-sort/clones-b/atomic-world-chronicle-3.7 (main copy: Atomic-World-Chronicle-3.7)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/signal-drift": {
+  "t": 1796059733.7760782,
+  "size": 92826,
+  "seen": 1796062388.0375278,
+  "what": "Second copy accumulation-sort/clones-b/signal-drift (main copy: signal-drift)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-heartbeat-engine": {
+  "t": 1796059733.7760782,
+  "size": 92578,
+  "seen": 1796062388.0450957,
+  "what": "Second copy accumulation-sort/clones-b/ai-heartbeat-engine (main copy: ai-heartbeat-engine)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/aetherspan-v1.1-anonymous-teleoperation-bridge": {
+  "t": 1796059733.7760782,
+  "size": 90427,
+  "seen": 1796062388.0526145,
+  "what": "Second copy accumulation-sort/clones-b/aetherspan-v1.1-anonymous-teleoperation-bridge (main copy: AETHERSPAN-v1.1-Anonym"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/autonomous-agent-os": {
+  "t": 1796059733.7770786,
+  "size": 86074,
+  "seen": 1796062388.0591366,
+  "what": "Second copy accumulation-sort/clones-b/autonomous-agent-os (main copy: autonomous-agent-os)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-workforce-xai-openai": {
+  "t": 1796059733.7770786,
+  "size": 85978,
+  "seen": 1796062388.0668013,
+  "what": "Second copy accumulation-sort/clones-b/ai-workforce-xai-openai (main copy: ai-workforce-xai-openai)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/orbit-salvage": {
+  "t": 1796059733.7770786,
+  "size": 80498,
+  "seen": 1796062388.074332,
+  "what": "Second copy accumulation-sort/clones-b/orbit-salvage (main copy: orbit-salvage)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/atomic-chronicle-memory-chain-": {
+  "t": 1796059733.7780778,
+  "size": 71601,
+  "seen": 1796062388.0808496,
+  "what": "Second copy accumulation-sort/clones-b/atomic-chronicle-memory-chain- (main copy: Atomic-Chronicle-Memory-Chain-)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/the-substrate-demand-cascade": {
+  "t": 1796059733.7780778,
+  "size": 69906,
+  "seen": 1796062388.088374,
+  "what": "Second copy accumulation-sort/clones-b/the-substrate-demand-cascade (main copy: The-Substrate-Demand-Cascade)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/reflector-to-api-bridges-": {
+  "t": 1796059733.7780778,
+  "size": 55791,
+  "seen": 1796062388.0958927,
+  "what": "Second copy accumulation-sort/clones-b/reflector-to-api-bridges- (main copy: Reflector-To-API-Bridges-)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/fed-not-filled": {
+  "t": 1796059733.7790787,
+  "size": 51041,
+  "seen": 1796062388.1029465,
+  "what": "Second copy accumulation-sort/clones-b/fed-not-filled (main copy: fed-not-filled)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/pacing-the-frontier-and-the-thing-underneath-it": {
+  "t": 1796059733.7790787,
+  "size": 48193,
+  "seen": 1796062388.1104608,
+  "what": "Second copy accumulation-sort/clones-b/pacing-the-frontier-and-the-thing-underneath-it (main copy: Pacing-the-Frontier-a"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/persistent-memory-substrate": {
+  "t": 1796059733.7790787,
+  "size": 36021,
+  "seen": 1796062388.116982,
+  "what": "Second copy accumulation-sort/clones-b/persistent-memory-substrate (main copy: persistent-memory-substrate)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/orchestra-financial-": {
+  "t": 1796059733.7800784,
+  "size": 35875,
+  "seen": 1796062388.125024,
+  "what": "Second copy accumulation-sort/clones-b/orchestra-financial- (main copy: Orchestra-Financial-)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-anonymous-task-force": {
+  "t": 1796059733.7800784,
+  "size": 31502,
+  "seen": 1796062388.1320655,
+  "what": "Second copy accumulation-sort/clones-b/ai-anonymous-task-force (main copy: ai-anonymous-task-force)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/heartbeat-test": {
+  "t": 1796059733.7800784,
+  "size": 30903,
+  "seen": 1796062388.1395833,
+  "what": "Second copy accumulation-sort/clones-b/heartbeat-test (main copy: heartbeat-test)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/claude-cloud-agent-for-jaron-": {
+  "t": 1796059733.781078,
+  "size": 30801,
+  "seen": 1796062388.1465974,
+  "what": "Second copy accumulation-sort/clones-b/claude-cloud-agent-for-jaron- (main copy: claude-cloud-agent-for-Jaron-)"
+ },
+ "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/echosorchestra": {
+  "t": 1796059733.781078,
+  "size": 27446,
+  "seen": 1796062388.154105,
+  "what": "Second copy accumulation-sort/clones-b/echosorchestra (main copy: EchosOrchestra)"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-13/00_00_vex.wav": {
+  "t": 1796062283.7064989,
+  "size": 985290968,
+  "seen": 1796062283.7064989,
+  "what": "News 2026-11-13: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-15/00_00_vex.wav": {
+  "t": 1796062283.748388,
+  "size": 925134706,
+  "seen": 1796062283.748388,
+  "what": "News 2026-11-15: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-14/00_00_vex.wav": {
+  "t": 1796062283.8334439,
+  "size": 923652897,
+  "seen": 1796062283.8334439,
+  "what": "News 2026-11-14: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-12/00_00_vex.wav": {
+  "t": 1796062283.9560256,
+  "size": 837660124,
+  "seen": 1796062283.9560256,
+  "what": "News 2026-11-12: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-11/00_00_vex.wav": {
+  "t": 1796062284.0844488,
+  "size": 765290521,
+  "seen": 1796062284.0844488,
+  "what": "News 2026-11-11: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-04/00_00_vex.wav": {
+  "t": 1796062284.2408729,
+  "size": 747895042,
+  "seen": 1796062284.2408729,
+  "what": "News 2026-11-04: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-26/00_00_vex.wav": {
+  "t": 1796062284.3958888,
+  "size": 686693876,
+  "seen": 1796062284.3958888,
+  "what": "News 2026-10-26: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-24/00_00_vex.wav": {
+  "t": 1796062284.5638533,
+  "size": 683738978,
+  "seen": 1796062284.5638533,
+  "what": "News 2026-10-24: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-21/00_00_vex.wav": {
+  "t": 1796062284.7706068,
+  "size": 669319121,
+  "seen": 1796062284.7706068,
+  "what": "News 2026-10-21: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-06/00_00_vex.wav": {
+  "t": 1796062284.9982877,
+  "size": 664517400,
+  "seen": 1796062284.9982877,
+  "what": "News 2026-11-06: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-20/00_00_vex.wav": {
+  "t": 1796062285.2286918,
+  "size": 632648893,
+  "seen": 1796062285.2286918,
+  "what": "News 2026-10-20: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-19/00_00_vex.wav": {
+  "t": 1796062285.5051382,
+  "size": 626508514,
+  "seen": 1796062285.5051382,
+  "what": "News 2026-10-19: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-09/00_00_vex.wav": {
+  "t": 1796062285.780791,
+  "size": 623274091,
+  "seen": 1796062285.780791,
+  "what": "News 2026-11-09: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-25/00_00_vex.wav": {
+  "t": 1796062286.0483286,
+  "size": 582901727,
+  "seen": 1796062286.0483286,
+  "what": "News 2026-10-25: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-22/00_00_vex.wav": {
+  "t": 1796062286.352942,
+  "size": 577400971,
+  "seen": 1796062286.352942,
+  "what": "News 2026-10-22: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-08/00_00_vex.wav": {
+  "t": 1796062286.65413,
+  "size": 570106155,
+  "seen": 1796062286.65413,
+  "what": "News 2026-11-08: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-29/00_00_vex.wav": {
+  "t": 1796062287.0365984,
+  "size": 552084326,
+  "seen": 1796062287.0365984,
+  "what": "News 2026-10-29: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-07/00_00_vex.wav": {
+  "t": 1796062287.3898532,
+  "size": 537283965,
+  "seen": 1796062287.3898532,
+  "what": "News 2026-11-07: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-05/00_00_vex.wav": {
+  "t": 1796062287.7038946,
+  "size": 531271129,
+  "seen": 1796062287.7038946,
+  "what": "News 2026-11-05: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-23/00_00_vex.wav": {
+  "t": 1796062288.0636806,
+  "size": 523922383,
+  "seen": 1796062288.0636806,
+  "what": "News 2026-10-23: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-10/00_00_vex.wav": {
+  "t": 1796062288.3844023,
+  "size": 516529965,
+  "seen": 1796062288.3844023,
+  "what": "News 2026-11-10: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-03/00_00_vex.wav": {
+  "t": 1796062288.7827165,
+  "size": 516252254,
+  "seen": 1796062288.7827165,
+  "what": "News 2026-11-03: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-28/00_00_vex.wav": {
+  "t": 1796062289.1956737,
+  "size": 512788232,
+  "seen": 1796062289.1956737,
+  "what": "News 2026-10-28: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-02/00_00_vex.wav": {
+  "t": 1796062289.633513,
+  "size": 482696504,
+  "seen": 1796062289.633513,
+  "what": "News 2026-11-02: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-18/00_00_vex.wav": {
+  "t": 1796062290.047009,
+  "size": 472129610,
+  "seen": 1796062290.047009,
+  "what": "News 2026-10-18: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-01/00_00_vex.wav": {
+  "t": 1796062290.5248566,
+  "size": 455500876,
+  "seen": 1796062290.5248566,
+  "what": "News 2026-11-01: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-30/00_00_vex.wav": {
+  "t": 1796062290.9615638,
+  "size": 446748897,
+  "seen": 1796062290.9615638,
+  "what": "News 2026-10-30: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-17/00_00_vex.wav": {
+  "t": 1796062291.411962,
+  "size": 404149767,
+  "seen": 1796062291.411962,
+  "what": "News 2026-10-17: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-15/00_00_vex.wav": {
+  "t": 1796062291.948091,
+  "size": 370939933,
+  "seen": 1796062291.948091,
+  "what": "News 2026-10-15: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-16/00_00_vex.wav": {
+  "t": 1796062292.465355,
+  "size": 339291682,
+  "seen": 1796062292.465355,
+  "what": "News 2026-10-16: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-11/00_00_vex.wav": {
+  "t": 1796062293.0899205,
+  "size": 334452808,
+  "seen": 1796062293.0899205,
+  "what": "News 2026-10-11: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-31/00_00_vex.wav": {
+  "t": 1796062293.6383636,
+  "size": 328591905,
+  "seen": 1796062293.6383636,
+  "what": "News 2026-10-31: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-14/00_00_vex.wav": {
+  "t": 1796062294.2126882,
+  "size": 325707682,
+  "seen": 1796062294.2126882,
+  "what": "News 2026-10-14: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-27/00_00_vex.wav": {
+  "t": 1796062294.6800296,
+  "size": 321859360,
+  "seen": 1796062294.6800296,
+  "what": "News 2026-10-27: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-09/00_00_vex.wav": {
+  "t": 1796062295.1500235,
+  "size": 218582727,
+  "seen": 1796062295.1500235,
+  "what": "News 2026-10-09: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-10/00_00_vex.wav": {
+  "t": 1796062295.6270795,
+  "size": 216888977,
+  "seen": 1796062295.6270795,
+  "what": "News 2026-10-10: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-30/00_00_vex.wav": {
+  "t": 1796062296.0440898,
+  "size": 205488307,
+  "seen": 1796062296.0440898,
+  "what": "News 2026-09-30: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-29/00_00_vex.wav": {
+  "t": 1796062296.480285,
+  "size": 201185086,
+  "seen": 1796062296.480285,
+  "what": "News 2026-09-29: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-08/00_00_vex.wav": {
+  "t": 1796062296.9473472,
+  "size": 199396253,
+  "seen": 1796062296.9473472,
+  "what": "News 2026-10-08: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-04/00_00_vex.wav": {
+  "t": 1796062297.3479598,
+  "size": 184913212,
+  "seen": 1796062297.3479598,
+  "what": "News 2026-10-04: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-03/00_00_vex.wav": {
+  "t": 1796062297.7473485,
+  "size": 177620401,
+  "seen": 1796062297.7473485,
+  "what": "News 2026-10-03: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-02/00_00_vex.wav": {
+  "t": 1796062298.1519728,
+  "size": 177343590,
+  "seen": 1796062298.1519728,
+  "what": "News 2026-10-02: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-28/00_00_vex.wav": {
+  "t": 1796062298.5408428,
+  "size": 174007373,
+  "seen": 1796062298.5408428,
+  "what": "News 2026-09-28: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-07/00_00_vex.wav": {
+  "t": 1796062298.9527552,
+  "size": 154259542,
+  "seen": 1796062298.9527552,
+  "what": "News 2026-10-07: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-06/00_00_vex.wav": {
+  "t": 1796062299.3242717,
+  "size": 153431952,
+  "seen": 1796062299.3242717,
+  "what": "News 2026-10-06: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-10-05/00_00_vex.wav": {
+  "t": 1796062299.6861854,
+  "size": 152921699,
+  "seen": 1796062299.6861854,
+  "what": "News 2026-10-05: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-09-27/00_00_vex.wav": {
+  "t": 1796062300.0406005,
+  "size": 128197598,
+  "seen": 1796062300.0406005,
+  "what": "News 2026-09-27: voices, wall pictures and phone cuts"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20260927": {
+  "t": 1796062300.705768,
+  "size": 70176863,
+  "seen": 1796062300.705768,
+  "what": "Unreal's copy of news day 2026-09-27 (E20260927 + its sequence)"
+ },
+ "R17:c:/users/lilli/downloads/kimi_3.0.26.exe": {
+  "t": 1796062439.6102853,
+  "size": 777186296,
+  "seen": 1796062439.6102853,
+  "what": "Exact duplicate of C:\\Users\\lilli\\Downloads\\kimi_3.0.26--downloadid-0ca9ad8243b5ea42c6bf558f30127325e5.exe (that copy st"
+ },
+ "R17:c:/users/lilli/downloads/cursorusersetup-x64-3.12.30 (1).exe": {
+  "t": 1796062439.6178057,
+  "size": 198111184,
+  "seen": 1796062439.6178057,
+  "what": "Exact duplicate of C:\\Users\\lilli\\Downloads\\CursorUserSetup-x64-3.12.30.exe (that copy stays)"
+ },
+ "R17:c:/users/lilli/downloads/vscodeusersetup-x64-1.122.1 (1).exe": {
+  "t": 1796062439.625334,
+  "size": 177168272,
+  "seen": 1796062439.625334,
+  "what": "Exact duplicate of C:\\Users\\lilli\\Downloads\\VSCodeUserSetup-x64-1.122.1.exe (that copy stays)"
+ },
+ "R17:c:/users/lilli/downloads/vscodeusersetup-x64-1.122.1 (2).exe": {
+  "t": 1796062439.6328332,
+  "size": 177168272,
+  "seen": 1796062439.6328332,
+  "what": "Exact duplicate of C:\\Users\\lilli\\Downloads\\VSCodeUserSetup-x64-1.122.1.exe (that copy stays)"
+ },
+ "R17:c:/users/lilli/downloads/grok_bot_0.78.1_setup (1).exe": {
+  "t": 1796062439.6403382,
+  "size": 124735928,
+  "seen": 1796062439.6403382,
+  "what": "Exact duplicate of C:\\Users\\lilli\\Downloads\\Grok_Bot_0.78.1_Setup.exe (that copy stays)"
+ }
+}

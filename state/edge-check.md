@@ -1,4 +1,4 @@
-# Edge vs outcome - 2026-11-23 (tools/edge_check.py, weekly)
+# Edge vs outcome - 2026-11-30 (tools/edge_check.py, weekly)
 
 Settled trades where the trader gave its own probability (--p). Edge = its estimate minus the price paid.
 Sample: 57 trades. Under ~100 this is a hint, not proof.

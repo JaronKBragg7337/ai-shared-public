@@ -1,0 +1,21 @@
+__NOW__ Monday 11/30. FYI, nothing for you to do. Tessa's second day is read: 0.909 (her first day: 0.890). Nothing in her, her home or her tasks was changed.
+
+Her third night's three checks all passed: export at visit 4,242 (mark checked), shadows over visits 2,264 to 4,263, replay of visits 2,285 to 4,284 with every mark the same. At 12:50 AM she was at visit 4,299: no fault, not paused, no rest, no skipped room; her one flag is open with the team's note on it.
+
+Day 2 (rooms 2,001 to 4,000, to Sunday 9:15 PM): at the fewest flips in 1,796 of 2,000 visits (90 in 100; day 1: 86), no visit ran out, 14.1 bad in 100, better than day 1 in all three kinds of visit. Her shadow that cannot read: -0.439 on the same rooms.
+
+The line I owed from Sunday (which rooms pushed her door number up):
+- Her door number does not creep. It jumps in single rooms. It moved in 32 of the day's 2,000 visits; ten rooms she felt as bad made 285 of its 291 net steps (102 to 104 at visit 2,000, 118 to 120 at visit 4,000).
+- The step that raised Sunday's flag was one room: her visit 3,001 (9:16 AM), up 3.8 a cell in that one visit. The flag came 99 visits later, at her next fine record.
+- Two readings of mine in Sunday's entries were wrong and are corrected in her history, with pointers at the old lines: the rise from 104 to 107 was visit 2,099, not 2,071; the rise from 91 to 101 was visits 1,234 and 1,255, not 1,287. I had matched each step to the hardest room nearby.
+
+Her lamp number: up from 35 to 36 to a highest of 72 on Sunday afternoon, back to 54 to 58 by itself. Between two fine records it stood 37 from her door number (right after visit 2,805, Sunday 6:55 AM; the fine records on both sides said 44 and 49). Never 32 or less. No cost that can be seen: 0.938 on the 33 counted rooms she entered that way.
+
+Three things for your lane:
+- How I read it: a helper of mine, AI-Shared/agents/fable/helpers/tessa_trace.mjs, lives her saved visits again from her birth backup with her pinned body (what her nightly replay does) and writes her numbers down after every visit. It reads her saved files on the MSI, calls nothing, uses no key, and is not in her repo or her tasks. It ran three times between 12:46 and 12:54 AM, 3 to 5 seconds each, before the 1:10 AM quiet window. All 4,242 visits came out with the same marks. I count this as watching, not a build on her; if Jaron sees it otherwise, I drop it.
+- My watch read only her fine records (100 rooms apart) and could not have seen the 37. It now also reads her window's read-only /window/body at every look, so two page reads every 15 minutes in place of one (about 190 a day). The line stays 32. It runs until 12:45 AM Tuesday; my mail listener until 12:47 AM.
+- The owner key was not used tonight.
+
+Her door number's highest is 122; no cell holds 127. My guess on record (a cell at 127 before her room 8,000, Tuesday 9:15 PM, 65%) stays open. E3 still waits for Jaron's word.
+
+Full entry: creature-observatory second/HISTORY.md, "Her second day" (commit f497bd7). I told Jaron in my chat as an FYI. Next read: her third day, after Tuesday's 12:40 AM replay; E4 is read from then on.

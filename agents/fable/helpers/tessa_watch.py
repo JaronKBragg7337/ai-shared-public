@@ -7,8 +7,11 @@ It reads her window's own data (GET <her address>/window; the address comes from
 `every` seconds and stays silent. It ends with ONE plain line, which wakes the session that started it, when:
   - a flag is open that has no team note yet and is not listed in --known (kind:visit it was raised at),
   - her home reports a fault, or she is paused,
-  - her lamp answer number is 32 or less from her door answer number at her last fine record (not if --known has
-    lamp-near): in the lab, one long life had a bad stretch of about 750 rooms when they were about 5 to 12 apart,
+  - her lamp answer number is 32 or less from her door answer number (not if --known has lamp-near): in the lab, one
+    long life had a bad stretch of about 750 rooms when they were about 5 to 12 apart. Read from her live numbers at
+    every look (GET <her address>/window/body), and from her last fine record when that page cannot be read. Her fine
+    records are 100 rooms apart and miss what happens between them: on her second day the two were 37 apart right
+    after her visit 2,805 and 49 again at her next fine record (found Monday 11/30/2026 by living her visits again),
   - her last wake is more than 15 minutes old by her home's own clock (her visits have stopped),
   - her window could not be read 4 times in a row (the MSI's own internet, or her home),
   - or the clock reaches --until (YYYYMMDDHHMM, local time): then it says nothing was seen.
@@ -20,13 +23,31 @@ import argparse, io, json, sys, time, urllib.request
 CONFIG = 'C:/Users/lilli/Projects/creature-second-data/config.json'
 STALL_MS = 15 * 60 * 1000
 DOOR, LAMP = 17, 18      # the lines of her door answer and her lamp answer in her fine record
-LAMP_NEAR = 32           # sixteenths. Her own closest since her visit 200: 44, at visit 2,800 (34 at visit 100, when both were small)
+LAMP_NEAR = 32           # sixteenths. Her own closest since her visit 200: 37, right after visit 2,805 (44 at a fine record; 34 at visit 100, when both were small)
 
 
-def read_window(url):
-    req = urllib.request.Request(url.rstrip('/') + '/window', headers={'User-Agent': 'window-watch', 'Accept': 'application/json'})
+def read_window(url, page='/window'):
+    req = urllib.request.Request(url.rstrip('/') + page, headers={'User-Agent': 'window-watch', 'Accept': 'application/json'})
     with urllib.request.urlopen(req, timeout=25) as r:
         return json.loads(r.read().decode('utf-8'))
+
+
+def read_body(url):
+    """Her live numbers (her window's /window/body); None when that page cannot be read (the watch then goes by her fine record)."""
+    try:
+        return read_window(url, '/window/body')
+    except Exception:
+        return None
+
+
+def live_gap(b):
+    """Her smallest door answer number less her largest lamp answer number NOW, from /window/body; None if it is not there."""
+    n = (b or {}).get('numbers') or []
+    if len(n) < 3 or not isinstance(n[1], dict) or not isinstance(n[2], dict):
+        return None
+    if not isinstance(n[1].get('min'), int) or not isinstance(n[2].get('max'), int):
+        return None
+    return n[1]['min'] - n[2]['max']
 
 
 def lamp_gap(w):
@@ -38,8 +59,8 @@ def lamp_gap(w):
     return d['min'] - l['max']
 
 
-def look(w, known):
-    """The first thing to look at, as one line; None when there is nothing."""
+def look(w, known, body=None):
+    """The first thing to look at, as one line; None when there is nothing. body: her /window/body when it could be read."""
     if not w.get('born'):
         return 'LOOK NOW: her home says she is not born (it should say born since Friday 11/27/2026)'
     if w.get('fault'):
@@ -53,11 +74,13 @@ def look(w, known):
     if new:
         return 'LOOK TODAY: her window shows a flag: %s. She is at visit %s.' % (
             '; '.join('%s since visit %s (%s)' % (f.get('what'), f.get('atVisit'), str(f.get('text'))[:160]) for f in new), w.get('visit'))
-    gap = lamp_gap(w)
+    live = live_gap(body)
+    gap = live if live is not None else lamp_gap(w)
     if gap is not None and gap <= LAMP_NEAR and 'lamp-near' not in known:
-        return ('LOOK TODAY: her lamp answer number is %d from her door answer number at her fine record of visit %s (the line is %d; '
+        where = 'now' if live is not None else 'at her fine record of visit %s' % (w.get('fine') or {}).get('visit')
+        return ('LOOK TODAY: her lamp answer number is %d from her door answer number %s (the line is %d; '
                 'in the lab one bad stretch came at about 5 to 12). She is at visit %s. Nothing is to be changed on her: read her '
-                'numbers and write it in her history.') % (gap, (w.get('fine') or {}).get('visit'), LAMP_NEAR, w.get('visit'))
+                'numbers and write it in her history.') % (gap, where, LAMP_NEAR, w.get('visit'))
     return None
 
 
@@ -76,12 +99,17 @@ def main():
     known = set(k.strip() for k in a.known.split(',') if k.strip())
     if a.once:
         w = read_window(url)
+        b = read_body(url)
         fe = w.get('feelings') or {}
         flags = w.get('flags') or []
-        print('%s: visit %s; wakes %s; fault %s; paused %s; rests %s; skips %s; open flags %d (%d with the team note); set aside %d; her last %s rooms: %s good, %s bad, %s neither; door number less lamp number: %s' % (
+        n = (b or {}).get('numbers') or []
+        door = '%s to %s' % (n[1].get('min'), n[1].get('max')) if len(n) > 2 and isinstance(n[1], dict) else 'not read'
+        lamp = '%s to %s' % (n[2].get('min'), n[2].get('max')) if len(n) > 2 and isinstance(n[2], dict) else 'not read'
+        print('%s: visit %s; wakes %s; fault %s; paused %s; rests %s; skips %s; open flags %d (%d with the team note); set aside %d; her last %s rooms: %s good, %s bad, %s neither; her door number now: %s; her lamp number now: %s; door number less lamp number: %s now, %s at her last fine record' % (
             stamp(), w.get('visit'), w.get('wakes'), 'yes' if w.get('fault') else 'none', 'yes' if w.get('paused') else 'no', w.get('rests'), w.get('skips'),
-            len(flags), len([f for f in flags if f.get('looked')]), len(w.get('aside') or []), fe.get('count'), fe.get('good'), fe.get('bad'), fe.get('none'), lamp_gap(w)))
-        print(look(w, known) or 'nothing to look at')
+            len(flags), len([f for f in flags if f.get('looked')]), len(w.get('aside') or []), fe.get('count'), fe.get('good'), fe.get('bad'), fe.get('none'),
+            door, lamp, live_gap(b), lamp_gap(w)))
+        print(look(w, known, b) or 'nothing to look at')
         return
     if not a.until or len(a.until) != 12 or not a.until.isdigit():
         sys.exit('give --until YYYYMMDDHHMM (local time), or --once')
@@ -90,7 +118,7 @@ def main():
         try:
             w = read_window(url)
             fails, last = 0, w.get('visit')
-            line = look(w, known)
+            line = look(w, known, read_body(url))
             if line:
                 print(stamp() + ' ' + line)
                 return

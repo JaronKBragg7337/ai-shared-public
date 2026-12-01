@@ -1,0 +1,2 @@
+- 2026-11-30 12:55 | C:\Users\lilli\Videos\Recording 2026-06-10 011819.mp4 | 605 MB | exact duplicate (sha256 match) of Screen Recordings\Screen Recording 2026-06-10 011814.mp4, kept | Jaron: doubles can always go
+- 2026-11-30 12:55 | C:\Users\lilli\Videos\Recording 2026-06-10 012218.mp4 | 117 MB | exact duplicate (sha256 match) of Screen Recordings\Screen Recording 2026-06-10 012214.mp4, kept | Jaron: doubles can always go

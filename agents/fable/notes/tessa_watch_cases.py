@@ -49,5 +49,30 @@ for name, w, known, want in cases:
     ok = (got is None) if want is None else (got is not None and got.startswith(want))
     bad += 0 if ok else 1
     print('ok ' if ok else 'NO ', name, '' if ok else '-> ' + repr(got))
-print('ALL %d OK' % len(cases) if bad == 0 else '%d FAILED' % bad)
+
+
+def B(dmin, lmax):   # her live numbers, as /window/body gives them
+    return {'skinCells': 18, 'numbers': [{'min': -49, 'max': -47}, {'min': dmin, 'max': dmin + 2}, {'min': lmax - 5, 'max': lmax}]}
+
+
+live = [
+    ('live numbers quiet, fine record quiet', W(), set(), B(120, 61), None),
+    ('live 33 apart: quiet', W(), set(), B(114, 81), None),
+    ('live 32 apart, fine record still far: look', W(), set(), B(114, 82), 'LOOK TODAY: her lamp answer number is 32 from her door answer number now (the line is 32'),
+    ('live far, fine record near (an old dip, over): quiet', W(fine=fine(114, 100)), set(), B(120, 60), None),
+    ('live near, listed as known', W(), {'lamp-near'}, B(114, 100), None),
+    ('the body page could not be read: by the fine record, quiet', W(), set(), None, None),
+    ('the body page could not be read: by the fine record, near', W(fine=fine(114, 90)), set(), None, 'LOOK TODAY: her lamp answer number is 24 from her door answer number at her fine record of visit 3300'),
+    ('a body page without numbers: by the fine record', W(fine=fine(114, 90)), set(), {'cells': []}, 'LOOK TODAY: her lamp answer number is 24 from her door answer number at her fine record'),
+    ('a body page with broken numbers: by the fine record', W(), set(), {'numbers': [1, 2, 3]}, None),
+    ('a fault comes before a near live lamp', W(fault={'at': 1}), set(), B(114, 100), 'LOOK NOW: her home reports a fault'),
+    ('a new flag comes before a near live lamp', W(flags=[top]), set(), B(114, 100), 'LOOK TODAY: her window shows a flag'),
+]
+for name, w, known, body, want in live:
+    got = tw.look(w, known, body)
+    ok = (got is None) if want is None else (got is not None and got.startswith(want))
+    bad += 0 if ok else 1
+    print('ok ' if ok else 'NO ', name, '' if ok else '-> ' + repr(got))
+print('live gap in a made-up case:', tw.live_gap(B(120, 61)), '; with no page:', tw.live_gap(None))
+print('ALL %d OK' % (len(cases) + len(live)) if bad == 0 else '%d FAILED' % bad)
 print('door number less lamp number in the made-up quiet case:', tw.lamp_gap(W()))

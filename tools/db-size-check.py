@@ -53,3 +53,27 @@ if pct >= WARN_AT:
     notify("Database disk filling", f"{pct:.0%} of 8 GB used. Biggest: {top[:80]}")
 elif os.path.exists(ALERT):
     os.remove(ALERT)
+
+# 11/30/2026: file storage too (Pro includes 100 GB; the off-MSI backup lives here). Warn at 85 GB.
+STORE_CAP = 100 * 1000**3
+STORE_WARN = 85 * 1000**3
+STORE_ALERT = os.path.join(X.ROOT, "state", "ALERT-STORAGE.txt")
+try:
+    rows = X.sb(env, "POST", "rpc/storage_size_report", {})
+    total = sum(int(b["bytes"]) for b in rows)
+    biggest = ", ".join(f"{b['bucket_id']} {int(b['bytes'])/1e9:.1f}GB" for b in rows[:3])
+    sline = f"{now} | storage {total/1e9:.1f} GB of 100 GB | {biggest}"
+    with open(LOG, "a", encoding="utf-8") as fh:
+        fh.write(sline + "\n")
+    print(sline)
+    if total >= STORE_WARN:
+        with open(STORE_ALERT, "w", encoding="utf-8") as fh:
+            fh.write(f"SUPABASE FILE STORAGE {total/1e9:.1f} GB of 100 GB as of {now}.\n{sline}\n"
+                     "Biggest is usually msi-backups (offsite_backup.py). Options: let retired blobs expire (30 days), "
+                     "trim what the backup sets include, or buy more (about $0.021 per GB-month; spend cap is ON).\n")
+        notify("Supabase storage filling", f"{total/1e9:.0f} of 100 GB used. Biggest: {biggest[:80]}")
+    elif os.path.exists(STORE_ALERT):
+        os.remove(STORE_ALERT)
+except Exception as e:
+    with open(LOG, "a", encoding="utf-8") as fh:
+        fh.write(f"{now} | storage check failed: {str(e)[:120]}\n")
