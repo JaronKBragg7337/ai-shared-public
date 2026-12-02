@@ -98,6 +98,10 @@ try {
     } catch { Say "full-quality time check skipped: $($_.Exception.Message)" }
   }
   $env:EP_DIR = $Out; if ($Fast -or (Get-Date).Hour -ge 6 -or ((Get-Date).Hour -eq 5 -and (Get-Date).Minute -ge 15)) { $env:EP_SPATIAL = "1"; $env:EP_TEMPORAL = "1"; Say "FAST render (deadline rule)" } else { $env:EP_SPATIAL = "2"; $env:EP_TEMPORAL = "4" }; $env:NEWS_REIMPORT = "0"; $env:NEWS_VEX_LEVELS = ""
+  # 12/1: clear a stale zen server before the FIRST launch too. The retry always did this (line ~148) and always worked, while
+  # the first launch hung on 'Waiting for ZenServer' every night 11/24-12/1, so every show was the fast re-render.
+  $staleZen = @(Get-Process zenserver -ErrorAction SilentlyContinue)
+  if ($staleZen.Count -gt 0) { $staleZen | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 5; Say "cleared a stale zen server before the first launch ($($staleZen.Count))" }
   $p = Start-Process $UE -ArgumentList "`"C:\Users\lilli\Projects\necklace-unreal\NecklaceFilm.uproject`" -ExecCmds=`"py C:/Users/lilli/Projects/necklace-unreal/episode_render.py`"" -PassThru
   # deadline rule by PACE (10/19: a 29-min show at full quality from 4:03 was heading for ~8:15). Every 5 min project the finish;
   # if the full-quality render would end after 7:15 AM, stop it - the fast retry below re-films it (~5x quicker).

@@ -17,7 +17,9 @@ DOOR, LAMP = 1, 2
 d = lambda r, x: r['after'][x][2] - r['before'][x][2]
 gap = lambda r: r['after'][DOOR][0] - r['after'][LAMP][1]
 
-for day in (1, 2, 3):
+DAYS = range(1, (rows[-1]['visit'] - 1) // 2000 + 2)       # every day in the trace; the last one may be a part of a day
+spread = lambda r: max(r['after'][x][1] - r['after'][x][0] for x in range(8))
+for day in DAYS:
     rs = [r for r in rows if (day - 1) * 2000 < r['visit'] <= day * 2000]
     if not rs: continue
     print('\n======== day %d: visits %d to %d (%d)' % (day, rs[0]['visit'], rs[-1]['visit'], len(rs)))
@@ -63,9 +65,21 @@ for day in (1, 2, 3):
     print('  hardest visits (most over the fewest):')
     for r in sorted(rs, key=lambda r: -(r['H'] - r['F']))[:5]:
         print('    visit %5d room %5d v%d %-7s n=%d flips %2d (fewest %d, careful %.1f) touches %2d %s' % (r['visit'], r['room'], r['version'], r['kind'], r['n'], r['H'], r['F'], r['C'] or 0, r['touches'], r['feeling']))
+    # E5 at ANY visit: the widest gap between her 18 skin cells on one number (the design's line is 8: 9 would miss it)
+    w = max(rs, key=spread)
+    wx = max(range(8), key=lambda x: w['after'][x][1] - w['after'][x][0])
+    print('  widest gap between her skin cells on one number at ANY visit: %d (%s, visit %d); visits with a gap of 7: %d, of 8: %d, of 9 or more: %d' % (
+        spread(w), NAMES[wx], w['visit'], sum(1 for r in rs if spread(r) == 7), sum(1 for r in rs if spread(r) == 8), sum(1 for r in rs if spread(r) >= 9)))
+    # her numbers at an end (127 or -127): since Monday 11/30/2026 her door answer number rests at the top
+    for x in range(8):
+        top = [r for r in rs if r['after'][x][1] >= 127 or r['after'][x][0] <= -127]
+        if top:
+            allin = sum(1 for r in rs if r['after'][x][0] >= 127 or r['after'][x][1] <= -127)
+            print('  %s at an end: a cell at 127 or -127 after %d visits of the day (first: visit %d); all 18 cells there after %d; lowest cell of the day %d' % (
+                NAMES[x], len(top), top[0]['visit'], allin, min(r['after'][x][0] for r in rs)))
 
 # the gap at each hundred of day 2, against the smallest inside that hundred
-print('\n======== door least less lamp most: at each fine record of day 2 and 3, and the smallest inside the hundred before it')
+print('\n======== door least less lamp most: at each fine record from day 2 on, and the smallest inside the hundred before it')
 for a in range(2000, rows[-1]['visit'], 100):
     rs = [r for r in rows if a < r['visit'] <= a + 100]
     if len(rs) < 100: continue
@@ -77,7 +91,7 @@ D = 'C:/Users/lilli/Projects/creature-second-data'
 fine = []
 for f in sorted(glob.glob(D + '/exports/record/*.json')):
     fine += json.load(io.open(f, encoding='utf-8')).get('fine', [])
-for day in (1, 2, 3):
+for day in DAYS:
     fs = [f for f in fine if (day - 1) * 2000 < f['visit'] <= day * 2000]
     if fs:
         w = max(fs, key=lambda f: max(l['gap'] for l in f['links']))

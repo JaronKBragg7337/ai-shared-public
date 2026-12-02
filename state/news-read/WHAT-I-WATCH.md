@@ -6,5 +6,6 @@ Also read Link's X digest for the same day: research/ai-x-watch/DATE.md (written
 2. Outages, hacks, policy changes at our providers: Cloudflare, Vercel, Supabase, GitHub, Polymarket US (DOWN since 10/28, info only, never restart), Grok Bot, Apple/Google stores, Chime.
 3. Law/policy that touches the LLC, AI use, prediction markets, or his app plans.
 4. Fort Wayne / Indiana weather and anything big for his roofing days (heat, storms, rain).
+4b. Gas prices (Jaron 12/1/2026: "Now that her and I drive that matters"). Flag a real move in US or Indiana gas prices, like the 12/1 oil jump (+4.8% Brent), in one line.
 5. Big events he'd want flagged (hurricanes, outbreaks, wars widening) - one line, no drama.
 Trade ideas: kept out of this note by choice (facts over opinions, so the twins' reads stay their own). Not a rule - the twins may get info from Claude. Decided 10/8: the daily episode is not sent to them (their usage is for making money).

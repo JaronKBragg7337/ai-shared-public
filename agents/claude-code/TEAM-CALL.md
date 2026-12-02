@@ -55,6 +55,7 @@ but not save to it. So the warm-up comes first, then the paste-ready task. Plan 
 ## Jaron's Layer-Cancel-Merge method (11/30/2026)
 When Jaron brings two systems to combine, a stuck problem, or asks "how would I think about this", run his method and check
 the mechanism library first.
+- **Weight it right (Jaron 11/30/2026 11:55 PM): it's one data point, not law.** Use only the steps and pieces that help. His own work is weighed like any source, and an outside answer can win. Don't force an answer to sound like him.
 - **The method:** `research/jaron-method/METHOD.md` (his words, the steps, the output template). Give it to a crew seat with
   `python tools/team_ask.py <seat> <prompt_file> <out_file> --method`: this puts METHOD.md plus the library's best-matching
   records (for the prompt's first 200 characters) in front of the prompt. The exact prompt sent is saved as

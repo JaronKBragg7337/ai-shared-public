@@ -13,6 +13,12 @@ said can also be something that has to be changed later cause it might also be a
 
 **The name** "Layer-Cancel-Merge" is the team's label, not his. If he names it, use his name.
 
+**How much weight it carries (Jaron, Mon 11/30/2026, 11:55 PM):** "treating the whole thing as important for everything even for my own stuff won't always work. Sometimes it's only pieces of my stuff. Sometimes it's not my stuff at all cause I'm still learning... just like training data you're trained on with all the perspectives you get from the millions of things you can reason with... it's just another data point."
+- This method is **one lens among many**, not the way to think and not a rule. Use the steps that help the problem in front of you and skip the rest.
+- His own past work (repos, ledger, this file) is **a data point, not law**, just like the book (11/30). Sometimes only a piece of it fits, sometimes none of it does, and an outside answer can be better. Weigh his ideas like any other source: by how well they match reality.
+- Don't force a merge or a "flaw flip" so that an answer *looks* like his. Sounding like Jaron is not the goal. A better answer is.
+- **Many influences, not one origin (12/1/2026):** the method itself came from many people (Anthony, Adam Grant, Musk, Tesla, Fink, Lanier, his family, his music circle...), each contributing one piece. See `2026-12-01-influences.md`. Use people the way the method uses systems: keep the piece that works, without adopting the whole person.
+
 **Tags used here:** every outside fact carries one.
 - **CONFIRMED** = an AI saw a source (linked).
 - **NOT ESTABLISHED** = no source seen, or the source doesn't settle it. That means unknown, not impossible.
@@ -452,6 +458,18 @@ under github.com/JaronKBragg7337 (local clones: `projects/accumulation-sort/clon
 | The Live-Reference Principle (`JaronKBragg7337/live-reference-principle`) | 5/28/2026 | A constraint is only valid while it stays connected to the real conditions it points at; a frozen one becomes "a gesture shaped like the rule". | **Step 9**, the feasibility and reality check: every number is a live read with a date (M-0011). |
 | Summary-Of-repos-Memory-linker (`JaronKBragg7337/Summary-Of-repos-Memory-linker`) | 7/12/2026 | A verified map of all his repos for AIs (`repos.json`, `summaries/`), checked "from fresh clones and direct live-system checks... not by trusting READMEs". | **Steps 1 and 5:** look for a system or a piece he already built before inventing one. It is a 7/12 snapshot, so by Live-Reference re-read the live repo before leaning on it. |
 | Emergence Forge (`JaronKBragg7337/Emergence-Forge-By-GPT-5.6-Luna`) | 7/22/2026 | A discovery lab for patterns that are measurable and reproducible; "The lab never treats an unobserved result as impossible." | **Steps 9-10:** C and every held piece stay a conjecture until a counterexample, redundancy, a known result, or enough real tests (M-0048). "Numerical values may not be invented as if they were measurements." Earn complexity only after the measurements work. |
+
+**Inside AI-Shared (what the team already built for this; use these, don't duplicate them):**
+
+| File | What it holds | How it joins the method |
+|---|---|---|
+| `projects/principles/LEDGER.md` | about 200 principles (P-numbers), each with the moment it came from | The main record of what he has worked out. A mechanism record that comes from a principle cites its P-number. A new principle goes in the ledger, not here. |
+| `research/how-ideas-form/LOG.md` (since 11/16) | the spark log: what came right BEFORE each idea connected (frost, the tri-star cart wheel, the GPS drift under a bridge...) | Same purpose as this method: teach the WAY ideas connect, not his conclusions. When the method produces a real connection, log the spark there too. |
+| `projects/principles/sources/2026-10-26-chatgpt-systems-thinking.md` | his 10/26 systems-thinking talk with ChatGPT | An earlier, longer source for the same way of thinking. |
+| `research/FOG-AND-CREATIVITY.md` (11/6) | his idea that stress "fogs" creativity, with a test | When the method gets used matters too: clear weeks produce more. |
+| `research/connections-desk/` | the design for a desk that analyzes how world events connect | The same connect-the-pieces process, applied to the news. |
+| `projects/strategy/SYSTEM-FOR-OTHERS.md` | the kit for other people's AI teams, including the spark catcher | Where this method would ship to others someday. |
+| `research/jaron-calls.md` | his calls on world events, with dates | Real examples of him weighing claims, kept so they can be checked later. |
 
 Library records drawn from these tools on 11/30: M-0046 ("What changed?"), M-0047 (Break the Invention), M-0048 (the four
 exits), M-0049 (defaults are not limits). Already in the library before v2: M-0005 (false bottom), M-0010 (maker + breaker),

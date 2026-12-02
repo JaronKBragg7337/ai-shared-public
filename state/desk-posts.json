@@ -1,67 +1,5 @@
 {
  "_last_desk": "watchdesk",
- "2026-11-23": {
-  "libya": {
-   "desk": "firstlight",
-   "at": "2026-11-23 07:05"
-  },
-  "ukraine": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 08:05"
-  },
-  "gulf": {
-   "desk": "firstlight",
-   "at": "2026-11-23 09:05"
-  },
-  "politics": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 10:05"
-  },
-  "israel": {
-   "desk": "firstlight",
-   "at": "2026-11-23 11:05"
-  },
-  "ice": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 12:05"
-  },
-  "markets": {
-   "desk": "wiredesk",
-   "at": "2026-11-23 13:05"
-  },
-  "cyber": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 14:05"
-  },
-  "ai": {
-   "desk": "wiredesk",
-   "at": "2026-11-23 15:05"
-  },
-  "iowa": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 16:05"
-  },
-  "disasters": {
-   "desk": "firstlight",
-   "at": "2026-11-23 17:05"
-  },
-  "climate": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 18:05"
-  },
-  "europe": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 19:05"
-  },
-  "weather": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 20:05"
-  },
-  "health": {
-   "desk": "watchdesk",
-   "at": "2026-11-23 21:05"
-  }
- },
  "2026-11-24": {
   "nvidia": {
    "desk": "wiredesk",
@@ -490,6 +428,68 @@
   "quick": {
    "desk": "watchdesk",
    "at": "2026-11-30 20:05"
+  }
+ },
+ "2026-12-01": {
+  "kim": {
+   "desk": "firstlight",
+   "at": "2026-12-01 07:05"
+  },
+  "canada": {
+   "desk": "wiredesk",
+   "at": "2026-12-01 08:05"
+  },
+  "hasan": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 09:05"
+  },
+  "tech": {
+   "desk": "wiredesk",
+   "at": "2026-12-01 10:05"
+  },
+  "iran": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 11:05"
+  },
+  "markets": {
+   "desk": "wiredesk",
+   "at": "2026-12-01 12:05"
+  },
+  "gulf": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 13:05"
+  },
+  "gaza": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 14:05"
+  },
+  "ukraine": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 15:05"
+  },
+  "europe": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 16:05"
+  },
+  "hasansyria": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 17:05"
+  },
+  "uspol": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 18:05"
+  },
+  "weather": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 19:05"
+  },
+  "sports": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 20:05"
+  },
+  "health": {
+   "desk": "watchdesk",
+   "at": "2026-12-01 21:05"
   }
  }
 }

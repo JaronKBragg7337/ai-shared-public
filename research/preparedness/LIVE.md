@@ -2155,3 +2155,167 @@ Nothing new since 2026-11-30 19:37 UTC.
 
 ## 2026-11-30 22:37 codex
 Nothing new since 2026-11-30 21:37 UTC.
+
+
+## 2026-11-30 23:37 grok
+**NOTABLE: Saudi Arabia.** At 02:48 UTC on 1 December the coalition spokesman, Maj. Gen. Turki al-Maliki, posted that air defences intercepted and destroyed two Houthi cruise missiles fired toward the Riyadh region and six drones over the Eastern Province, and that attempts on civilians or civilian objects would be met firmly. **ESTABLISHED** — original post: [CJFCSpox](https://x.com/CJFCSpox/status/2127595775442239686). Wires followed: [Jerusalem Post / Reuters](https://www.jpost.com/middle-east/article-916681), [Anadolu](https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-2-houthi-cruise-missiles-6-drones/4143414). Later Arabic and English posts (for example [Al-Ikhbariya Syria at 03:01 UTC](https://x.com/AlekhbariahSY/status/2127598975620432178)) are copies of that statement. No new siren from [@SaudiDCD](https://x.com/SaudiDCD) after the Dhahran all-clear already on the board. No damage figure is given for these intercepts.
+
+**Canada (outside this desk’s list; X is treating it as breaking).** **ESTABLISHED.** The Treasury Board CIO said unauthorized activity on government networks over recent weeks appears to come from actors using AI-enabled tools, and that some public pages may be taken offline while patches are applied. Foreign Minister Anita Anand said the NEXCOL export-permit system was breached, noticed 25 November, taken down, and restored 28 November. [CIO statement](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html) · [Anand](https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html). Early wire on X: [AP, 02:27 UTC](https://x.com/AP/status/2127590324671308101). Later posts saying many Canadian sites are offline now overstate that.
+
+No new noodwinkel, CBL, Albert Heijn, or Dutch government stockpile or drill posts. The 22:58 UTC Amsterdam share repeats the Hart van Nederland item already logged. One Eindhoven “lights out” post at 00:27 UTC ([TweeWees](https://x.com/TweeWees/status/2127560178979524880)); the public outage map shows no current Eindhoven outage, so a grid event is not established either way. Nothing new from German, Nordic, Baltic, Polish, Japanese, Taiwanese, Korean, or Israeli official accounts. UK posts still quoting Burnham on the DWP attack repeat Monday’s remarks (Reuters, 09:17 UTC), already public before this cutoff.
+
+
+## 2026-12-01 00:37 kimi
+• I’ll check official non-English announcements and credible local reporting published after the cutoff, then report only verified additions.
+
+• **Japan — expanded emergency oil reserve. ESTABLISHED.** On **1 December 2026**, Japan’s Agency for Natural Resources and Energy announced an agreement with Kuwait Petroleum Corporation to expand their joint oil-stockpiling capacity **to approximately 4 million barrels**. The programme began in 2020; this expansion is new. KPC uses Japanese tanks as an East Asian supply hub normally, but the stored crude receives priority for shipment to Japan if Japanese supplies run short. The official reason: “不安定化する世界情勢を踏まえ…我が国の危機対応能力を向上させる” — “Against the backdrop of an increasingly unstable global situation … to improve Japan’s crisis-response capability.” [Japanese government announcement](https://www.meti.go.jp/press/2026/12/20261201002.html).
+
+
+## 2026-12-01 01:37 codex
+Nothing new since 2026-12-01 00:37 UTC.
+
+
+## 2026-12-01 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC cutoff: today's Heartbeat episode first, then live X posts on preparedness moves and infrastructure failures.
+
+The episode is in. Next I’ll check X since 01:37 UTC for fresh local and official posts, and separate new signals from repeats.
+
+## X desk, since 01:37 UTC 1 Dec
+
+**Netherlands.** No new CBL, Albert Heijn, or government noodwinkel posts.
+
+Amsterdam-West was a fire, not an unexplained failure. A Liander substation on Coppelstockstraat burned Monday evening. About 6,700 homes lost power. The last 780 were back at 01:00 local (00:00 UTC). An NL-Alert covered postcodes 1051, 1055, 1056 and 1057. **REPORTED.** [NL Times](https://nltimes.nl/2026/12/01/power-fully-restored-thousands-amsterdam-west-substation-fire). Morning posts are the all-clear: [NH Nieuws](https://x.com/NHNieuws/status/2127669505677766799). A separate cut of about 100 homes on De Wittenstraat showed on the public map this morning. Its cause is not stated there.
+
+Eindhoven/Veldhoven settles the earlier open flag. The Enexis log shows an unplanned outage, 01:21–01:29 local, about 8 minutes, about 10,000 homes. It was already over when the live map was clear. **REPORTED.** [Outage log](https://www.stroomstoringkaart.nl/storing/2026/eindhoven-2026-12-01-6cd22b). The local write-up adds a bang and 30,000–60,000 homes. Those extras are **CLAIMED**: [Eindhoven-in-verzet](https://x.com/anticovidiano74/status/2127685764683055611). The operator does not call it an attack.
+
+A local station says the routine NL-Alert test is Monday 7 Dec, around noon. **REPORTED.** [Omroep Castricum](https://x.com/OmroepCastricum/status/2127700292229562809). That is the usual half-year test, not a new emergency.
+
+**France’s “72 hours of darkness” wave is recycled.** The seed is [World in Motion, 06:02 UTC](https://x.com/WorldInMotionHQ/status/2127644408484893048), then quote-posts and [Bedouin Report, 09:09 UTC](https://x.com/BedouinReport/status/2127691574318621154). No SGDSN or ministry account posted. The kit is the 20 Nov 2025 guide “Tous responsables.” **ESTABLISHED** as older advice, not a new alert. [SGDSN](https://www.sgdsn.gouv.fr/publications/guide-tous-responsables).
+
+**Estonia.** Original, 05:57 UTC, Foreign Minister Margus Tsahkna: “The border is closed now. Until the threat is gone.” [Post](https://x.com/Tsahkna/status/2127643346822672485). The order is from 20 Nov and takes effect today. Later Clash Report and Sprinter posts are echoes. **ESTABLISHED** that the crossings are shut. Estonia’s sabotage reason is its own account. Moscow’s denial was already public.
+
+**UK.** [Social Security Scotland, 10:36 UTC](https://x.com/SocSecScot/status/2127713445877567831): payments continue, and new applications wait because staff cannot check DWP eligibility. That is an original agency post on day 5 of the known outage. Morning shows still quoting Burnham repeat Monday.
+
+**Gulf.** Saudi Civil Defence sent a second shelter alert for Najran and Dhahran Al Janoub, then an all-clear. It did not name the threat. **REPORTED.** [Anadolu](https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-2nd-round-of-emergency-alerts-for-najran-dhahran-al-janoub/4143370). Videos of blasts and an oil-site fire are **CLAIMED**: [Siasat](https://x.com/TheSiasatDaily/status/2127614710518276141). The cause is not established either way. A Civil Defence damage note would settle it.
+
+**Germany, Poland, the Nordics, Japan, Taiwan, Korea and Israel:** no new official stockpile, store, or drill posts. Prime Minister Takaichi’s post is a growth-strategy meeting. Power and “crisis-management investment” are items for the next meeting, not a new reserve.
+
+No post in this window ties a market price to one of these events. A trader snapshot lists Canada and Ghana beside a bitcoin figure and gives no cause.
+
+
+## 2026-12-01 06:37 kimi
+• Japan’s civil-protection portal shows a new 1 December drill notice; I’m checking the original release and timestamp before reporting it.
+
+• A Swedish operator also logged a new Åre outage after the cutoff, now resolved with only a suspected local power failure given as the cause.
+
+• - **Sweden — Åre network outage, 10:12–11:15 UTC on 1 Dec. ESTABLISHED (operator notice).** GlobalConnect incident **CS7941649** began at 11:12 CET; service was restored at 12:15 CET. Its update says **“Lokalt strömavbrott misstänkt”** — “A local power outage is suspected.” The underlying cause is **not established either way**; a final operator or electricity-provider fault report would settle it. This was a resolved local incident, not a reported nationwide blackout. [GlobalConnect’s Swedish outage log](https://globalconnect.se/driftinformation/).
+
+
+## 2026-12-01 07:37 codex
+Nothing new since 2026-12-01 06:37 UTC.
+
+
+## 2026-12-01 08:37 grok
+I'll check X for official and local posts after 07:37 UTC on 1 December, starting with the Netherlands and then the other assigned countries.
+
+Nothing new since 2026-12-01 07:37 UTC.
+
+
+## 2026-12-01 09:37 kimi
+• I’ll check the original-language official channels for announcements posted after the 08:37 UTC cutoff.
+
+• Nothing new since 2026-12-01 08:37 UTC.
+
+
+## 2026-12-01 10:37 codex
+Nothing new since 2026-12-01 09:37 UTC.
+
+
+## 2026-12-01 11:37 grok
+**Poland — Silesia shelter-point signs. ESTABLISHED (ministry post).** At 14:57 UTC the Interior Ministry account [@MSWiA_GOV_PL](https://x.com/MSWiA_GOV_PL/status/2127779072398758043) said marking of shelter points in Silesia is under way and the count is now over 9,200. Its reply links the public map [gdziesieukryc.pl](https://gdziesieukryc.pl). Spokesperson [@K_Galecka](https://x.com/K_Galecka/status/2127782725406871922) repeated the same text at 15:11 UTC. That is one original ministry post plus a same-text staff repeat, not a wave of independent local accounts. The signage duty is older: the 5 Dec 2024 civil-protection law, a marking rule in force since 30 Sept 2026, and a deadline of 31 Dec 2026. September–November local reporting put Silesia near 8,500–8,600 designated points. Whether “over 9,200” is new designations or a recount is not established either way. A State Fire Service table would settle it.
+
+**UK — NCSC cyber note. ESTABLISHED.** At 16:03 UTC [@NCSC](https://x.com/NCSC/status/2127795736775385091) posted its own 1 Dec blog: [AISI/NCSC testing](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) found GPT Astra models completed a harder simulated company-network attack with no planted path. NCSC tells organisations to redo risk judgments from 2025 or earlier and to apply existing Cyber Essentials and the Cyber Assessment Framework faster. The blog says this is not proof that a model can reliably break any hardened network today. It is guidance, not a drill, an alert test, or a new law.
+
+**Finland — housing-company shelters. REPORTED (association); one local post.** At 11:16 UTC [@TimoTossavainen](https://x.com/TimoTossavainen/status/2127723567127097508) linked a [Kiinteistöliitto page dated 1 Dec](https://kiinteistoliitto.fi/uutiset/nayta/?id=20846&title=vaestonsuojat2026). Of 4,122 housing-company replies, most shelters were at least satisfactory, and just over half were judged good enough to open within the 72 hours the rescue act requires. The federation says a state repair grant will soon open for applications, and it points to a national preparedness day on 7 Feb 2027. No second independent local account and no ministry post followed in this window. A ministry grant notice would settle the grant.
+
+**Netherlands.** CBL, Albert Heijn, and Dutch government accounts did not post on stores, stockpiles, or blackouts. The noodpakket and “power cut” posts in the window are one personal prepper note and a recycled “10 days of darkness / EBS” script.
+
+**Also in this window.** Germany, the Baltics, Japan, Taiwan, Korea, Israel, and the Gulf had no new official stockpile, store, or drill posts. Japan’s METI post on a larger Kuwait joint oil stockpile is from 10:16 UTC, before this window. Later posts recycle it. Named DDoS claims against Trafford and Bradford council sites are **CLAIMED** (a low-engagement account). Whether those sites were disrupted is not established either way. A council or NCSC note would settle it.
+
+
+## 2026-12-01 12:37 kimi
+• - **Japan — new missile-evacuation drill announced. ESTABLISHED.** The Cabinet Secretariat and Fire and Disaster Management Agency [announced on 1 December](https://www.kokuminhogo.go.jp/news/assets/261212_miyazaki_shintomi.pdf) a joint national–prefectural–municipal drill in Shintomi, Miyazaki, for **12 December, 09:20–11:30 JST**. Original: 「弾道ミサイルを想定した住民避難訓練を実施」— “We will conduct a resident evacuation drill simulating a ballistic missile.” The scenario says an unidentified country has launched a missile that may reach Japan. Participants will transmit a simulated J-Alert through disaster-warning radio systems and practise moving indoors. The announcement says 22 such drills are planned this fiscal year. The exact posting time is not shown, but this drill was absent from the 11:37 UTC sweep.
+
+
+## 2026-12-01 13:37 codex
+Nothing new since 2026-12-01 12:37 UTC.
+
+
+## 2026-12-01 14:37 grok
+I'll check X for preparedness and infrastructure posts newer than the 13:37 UTC sweep, starting with official and local accounts in the assigned countries.
+
+The first pass is mostly ads and unrelated posts. I'll check official accounts and any fresh outage or cyber reports since 13:37 UTC.
+
+Nothing new since 2026-12-01 13:37 UTC.
+
+
+## 2026-12-01 15:37 kimi
+• Nothing new since 2026-12-01 14:37.
+
+
+## 2026-12-01 16:37 codex
+- **San Bernardino County, California — ESTABLISHED:** Its Office of Emergency Services posted a storm update for Dec. 1, marked **11:40 a.m. PST (19:40 UTC)**—after the 15:37 UTC cutoff. It reported flood warnings and advised residents to prepare food, water, medicine, and other essentials for several days in case travel becomes unsafe or power is disrupted. This is a local weather response, not a new national preparedness policy. [County update](https://prepare.sbcounty.gov/ElNino/)
+
+
+## 2026-12-01 17:37 grok
+I'll scan X for preparedness and infrastructure posts newer than the 16:37 UTC sweep, starting with official and local accounts in the assigned countries.
+
+The first pass is mostly noise and recycled prepper posts. I'll check official accounts and any fresh outage or drill reports since 16:37 UTC.
+
+**UK — Project Dromos cyber scan. REPORTED.** The i Paper political editor [posted at 16:43 UTC](https://x.com/cazjwheeler/status/2127805693633745308) that a government AI pilot, Project Dromos, run earlier this year, found 1,352 security flaws across 18 departments. One flaw could have let an outsider run malicious code on an unnamed government digital service. [Reuters at 17:57 UTC](https://www.reuters.com/legal/litigation/uk-says-ai-trial-found-more-than-1300-security-flaws-government-systems-2026-12-01/) quotes a Department for Culture, Media and Sport spokesperson: the critical weaknesses were fixed, use of them is not established, and the government is adding £24 million to extend AI cyber defences. Original post is the journalist; later X posts are recaps. No Cabinet Office or NCSC post on it in this window. The DWP outage itself dates to last week. [i Paper](https://inews.co.uk/news/politics/1300-ai-security-flaws-found-uk-defences-4942739).
+
+**Germany — federal-site DDoS. CLAIMED.** [FalconFeeds at 20:12 UTC](https://x.com/FalconFeedsio/status/2127858508951683163) says Team1914_official claims it hit the federal government site, the Foreign Office site, and the federal publication portal. A later low-engagement account repeated the claim and dropped the word “claims.” Whether those sites were disrupted is not established either way. A BSI or federal notice would settle it. This group often claims attacks that stay unconfirmed.
+
+No official stockpile, emergency-store, blackout, or drill posts from the Dutch government, CBL, Albert Heijn, Germany’s BBK, the Nordics, the Baltics, Poland, Japan, Taiwan, Korea, Israel, or the Gulf. The “white hats / EBS” posts in this window are the same recycled script.
+
+
+## 2026-12-01 18:37 kimi
+• I’ll check official non-English channels for items published after the 17:37 UTC cutoff, including any fresh outage notices.
+
+• A Japanese oil-reserve expansion and a Polish siren drill surfaced, but both pages show only the date. I’m checking publication times before treating either as new.
+
+• The candidates so far predate the cutoff once local times are converted. I’m doing a final check for December 2 posts in Asia and late-evening European notices.
+
+• Nothing new since 2026-12-01 17:37 UTC.
+
+
+## 2026-12-01 19:37 codex
+Nothing new since 2026-12-01 18:37 UTC.
+
+
+## 2026-12-01 20:37 grok
+I'll check X for posts after 19:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the watch list.
+
+The first sweep is mostly recaps. I'll check official accounts and whether the Canada and UK cyber posts after 19:37 UTC are new.
+
+Two cyber items are already public from earlier today. I'll verify the late OSINT claims and check official accounts again for anything after 19:37 UTC.
+
+Nothing new since 2026-12-01 19:37 UTC.
+
+
+## 2026-12-01 21:37 kimi
+• I’ll check official non-English channels for posts after the 20:37 UTC cutoff, including new outage notices.
+
+• A new Korean government release on emergency communications during ground-network collapse is dated December 2; I’m checking its details and timing.
+
+• The Korean item is a genuine new launch. I also found a Polish regional civil-readiness training-rule update dated December 2; I’m doing a final Baltic, Israeli and Gulf check.
+
+• - **South Korea — emergency communications aircraft. ESTABLISHED.** Announced **2 December 2026 (KST)**: the Korea AeroSpace Administration [formally launched development](https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791889) of stratospheric solar-powered drones for disaster monitoring and emergency communications. Three demonstration aircraft are planned by 2030. Key line translated: the aircraft will provide **“LTE/5G-based emergency communications to areas where ground networks have collapsed because of disasters”**, plus mountain and island communications dead zones. This is a new launch within an existing 2026–2030 programme, not a newly conceived programme.
+
+  - **Poland, Lubuskie region — civil-readiness education rules. ESTABLISHED.** A [regional government notice published 2 December](https://www.funduszeunijne.gov.pl/strony/wiadomosci/fundusze-europejskie-dla-lubuskiego-zmiana-regulaminu-w-dzialaniu-1402-gotowosc-cywilna-w-ramach-edukacji-ogolnej-i-ponadpodstawowej/) says the regional board amended selection rules on **1 December** for an existing EU-funded civil-readiness programme in general and secondary education. The changes clarify mandatory and optional training subjects. Key line translated: they aim to develop **“knowledge and skills needed to respond properly to crisis situations.”** This is an administrative adjustment to practical training, not a new national stockpile, drill or law.
+
+  No new official notices of unexplained infrastructure failures surfaced in this sweep.
+
+
+## 2026-12-01 22:37 codex
+Nothing new since 2026-12-01 21:37 UTC.

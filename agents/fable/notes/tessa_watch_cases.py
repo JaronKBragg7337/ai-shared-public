@@ -73,6 +73,20 @@ for name, w, known, body, want in live:
     ok = (got is None) if want is None else (got is not None and got.startswith(want))
     bad += 0 if ok else 1
     print('ok ' if ok else 'NO ', name, '' if ok else '-> ' + repr(got))
+# another line (--lamp-line), set Tuesday 12/1/2026 after the two came to 31
+other = [
+    ('line 20: live 31 apart is quiet', W(), set(), B(125, 94), 20, None),
+    ('line 20: live 21 apart is quiet', W(), set(), B(125, 104), 20, None),
+    ('line 20: live 20 apart: look', W(), set(), B(125, 105), 20, 'LOOK TODAY: her lamp answer number is 20 from her door answer number now (the line is 20'),
+    ('line 20: no body page, fine record 24 apart: quiet', W(fine=fine(114, 90)), set(), None, 20, None),
+    ('line 20: no body page, fine record 14 apart: look', W(fine=fine(114, 100)), set(), None, 20, 'LOOK TODAY: her lamp answer number is 14 from her door answer number at her fine record'),
+    ('line 20: a fault still comes first', W(fault={'at': 1}), set(), B(125, 120), 20, 'LOOK NOW: her home reports a fault'),
+]
+for name, w, known, body, line, want in other:
+    got = tw.look(w, known, body, line)
+    ok = (got is None) if want is None else (got is not None and got.startswith(want))
+    bad += 0 if ok else 1
+    print('ok ' if ok else 'NO ', name, '' if ok else '-> ' + repr(got))
 print('live gap in a made-up case:', tw.live_gap(B(120, 61)), '; with no page:', tw.live_gap(None))
-print('ALL %d OK' % (len(cases) + len(live)) if bad == 0 else '%d FAILED' % bad)
+print('ALL %d OK' % (len(cases) + len(live) + len(other)) if bad == 0 else '%d FAILED' % bad)
 print('door number less lamp number in the made-up quiet case:', tw.lamp_gap(W()))

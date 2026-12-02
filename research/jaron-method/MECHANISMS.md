@@ -1,6 +1,6 @@
 # Mechanism library (for Jaron's Layer-Cancel-Merge method)
 
-Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-11-30). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
+Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
 
 **What it is:** the shelf for METHOD.md Step 5 (hold pieces that have no use yet) and Step 6 (one system's flaw or waste can be another's input). A TOOL for the AI team's reasoning. **It is NOT training data for any model.**
 
@@ -8,9 +8,9 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-11-30).
 
 **Use it:** `python tools/mechanisms.py search <words>` | `brief <words>` (paste-ready for any AI) | `flaws` | `show M-0002` | `list --layer principle`. Old seed ids (JM-02, M-001) still work with `show`.
 
-**49 records.** By layer: principle 20, mechanism 20, implementation 4, environment 4, time 1. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 27.
+**50 records.** By layer: principle 21, mechanism 20, implementation 4, environment 4, time 1. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 28.
 
-## Principle (20)
+## Principle (21)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-11-30).
 | M-0047 | Break it before reality does: rank the failures and turn them into design requirements | JARON IDEA | Attack the design on purpose, then keep going: 'Do not stop at criticism; convert important failures into design requirements.' 'Preserve the original goal even when the implementation must ... |  |  |
 | M-0048 | Keep it a conjecture until one of four exits | JARON IDEA | Give every held piece and every System C a status with named exits, so nothing gets dropped as 'impossible' or promoted to 'works' without one. Plus its build rule: 'A discovery engine ... |  |  |
 | M-0049 | Defaults are not limits: ship a working default and label it as one | JARON IDEA | Ship a default that works as is, say what it was set for, and leave every piece swappable. That keeps a system open without leaving it undefined. |  |  |
+| M-0050 | The double-check restarts on any find (the fryer rule) | JARON IDEA | A stopping rule for checking: done = one full pass with zero finds, not "looks fine". Plus telling fresh residue from old (time of arrival), which tells you the cause. |  |  |
 
 ## Mechanism (20)
 

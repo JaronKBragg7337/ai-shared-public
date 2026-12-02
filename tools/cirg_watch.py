@@ -20,7 +20,12 @@ def buzz(msg):
 
 def main():
     now = datetime.datetime.now().strftime("%Y-%m-%d %I:%M %p")
-    html = urllib.request.urlopen(urllib.request.Request("https://cirg.org/", headers={"User-Agent": "hb-cirg-watch"}), timeout=30).read().decode("utf-8", "replace")
+    try:
+        html = urllib.request.urlopen(urllib.request.Request("https://cirg.org/", headers={"User-Agent": "hb-cirg-watch"}), timeout=30).read().decode("utf-8", "replace")
+    except Exception as e:   # 12/1: a network blip at 4:45 AM made the task end 1; log it and try again next run
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(f"- {now}: could not reach cirg.org ({str(e)[:80]}); will try next run\n")
+        return
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html)).strip()
     statements = text.split("Statements", 1)[-1].split("Members", 1)[0].strip()
     h = hashlib.sha256(text.encode()).hexdigest()

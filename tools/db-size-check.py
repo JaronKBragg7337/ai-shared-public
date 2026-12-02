@@ -58,12 +58,13 @@ elif os.path.exists(ALERT):
 STORE_CAP = 100 * 1000**3
 STORE_WARN = 85 * 1000**3
 STORE_ALERT = os.path.join(X.ROOT, "state", "ALERT-STORAGE.txt")
+STORE_LOG = os.path.join(X.ROOT, "state", "storage-size.log")
 try:
     rows = X.sb(env, "POST", "rpc/storage_size_report", {})
     total = sum(int(b["bytes"]) for b in rows)
     biggest = ", ".join(f"{b['bucket_id']} {int(b['bytes'])/1e9:.1f}GB" for b in rows[:3])
     sline = f"{now} | storage {total/1e9:.1f} GB of 100 GB | {biggest}"
-    with open(LOG, "a", encoding="utf-8") as fh:
+    with open(STORE_LOG, "a", encoding="utf-8") as fh:   # own log: all_systems_check reads db-size.log's LAST line
         fh.write(sline + "\n")
     print(sline)
     if total >= STORE_WARN:
@@ -75,5 +76,5 @@ try:
     elif os.path.exists(STORE_ALERT):
         os.remove(STORE_ALERT)
 except Exception as e:
-    with open(LOG, "a", encoding="utf-8") as fh:
+    with open(STORE_LOG, "a", encoding="utf-8") as fh:
         fh.write(f"{now} | storage check failed: {str(e)[:120]}\n")

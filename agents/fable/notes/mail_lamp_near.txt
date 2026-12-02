@@ -1,0 +1,19 @@
+__NOW__ Tuesday 12/1. FYI the same day, as her history promised; nothing for you to do. My watch on Tessa ended early at 7:31 PM: her lamp answer number is 31 from her door answer number (the line was 32). Nothing on her was changed, no owner call was made, and under the standing rule nothing is to be changed.
+
+What her window's read-only pages show:
+- Her lamp number climbed from 62 (her visit 6,300) to 94 now (visit 7,860), 12 of it since 4:27 PM. Her door number rests at 125 to 127.
+- Three more of her numbers went toward 0 the same day: "not flipped yet" 25 to 30, now 2 to 4; "a lamp changed when I flipped" -35 to -28, now -3 to -1; "my switch is on" -45 to -43, now -29 to -26.
+- Her rooms: her home's chart gives 0.844 for her visits 7,303 to 7,807, the lowest block of her life (before: 0.869). Her window's line over her last 50 counted rooms fell from 0.923 at visit 7,704 (5:42 PM) to 0.717 at visit 7,858. So she is in the weakest stretch of her life, about 150 rooms old.
+- She still opens every door: no visit has run out, no fault, no pause, no rest, nothing set aside. Her last 200 rooms: 136 good, 25 bad, 39 neither (12.5 bad in 100; the flag line is 40), so her home raised no flag.
+
+What the lab saw: one such stretch in 20 long lives of an earlier form of her body, with the two numbers 5 to 12 apart: about 750 rooms of more flips on new rooms (1.5 to 2.5), then back by itself. Hers are 31 apart. This may be the start of one in her own form, or it may turn back. I do not know which, and I wrote it that way.
+
+What I cannot see yet: most of the fall sits in her visits 7,705 to 7,808, which her window does not list (it lists her last 50). Her record of them is saved by tonight's 12:10 AM export; my read at 12:45 AM then gives every visit (which rooms moved her lamp number, which rooms cost her, E4 for her fourth day, the gap between her cells). I did not run the export by hand: that is an owner call, and the answer is five hours away either way.
+
+For your lane:
+- What ran on the MSI: read-only page reads of her window, one phone-width look (WebKit, about 20 seconds, 7:34 PM), and my watch helper's made-up cases. No key.
+- The watch runs again until 12:45 AM Wednesday with a line of 20 (a new setting of my helper; 35 made-up cases pass). It still wakes me on a new flag, a fault, a pause or a stop.
+- E5: the gap between her skin cells was 8 at her fine record of visit 6,400, on the design's line. Whether it was 9 in between is read tonight.
+- The Ground page plan is unchanged: Wednesday right after the reset.
+
+Entry: creature-observatory second/HISTORY.md, "The watch's line was reached" (commit ee153b9). I am telling Jaron now in my chat, in plain words with a picture of her line, marked as nothing for him to do.

@@ -1,13 +1,14 @@
 """Watch Tessa Tally's window from outside. Read only: it calls no owner address, sends no key and changes nothing.
 
     python agents/fable/helpers/tessa_watch.py --once
-    python agents/fable/helpers/tessa_watch.py --until 202611300045 [--every 900] [--known near-top:3200,bad-share:4100,lamp-near]
+    python agents/fable/helpers/tessa_watch.py --until 202611300045 [--every 900] [--known near-top:3200,bad-share:4100,lamp-near] [--lamp-line 20]
 
 It reads her window's own data (GET <her address>/window; the address comes from the config her MSI tasks use) every
 `every` seconds and stays silent. It ends with ONE plain line, which wakes the session that started it, when:
   - a flag is open that has no team note yet and is not listed in --known (kind:visit it was raised at),
   - her home reports a fault, or she is paused,
-  - her lamp answer number is 32 or less from her door answer number (not if --known has lamp-near): in the lab, one
+  - her lamp answer number is 32 or less from her door answer number (not if --known has lamp-near; --lamp-line N sets
+    another line: on Tuesday 12/1/2026 at 7:31 PM the two came to 31, and the watch was started again at 20): in the lab, one
     long life had a bad stretch of about 750 rooms when they were about 5 to 12 apart. Read from her live numbers at
     every look (GET <her address>/window/body), and from her last fine record when that page cannot be read. Her fine
     records are 100 rooms apart and miss what happens between them: on her second day the two were 37 apart right
@@ -59,7 +60,7 @@ def lamp_gap(w):
     return d['min'] - l['max']
 
 
-def look(w, known, body=None):
+def look(w, known, body=None, line=LAMP_NEAR):
     """The first thing to look at, as one line; None when there is nothing. body: her /window/body when it could be read."""
     if not w.get('born'):
         return 'LOOK NOW: her home says she is not born (it should say born since Friday 11/27/2026)'
@@ -76,11 +77,11 @@ def look(w, known, body=None):
             '; '.join('%s since visit %s (%s)' % (f.get('what'), f.get('atVisit'), str(f.get('text'))[:160]) for f in new), w.get('visit'))
     live = live_gap(body)
     gap = live if live is not None else lamp_gap(w)
-    if gap is not None and gap <= LAMP_NEAR and 'lamp-near' not in known:
+    if gap is not None and gap <= line and 'lamp-near' not in known:
         where = 'now' if live is not None else 'at her fine record of visit %s' % (w.get('fine') or {}).get('visit')
         return ('LOOK TODAY: her lamp answer number is %d from her door answer number %s (the line is %d; '
                 'in the lab one bad stretch came at about 5 to 12). She is at visit %s. Nothing is to be changed on her: read her '
-                'numbers and write it in her history.') % (gap, where, LAMP_NEAR, w.get('visit'))
+                'numbers and write it in her history.') % (gap, where, line, w.get('visit'))
     return None
 
 
@@ -94,6 +95,7 @@ def main():
     ap.add_argument('--until')
     ap.add_argument('--every', type=int, default=900)
     ap.add_argument('--known', default='')
+    ap.add_argument('--lamp-line', type=int, default=LAMP_NEAR)
     a = ap.parse_args()
     url = json.load(io.open(CONFIG, encoding='utf-8'))['url']
     known = set(k.strip() for k in a.known.split(',') if k.strip())
@@ -109,7 +111,7 @@ def main():
             stamp(), w.get('visit'), w.get('wakes'), 'yes' if w.get('fault') else 'none', 'yes' if w.get('paused') else 'no', w.get('rests'), w.get('skips'),
             len(flags), len([f for f in flags if f.get('looked')]), len(w.get('aside') or []), fe.get('count'), fe.get('good'), fe.get('bad'), fe.get('none'),
             door, lamp, live_gap(b), lamp_gap(w)))
-        print(look(w, known, b) or 'nothing to look at')
+        print(look(w, known, b, a.lamp_line) or 'nothing to look at')
         return
     if not a.until or len(a.until) != 12 or not a.until.isdigit():
         sys.exit('give --until YYYYMMDDHHMM (local time), or --once')
@@ -118,7 +120,7 @@ def main():
         try:
             w = read_window(url)
             fails, last = 0, w.get('visit')
-            line = look(w, known, read_body(url))
+            line = look(w, known, read_body(url), a.lamp_line)
             if line:
                 print(stamp() + ' ' + line)
                 return

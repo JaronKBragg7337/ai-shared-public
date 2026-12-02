@@ -91,3 +91,7 @@ All PROPOSED unless marked. (1) Code-trap: 2FA codes going to devices the owner 
 
 ## Why now (Jaron's big plan, restated 11/18 4:40 PM, his words: "my brain's big plan... bring the AI future")
 The 2020 pattern: an everything-crash, then rescue money, then a creation boom (people with time and checks started channels and businesses). He expects AI/robotics job displacement to produce the same kind of moment: lots of people with time who need a way to earn. The kit (a company from a phone, run by an AI team) is built AHEAD of that wave, not after it. Grok's numbers on the 2021 rebound (S&P +27% with 70 record days, Bitcoin ~$69K, oil +55%, gold flat) match the record. Open difference: in 2020 rates went to zero; with the 10-year near 5.1% now, room for the same rescue is not established either way.
+
+
+## Design rule (Jaron + ChatGPT, 12/1/2026): help people find THEIR pieces, not copy Jaron's
+The kit should not teach people to think like Jaron. It should help each person recognize, examine and combine the useful pieces of their own experiences and influences (the people, jobs and ideas that shaped them), the way he did with his. Credit the network, not one founder. Source: research/jaron-method/2026-12-01-influences.md.
