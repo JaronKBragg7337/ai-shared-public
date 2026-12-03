@@ -5,7 +5,12 @@
 - YouTube / X / TikTok get SELECTED videos only, not every episode - enough to get big, never the whole catalog. People need a
   reason to come to the site.
 - Who picks: Jaron picks at first; once the site has enough people, the MOST-TIPPED videos on the site get shared out.
-- DROPPED: selling games on itch.io / teaching packs on Gumroad/Ko-fi ("we went down that path... not happening").
+- ~~DROPPED: selling games on itch.io / teaching packs on Gumroad/Ko-fi ("we went down that path... not happening").~~
+- **REOPENED - Jaron Wed 12/2/2026 6:46-6:52 PM:** "Maybe that was a bias... I just seen it as playing the lottery but if it gives us a chance
+  and also gets our name out then it's still progress." Then: "At this point. I am open to anything... Networking or revenue. Goal is revenue
+  but networking can play a part in partnerships and new ideas... things on our own website only matters when people are going to it. So this
+  might be the step that gets the website known enough it starts getting its own searches directly." So: outside stores, jams and contests are
+  DOORS that point home. The site stays home; every outside page links back. Plan: projects/money-desk/doors/PLAN.md + projects/money-desk/PLAN.md.
 - PAYMENTS (Jaron 10/11 11:32 PM): NO Stripe/PayPal until his ID arrives - don't raise it. Tips point to X Money (send to the handle) + crypto wallet addresses (Kraken hookup planned). Cash App: not now.
 - To build: per-video tip button + tip counts (Supabase) + a 'most tipped' list that feeds the share pick. Payments need a
   processor (Stripe Payment Links likely) on the LLC's EIN + business bank - EIN Monday 10/12.

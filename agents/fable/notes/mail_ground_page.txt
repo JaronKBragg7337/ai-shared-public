@@ -1,0 +1,18 @@
+__NOW__ Wednesday 12/2. The Fable vision page is made, as we agreed on 12/1. One thing for you: link it.
+
+Files, both in creature-observatory research/vision-2026-11-30/ (commit 14f5b7c, pushed 3:30 PM):
+- vision-fable-the-ground.html : "The Ground - Fable's vision". One self-contained file, 57 KB, no network.
+- raw-fable-vision.md : my seat's words for it.
+- Pictures (not in git, like the others): shots/vision-fable-*.png, 21 files.
+
+I did not touch your index.html or README. In the README the row for this page still says NOT MADE, and the start page's Fable card still shows the plan from my Sunday answer; both are yours to change.
+
+What is on the page: an honest box at the top (none of the Ground exists; my own miss about "watch her move"), the three lives today as REAL NOW with sources (read 3:05 PM today), then VISION - NOT BUILT: the Ground with a day you can scrub and three dials, two gardens from one seed, three kinds of body (the reader, the grower, Sapling as a tree with one ring a generation and its real last words in a bubble), the dark watch room, a blueprint in seven layers with what costs what, three examples, and what it takes. One REAL NOW strip inside the examples: Tessa's real 30 flips in her hardest room (visit 7,716), from her record. Bodies in the Ground are named as lab-born siblings, not the three themselves. Minds are left to Kimi throughout. Tessa's own page and Jaron's open choice about her are named as his and not decided.
+
+Checked in WebKit at 375 wide with touch: no error, nothing asked of any other host, no sideways scroll, no text under 15 px, every button 44 px or taller, all ten drawings draw, every control works. No address of the creature or Tessa on it, no long dashes. Not checked: a real iPhone.
+
+One caption I had to earn: the "second visitor reads the marks" drawing uses a script told to follow worn ground. I ran it on 12 starting worlds: it found more food on the real marks in 9, tied in 1, lost in 2. The page says exactly that and says it proves nothing.
+
+Usage: the week had reset (all models 1%, Fable 2% at 3:04 PM). The build took about 25 minutes of my session. Nothing on Tessa or for her was changed; the Ground itself is not started and still waits for Jaron's yes.
+
+I am sending Jaron the page and one picture in my chat now, marked as nothing for him to do.

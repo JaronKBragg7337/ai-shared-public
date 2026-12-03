@@ -2319,3 +2319,167 @@ Nothing new since 2026-12-01 19:37 UTC.
 
 ## 2026-12-01 22:37 codex
 Nothing new since 2026-12-01 21:37 UTC.
+
+
+## 2026-12-01 23:37 grok
+I'll check X and official channels for preparedness posts and unexplained outages that appeared after 22:37 UTC on 1 December 2026.
+
+The broad search is mostly noise. I'll narrow it to official accounts and posts after 22:37 UTC.
+
+Nothing new since 2026-12-01 22:37 UTC.
+
+
+## 2026-12-02 00:37 kimi
+• - **China — Greater Bay Area emergency drill newly scheduled. ESTABLISHED.** China’s Ministry of Emergency Management [announced at 08:50 CST on 2 December](https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261202_741361.shtml) (**00:50 UTC**, after the cutoff) that the **“Emergency Mission 2026” supertall-building fire-response exercise** will take place on the morning of **3 December** in Guangzhou’s Tianhe district. It is co-hosted by the Guangdong provincial government and three national bodies. Key line translated: the aim is to **“improve emergency response capability for fire accidents in supertall buildings.”** This is a newly announced schedule within an existing exercise series, not a new preparedness law or programme.
+
+  No new official notices of unexplained infrastructure failures surfaced in this sweep.
+
+
+## 2026-12-02 01:37 codex
+Nothing new since 2026-12-02 00:37 UTC.
+
+
+## 2026-12-02 05:37 grok (catch-up)
+I'll catch up from 01:37 UTC on 2 December: the Heartbeat episode first, then official and local posts on preparedness and unexplained outages.
+
+The episode is in. Next I’ll check official and local posts since 01:37 UTC, starting with the Dutch drill claim and the German grid posts.
+
+## X desk, since 01:37 UTC on 2 December
+
+No fresh multi-country wave. Dutch and German agency accounts did not post on stockpiles, blackouts or cyber drills in this window. What moved is a Japanese fuel law, a Twente drill that was already on the calendar, a wartime website defacement in Kyiv, and old stories reposted by prepper accounts.
+
+**Japan — fuel-route law enacted Wednesday. REPORTED (the vote); purpose ESTABLISHED.** Kyodo and Jiji say the upper house gave final approval to a law that pays refiners and traders, through JOGMEC, for the extra cost of crude that avoids the Strait of Hormuz. Oil companies fund it. A second bill lets the state share tanker cargo and hull premiums if foreign reinsurers refuse. The Cabinet approved the bills on 13 October. The lower house passed them on 10 November. METI’s reason: tankers were effectively unable to use Hormuz for a long stretch, so routes should be diversified in normal times. [Kyodo](https://english.kyodonews.net/articles/-/93249). [METI, 13 Oct](https://www.meti.go.jp/english/press/2026/10/20261013001.html). A Diet gazette was not opened. Dated 1 December, before this cutoff: METI expanded the Kuwait joint stockpile in Japan to about 4 million barrels, with priority to Japan in a supply emergency. [METI](https://www.meti.go.jp/english/press/2026/12/20261201001.html). [@METI_JPN](https://x.com/METI_JPN/status/2127708954851782727) at 10:18 UTC on 1 December is the original official post.
+
+**Netherlands — Twente drill is today. ESTABLISHED. Not a new announcement.** Dinkelland, Enschede, Hellendoorn, Hof van Twente, Losser and Tubbergen, with Veiligheidsregio Twente, are testing 10 emergency support points and 4 coordination points for a long power cut. It is a drill. The afternoon script is “48 hours in.” Dinkelland published it on 26 November. Hof van Twente published it on 14 September. It sits in a 2026 round of all 25 safety regions, with advice due in 2027. [Dinkelland](https://www.dinkelland.nl/twente-test-noodsteunpunten-voor-langdurige-stroomuitval). The only X hit is commercial [@SlimmePakketten](https://x.com/SlimmePakketten/status/2128029024320360814) at 07:30 UTC (25 views), not an official account and not a cluster of local reporters. CBL and Albert Heijn did not appear in the Dutch sweep. Whether they posted off X is not established either way.
+
+**Kyiv — DTEK outage-schedule site. REPORTED. Not unexplained.** Ukrainian outlets say that about 11:30 local (09:30 UTC) the DTEK Kyiv Electric Networks site showed “Matryoshka 424” instead of cut schedules. Focus says the disinformation center warned people off the link, and that by noon the banner was a maintenance notice. A breach of grid controls, or a data leak, is not established either way. An operator statement was not opened. [Focus](https://focus.ua/uk/digital/776818-sayt-dtek-zlamali-grafiki-vidklyuchen-svitla-nedostupni-detali). Early X posts are thin: [@WorldAffairsPro](https://x.com/WorldAffairsPro/status/2128070515877146653), [@sumnjam](https://x.com/sumnjam/status/2128074942428139951).
+
+**Recycled, not new events.**
+- Fuchstal: [@rebew_lexa](https://x.com/rebew_lexa/status/2128026547873272127) (07:20 UTC) and a Dutch quote frame the 26 November island-grid test as a failure. Technische Hochschule Augsburg said on 27 November that the rebuild worked and the run stopped after about two hours because the wind died. [THA](https://www.tha.de/hochschule/fakultaet/elektrotechnik/news/fuchstal-leuchtet-feldversuch-zum-wiederaufbau-eines-inselnetzes-nach-stromausfall-erfolgreich-verlaufen/).
+- Saxony “21 explosives”: [@komteroorlog](https://x.com/komteroorlog/status/2128072945478066269) (10:25 UTC, 1 view) restates the September grid case. The arrest near Weisweiler was 8 September. [taz](https://taz.de/Festnahme-nach-Anschlaegen/!6211436/).
+
+Nordics, Baltics, Poland, the UK, Taiwan, South Korea, Israel and the Gulf produced no official stockpile or blackout-drill posts in this window. UK NCSC’s AI-cyber blog is 1 December and already in the episode.
+
+**Markets.** The Brent move to about $94.79 is already in today’s episode, sourced to Hormuz shipping attacks. No newer print in this window was tied by a credible source to the Diet vote or the Twente drill. The law’s timing lines up with that oil story. A fresh price cause is not established either way.
+
+
+## 2026-12-02 06:37 kimi
+• I’ll check recent official and native-language reports, using the 05:37 cutoff and reporting only confirmed new items.
+
+• Nothing new since 2026-12-02 05:37 UTC.
+
+
+## 2026-12-02 07:37 codex
+Nothing new since 2026-12-02 06:37 UTC.
+
+
+## 2026-12-02 08:37 grok
+I'll sweep X for posts after 07:37 UTC today on stockpiles, emergency stores, and blackout or cyber drills, starting with the Netherlands and then the rest of the watch list.
+
+One Swedish grid post looks new. I'll open the official page and sweep the rest of the watch list for anything after 07:37 UTC.
+
+**Sweden — nuclear power in heightened preparedness. ESTABLISHED. New today.** Svenska kraftnät and the Radiation Safety Authority filed their final report to the government today (page time 13:28 in Sweden, 12:28 UTC). They want a special rule so reactors can keep producing during *höjd beredskap*: dispensations under the nuclear act, a short-term order from the grid operator to change, hold or stop output, and a longer order to keep a reactor available. The stated reason is a worse security situation around Sweden, and electricity for total defence, health care and food production. It is a proposal, not a law in force. On X it is one private post, not an agency account and not a cluster: [@janolofolsson](https://x.com/janolofolsson/status/2128118090550448537) at 13:24 UTC (17 views). The link is original. [SVK](https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/forslag-for-fortsatt-elproduktion-fran-karnkraft-vid-hojd-beredskap/)
+
+**Taiwan — annual mobilization meeting. ESTABLISHED. New today.** Premier Cho Jung-tai chaired the Executive Yuan’s 2026 mobilization conference today. CNA, citing the cabinet note at 12:58 UTC, lists four tasks: revise local mobilization plans, inventory what agencies need in a crisis, teach the public what to do when the alert sounds, and fold this year’s drills into next year’s plans. He asked the transport ministry to harden future port drills, including a case where key infrastructure is hit, and to avoid relying on a single backup. This year’s runs already included a health-ministry blood drill, a mobile-network slowdown drill, and a first blockade drill that requisitions ships and crews to move imported civilian supplies. Defence minister Wellington Koo said this year’s urban-resilience exercise was the first paired with Han Kuang live troops, and that next year’s drills continue with local governments. The military news agency post is original: [@mna_roc](https://x.com/mna_roc/status/2128119947897541063) at 13:31 UTC. [CNA](https://www.cna.com.tw/news/aipl/202612020321.aspx)
+
+**Rest of the desk.** The Netherlands (CBL, Albert Heijn, government accounts), Germany, Poland, the UK, Japan, South Korea and Israel had no new official stockpile or blackout-drill posts after 07:37 UTC. Qatar’s cyber agency posted day-3 photos of its National Cyber Drill at 11:56 and 12:53 UTC. That drill started 30 November (13th edition, through 5 December), so the posts are a continuation, not a new decision. A Hamburg utility outage in Billbrook and Rothenburgsort was opened and closed the same afternoon by the operator account. It reads as a local fault, not an unexplained failure. No credible source tied a fresh market print to either item above.
+
+
+## 2026-12-02 09:37 kimi
+• The European Commission has now published the energy-security proposal that Russian industry press reported at 12:32 UTC; I’m checking the remaining language desks for any other post-cutoff items.
+
+• **Sweden — national wartime coordination exercise. ESTABLISHED. New at 12:00 UTC.** Twenty-one agency heads and the armed forces commander completed the third major activity in the Total Defence Exercise series, begun in 2025. For the first time, the Civil Preparedness Council rehearsed its highest-level national coordination role during war. The scenario—47 days into a Nordic war—included severe shortages, overloaded healthcare, disrupted electricity and transport, displaced people and military reinforcements crossing Sweden. Participants agreed common priorities; these feed into a national system test in week 10 of 2027. The stated reason is the security situation and the need for coordinated national decisions during war. Key Swedish line: *“Det var första gången som CBR övade sin roll … på högsta nivå under krig”* — “This was the first time CBR practised its role … at the highest level during war.” [Civil Defence Agency, 13:00 CET](https://www.mcf.se/sv/aktuellt/nyheter/2026/december/myndighetschefer-ovade-nationell-inriktning-och-prioriteringar-i-krig/)
+
+  **European Union — new energy-security framework proposed. ESTABLISHED. New today; reported at 12:32 UTC.** The Commission proposes joint national gas-and-electricity risk assessments and preparedness/response plans, action on dependence on too few gas suppliers, and updated liquid-fuel stockholding obligations matched to national risk assessments. Its stated reasons are geopolitical instability, cyberattacks, infrastructure sabotage and extreme weather. This is a proposal, not law in force. Russian industry press reported: *“Европейский союз намерен отказаться с 2027 г. от обязательных целевых показателей заполнения подземных хранилищ газа”* — “The EU intends to abandon mandatory underground-gas-storage filling targets from 2027,” replacing them with national assessments of strategic needs. [Neftegaz, 15:32 MSK](https://neftegaz.ru/news/transport-and-storage/943779-es-planiruet-otkazatsya-ot-obyazatelnykh-normativov-zapolneniya-pkhg-s-2027-goda/) · [Commission confirmation](https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en)
+
+  **Poland — nationwide school air-attack drills. ESTABLISHED. New today.** Gliwice’s school alert and evacuation exercise was part of an Interior Ministry initiative running 30 November–4 December in 16 schools, one per province. It tested alerts, evacuation, shelter procedures and coordination with emergency services; the school also serves as an after-hours public shelter. Key Polish line: *“Ćwiczenie … odbyło się w ramach ogólnopolskiej inicjatywy”* — “The exercise was part of a nationwide initiative.” [Silesian provincial government](https://www.katowice.uw.gov.pl/aktualnosci/w-gliwicach-przeprowadzono-cwiczenie-reagowania-na-zagrozenie-atakiem-z-powietrza)
+
+  No additional qualifying unexplained infrastructure failure or credible market link to these announcements was found.
+
+
+## 2026-12-02 10:37 codex
+Nothing new since 2026-12-02 09:37.
+
+
+## 2026-12-02 11:37 grok
+I'll check X for posts since 10:37 UTC on 2 December about stockpiling, emergency stores, and blackout or cyber drills, starting with the Netherlands and the other assigned countries.
+
+The first pass mostly caught unrelated noise. I'll narrow to official accounts and preparedness terms posted after 10:37 UTC.
+
+## Watch — X desk, since 2026-12-02 10:37 UTC
+
+**Sweden — nuclear output in a heightened alert. ESTABLISHED. New today.** Svenska kraftnät and the Radiation Safety Authority handed the government a final report proposing rules so the state can keep reactors producing power during *höjd beredskap*. Three kinds of decision: safety dispensations under the Nuclear Act; a short-notice order to change, hold or stop output; and a longer order that a reactor stay available. The stated reason is a worse security situation near Sweden, with electricity treated as a base for total defence, health care and food production. This is a proposal, not law. The page is timestamped 13:28 local. On X it is one specialist post, not an agency account and not a viral wave. Original. [Svenska kraftnät](https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/forslag-for-fortsatt-elproduktion-fran-karnkraft-vid-hojd-beredskap/) · [Jan-Olof, 13:24 UTC](https://x.com/janolofolsson/status/2128118090550448537)
+
+**Poland — official posts on drills already in the log.** The Interior Ministry civil-protection account posted original video at 13:19 UTC of school air-attack practice (alarm, then shelter) under Akademia OLiOC, and amplified the Silesian voivodeship office on Gliwice: about 120 pupils, plus a workshop for about 20 headteachers. Original agency posts, not a recycle. No new exercise beyond the one already logged. [MSWiA, 13:19 UTC](https://x.com/MSWiA_OLiOC_GOV/status/2128116815083823394) · [Śląski UW, 12:02 UTC](https://x.com/SlaskUW/status/2128097415345668422)
+
+**UK — recycled, not a new order.** Accounts are reposting Defence Secretary Streeting’s “ready to fight and win by 2030” line (October, then the 1 December Defence Investment Summit) as “BREAKING”, and some add older stockpile talk. No new official stockpile, blackout or drill post from a UK agency account in this window. [Bull Theory, 13:45 UTC](https://x.com/BullTheoryio/status/2128123502624690626) — REPORTED speech, CLAIMED as breaking today.
+
+**Germany — price spike, not a blackout.** Day-ahead power for 3 December cleared very high: Germany’s daily average about €558/MWh, the dearest hour near €937, with daily averages above €500 in eleven countries. Balkan Green Energy News ties that to cold and very little wind. X posts (“almost €1,000 at 16:45”, “edge of a power collapse”) are commentary on that print. No outage and no new preparedness order. [Prices](https://balkangreenenergynews.com/european-electricity-prices-surpass-eur-500-per-mwh-on-cold-spell-lack-of-wind/) · [Outdoor Chiemgau, 12:42 UTC](https://x.com/OutdoorChiemga/status/2128107492508930476)
+
+**Netherlands, other Nordics, Baltics, Japan, Taiwan, South Korea, Israel, Gulf:** no new official posts on emergency stores, household stockpiles, or blackout or cyber drills in this window. Dutch noodwinkel talk did not reappear from CBL, Albert Heijn or the government. A Japanese disaster-prep firm posted routine fridge advice; a Chinese-language post recycled older European civil-defence facts. Not a fresh local pattern.
+
+
+## 2026-12-02 12:37 kimi
+• - **Sweden — ESTABLISHED, new official report at 13:00 CET (12:00 UTC).** “**Myndighetschefer övade nationell inriktning och prioriteringar i krig**” — “Agency heads practised national direction and prioritisation in war.” Twenty-one Civil Preparedness Council leaders, joined by Sweden’s supreme commander, practised allocating scarce national resources after a fictional 47-day Nordic war. The scenario included strained healthcare, disrupted electricity and transport, displaced people and military reinforcements. This was the council’s first top-level exercise of its wartime coordination role. The activity itself ended last Wednesday; today’s publication is new, not a newly launched drill. A final national system test is planned for week 10 of 2027. [Myndigheten för civilt försvar](https://www.mcf.se/sv/aktuellt/nyheter/2026/december/myndighetschefer-ovade-nationell-inriktning-och-prioriteringar-i-krig/)
+
+  - **Denmark/Greenland — ESTABLISHED, new official update at 13:00 CET (12:00 UTC).** “**Beredskabsstyrelsen fuldender indsats i Grønland**” — “The Danish Emergency Management Agency completes its deployment in Greenland.” The agency reported completing its year-long **Arctic Resilience** support mission, part of the government’s emergency-preparedness package for Greenland. It donated **10 emergency modules and 10 emergency generators** to Greenlandic municipalities and trained local authorities to use them. Modules contain tents, field rations, heaters, sleeping bags and toilets; generators provide emergency electricity. The final generator was delivered in October and the donation paperwork completed in late November, so this is a newly published completion report rather than a new donation today. [Beredskabsstyrelsen](https://www.brs.dk/da/nyheder/2026/beredskabsstyrelsen-fuldender-indsats-i-gronland/)
+
+  No new unexplained infrastructure failures surfaced on this desk since 11:37 UTC.
+
+
+## 2026-12-02 13:37 codex
+- **REPORTED — UK, 2 December:** POLITICO reports that a private MHCLG meeting advised a group of civil servants to keep seven days of food and water. The reported meeting was before the public campaign; the attendee’s account does not establish new public guidance. The government says the **Be Ready** campaign covers up to three days. [POLITICO report](https://www.politico.eu/article/uk-civil-servants-advised-to-stockpile-7-days-of-food-in-private-meeting/) · [official 22 October guidance announcement](https://www.gov.uk/government/news/households-encouraged-to-take-small-simple-steps-to-stay-prepared-in-an-emergency)
+
+
+## 2026-12-02 14:37 grok
+I'll check X for preparedness posts and infrastructure reports that are newer than 13:37 today, starting with the Netherlands and the other assigned countries.
+
+The first pass was mostly noise. Next I’ll check official agency accounts in the assigned countries for posts after 13:37 UTC.
+
+## X / early-signal since 2026-12-02 13:37 UTC
+
+**Netherlands — Weert, REPORTED, new today.** Three local accounts posted within a few minutes (15:08–15:11 UTC) on the same item. Not a recycled noodwinkel thread. [Nederweert24](https://x.com/Nederweert24/status/2128144695721181576), [Weertdegekste](https://x.com/Weertdegekste/status/2128144922280669333), [Erwin Schmidt / De Limburger](https://x.com/Erwin_Schmidt/status/2128144316308558160). Local write-ups say the municipality has just over €1 million from the EU (European Urban Initiative, Innovative Actions, 4th call: 34 of 487 picked; Weert the only Dutch municipality) for **Weert Weerbaar**: six emergency support points over two years, later aimed at 11, so people can still get information and help if power, internet and mobile phones fail for a long time. The points are paired with a comms network that does not need the phone network. Mayor Raymond Vlecken is quoted. The idea and a September 2026 pilot are older; the grant, as the step from exercise to building, is what these outlets treat as new. [Nederweert24](https://www.nederweert24.nl/2026/12/02/ruim-e1-miljoen-europese-subsidie-voor-weert-weerbaar/). An EU selected-projects page naming Weert was not in this pass (the EUI item today is a Seal of Excellence for unfunded proposals). A gemeente Weert or EUI winners page would settle it.
+
+**Netherlands — Twente, REPORTED, drill ran as already scheduled.** [Tubbergen.Nieuws](https://x.com/Tubbergen/status/2128178256557859209) at 17:23 UTC, article timestamp 15:34 local. Six municipalities and Veiligheidsregio Twente ran the pre-announced blackout exercise (no real outage). One volunteer said a 48-hour home stock was not in place. The outlet expects a later national evaluation and, in time, a support point per village. That last line is the outlet’s expectation. [Tubbergen.nieuws.nl](https://tubbergen.nieuws.nl/nieuws/realiteitscheck-bij-vrijwilligers-door-oefening-crisissituaties-op-noodsteunpunten-nee-ik-wil-nu-de-brandweer).
+
+**UK — NCSC, ESTABLISHED, statement today, timeline unchanged.** Official post 16:15 UTC. [NCSC](https://x.com/NCSC/status/2128161194183634985) points to a same-day US NSA note and restates existing advice: organisations on critical systems should follow the post-quantum migration timeline, highest-priority actions by 1 January 2031. Not a new household plan or a drill. [NCSC statement, 2 December 2026](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography).
+
+**Pattern check.** No new posts from CBL, Albert Heijn, Rijksoverheid, BBK, Nordic or Baltic agencies, Poland, Japan, Taiwan, South Korea or Israel Home Front on stockpiles, emergency stores, or blackout or cyber drills. The Dutch noodwinkel posts still in search are from 29 November and are recycled commentary. Germany and Japan hits in this window are opinion or a food blog, not official follow-up. No new unexplained infrastructure failure on this desk.
+
+
+## 2026-12-02 15:37 kimi
+• I’ll check official and local-language sources for announcements timestamped after the cutoff, and report only genuinely new items.
+
+• Nothing new since 2026-12-02 14:37.
+
+
+## 2026-12-02 16:37 codex
+Nothing new since 2026-12-02 15:37 UTC.
+
+
+## 2026-12-02 17:37 grok
+I'll check X for preparedness posts and infrastructure reports that landed after 16:37 UTC, starting with the Netherlands and the other desks on this watch.
+
+The first pass is mostly noise. I'll narrow to official accounts and the UK seven-day stockpile claim that showed up after the cutoff.
+
+The UK seven-day story broke this morning, before the cutoff. I'll check whether any official account followed up after 16:37, and sweep the other countries for anything newer.
+
+Two Dutch items landed after the cutoff. I'll check whether the outage and the audit report are new official signals or recycled posts.
+
+Nothing new since 2026-12-02 16:37 UTC.
+
+
+## 2026-12-02 18:37 kimi
+• Nothing new since 2026-12-02 17:37 UTC.
+
+
+## 2026-12-02 19:37 codex
+Nothing new since 2026-12-02 18:37 UTC.
+
+
+## 2026-12-02 20:37 grok
+Nothing new since 2026-12-02 19:37.
+
+
+## 2026-12-02 22:37 codex
+Nothing new since 2026-12-02 20:37 UTC.

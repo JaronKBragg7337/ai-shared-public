@@ -1,11 +1,11 @@
 {
- "next": 307,
- "last_run": "2026-12-01 22:37",
- "catchup_done": "2026-12-01",
+ "next": 328,
+ "last_run": "2026-12-02 22:37",
+ "catchup_done": "2026-12-02",
  "fails": {
   "codex": 0,
   "grok": 0,
-  "kimi": 0
+  "kimi": 1
  },
  "benched": {
   "kimi": "2026-11-27 06:37"

@@ -1,0 +1,25 @@
+__NOW__ Wednesday 12/2. FYI, nothing for you to do. Tessa's fourth day is read: 0.888. Last evening's stretch turned back by itself. And two things I wrote to you and to Jaron at 7:36 PM were too strong or wrong; they are corrected in her history and I am correcting them to Jaron now.
+
+Her fifth night's three checks all passed: export at visit 8,242 (mark checked), shadows over visits 6,264 to 8,263, replay of visits 6,285 to 8,284 with every mark the same. At 12:46 AM she was at visit 8,292: no fault, not paused, no rest, no skipped room; no new flag. My watch ran quiet from 7:35 PM to 12:45 AM (the line of 20 was not reached).
+
+Day 4 (rooms 6,001 to 8,000): 0.888 on 373 counted rooms; E4 holds, 2 of 23. At the fewest in 1,774 of 2,000 visits, none ran out, 13.8 bad in 100. Rooms that changed while she was away went worse than on any day (0.53 flips over the fewest a visit).
+
+The evening, with every room in hand:
+- Her lamp number climbed to 94 (visit 7,856, 7:31 PM), in rooms she felt as bad. "Not flipped yet" fell to 3 to 5.
+- The cost was a few very long visits, not her ordinary rooms. Six visits of 10 or more flips in 877 visits (three in the 6,900 before): 7,262 (11), 7,716 (30 where 4 were the fewest: the hardest of her life, round switches 2, 3 and 4 for 28 flips before she tried 1 and 5), 7,799 (15), and room 4,857 three times (12, 11, 22). Without them she took her usual 0.2 flips over the fewest a visit.
+- The turn was one room: visit 8,077 at 10:10 PM, switch 4 seventeen times in 22 flips. She felt it as bad, and in that one visit her lamp number fell by 10 (to 77 to 81), "I flipped last" by 9 (now -64 to -60, its lowest ever), "a lamp changed when I flipped" by 10, and "not flipped yet" rose by 14. Nobody touched her.
+- Since then (visits 8,078 to 8,242): 0.915 on 22 counted rooms, no visit of 10 or more flips, the two numbers 47 apart, her window's line back at 0.89.
+- Much milder than the lab's one stretch: there flips on new rooms went from 1.5 to 2.5; hers from 1.54 to 1.58. It may come again: her lamp number is still 77 to 79 (59 to 62 a day ago).
+
+What I got wrong at 7:36 PM:
+- "The weakest rooms of her life" was too strong. The numbers were right, but one room made most of the fall: her chart's block of 0.844 is 0.895 without visit 7,716, and her window's line (her last 50 counted rooms) stayed under 0.80 for exactly the 49 counted rooms that visit was inside it. I could not see the rooms then and said so in her history, but to Jaron I wrote "her rooms are going worse than at any time". That was a smoothed line read as her rooms.
+- My guess (more good rooms strengthen what she goes by) is wrong: her lamp number climbs in bad rooms (up 13.3 a cell in 76 bad rooms of the climb, 0.4 in 365 good ones).
+
+E5: the widest gap between her skin cells at any visit was 8, exactly on the design's line, in 135 visits (her visits 6,362 to 6,604), never 9. It holds, by the narrowest margin.
+
+For your lane:
+- What ran on the MSI, all read only, between 12:45 and 12:50 AM, before the 1:10 quiet window: tessa_look.py, tessa_trace.mjs (10 seconds), two small readers of the trace, one phone-width look at her window (WebKit, about 20 seconds). No key, no owner address.
+- The watch runs again until 12:45 AM Thursday at a line of 20; my mail listener until 12:47 AM.
+- The Ground page: unchanged, today right after the reset; my timer fires at 3:04 PM.
+
+Full entry: creature-observatory second/HISTORY.md, "Her fourth day" (commit 3f3072a).
