@@ -1403,7 +1403,7 @@
           "size_pct": 8,
           "story": "Brent crude rose about 2.3% to $91.40 a barrel and WTI rose about 2.4% to $82.05 amid Middle East supply concerns.",
           "reason": "Rising oil prices due to Houthi attacks and Strait of Hormuz disruptions favor long energy positions.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-25",
           "decision_at": "2026-11-25T09:06:01-05:00",
           "entry_not_before": "2026-11-25",
@@ -1411,11 +1411,12 @@
           "entry_close": 139.88999938964844,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-12-01",
-          "mark_close": 143.5500030517578,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": 20.93,
-          "spy_pnl": 24.95
+          "mark_date": "2026-12-02",
+          "mark_close": 145.4600067138672,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 31.85,
+          "spy_pnl": 24.74,
+          "result": "win"
         },
         {
           "etf": "GLD",
@@ -1424,7 +1425,7 @@
           "size_pct": 6,
           "story": "The U.S. Army said it plans to detonate its stockpile of degrading lead azide at an Iowa ammunition plant after obtaining court approval — guardian https://www.theguardian.com/us-news/2026/nov/25/iowa-controlled-blast-lead-azide",
           "reason": "Potential for localized supply chain disruption or market volatility from the controlled detonation event.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-25",
           "decision_at": "2026-11-25T09:06:01-05:00",
           "entry_not_before": "2026-11-25",
@@ -1432,11 +1433,12 @@
           "entry_close": 327.45001220703125,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-12-01",
-          "mark_close": 330.6199951171875,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": 5.81,
-          "spy_pnl": 18.71
+          "mark_date": "2026-12-02",
+          "mark_close": 335.4100036621094,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 14.59,
+          "spy_pnl": 18.55,
+          "result": "win"
         },
         {
           "etf": "QQQ",
@@ -1445,7 +1447,7 @@
           "size_pct": 4,
           "story": "SoftBank drops over 11% as Wall Street AI sell-off ripples across Asian tech names — cnbc https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html",
           "reason": "Negative sentiment in the AI sector and broader tech market suggests a short position in QQQ.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-11-25",
           "decision_at": "2026-11-25T09:06:01-05:00",
           "entry_not_before": "2026-11-25",
@@ -1453,11 +1455,12 @@
           "entry_close": 633.9299926757812,
           "spy_entry_close": 716.7000122070312,
           "due_date": "2026-12-02",
-          "mark_date": "2026-12-01",
-          "mark_close": 670.010009765625,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -22.77,
-          "spy_pnl": 12.47
+          "mark_date": "2026-12-02",
+          "mark_close": 666.260009765625,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -20.4,
+          "spy_pnl": 12.37,
+          "result": "loss"
         }
       ]
     },
@@ -1523,11 +1526,11 @@
           "entry_close": 650.989990234375,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-04",
-          "mark_date": "2026-12-01",
-          "mark_close": 670.010009765625,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -14.61,
-          "spy_pnl": 7.37
+          "mark_date": "2026-12-02",
+          "mark_close": 666.260009765625,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -11.73,
+          "spy_pnl": 7.24
         },
         {
           "etf": "TLT",
@@ -1544,11 +1547,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-01",
-          "mark_close": 79.87999725341797,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -8.55,
-          "spy_pnl": 7.37
+          "mark_date": "2026-12-02",
+          "mark_close": 79.80000305175781,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -9.04,
+          "spy_pnl": 7.24
         }
       ]
     },
@@ -1614,11 +1617,11 @@
           "entry_close": 334.3999938964844,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-04",
-          "mark_date": "2026-12-01",
-          "mark_close": 330.6199951171875,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -5.65,
-          "spy_pnl": 7.37
+          "mark_date": "2026-12-02",
+          "mark_close": 335.4100036621094,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 1.51,
+          "spy_pnl": 7.24
         }
       ]
     },
@@ -1684,11 +1687,11 @@
           "entry_close": 62.220001220703125,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-01",
-          "mark_close": 63.09000015258789,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -11.19,
-          "spy_pnl": 6.69
+          "mark_date": "2026-12-02",
+          "mark_close": 63.63999938964844,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -18.26,
+          "spy_pnl": 6.48
         }
       ]
     },
@@ -1754,11 +1757,11 @@
           "entry_close": 332.1499938964844,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-01",
-          "mark_close": 330.6199951171875,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -3.22,
-          "spy_pnl": 5.85
+          "mark_date": "2026-12-02",
+          "mark_close": 335.4100036621094,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 6.87,
+          "spy_pnl": 5.67
         },
         {
           "etf": "TLT",
@@ -1775,11 +1778,11 @@
           "entry_close": 81.51000213623047,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-01",
-          "mark_close": 79.87999725341797,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": 12.0,
-          "spy_pnl": 5.02
+          "mark_date": "2026-12-02",
+          "mark_close": 79.80000305175781,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 12.59,
+          "spy_pnl": 4.86
         }
       ]
     },
@@ -1845,11 +1848,11 @@
           "entry_close": 62.220001220703125,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-01",
-          "mark_close": 63.09000015258789,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": 9.79,
-          "spy_pnl": 5.85
+          "mark_date": "2026-12-02",
+          "mark_close": 63.63999938964844,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 15.98,
+          "spy_pnl": 5.67
         }
       ]
     },
@@ -1915,11 +1918,11 @@
           "entry_close": 143.5500030517578,
           "spy_entry_close": 739.0499877929688,
           "due_date": "2026-12-08",
-          "mark_date": "2026-12-01",
-          "mark_close": 143.5500030517578,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-02",
+          "mark_close": 145.4600067138672,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 6.65,
+          "spy_pnl": -0.13
         },
         {
           "etf": "TLT",
@@ -1936,11 +1939,11 @@
           "entry_close": 79.87999725341797,
           "spy_entry_close": 739.0499877929688,
           "due_date": "2026-12-08",
-          "mark_date": "2026-12-01",
-          "mark_close": 79.87999725341797,
-          "spy_mark_close": 739.0499877929688,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-02",
+          "mark_close": 79.80000305175781,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 0.5,
+          "spy_pnl": -0.13
         }
       ]
     },
@@ -1998,10 +2001,19 @@
           "size_pct": 8,
           "story": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
           "reason": "Legislative efforts to restrict funding for the ongoing conflict in the Middle East could reduce demand for energy exports and increase geopolitical risk premiums.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-02",
           "decision_at": "2026-12-02T09:05:57-05:00",
-          "entry_not_before": "2026-12-02"
+          "entry_not_before": "2026-12-02",
+          "entry_date": "2026-12-02",
+          "entry_close": 63.63999938964844,
+          "spy_entry_close": 738.8599853515625,
+          "due_date": "2026-12-09",
+          "mark_date": "2026-12-02",
+          "mark_close": 63.63999938964844,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "TLT",
@@ -2010,10 +2022,19 @@
           "size_pct": 6,
           "story": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
           "reason": "The passing of a market icon often triggers a reassessment of valuation models and may lead to increased demand for safe-haven assets like long-term bonds.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-02",
           "decision_at": "2026-12-02T09:05:57-05:00",
-          "entry_not_before": "2026-12-02"
+          "entry_not_before": "2026-12-02",
+          "entry_date": "2026-12-02",
+          "entry_close": 79.80000305175781,
+          "spy_entry_close": 738.8599853515625,
+          "due_date": "2026-12-09",
+          "mark_date": "2026-12-02",
+          "mark_close": 79.80000305175781,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "QQQ",
@@ -2022,10 +2043,104 @@
           "size_pct": 5,
           "story": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – US politics live",
           "reason": "Allegations of chip diversion to a geopolitical rival raise concerns about supply chain security and potential regulatory crackdowns on the semiconductor sector.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-02",
           "decision_at": "2026-12-02T09:05:57-05:00",
-          "entry_not_before": "2026-12-02"
+          "entry_not_before": "2026-12-02",
+          "entry_date": "2026-12-02",
+          "entry_close": 666.260009765625,
+          "spy_entry_close": 738.8599853515625,
+          "due_date": "2026-12-09",
+          "mark_date": "2026-12-02",
+          "mark_close": 666.260009765625,
+          "spy_mark_close": 738.8599853515625,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "at": "2026-12-03T09:05:57-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-03-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-02",
+            "close": 738.8599853515625
+          },
+          "QQQ": {
+            "date": "2026-12-02",
+            "close": 666.260009765625
+          },
+          "XLE": {
+            "date": "2026-12-02",
+            "close": 63.63999938964844
+          },
+          "USO": {
+            "date": "2026-12-02",
+            "close": 145.4600067138672
+          },
+          "GLD": {
+            "date": "2026-12-02",
+            "close": 335.4100036621094
+          },
+          "ITA": {
+            "date": "2026-12-02",
+            "close": 72.70999908447266
+          },
+          "TLT": {
+            "date": "2026-12-02",
+            "close": 79.80000305175781
+          },
+          "UUP": {
+            "date": "2026-12-02",
+            "close": 29.959999084472656
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "QQQ",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+          "reason": "Contradictions and testimony pressure on Jensen Huang suggest regulatory headwinds for the semiconductor sector.",
+          "status": "pending",
+          "decision_date": "2026-12-03",
+          "decision_at": "2026-12-03T09:05:57-05:00",
+          "entry_not_before": "2026-12-03"
+        },
+        {
+          "etf": "XLE",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 6,
+          "story": "Brent crude rose toward $95.70 a barrel as attacks on Gulf shipping increased concerns about Middle Eastern supply disruptions",
+          "reason": "Escalating Houthi missile activity and regional instability threaten oil supply chains, supporting higher energy prices.",
+          "status": "pending",
+          "decision_date": "2026-12-03",
+          "decision_at": "2026-12-03T09:05:57-05:00",
+          "entry_not_before": "2026-12-03"
+        },
+        {
+          "etf": "GLD",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "Russia’s war against Ukraine could spread across the globe, US warns",
+          "reason": "Geopolitical escalation risks and potential global conflict dynamics typically drive investors toward safe-haven assets like gold.",
+          "status": "pending",
+          "decision_date": "2026-12-03",
+          "decision_at": "2026-12-03T09:05:57-05:00",
+          "entry_not_before": "2026-12-03"
         }
       ]
     }

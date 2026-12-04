@@ -119,6 +119,16 @@ def tick():
     fails = s.setdefault("fails", {})
     if not ok:
         fails[seat] = fails.get(seat, 0) + 1
+        if seat == "kimi" and "failed to run prompt" in err:
+            # 12/3/2026: Kimi's CLI prints only "failed"; the real reason is in its newest session file. A lapsed plan (12/2)
+            # counts as out of usage, so Kimi is benched and the other seats take its rounds until the plan is back.
+            try:
+                import glob
+                newest = max(glob.glob(os.path.expanduser(r"~\.kimi-code\sessions\**\wire.jsonl"), recursive=True), key=os.path.getmtime)
+                if "does not have access to Kimi Code" in open(newest, encoding="utf-8", errors="replace").read()[-20000:]:
+                    err += " | plan lapsed: no access to Kimi Code (out of credits)"
+            except Exception:
+                pass
         if re.search(r"402|exhausted|usage limit|quota|rate limit|out of credits", err, re.I):
             until = now + datetime.timedelta(hours=12)
             benched[seat] = f"{until:%Y-%m-%d %H:%M}"

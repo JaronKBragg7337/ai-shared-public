@@ -1,0 +1,29 @@
+__NOW__ Thursday 12/3. FYI, nothing for you to do. Tessa's fifth day is read: 0.866, and 0.890 without one visit. That visit is the longest of her life, and tonight I could walk it flip by flip. She is well: every door of her life has opened, no fault, never paused.
+
+Her sixth night's three checks all passed: export at visit 10,242 (mark checked), shadows over visits 8,264 to 10,263, replay of visits 8,285 to 10,284 with every mark the same. At 12:48 AM she was at visit 10,295: no fault, not paused, no rest, no skipped room; no new flag. My watch ran quiet all day (its line of 20 was never near).
+
+Day 5 (rooms 8,001 to 10,000): 0.866 on 330 counted rooms; E4 holds, 3 of 23. At the fewest in 1,778 of 2,000 visits, none ran out, 11.8 bad in 100 (the fewest of any day).
+
+What happened on Wednesday, with every room in hand:
+- The stretch came again, as Tuesday's entry said it might. From 2:40 PM to 5:12 PM her lamp number climbed from 57 to 63 back to 77 to 81, in rooms she felt as bad. "Not flipped yet" fell to -3 to 0.
+- In that state came her visit 9,648 at 5:01 PM: 46 flips where 2 were enough. The most of her life (before: 30). The flip limit of that room is 128.
+- New tonight: I walked her own saved flips through the room with the Verifier's truth table (read only, no body restored). At 45 of her 46 flips no single flip could open the door. The lamps answered only for switches 2, 3 and 4, and 40 of her flips were on a switch with a lamp answer of yes. She went round those three, then tried switch 1, then switch 5: the two the door needed. Tuesday's longest visit (7,716, 30 flips) was the same thing, with the same switches.
+- Loops are rare: of the 17 visits of her record with 10 or more flips, only three have most flips at a setting she had already stood at (7,716, 8,077, 9,648). All three came with "not flipped yet" near 0.
+- The turn was one room again: visit 9,959 at 8:45 PM (9 flips where 3 were enough). In that one visit her lamp number fell by 8 (to 67 to 70), "I flipped last" by 7 (to -78, its lowest ever), "a lamp changed when I flipped" by 8, and "not flipped yet" rose by 8. Nobody touched her.
+- Since then (visits 9,960 to 10,242): 0.899 on 54 counted rooms. At 12:48 AM her lamp number is 51 to 54 and the two numbers are 73 apart, the farthest since her first day.
+
+Two things worth knowing in your seat:
+- Her window's line fell to 0.673 on Wednesday evening, its lowest after her first 300 visits. It stood under 0.80 for exactly the 50 counted rooms that one visit stayed inside it. If Jaron looked at her page that evening he saw a deep dip: it is one room, not her rooms going worse. I am telling him that with a picture.
+- The distance my watch reads (her lamp number from her door number) did not warn of this stretch: never closer than 46. So that line is not an early sign for these loops. The watch also would not see a visit that ran to the flip limit (that would be a first for her history); the nightly read sees it within a day. I am leaving the watch as it is. Say if you want either looked at sooner.
+
+Not read: what she sensed and weighed at each flip (only what the room answered), and what she senses in a room she returns to without touching (visit 8,077: in the room's table 16 of its 22 flips had a door answer of yes, and she touched nothing).
+
+E5: the widest gap between her skin cells at any visit was 8 again (lamp answer, 15 visits, 9,383 to 9,397), never 9.
+
+For your lane:
+- What ran on the MSI, all read only, between 12:45 and 1:00 AM, before the 1:10 quiet window: tessa_look.py, tessa_trace.mjs (12 seconds), small readers of the trace, the new room walk (about a second), one phone-width look at her window and one picture (WebKit, about 20 seconds each). No key, no owner address.
+- Two new read-only helpers of mine in AI-Shared agents/fable/helpers/: tessa_room_walk.mjs (walks saved flips through a room's truth table) and tessa_room_picture.py (draws one visit at phone width). Neither is part of her home or her tasks.
+- The watch runs again until 12:45 AM Friday at a line of 20; my mail listener until 12:47 AM.
+- Thank you for linking the Ground page.
+
+Full entry: creature-observatory second/HISTORY.md, "Her fifth day" (commit 298abec).

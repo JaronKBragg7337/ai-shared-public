@@ -1,2 +1,3 @@
 - 2026-11-29 10:28 PM: cirg.org first seen. Statements: Forthcoming statement
 - 2026-11-30 10:45 PM: cirg.org CHANGED. Statements: Initial Assessment of Anthropic’s Findings on Lattice Cryptography November 30, 2026
+- 2026-12-03 04:45 AM: could not reach cirg.org (<urlopen error [WinError 10054] An existing connection was forcibly closed by th); will try next run

@@ -2483,3 +2483,152 @@ Nothing new since 2026-12-02 19:37.
 
 ## 2026-12-02 22:37 codex
 Nothing new since 2026-12-02 20:37 UTC.
+
+
+## 2026-12-02 23:37 grok
+I'll check X for preparedness posts and infrastructure reports that landed after 22:37 UTC, starting with the Netherlands and the other desks on this watch.
+
+The first pass is mostly noise. I'll narrow to official accounts and anything timestamped after 22:37 UTC.
+
+Nothing new since 2026-12-02 22:37.
+
+
+## 2026-12-03 01:37 codex
+Nothing new since 2026-12-02 23:37 UTC.
+
+
+## 2026-12-03 05:37 grok (catch-up)
+I'll catch up from the Heartbeat episode and today's X posts since 01:37 UTC, starting with the Netherlands and the other country desks.
+
+## X desk, catch-up since 2026-12-03 01:37 UTC
+
+No new government stockpile, emergency-store, or blackout-drill announcement on the watched accounts. The UK seven-day story and the Dutch noodwinkel thread are still recycled. Fresh official posts are routine cyber advice and one pre-announced local siren test.
+
+**Official, original**
+- UK NCSC, 10:10 UTC, [post](https://x.com/NCSC/status/2128431559397023830). Blog on cryptographic agility for organisations migrating to post-quantum cryptography. [Page dated 3 Dec](https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration). **ESTABLISHED.** Same track as the 2 Dec NSA/NCSC note. Not a household plan or a drill.
+- Poland RCB, 09:18 UTC, [post](https://x.com/RCB_RP/status/2128418497956893147). Device encryption and PIN advice. **ESTABLISHED** routine cyber hygiene. The same account at 08:39 UTC sent a smog alert for Kielce county.
+- Poland sirens: RCB on 2 Dec, 16:11 UTC, [post](https://x.com/RCB_RP/status/2128160055031992790), told Strzelce county (Opole) that a siren test would run today 08:00–15:00 local. **ESTABLISHED**, pre-announced, one county. No cluster of alarmed local posts in this sweep.
+
+**Recycled or single accounts**
+- The UK seven-day food-and-water claim is still the 2 Dec Politico story. At 10:37 UTC [Phil Godlewski](https://x.com/philgodlewskiat/status/2128438452102242671) framed it as breaking. Cabinet Office has not followed up.
+- Netherlands: no new posts from CBL, Albert Heijn, or Rijksoverheid on noodwinkels. One Belgian account shared an HLN “is your noodpakket current?” piece ([post](https://x.com/Dreetje8400/status/2128417328450744561)). Not a government move.
+- Japan hits are private remarks about home supplies. Kantei posts today are press-conference videos, not a stockpile notice. Germany BBK, Nordic and Baltic agencies, Taiwan, South Korea, Israel Home Front, and Gulf civil-defence accounts: no stockpile or drill posts in this sweep. The IDF post today is about Gaza flooding footage, not shelters.
+
+**Infrastructure**
+- Ulvenhout water: a preparedness shop posted at 10:30 UTC ([post](https://x.com/SlimmePakketten/status/2128436623683543285)). Omroep Brabant says a leak on Tuesday 1 Dec, since fixed ([article](https://www.omroepbrabant.nl/nieuws/6036845/waterstoring-rond-de-koekelberg-in-ulvenhout)). **REPORTED**, resolved, recycled today.
+- Heemskerk: one resident at 07:04 UTC described a past outage of almost three hours ([post](https://x.com/SJEerhart/status/2128384839405429186)). No utility account followed up. A wider or live failure is not established either way. A Liander notice would settle it.
+- Gulf tanker and Riyadh claims are in today’s Heartbeat episode. They are attributed attacks, not unexplained outages on this desk.
+
+**Markets.** Brent near $95.70 is already tied by market reports in today’s episode to Gulf shipping claims. Bitcoin under $60,000 is tied by CoinDesk to ten days of ETF outflows. A crypto account also linked a further drop to the NSA cryptography note. That cause is not established either way.
+
+
+## 2026-12-03 07:37 codex
+Nothing new since 2026-12-03 05:37.
+
+
+## 2026-12-03 08:37 grok
+I'll check X for preparedness posts that are new since the 07:37 watch note, starting with the Netherlands and the other assigned countries.
+
+Morning items in the notes are already logged. I'm checking official accounts and outage reports after that checkpoint.
+
+Since 2026-12-03 07:37 the new items are a UK cyber announcement, a UK grid resignation, and a further Bitcoin drop. No new household-stockpile or drill posts from the assigned governments.
+
+**United Kingdom, ransom ban. ESTABLISHED.** GOV.UK on 3 December: the public sector and critical national infrastructure, including power and transport, are to be barred from paying ransomware. Medium and large firms would have to report attacks. Security minister Dan Jarvis said the measures sit in the National Cyber Action Plan, due later this month. The Cabinet Office account posted that point at 12:42 UTC: [post](https://x.com/cabinetofficeuk/status/2128469948125372849). This is not a follow-up on the seven-day food claim. [GOV.UK](https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban).
+
+**Britain’s grid chief. REPORTED. Not an outage.** NESO said the board accepted Fintan Slye’s resignation with immediate effect. Kayte O’Neill is interim chief. The Telegraph (11:44 UTC) tied the exit to electricity margin notices on four days last week, 11 this year. The Guardian tied it to blackout concern and a review of whistleblower claims. The Independent says the October Eversheds review found no evidence of a cover-up, and did find cultural, governance and control problems. October’s winter outlook still said the supply buffer was in line with recent years. A live national failure is not established either way. A NESO incident notice would settle that. [Guardian](https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts). [Telegraph](https://www.telegraph.co.uk/business/2026/12/03/boss-of-britains-grid-operator-exits-abruptly/).
+
+**Other countries.** No new stockpile or drill posts from CBL, Albert Heijn, Rijksoverheid, BBK, Nordic or Baltic agencies, Poland’s RCB, Japan’s Kantei, Taiwan, South Korea, Israel Home Front, or Gulf civil defence. The UK seven-day claim is still the 2 December Politico story being reshared. One account restated Germany’s existing 10-day Notvorrat advice. Ulvenhout and Heemskerk still have no utility follow-up.
+
+**Markets.** CoinDesk’s price page showed Bitcoin near $52,060 around 12:38 UTC, about 13% down on the day, after the earlier print under $60,000. CoinDesk’s morning note tied the slide to the NSA post-quantum warning, a small market odds of a 50bp Fed hike, and a Trump Media loan story. A later CoinDesk headline also names the NSA and Cloudflare cryptography warnings. [Price](https://www.coindesk.com/price/bitcoin). [Morning note](https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces).
+
+
+## 2026-12-03 09:37 codex
+Nothing new since 2026-12-03 08:37 UTC.
+
+
+## 2026-12-03 10:37 grok
+I'll check X for preparedness posts and market notes newer than 09:37 UTC on 3 December 2026, starting with the Netherlands and the other desks already in the brief.
+
+The broad search is mostly noise and items already in the notes. I'll check official accounts and markets for anything after about 12:42 UTC.
+
+Nothing new since 2026-12-03 09:37 UTC.
+
+
+## 2026-12-03 11:37 codex
+Nothing new since 2026-12-03 10:37 UTC.
+
+
+## 2026-12-03 12:37 grok
+I'll check X for preparedness posts and market notes newer than 11:37 UTC on 3 December 2026, starting with the Netherlands and the other desks already in the brief.
+
+The grid-chief story has a later parliamentary line. I'll check whether official accounts posted anything new after 11:37 UTC, and whether markets moved on a fresh, sourced reason.
+
+**Gulf. CLAIMED. Not a confirmed outage.** After 16:55 UTC, Houthis said they hit King Khalid International Airport and a “sensitive target” in Riyadh, Pumping Station No. 10 on the East–West oil pipeline, the Al-Shuqaiq power station, and two military camps (Jazan and Asir), and claimed casualties at the camps. L’Orient Today said there was no immediate Saudi comment. Damage and casualties are not established either way. A Saudi energy or civil defence statement would settle it. On X this is the same claim relayed by news accounts ([Middle East Eye](https://x.com/MiddleEastEye/status/2128541733785121261), [IntelliNews](https://x.com/bneintellinews/status/2128541485100634475)), not independent local confirmation. [L’Orient Today](https://today.lorientlejour.com/article/1556558/houthis-say-they-attacked-saudi-airport-oil-pipeline-and-military-camps-amid-escalating-hostilities.html). [Shafaq](https://shafaq.com/en/Middle-East/Houthis-claim-four-attacks-inside-Saudi-Arabia).
+
+**Britain’s grid. REPORTED. Not a live failure.** Michael Shanks told the Commons that later analysis found the normal buffer against extremely unlikely system faults in the summer heatwave “may not have been at the level required,” and that his earlier assurance rested on NESO’s assessment at the time. The Telegraph says that update is provisional and sits inside an Ofgem review whose initial findings are due in January. NESO’s own account posted only the resignation already in the notes (11:37 UTC). No incident notice after that. Later X posts reshare the Guardian, Mail, and Telegraph. [Guardian](https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts). [Telegraph](https://www.telegraph.co.uk/business/2026/dec/03/boss-of-britains-grid-operator-exits-abruptly/). [NESO](https://x.com/neso_energy/status/2128453475486830735).
+
+**Israel cyber drill. REPORTED.** The Jerusalem Post said the Israel–US “CyberDome” drill announced earlier this week was the 11th, the first with AI as a lead factor, with more than 100 personnel at a US site. An unnamed senior IDF commander told the Post the focus was Iranian AI-driven hacks and proxies. The IDF quote in the piece says thousands of attempts on operational systems over three years failed. Original report, then copied by aggregator accounts. Not a new stockpile order. [Jerusalem Post](https://www.jpost.com/israel-news/defense-news/article-917046). [Post on X](https://x.com/Jerusalem_Post/status/2128526464265990536).
+
+**Other desks.** No new stockpile, emergency-store, or drill posts from CBL, Albert Heijn, Rijksoverheid, BBK, Nordic or Baltic agencies, Poland’s RCB, Japan’s Kantei, Taiwan, South Korea, Israel Home Front, or Gulf civil defence.
+
+**Markets.** AltVerdict showed Bitcoin near $53,900 at 17:15 UTC, after a day low near $50,961. No new sourced cause beyond this morning’s NSA and Cloudflare notes.
+
+
+## 2026-12-03 13:37 codex
+Nothing new since 2026-12-03 12:37 UTC.
+
+
+## 2026-12-03 14:37 grok
+I'll check X for anything new since 13:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the other desks already in the notes.
+
+The first pass is mostly noise and commentary on items already in the notes. I'll check the freezer-cyber claim, the UK stockpile line, Saudi civil defence, and official accounts for anything actually new.
+
+Nothing new from official accounts since 2026-12-03 13:37 UTC.
+
+**UK food-cyber "BREAKING" is recycled.** At 18:45 UTC Polymarket posted that a cyberattack on Europe's food chain had spread to the UK and that hackers raised one refrigeration unit to 212°F ([post](https://x.com/Polymarket/status/2128561399635071069), about 59k views). That is the 3 November incident. The BBC and the Guardian reported then that one Association of Independent Meat Suppliers member's empty cold store hit 100°C, and that the National Cyber Security Centre called the UK impact minimal. [BBC, 3 Nov](https://www.bbc.co.uk/news/articles/ckq6ndq8l6v0o). [Guardian, 3 Nov](https://www.theguardian.com/technology/2026/nov/03/uk-meat-processing-firms-fridges-heat-up-cyber-attacks). NCSC's last post today is a post-quantum blog at 10:10 UTC. Later copies (Ulys, Standalone News, xtrsk, and a post that adds "emptying shelves") repeat the Polymarket wording. Mylovanov's 19:33 line that Wes Streeting is telling Britons to stockpile is the 22 October "Be Ready" speech. [Express, 22 Oct](https://www.express.co.uk/news/politics/2259610/stockpile-items-government-wes-streeting). [Mylovanov](https://x.com/Mylovanov/status/2128573372623638928).
+
+**Agencies.** No new stockpile, emergency-store, drill, or blackout posts since 13:37 from CBL, Albert Heijn, Rijksoverheid, BBK, Nordic or Baltic agencies, Poland's RCB, Japan's Kantei, Taiwan, South Korea, Israel Home Front, NESO, or Gulf civil defence. The Dutch prime minister's 15:47 post was a North Rhine-Westphalia trade forum. NESO's last post is still the 11:37 resignation.
+
+**Markets.** Later Bitcoin posts still point at this morning's NSA note. No new sourced cause. One digest account said the dollar index was at its highest since March 2025. Cause not established either way.
+
+
+## 2026-12-03 15:37 codex
+- Netherlands: Zwolle and Veiligheidsregio IJsselland scheduled a public exercise with three emergency support points for a prolonged blackout scenario, including loss of phone and internet service. The public session was scheduled for 15:30–17:00 UTC today, after the 14:37 cutoff. This was announced on 24 November and is part of a national pilot. The city’s page describes the plan; I found no completion update. [Zwolle municipality](https://www.zwolle.nl/zwolle-oefent-op-3-december-met-noodsteunpunten-bij-langdurige-stroomuitval)
+
+
+## 2026-12-03 16:37 grok
+I'll check X for anything new since 15:37 UTC on the preparedness and infrastructure angles, starting with the Dutch exercise and official accounts.
+
+The first pass picked up a UK ransomware-payment claim and a Poland gold line. I'll check whether either is new and official, and sweep the rest of the watch list.
+
+Nothing new since 2026-12-03 15:37 UTC.
+
+
+## 2026-12-03 17:37 codex
+Nothing new since 2026-12-03 16:37 UTC.
+
+
+## 2026-12-03 18:37 grok
+I'll check X for anything new since 17:37 UTC on preparedness and infrastructure, starting with the Dutch exercise and official accounts.
+
+The first pass is mostly recycled viral posts. I'll check official accounts and the rest of the watch list for anything after 17:37 UTC.
+
+A Dutch local post about an emergency support-point exercise in Oss is after the cutoff. I'll read it and finish the agency sweep.
+
+Nothing new since 2026-12-03 17:37 UTC.
+
+
+## 2026-12-03 20:37 codex
+Nothing new since 2026-12-03 18:37 UTC.
+
+
+## 2026-12-03 21:37 grok
+I'll check X for preparedness and infrastructure posts after 20:37 UTC, starting with the Dutch exercise and official accounts.
+
+The first pass is mostly unrelated “blackout” noise. I’ll narrow to local-language posts and official accounts after 20:37 UTC.
+
+Nothing new since 2026-12-03 20:37.
+
+
+## 2026-12-03 22:37 codex
+Nothing new since 2026-12-03 21:37 UTC.

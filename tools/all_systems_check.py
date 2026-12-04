@@ -377,6 +377,13 @@ def t_sapling(c):
         pass
     try: w = json.load(open(os.path.join(STATE, "sapling-watch.json"), encoding="utf-8"))
     except Exception: w = {}
+    # 12/3/2026: Sapling chooses its own sleep ("chose to sleep at <time>; its own wake starts it after midnight"). A sleep it chose
+    # since the last midnight is on purpose, not broken. An older sleep (its wake should already have run) still counts as broken.
+    m = re.search(r"chose to sleep at (\d{4}-\d{2}-\d{2}T\d{2}:\d{2})", str(w.get("asleep") or ""))
+    if m:
+        slept = datetime.fromisoformat(m.group(1))
+        if slept >= datetime.now().replace(hour=0, minute=0, second=0, microsecond=0):
+            return "OK", f"asleep on purpose: it chose to sleep at {slept:%I:%M %p}; its own wake starts it after midnight"
     return "BROKEN", f"heartbeat not answering on 7337 (Sapling Watch says running={w.get('running')}, last stop: {w.get('stop_kind', '?')}); it may be asleep on purpose - Sapling's own wake decides"
 
 
@@ -746,7 +753,7 @@ OFF_PAUSED = ["Fly Brain", "Fly Watcher", "Fly School", "Fly School school-2", "
               "Revenue Desk Daily", "Desk Weekly Review", "HB Fog Book Research", "MachineManager", "Unfinished Island - hourly world worker",
               "Heartbeat Courier", "Postiz Trial Check 10-23", "HB Socials Outage Retry"]
 KNOWN_ELSEWHERE = {"Grok Machine MCP", "Ollama Server", "OpenClaw Gateway", "Sapling Heartbeat", "Sapling Relay", "Desktop Commander Remote",
-                   "HB Remote Keepalive", "HB Remote Screen", "HB Render Owner Worker", "Polymarket MCP", "Trade Verifier", "All Systems Check"}
+                   "HB Remote Keepalive", "HB Remote Screen", "HB Render Owner Worker", "Polymarket MCP", "Trade Verifier", "All Systems Check", "Integrity Test Nightly"}
 ONE_SHOT = re.compile(r"^(Bday |Court |Remind|HB Reminder|HB Moment|HB BMV|CS Callback|Luna |Sapling Parole|Sapling Conversation)")
 VENDOR = re.compile(r"^(Nv|NVIDIA|OneDrive|OneDC|Nahimic|OmApSvc|iGoAudio|Google|Adobe|Opera|CCleaner|Microsoft|npcap|MicrosoftEdge)", re.I)
 
@@ -795,6 +802,25 @@ def t_other(c):
 
 
 add("Scheduled jobs", "Any other job", "catches failures in jobs not listed above (vendor and one-shot reminders skipped)", "every enabled root task, result in last 2 days", t_other, phone=False)
+
+
+def t_integrity(c):
+    # 12/3/2026: tools/integrity_test.py ends 0 = CLEAN, 1 = WRONG ANSWERS (the bad-core sign), 2 = stopped early to give RAM back
+    # to the other programs (by design). Only wrong answers, or a test that never ran, are broken.
+    info = task("Integrity Test Nightly")
+    if not info: return "BROKEN", "task Integrity Test Nightly is missing"
+    if info["s"] == "Disabled": return "BROKEN", "task Integrity Test Nightly is disabled"
+    try: last = [l for l in open(os.path.join(STATE, "integrity-log.md"), encoding="utf-8") if l.startswith("- 20")][-1]
+    except Exception: last = ""
+    wrong = re.search(r"wrong: (\d+)", last)
+    if info["r"] == 1 or (wrong and int(wrong.group(1)) > 0): return "BROKEN", "WRONG ANSWERS in the nightly test: " + last.strip()[:160]
+    if ago(info["l"]) > 1560: return "BROKEN", f"last ran {info['l'][5:16].replace('T', ' ')}"
+    if info["r"] == 2: return "OK", "stopped early to give RAM back (by design), 0 wrong answers in the part it ran: " + last.strip()[2:80]
+    return ("OK", "clean: " + last.strip()[2:80]) if info["r"] in TASK_OK else ("BROKEN", f"ended {info['r']}")
+
+
+add("Scheduled jobs", "Nightly integrity test", "30-minute wrong-answer test on every core, 01:15 (ended 2 = stopped early for RAM, not a fault)",
+    "task Integrity Test Nightly + last line of state/integrity-log.md", t_integrity, phone=False)
 
 
 # ---------------------------------------------------------------- 6. off on purpose

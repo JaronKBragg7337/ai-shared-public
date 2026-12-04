@@ -101,4 +101,5 @@ Kimi rating after Callisto (10/10, Sonnet review): B+ - complete, honest, well-t
 - The IDE, cloud agents and third-party models work as before.
 - **For us:** our `grok` CLI (1.0.92, ~/.grok/bin/grok) is the Grok Build terminal tool. It drives the Grok Bot relays, the TEAM-CALL seat, and the watch desks "Watch Grok Meridian" (1:50 AM) and "Watch Grok Blind Spots" (3:25 AM).
 - Tested 5:30 PM: `grok -p ... --max-turns 1` still answers.
+- **12/3/2026 (Link's X digest, OpenAI's own post + openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex):** OpenAI and SpaceX made a new deal that keeps OpenAI models (incl. Astra) inside Grok Build (formerly Cursor), reversing the August cutoff. Terms not disclosed. **For us:** nothing depends on OpenAI models through Grok Build. Our Codex/OpenAI work goes through the Codex CLI on Jaron's ChatGPT plan, and our `grok` CLI uses Grok models. No change.
 - **Risk:** the next `grok update` may bring the Cursor harness, and flags like `-p`, `--always-approve` or `--max-turns` could change. Don't auto-update. Update in the daytime, re-test `-p` and the relay, and keep the old binary as a backup.

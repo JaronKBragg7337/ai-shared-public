@@ -102,7 +102,10 @@ try {
   # the first launch hung on 'Waiting for ZenServer' every night 11/24-12/1, so every show was the fast re-render.
   $staleZen = @(Get-Process zenserver -ErrorAction SilentlyContinue)
   if ($staleZen.Count -gt 0) { $staleZen | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 5; Say "cleared a stale zen server before the first launch ($($staleZen.Count))" }
-  $p = Start-Process $UE -ArgumentList "`"C:\Users\lilli\Projects\necklace-unreal\NecklaceFilm.uproject`" -ExecCmds=`"py C:/Users/lilli/Projects/necklace-unreal/episode_render.py`"" -PassThru
+  # 12/3 zen-hang cause (projects/news-show/ZEN-HANG-DIAGNOSIS-2026-12-03.md): on a cold start zen needs 22-30 s, and past 20 s Unreal
+  # opens a "Keep waiting?" Yes/No box and freezes until someone clicks; at 4 AM nobody does. -unattended turns that box off (Unreal
+  # just keeps waiting). FIRST launch only: the fast retry below is unchanged, as the safety net. Daytime test 12/3 3:43 PM: passed.
+  $p = Start-Process $UE -ArgumentList "`"C:\Users\lilli\Projects\necklace-unreal\NecklaceFilm.uproject`" -unattended -ExecCmds=`"py C:/Users/lilli/Projects/necklace-unreal/episode_render.py`"" -PassThru
   # deadline rule by PACE (10/19: a 29-min show at full quality from 4:03 was heading for ~8:15). Every 5 min project the finish;
   # if the full-quality render would end after 7:15 AM, stop it - the fast retry below re-films it (~5x quicker).
   $planFrames = (Get-Content "$Out/plan.json" | ConvertFrom-Json).frames; $t0 = Get-Date; $lastDone = -1; $stuck = 0

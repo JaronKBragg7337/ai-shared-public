@@ -31,6 +31,22 @@ def run(cmd, prompt, env=None, timeout=3000, stdin_prompt=True, cwd=ROOT):
     return r.stdout.strip() or ("[no stdout] exit %s: %s" % (r.returncode, r.stderr[-600:]))
 
 
+def kimi_out(ans):
+    """12/3/2026: Kimi's plan lapsed 12/2; Jaron 12/3 4:37 PM: no funds for even the $19 tier, "we will have to do without Kimi for
+    now". A lapse answer says so plainly (not an error to retry, no stand-in answer). Heals itself: once Kimi runs, its answer passes."""
+    if "failed to run prompt" not in ans:
+        return ans
+    try:
+        import glob
+        newest = max(glob.glob(os.path.expanduser(r"~\.kimi-code\sessions\**\wire.jsonl"), recursive=True), key=os.path.getmtime)
+        if "does not have access to Kimi Code" in open(newest, encoding="utf-8", errors="replace").read()[-20000:]:
+            return ("[SEAT OUT: Kimi's plan lapsed 12/2/2026. Jaron 12/3: no funds right now, do without Kimi for now. "
+                    "Not an error to retry; do not substitute another AI's answer as Kimi's.]")
+    except Exception:
+        pass
+    return ans
+
+
 def method_preamble(prompt):
     """METHOD.md + the mechanism library's top matches for the prompt's first 200 characters."""
     method = open(METHOD_MD, encoding="utf-8-sig").read()
@@ -74,9 +90,9 @@ def main(seat, pfile, out, method=False):
         # Jaron 11/29/2026 11:57 PM: a fresh Kimi chat each time = "a new trainer every session". Sapling work always
         # resumes ONE standing trainer session (state/sapling-trainer-session.txt), run from Sapling's own folder.
         sid = open(os.path.join(ROOT, "state", "sapling-trainer-session.txt"), encoding="utf-8").read().strip()
-        ans = run(["kimi", "-S", sid, "-p", prompt], "", stdin_prompt=False, cwd=r"C:\Users\lilli\Projects\sapling")
+        ans = kimi_out(run(["kimi", "-S", sid, "-p", prompt], "", stdin_prompt=False, cwd=r"C:\Users\lilli\Projects\sapling"))
     elif seat == "kimi":
-        ans = run(["kimi", "-p", prompt], "", stdin_prompt=False)
+        ans = kimi_out(run(["kimi", "-p", prompt], "", stdin_prompt=False))
     elif seat == "qwen":
         # Jaron 11/29/2026 10:45 PM: "We probably don't need Qwen." Seat dropped from team rounds; not an error, don't retry.
         ans = "[SEAT DROPPED ON PURPOSE] Jaron (11/29/2026 10:45 PM): 'We probably don't need Qwen.' Not an error - do not retry, do not substitute an answer."

@@ -418,7 +418,37 @@
    "note": null,
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2026-12-03T01:15:21",
+   "ended": "2026-12-03T01:28:56",
+   "minutes": 13.6,
+   "result": "INCOMPLETE",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 5.8,
+   "free_ram_gb_start": 9.8,
+   "free_ram_gb_min": 0.3,
+   "mem_passes": 2708,
+   "mem_gb_verified": 253.9,
+   "cpu_checks": 10944,
+   "disk_gb": 22.5,
+   "disk_files": 180,
+   "disk_read_mode": "uncached",
+   "worker_cpu_seconds": 11176.5,
+   "worker_peak_mem_gb_sum": 8.1,
+   "system_cpu_pct": 55,
+   "mismatches": 0,
+   "mismatch_by_kind": {},
+   "details": [],
+   "notes": [],
+   "note": "stopped early: free RAM fell to 0.3 GB (giving it back to the other programs)",
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-02T01:45:30"
+ "updated": "2026-12-03T01:28:56"
 }

@@ -1,5 +1,5 @@
 # Money desk - today
-Wed 12/2/2026, 7:21 PM. Written by tools/money_ledger.py (plain counter, no AI).
+Thu 12/3/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,15 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-02.md, 13 items, 8 new.
+- Newest: scout/2026-12-03.md, 8 items, 8 new.
 - Soonest that may fit us:
-  - 12/2 Places That Shouldn't Exist - Discord role for each eligible participant. 1st place also gets a... - https://itch.io/jam/places-that-shouldnt-exist
-  - 12/6 Threat Intelligence & Threat Modelling Hackathon - $5,000: $2,500, $1,250, $750, $250, $250 - https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026
-  - 12/7 All Tools Allowed #4 - NOT ESTABLISHED - https://itch.io/jam/all-tools-allowed-4
-  - 12/11 Relate by Neo4j Hackathon - 1st: Mac Studio (M5 Max, 64GB / 1TB). 2nd: Mac mini (M6, 32GB /... - https://neo4j.com/blog/graph-database/announcing-the-relate-by-neo4j-hackathon-2026-build-ai-agents-on-an-embedded-graph-database/
+  - 12/7 Agents Open for Business - $5,000. Stablecoin Corridors: $1,000, $600, $400. Agent Vault: $700... - https://www.loops.house/agents-open-for-business
+  - 12/9 Agent ID Hackathon - 60,000 USDC. Project awards are 58,000 USDC across two top-10 lists... - https://www.binance.com/en/support/announcement/detail/95f5dbe0ea674a48a739b59e046648bf
+  - 12/14 Netlify Unwrapped - $10,000 cash. Grand prizes $3,000, $1,500, and $1,000, each plus... - https://www.netlify.com/unwrapped/rules/
+  - 12/16 Rive Realm Challenge - $10,000: $5,000, $3,000, and $2,000. Approved entries can also earn... - https://contra.com/community/topic/riverealmchallenge
 
-## Skeptic read (DeepSeek, 2026-12-02 7:14 PM)
-- What earned: nothing yet; no ideas on board and confirmed outside money is $0.00.
-- At its kill date: Places That Shouldn't Exist, closing 12/2 11:59 PM EST.
-- Fantasy: Ultimate AI-Powered Game Jam #9; it states no cash and no physical prizes, so it cannot pay us at all.
-- Claude's check (7:22 PM): the kill-date line above is wrong. That jam's closing time is a scout deadline, not a kill date. No idea is on the board yet, so nothing is at its kill date.
+## Skeptic read (DeepSeek, 2026-12-03 9:15 AM)
+- What earned: nothing yet; the ledger shows $0.00 confirmed outside money, and owner/test payments are never revenue.
+- At its kill date: none; the Ideas board has no ideas on it yet.
+- Fantasy: Seasonal RPG Game Jam #1, an ex 2026; no prize or payout is stated, so it is least likely to pay us.
