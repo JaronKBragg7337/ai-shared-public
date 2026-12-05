@@ -1526,11 +1526,11 @@
           "entry_close": 650.989990234375,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-04",
-          "mark_date": "2026-12-02",
-          "mark_close": 666.260009765625,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": -11.73,
-          "spy_pnl": 7.24
+          "mark_date": "2026-12-03",
+          "mark_close": 672.1599731445312,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -16.26,
+          "spy_pnl": 7.46
         },
         {
           "etf": "TLT",
@@ -1547,11 +1547,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-02",
-          "mark_close": 79.80000305175781,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": -9.04,
-          "spy_pnl": 7.24
+          "mark_date": "2026-12-03",
+          "mark_close": 79.87000274658203,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -8.61,
+          "spy_pnl": 7.46
         }
       ]
     },
@@ -1617,11 +1617,11 @@
           "entry_close": 334.3999938964844,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-04",
-          "mark_date": "2026-12-02",
-          "mark_close": 335.4100036621094,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 1.51,
-          "spy_pnl": 7.24
+          "mark_date": "2026-12-03",
+          "mark_close": 342.82000732421875,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 12.59,
+          "spy_pnl": 7.46
         }
       ]
     },
@@ -1687,11 +1687,11 @@
           "entry_close": 62.220001220703125,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-02",
-          "mark_close": 63.63999938964844,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": -18.26,
-          "spy_pnl": 6.48
+          "mark_date": "2026-12-03",
+          "mark_close": 62.83000183105469,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -7.84,
+          "spy_pnl": 6.83
         }
       ]
     },
@@ -1757,11 +1757,11 @@
           "entry_close": 332.1499938964844,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-02",
-          "mark_close": 335.4100036621094,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 6.87,
-          "spy_pnl": 5.67
+          "mark_date": "2026-12-03",
+          "mark_close": 342.82000732421875,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 22.49,
+          "spy_pnl": 5.98
         },
         {
           "etf": "TLT",
@@ -1778,11 +1778,11 @@
           "entry_close": 81.51000213623047,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-02",
-          "mark_close": 79.80000305175781,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 12.59,
-          "spy_pnl": 4.86
+          "mark_date": "2026-12-03",
+          "mark_close": 79.87000274658203,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 12.07,
+          "spy_pnl": 5.12
         }
       ]
     },
@@ -1848,11 +1848,11 @@
           "entry_close": 62.220001220703125,
           "spy_entry_close": 732.9199829101562,
           "due_date": "2026-12-07",
-          "mark_date": "2026-12-02",
-          "mark_close": 63.63999938964844,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 15.98,
-          "spy_pnl": 5.67
+          "mark_date": "2026-12-03",
+          "mark_close": 62.83000183105469,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 6.86,
+          "spy_pnl": 5.98
         }
       ]
     },
@@ -1918,11 +1918,11 @@
           "entry_close": 143.5500030517578,
           "spy_entry_close": 739.0499877929688,
           "due_date": "2026-12-08",
-          "mark_date": "2026-12-02",
-          "mark_close": 145.4600067138672,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 6.65,
-          "spy_pnl": -0.13
+          "mark_date": "2026-12-03",
+          "mark_close": 140.17999267578125,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -11.74,
+          "spy_pnl": 0.09
         },
         {
           "etf": "TLT",
@@ -1939,11 +1939,11 @@
           "entry_close": 79.87999725341797,
           "spy_entry_close": 739.0499877929688,
           "due_date": "2026-12-08",
-          "mark_date": "2026-12-02",
-          "mark_close": 79.80000305175781,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 0.5,
-          "spy_pnl": -0.13
+          "mark_date": "2026-12-03",
+          "mark_close": 79.87000274658203,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 0.06,
+          "spy_pnl": 0.09
         }
       ]
     },
@@ -2009,11 +2009,11 @@
           "entry_close": 63.63999938964844,
           "spy_entry_close": 738.8599853515625,
           "due_date": "2026-12-09",
-          "mark_date": "2026-12-02",
-          "mark_close": 63.63999938964844,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-03",
+          "mark_close": 62.83000183105469,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 10.18,
+          "spy_pnl": 0.35
         },
         {
           "etf": "TLT",
@@ -2030,11 +2030,11 @@
           "entry_close": 79.80000305175781,
           "spy_entry_close": 738.8599853515625,
           "due_date": "2026-12-09",
-          "mark_date": "2026-12-02",
-          "mark_close": 79.80000305175781,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-03",
+          "mark_close": 79.87000274658203,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 0.53,
+          "spy_pnl": 0.26
         },
         {
           "etf": "QQQ",
@@ -2051,11 +2051,11 @@
           "entry_close": 666.260009765625,
           "spy_entry_close": 738.8599853515625,
           "due_date": "2026-12-09",
-          "mark_date": "2026-12-02",
-          "mark_close": 666.260009765625,
-          "spy_mark_close": 738.8599853515625,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-03",
+          "mark_close": 672.1599731445312,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -4.43,
+          "spy_pnl": 0.22
         }
       ]
     },
@@ -2113,10 +2113,19 @@
           "size_pct": 8,
           "story": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
           "reason": "Contradictions and testimony pressure on Jensen Huang suggest regulatory headwinds for the semiconductor sector.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
-          "entry_not_before": "2026-12-03"
+          "entry_not_before": "2026-12-03",
+          "entry_date": "2026-12-03",
+          "entry_close": 672.1599731445312,
+          "spy_entry_close": 739.1799926757812,
+          "due_date": "2026-12-10",
+          "mark_date": "2026-12-03",
+          "mark_close": 672.1599731445312,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "XLE",
@@ -2125,10 +2134,19 @@
           "size_pct": 6,
           "story": "Brent crude rose toward $95.70 a barrel as attacks on Gulf shipping increased concerns about Middle Eastern supply disruptions",
           "reason": "Escalating Houthi missile activity and regional instability threaten oil supply chains, supporting higher energy prices.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
-          "entry_not_before": "2026-12-03"
+          "entry_not_before": "2026-12-03",
+          "entry_date": "2026-12-03",
+          "entry_close": 62.83000183105469,
+          "spy_entry_close": 739.1799926757812,
+          "due_date": "2026-12-10",
+          "mark_date": "2026-12-03",
+          "mark_close": 62.83000183105469,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "GLD",
@@ -2137,10 +2155,106 @@
           "size_pct": 5,
           "story": "Russia’s war against Ukraine could spread across the globe, US warns",
           "reason": "Geopolitical escalation risks and potential global conflict dynamics typically drive investors toward safe-haven assets like gold.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
-          "entry_not_before": "2026-12-03"
+          "entry_not_before": "2026-12-03",
+          "entry_date": "2026-12-03",
+          "entry_close": 342.82000732421875,
+          "spy_entry_close": 739.1799926757812,
+          "due_date": "2026-12-10",
+          "mark_date": "2026-12-03",
+          "mark_close": 342.82000732421875,
+          "spy_mark_close": 739.1799926757812,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "at": "2026-12-04T09:05:57-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-04-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-03",
+            "close": 739.1799926757812
+          },
+          "QQQ": {
+            "date": "2026-12-03",
+            "close": 672.1599731445312
+          },
+          "XLE": {
+            "date": "2026-12-03",
+            "close": 62.83000183105469
+          },
+          "USO": {
+            "date": "2026-12-03",
+            "close": 140.17999267578125
+          },
+          "GLD": {
+            "date": "2026-12-03",
+            "close": 342.82000732421875
+          },
+          "ITA": {
+            "date": "2026-12-03",
+            "close": 73.73999786376953
+          },
+          "TLT": {
+            "date": "2026-12-03",
+            "close": 79.87000274658203
+          },
+          "UUP": {
+            "date": "2026-12-03",
+            "close": 30.040000915527344
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "XLE",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+          "reason": "Permitting approval for new projects in Mexico could increase regional supply and cap prices.",
+          "status": "pending",
+          "decision_date": "2026-12-04",
+          "decision_at": "2026-12-04T09:05:57-05:00",
+          "entry_not_before": "2026-12-04"
+        },
+        {
+          "etf": "TLT",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 7,
+          "story": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+          "reason": "Higher global yields may weaken the dollar and lift bond prices if investors rotate into safe havens.",
+          "status": "declined",
+          "decision_date": "2026-12-04",
+          "decision_at": "2026-12-04T09:05:57-05:00",
+          "entry_not_before": "2026-12-04",
+          "declined_reason": "The $10,000 gross account limit is full"
+        },
+        {
+          "etf": "QQQ",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 6,
+          "story": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
+          "reason": "Intense regulatory scrutiny on AI chip exports could dampen near-term earnings expectations.",
+          "status": "declined",
+          "decision_date": "2026-12-04",
+          "decision_at": "2026-12-04T09:05:57-05:00",
+          "entry_not_before": "2026-12-04",
+          "declined_reason": "The $10,000 gross account limit is full"
         }
       ]
     }

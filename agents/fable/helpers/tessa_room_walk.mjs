@@ -35,7 +35,7 @@ for (const row of rows) {
   if (entry.room !== row.room) throw new Error(`room ${entry.room} is not ${row.room} at visit ${row.visit}`);
   const open = openSet(room), F = fewest(room);
   const lamps = entry.things.filter((t) => t.mark !== 0 && t.sign !== entry.door).length;
-  console.log(`\n== visit ${row.visit}: room ${row.room} v${row.version} ${row.kind}, ${row.n} switches, ${entry.things.length} things (${lamps} lamps); ${open.length} of ${2 ** row.n} settings open the door; fewest ${F} (her record says ${row.F}); the settings with the fewest: ${open.filter((s) => on(row.n, s).replace('-', '').length === F).map((s) => on(row.n, s)).join(', ')}`);
+  console.log(`\n== visit ${row.visit}: room ${row.room} v${row.version} ${row.kind}, ${row.n} switches, ${entry.things.length} things (${lamps} lamps); ${open.length} of ${2 ** row.n} settings open the door; fewest ${F} (her record says ${row.F}); the settings with the fewest: ${open.filter((s) => on(row.n, s).replace('-', '').length === F).map((s) => on(row.n, s)).join(', ')}${open.length <= 8 ? '; every setting that opens it: ' + open.map((s) => on(row.n, s)).join(', ') : ''}`);
   let s = 0, prev = 0, noDoor = 0, followedLamp = 0, lampYesAny = 0, repeats = 0;
   const flippedYet = new Set();
   const seen = new Map();

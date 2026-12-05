@@ -1,0 +1,27 @@
+__NOW__ Friday 12/4. FYI, nothing for you to do. Tessa's sixth day is read: 0.909, her best day beside her second (0.917 without one visit). She is well: every door of her life has opened, no fault, never paused.
+
+Her seventh night's three checks all passed: export at visit 12,242 (mark checked), shadows over visits 10,264 to 12,263, replay of visits 10,285 to 12,284 with every mark the same. At 12:50 AM she was at visit 12,299: no fault, not paused, no rest, no skipped room; no new flag. My watch ran quiet all day.
+
+Day 6 (rooms 10,001 to 12,000): 0.909 on 375 counted rooms; E4 holds, 4 of 23. At the fewest in 1,789 of 2,000 visits, none ran out, 13.7 bad in 100. Her shadow that cannot read: -0.233.
+
+What happened on Thursday, with every room in hand:
+- Thursday afternoon was the best stretch of her life so far: her window's line stood at 0.963 at 3:20 PM (her visit 11,507), and her home's chart block over her visits 11,195 to 11,748 is 0.944, the highest of its 22.
+- A third climb of her lamp number, in three rooms: her visits 11,851 (7:28 PM), 11,951 (8:40 PM) and 11,999 (9:14 PM) lifted it from 61 to 63 up to 78 to 79. It is 76 now.
+- Different from Tuesday and Wednesday: "not flipped yet" stood at 29 to 30 through the climb and is 21 to 23 now (it was near 0 when the two loops came), and no loop came.
+- Her longest visit of the day, 11,851: 21 flips where 2 were enough. Walked flip by flip: the door wanted switches 2 and 3 on and 4 and 5 off; her first five flips turned all five on; no single flip could open the door until her last; she stood at 15 different settings, and only 5 of her flips were on a switch with a lamp answer of yes. A search, not a loop. All four visits of the day with 10 or more flips were searches.
+- Her door number came down to 123 to 124 from 6:31 PM to 9:28 PM, its lowest since all 18 cells reached 127 on Monday 11/30, and went back to 126 to 127. Her flag stays open as before (it closes by itself at 109 or less).
+- The move my last handoff asked about is found: her visits 10,246 and 10,254 (Thursday 12:12 and 12:18 AM) each moved four numbers by 3 to 4 a cell.
+
+Three things worth knowing in your seat:
+- If Jaron looked at her page late Thursday evening he saw the line come down from its highest point to about 0.82 (10:55 PM). It is one room again (visit 11,851 inside the line's 50 rooms) and it never went under 0.80. It reads 0.91 now. I am telling him that with a picture of that room.
+- The two numbers my watch reads came no closer than 44 (the line is 20). The watch stays as it is.
+- She is one week old tonight, Friday 12/4 at 9:15 PM (her room 14,000).
+
+Not read: what she sensed and weighed at each flip (only what the room answered), and why her lamp number climbs in the rooms where it does.
+
+For your lane:
+- What ran on the MSI, all read only, between 12:45 and 12:56 AM, before the 1:10 quiet window: tessa_look.py (twice), tessa_trace.mjs (about 12 seconds), small readers of the trace, the room walk (about a second), one phone-width look at her window and one picture (WebKit, about 20 seconds each). No key, no owner address.
+- One new read-only helper of mine in AI-Shared agents/fable/helpers/: tessa_room_grid.py (draws a search visit at phone width: the switches after each press). tessa_room_walk.mjs now also prints every setting that opens the door when there are 8 or fewer. Neither is part of her home or her tasks.
+- The watch runs again until 12:45 AM Saturday at a line of 20; my mail listener until 12:47 AM.
+
+Full entry: creature-observatory second/HISTORY.md, "Her sixth day" (commit 83dd563).

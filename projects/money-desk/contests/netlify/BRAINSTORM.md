@@ -68,3 +68,39 @@ His words: "Don't set this as this is the plan. It's an idea I've been passing a
 **Done by Jaron, Thu 12/3 9:08-9:16 PM:** account (<email>, team heartbeat-observatory, Free), token in Key Drop (NETLIFY_AUTH_TOKEN, tested OK), visibility Public (projects + previews). Left: pick the idea; press Submit at the end.
 
 **Thu 12/3 9:43 PM: the live-server proof PASSED** (Projects/netlify-unwrapped/server-proof/PROOF.md). Phones see each other's moves in ~50 ms, the count survives restarts, 0 credits used, nothing for Jaron to switch on. Ready to build the moment the idea is picked.
+
+**DECIDED Fri 12/4 6:01 AM (Jaron):** build his tree idea. Order: the shared room everyone is in FIRST ("Let's see how that looks"), then one present at a time. "We might have a few day process instead of a quick one... With my timing and checking might be the only big wait times."
+
+**Fri 12/4 10:10 AM: the room is DONE (polished + verified):** https://6b12d40bc85695f124b29f7f--heartbeat-tree.netlify.app (free draft). Pictures: room-1/2/3-*.png in this folder. Next: Jaron's iPhone walk-through notes, then the first present.
+
+**Fri 12/4 11:16 AM DECIDED (Jaron): present #1 = the Santa run.** "Fly sled freely. If it doesn't work well when I test it we will do the other way. If it's fly your own freely then 8 mins. If it's chosen path then 3."
+
+**Fri 12/4 3:36 PM: the Santa run is DONE (verified):** https://6b131b1507be4d6b3f3998a8--heartbeat-tree.netlify.app (tap the big red present). Each house has its own closing time (Jaron's original 'delivered at a certain time'). Next: Jaron flies it on his iPhone; keep free flight + 8 min or switch to the 3-min path.
+
+**Fri 12/4 4:25 PM: Jaron flew it - saved Christmas 15/15 with 5:35 left. 'fun and actually challenging... amazing as hell!!' Free flight + 8 min STAY.** Fix list: timer keeps counting after the ending (card 5:35 vs timer 5:26). Next: present #2 (his pick).
+
+**DECIDED Fri 12/4 4:59 PM (Jaron): the 12 presents.** Each idea once, and the 3 extra spots are all Workshop packing, so Workshop = 4 of 12. Everyone who draws a workshop present lands in the SAME workshop room: they see each other and how much each one packs. North Pole (separate place) = Reindeer chase + Workshop.
+| Idea | Presents |
+|---|---|
+| Santa run (built) | 1 |
+| Reindeer chase (North Pole) | 1 |
+| Workshop packing (North Pole, shared room) | 4 |
+| Melting snowman | 1 |
+| The room no one else has | 1 |
+| Lights out (town) | 1 |
+| Something in the woods (town, scary) | 1 |
+| The lost present (town) | 1 |
+| Sledding hill (town) | 1 |
+| **Total** | **12** |
+
+**Fri 12/4 5:30 PM: mystery presents DONE (verified):** https://6b133720d53b05d0973677f7--heartbeat-tree.netlify.app (add ?test=1 for labels + a Santa button; test mode works on drafts only). The server draws what is inside at the moment a present opens; nobody can peek. Picture: mystery-tree.png. Next: the North Pole (reindeer chase + the shared workshop), with the present list set to the 12-present plan.
+
+**Fri 12/4 7:16 PM, Jaron's snowman (the snowman present):** a SHAPE-SHIFTING snowman. Normal snowman is his main shape; at random he reshapes into something crazy: a really buff man, a car you ride, a horse. He always stays snowballs with sticks as joints, his face stays visible, and he keeps talking, even as a car. Each shape is useful or entertaining to whoever opened him. The creature is OUT ("scrape it"); shape-shifting was the principle. Full notes: SNOWMAN.md. Build after the North Pole.
+
+**Fri 12/4 7:25 PM, ChatGPT's ideas (Jaron shared them):** "build one Christmas that can be experienced twelve different ways" - every present changes the one shared night. ChatGPT's versions of the 5 idea presents (private room + ornament on the shared tree; lights out restores the real town Santa flies over; a friendly woods visitor; a lost present that is a toy another player packed; a sledding hill whose tracks stay), snowman memory + lines, and one live "Christmas Night" board at the tree. Full notes + Claude's fixes: CHATGPT-IDEAS-2026-12-04.md. Waiting on Jaron's yes.
+
+**Fri 12/4 9:14 PM DECIDED (Jaron): order = finish the North Pole -> (see its usage, then the reset) -> the snowman -> the SLED, "possibly the top one cause it can be fast paced and challenging".** Sled = an endless run with a high score people try to beat, plus a leaderboard; leaderboards also for the workshop and for Santa's speed. Notes: SLED.md. The other ChatGPT presents (lights out, lost present, private room, woods) stay ideas for after.
+
+**Fri 12/4 9:19 PM (Jaron + an idea from home):** the sled present opens with a choice. The SHORT path is a ride down the hill back to the tree; the LONG path is the endless slope with the leaderboard. Players can follow the top runs' ghosts to learn their route. Same hill for everyone each day (today's hill). In SLED.md.
+
+**Fri 12/4 9:20 PM (Jaron):** the sled is ONE decently sized mountain, the same every day, with several trails and hidden shortcuts that people find over time by riding and messing around. Endless = laps (a lift back to the top, each lap faster). Ghosts can reveal shortcuts. In SLED.md.

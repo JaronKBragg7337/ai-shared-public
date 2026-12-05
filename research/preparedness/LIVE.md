@@ -2632,3 +2632,222 @@ Nothing new since 2026-12-03 20:37.
 
 ## 2026-12-03 22:37 codex
 Nothing new since 2026-12-03 21:37 UTC.
+
+
+## 2026-12-03 23:37 grok
+I'll check X for preparedness and infrastructure posts after 22:37 UTC, starting with Dutch official accounts and the rest of the watch list.
+
+The first pass is mostly unrelated “blackout” noise. One Gulf civil-defence claim and a Patna drill need a closer look, and I’ll finish the official-account sweep.
+
+Nothing new since 2026-12-03 22:37 UTC.
+
+
+## 2026-12-04 00:37 codex
+Nothing new since 2026-12-03 23:37 UTC.
+
+
+## 2026-12-04 01:37 grok
+I'll check X for preparedness and infrastructure posts after 00:37 UTC, starting with Dutch official accounts and the rest of the watch list.
+
+The first pass is mostly unrelated blackout noise and an India drill outside the watch list. I'll narrow to local-language posts and official accounts after 00:37 UTC.
+
+Nothing new since 2026-12-04 00:37 UTC.
+
+
+## 2026-12-04 05:37 codex (catch-up)
+## Overnight catch-up — 4 Dec, through 10:39 UTC
+
+- **Preparedness — REPORTED:** Ahmedabad’s district administration is reported to be holding a civil-defence drill later today, with sirens, evacuation and rescue practice, and a 15-minute blackout. The stated purpose is to test emergency readiness. I found no official district notice in this check. [The Statesman](https://www.thestatesman.com/india/ahmedabad-to-hold-civil-defence-mock-drill-on-december-4-15-minute-blackout-planned-1503670319.html)
+- **NOTABLE: Dnipro, Ukraine — power outage:** DTEK reported an “accident in the energy system” left Dnipro and Dniprovskyi and Samarivskyi districts without power; crews were restoring critical services first. The underlying cause is **not established either way**. [DTEK’s official notice](https://t.me/s/dtek_ua/) · [Ukrinform](https://www.ukrinform.ua/rubric-regions/4191583-u-dnipropetrovskij-ta-zaporizkij-oblastah-masstabne-znestrumlenna.html)
+- **Separate Ukraine outage:** Ukrinform reported that Russian strikes caused outages affecting consumers in Zaporizhzhia region. That cause is reported; it does not establish a link to the Dnipro system accident. [Ukrinform](https://www.ukrinform.ua/rubric-regions/4191583-u-dnipropetrovskij-ta-zaporizkij-oblastah-masstabne-znestrumlenna.html)
+
+The supplied episode JSON did not open in the web reader, so I cross-checked the day’s public [Codex capture](https://raw.githubusercontent.com/JaronKBragg7337/watch/master/codex/2026-12-04.md).
+
+
+## 2026-12-04 06:37 grok
+I'll check X for preparedness and infrastructure posts after 05:37 UTC on 4 Dec, starting with Dutch official accounts and the rest of the watch list.
+
+The first pass is mostly noise and known UK prepper chatter. I'll check the Sikorski bunker claim, the UK school guidance, and official accounts in the watch-list languages.
+
+Japan’s rice-reserve decision looks new and on the list. I’ll confirm the official notice, and check whether the Sikorski shelter clip is from today or recycled.
+
+Japan’s agriculture ministry put a reserve-rice change to its food subcommittee today. That is the new preparedness item on the watch list. A fatal fire at Russia’s Sarov nuclear centre is the infrastructure item.
+
+**Japan — government rice reserve (REPORTED).** On 4 Dec the ministry told the Food Subcommittee that reserve rice will be kept for about three years instead of about five, from fiscal 2028. The subcommittee accepted it. Jiji says this is the first change of that rule since the current system began in fiscal 2011. The reason given is practical: during the 2025 releases after the Reiwa rice shortage, older rice took longer to clear quality checks, and the stock has to be rebuilt. It stood at 320,000 tons at the end of June 2026, after about 590,000 tons were released in 2025. Jiji says the 2027 crop purchase is 290,000 tons. Nikkei says the usual yearly buy rises from about 200,000 tons to about 270,000, and also cites 290,000 tons for the 2027 crop. NHK says an additional 100,000-ton buyback was accepted. Jiji’s path is 810,000 tons by the end of June 2028. Nikkei, NHK and Asahi describe a return to about 1 million tons. A ministry paper would settle the figure.
+
+Original posts: [Nikkei, 06:17 UTC](https://x.com/nikkei/status/2128735439863312847) and [NHK, 09:24 UTC](https://x.com/nhk_news/status/2128782371889828203). A Chiba rice shop [posted an explainer at 11:37 UTC](https://x.com/KOMEBOWZ/status/2128815867991585170); that one repeats the news. [Nikkei](https://www.nikkei.com/article/DGXZQOUA042QE0U6A201C2000000/) · [Jiji](https://sp.m.jiji.com/article/show/3925358) · [NHK](https://news.web.nhk/newsweb/na/nd-20261204de86373) · [Asahi](https://www.asahi.com/articles/ASVD433GTVD4ULFA00MM.html)
+
+**NOTABLE: Sarov, Russia — fire at a nuclear-weapons research centre.** Reuters, the Guardian and CBS report that five staff died after a fire on Thursday evening at the Russian Federal Nuclear Centre (VNIIEF) in Sarov. Officials say it was a non-nuclear industrial site, radiation is at background, and there is no public threat. The cause is under investigation. The regional governor reported a large Ukrainian drone attack the same night and damage at two unnamed industrial sites. Officials have not linked those strikes to the five deaths. These reports do not include an independent radiation reading. [Reuters](https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/) · [CBS](https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/)
+
+**Poland clip, recycled.** [Clash Report (07:48 UTC)](https://x.com/clashreport/status/2128758304851517466) and [Military Summary (07:55)](https://x.com/MilitarySummary/status/2128760167508361538) posted the same Sikorski video about Finnish shelters. [SVO ZONE (11:22)](https://x.com/SVOzone76/status/2128812108968042775) repeated the words as “BREAKING” and added “Has something happened?” Polish outlets today quote a different appearance: a Thursday CNN interview on NATO missile-intercept options ([Polsat](https://www.polsatnews.pl/wiadomosc/2026-12-04/sikorski-w-amerykanskiej-telewizji-odpowiada-kremlowi-chcielismy-sprawdzic/)). No post from the foreign ministry or from Sikorski. A dated official transcript would settle whether the shelter lines are new.
+
+**Rest of the desk.** No new posts from the Dutch government, CBL or Albert Heijn on noodwinkels. A Groningen reminder of the 7 Dec NL-Alert is the regular June/December test, already on government pages in late November. No fresh official cluster in Germany, the Nordics, the Baltics, the UK, Taiwan, South Korea, Israel or the Gulf.
+
+
+## 2026-12-04 08:37 codex
+- **ESTABLISHED — Sweden:** On Dec. 4 at 08:00 local time (07:00 UTC), the Swedish Civil Defence and Resilience Agency announced a December pilot in Karlstad to train and organize volunteers and civil society groups to prepare shelters for use during heightened alert. The agency says Sweden has about 64,000 shelters, legally required to be ready within 48 hours; the pilot will inform whether the model should expand. [Official announcement](https://www.mcf.se/sv/aktuellt/nyheter/2026/december/sa-ska-fler-kunna-bidra-till-att-gora-skyddsrum-redo-vid-hojd-beredskap/)
+
+No newer unexplained critical infrastructure failure surfaced in the sources checked.
+
+
+## 2026-12-04 09:37 grok
+I'll check X for new preparedness posts since the 08:37 desk note, starting with the Netherlands and the other named countries.
+
+The first pass shows commentary, not official accounts. I'll check agency handles and the other regions for anything posted after 08:37.
+
+Japan’s rice-reserve headlines and a Hormuz shipping claim are the only items that might be new. I’ll check those against official or wire sources before treating them as a pattern.
+
+**NOTABLE:** A tanker engine-room fire off Fujairah, cause unconfirmed. UKMTO received a report of a fire 9 nautical miles east of Fujairah on 4 December, with crew injured and no environmental impact stated. Al Jazeera logged the notice around 13:13 GMT. [Liveuamap](https://x.com/lummideast/status/2128859055724638360) restated it at 14:28 UTC. [Siasat](https://www.siasat.com/several-crew-members-injured-in-tanker-fire-off-uae-coast-3593561/) (19:24 IST) says the cause is still unconfirmed. A UKMTO or UAE coast-guard note naming the ship would settle the cause. [Al Jazeera live](https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz)
+
+**Separate claim, not tied to that fire.** The IRGC Navy says three tankers hit mines in Hormuz since Thursday night and two others turned back. [Al Jazeera English](https://x.com/AJEnglish/status/2128782269548470568) carried that as an IRGC statement at 09:23 UTC. No ship names in the posts checked. Independent confirmation is not established either way. A notice that names the ships would settle it.
+
+**Preparedness desks since 08:37.** No new official cluster.
+
+- **Netherlands.** No new posts from the government, CBL or Albert Heijn on noodwinkels. [112 Groningen at 10:42 UTC](https://x.com/112groningennl/status/2128802222326665553) repeats the 7 December NL-Alert test already logged.
+- **Germany.** [@PNNdispatch](https://x.com/PNNdispatch/status/2128827593453424989) (12:23 UTC) says Berlin allocated €32 million to register civilian refuges. One account, no link, no BBK or ministry follow-up. Not established either way. A BBK page would settle it. A separate post cites "Blackout News" for a heating-oil loading halt at Bayernoil Vohburg until 13 December. No company or government post found. Not established either way.
+- **Japan.** Afternoon posts on a shorter government rice-reserve rule (about 3 years' storage, 270,000 tonnes a year bought from FY2028) recycle [FNN](https://www.fnn.jp/articles/-/1165053), timestamped 15:00 JST (06:00 UTC), before this window. [Yahoo's 13:30 UTC pickup](https://x.com/YahooNewsTopics/status/2128844269716897905) is the same story. The stated reason is faster release after last year's shortage.
+- **Poland, Nordics, Baltics, UK, Taiwan, Korea, Israel.** Agency posts since 08:37 are sanctions, budgets, border fines or navigation. No new shelter, stockpile or drill cluster. The Sikorski shelter clip remains the recycled one from earlier today.
+
+No source in this pass ties Brent or other prices to these events. A trader's line that Brent "barely blinked" is that account's view. The cause of the day's oil move is not established either way.
+
+
+## 2026-12-04 10:37 codex
+- **India, Gujarat — REPORTED:** A coordinated civil-defence exercise across all 34 districts is scheduled for **December 4**, including sirens and a 15-minute blackout in designated areas. It tests emergency preparedness. The exercise was ordered by the Union Home Ministry’s Directorate General of Fire Services, Civil Defence and Home Guards. An [official Anand district notice](https://anand.nic.in/document/conduct-of-civil-defence-air-raid-blackout-mock-exercise-during-2026-2/) is dated December 1; [Indian Express coverage](https://indianexpress.com/article/cities/ahmedabad/gujarat-blackout-air-raid-drill-34-districts-10991565/) was updated December 4. **The scheduled exercise is new in this window; completion is not established by these sources.**
+
+
+## 2026-12-04 11:37 grok
+I'll check X for preparedness posts newer than the 10:37 note, starting with the Netherlands and the other desks already on the list.
+
+**X desk, through ~16:40 UTC.** New since 10:37: the Gujarat drill is now being posted as underway, and one Polish border town ran a scheduled siren test. No new official cluster on the Netherlands, Germany, Nordics, Baltics, the UK, Japan, Taiwan, Korea, Israel, or the Gulf.
+
+**India, Gujarat — completion now REPORTED (was open at 10:37).** Fresh posts from several districts, not one recycled clip. [PTI](https://x.com/PTI_News/status/2128882959394693298) (16:03 UTC) shows the Sadar Bazar–Cantonment drill in Ahmedabad: sirens, blackout, evacuation, search and rescue. The subdivisional magistrate says it started at 17:30 local for an aircraft-crash or air-raid scenario. [IANS](https://x.com/ians_india/status/2128879245560881410) filed separate video from Junagadh (drone and bomb scenario), [Vadodara](https://x.com/ians_india/status/2128879189994746271), [Jamnagar](https://x.com/ians_india/status/2128875596147240990), and [Gir Somnath](https://x.com/ians_india/status/2128874046947508490) (Somnath Temple, about 20 minutes blackout). The District Information Office, Mahesana, a government account, [posted](https://x.com/infomahesanagog/status/2128882438055289339) (16:01 UTC) that a blackout ran 19:30–19:45 local in the ONGC, KDM, CISF, and SRPF colonies. That local post is original. The wires match the 1 December district notice already logged. One account read the drill as “something big coming.” That reading is not established either way. A Home Ministry completion note would settle the full 34-district picture.
+
+**Poland, Braniewo — REPORTED, local and planned.** [Fakt](https://x.com/Fakt_pl/status/2128844278709289460) (13:30 UTC; story filed 11:43 UTC) says the Government Centre for Security (RCB) texted Braniewo county: siren training today 12:30–13:30 local in the municipality only, “exercise, stay calm.” Border county, next to Kaliningrad. One newsroom, no RCB account post in this pass. Original local item, not a viral recycle. An RCB page with the same SMS would settle it.
+
+**Poland, schools — not a new move.** [KyivPost](https://x.com/KyivPost/status/2128878751597670635) (15:47 UTC) says school air-raid drills “wrapped up” on 4 December and cites the $24.9 billion shelter program. The Interior Ministry page is dated 30 November and says the series runs through 4 December. The funding decision is 6 October. The post recycles that. The photo is illustrative. No ministry post today turned up here.
+
+Netherlands: still no new noodwinkel posts from the government, the CBL supermarket association, or Albert Heijn. Germany: still no BBK, ministry, or Bayernoil account on the refuge claim or the Vohburg heating-oil halt. Nordics, Baltics, UK, Japan, Taiwan, Korea, Israel, Gulf: agency traffic in this window is not shelters, stockpiles, or drills.
+
+
+## 2026-12-04 12:37 codex
+Nothing new since 11:37 UTC.
+
+
+## 2026-12-04 13:37 grok
+I'll check X for preparedness posts newer than 12:37 UTC on 4 December, starting with the Netherlands and the other assigned countries.
+
+The logged Gujarat and Braniewo items are already in the brief. I'm checking posts after 12:37 UTC for anything those notes do not cover.
+
+**Bihar, Saturday 5 Dec — ESTABLISHED, official district accounts, original posts.** Not one recycled clip. Separate collectorate accounts posted this afternoon with different times and sites, all for a pre-planned civil-defence drill. They tell people not to panic.
+
+- [Buxar](https://x.com/buxaradmin/status/2128836156045549747) (12:57 UTC), a press note dated today: second air-raid and blackout drill, Saturday 18:00 local, collectorate as the simulation site. It cites the Union Home Ministry and the Bihar Civil Defence directorate. Siren, shelter move, lights out except essential services, then an all-clear. The district magistrate says it is routine and not a threat warning.
+- [Gaya](https://x.com/gaya_dm/status/2128838769126363409) (13:08 UTC): blackout 19:00–19:02. Reason given: disaster-management practice.
+- [Katihar](https://x.com/DM_Katihar/status/2128844510461591912) (13:30 UTC): blackout 18:00–18:05. Appeal to cooperate and ignore rumors. All India Radio Patna, a government broadcaster, [carried the same item](https://x.com/airnews_patna/status/2128861851014537614) (14:39 UTC) and added emergency and wartime readiness.
+- [Vaishali](https://x.com/dm_vaishali/status/2128875386281066989) (15:33 UTC): fire, rescue, and evacuation at SMS Inter School, Dighi, plus a 10-minute blackout in Dighikalan and Ikara, 18:00–18:10. The post says this is scheduled and not a real emergency.
+
+A local Begusarai account [said](https://x.com/BegusaraiJila09/status/2128845201598976016) (13:33 UTC) that several Bihar cities will go dark 18:00–18:15 on Home Ministry orders. That account is not the district magistrate. Gopalganj’s district account posted at 12:08 UTC, just before this window. A local page [repeated it](https://x.com/KhabriIndia/status/2128871094354673743) at 15:16.
+
+**Patna date — not established either way.** Jagran this morning still has Saturday 5 Dec, siren at 18:58, blackout 19:00–19:15 in the municipal and Phulwarisharif areas. [News11](https://www.news11bharat.com/bihar/a-blackout-mock-drill-will-now-be-held-in-patna-on-december-7-to-test-preparedne/265577) (13:35 UTC) and a [one-view post](https://x.com/newscrime24/status/2128904733654155533) say it moved from 5 Dec to 7 Dec. A district order would settle the date.
+
+**Poland schools — same series already logged, now with local originals.** [TVP3 Szczecin](https://x.com/tvp3szczecin/status/2128916942060740718) (18:18 UTC) on Primary School 74, and [Radio Białystok](https://x.com/radiobialystok/status/2128921042198331714) (18:35 UTC) on II LO, with Podlaskie headteachers watching. Not a new national decision. No new RCB post on Braniewo.
+
+Netherlands, Germany, Nordics, Baltics, UK, Japan, Taiwan, Korea, Israel, Gulf: no new agency posts in this window on stores, stockpiles, or drills. No credible source here tied a market move to these drills.
+
+
+## 2026-12-04 14:37 codex
+Nothing new since 2026-12-04 13:37 UTC.
+
+
+## 2026-12-04 15:37 grok
+I'll check X for preparedness posts newer than 14:37 UTC on 4 Dec 2026, starting with the Netherlands and the countries already on the desk.
+
+The last desk note already logged Bihar and Poland through mid-afternoon. I'm checking official and local accounts after 14:37 UTC, including Gujarat drills that were not in that note.
+
+**NOTABLE:** Poland, eastern Lublin. Official air-alert SMS, then an all-clear within about 26 minutes. ESTABLISHED.
+
+* 20:06 UTC, [RCB](https://x.com/RCB_RP/status/2128944129937903812): a Russian air attack on Ukraine is being monitored and Polish air-defence readiness is raised. Sent to 11 counties: Włodawa, Łęczna, Świdnik, Chełm (city and county), Krasnystaw, Hrubieszów, Zamość (city and county), Tomaszów, Biłgoraj.
+* 20:13 UTC, [RCB](https://x.com/RCB_RP/status/2128945759886123086), reposted by [MSWiA](https://x.com/MSWiA_GOV_PL/status/2128946986728448058) at 20:18 and carried by [PAP](https://x.com/PAPinformacje/status/2128945849875190124): "Threat of air attack. Find a safe place. Follow the services. Wait for further messages." Same counties.
+* 20:32 UTC, [RCB](https://x.com/RCB_RP/status/2128950588620570731) and [PAP](https://x.com/PAPinformacje/status/2128950518051422222): threat cancelled. "No threat on Polish territory."
+* [Radio Lublin](https://x.com/RadioLublin/status/2128952007876547045) (20:38 UTC) said sirens had sounded in part of the voivodeship. Original local report. Radio ZET and local accounts posted the same SMS text on fresh timestamps, then the cancellation. Real alert, with official follow-up.
+
+Whether anything crossed into Poland is not established either way. RCB’s text cites the Ukraine strike and raised readiness. A border-command statement would settle a crossing. Posts that three Russian missiles entered Poland, or that Germany’s chief of staff called it an attack, are not established either way.
+
+**Gujarat, same civil-defence series as Bihar, new on this desk.** Separate outlets and official quotes, not one viral post.
+
+* [Mehsana district information office](https://x.com/infomahesanagog/status/2128882438055289339) (16:01 UTC): blackout 19:30–19:45 IST at the ONGC colony, KDM Bhavan, and CISF and SRPF colonies. ESTABLISHED.
+* [PTI](https://x.com/PTI_News/status/2128882959394693298) (16:03): Ahmedabad Sadar Bazar–Cantonment from 17:30 IST. SDM Ronak Patel: aircraft crash or a war-like air attack, to shorten response time. REPORTED.
+* IANS originals: [Jamnagar](https://x.com/ians_india/status/2128875596147240990) (15:34), [Vadodara](https://x.com/ians_india/status/2128879189994746271) (15:48; deputy collector: periodic drills, air-strike theme at Baroda Dairy), [Junagadh](https://x.com/ians_india/status/2128879245560881410) (15:48, drone and bomb).
+* Own video from Gujarati stations: [Surat](https://x.com/NewsCapitalGJ/status/2128891583697494309) (16:38), Rajkot and Ahmedabad on the same channel, [Morbi / Navlakhi port](https://x.com/MorbiUpdate/status/2128904827916939631) (17:30), [Gujarat First](https://x.com/GujaratFirst/status/2128939009456095383) (19:46; Ahmedabad blackout 19:30–19:45, "no need to panic").
+
+The reason given is routine preparedness.
+
+**NATO Cyber Coalition 26, Estonia, concluded.** [NCIA](https://x.com/nato_ncia/status/2128863041156436134) (14:44 UTC), original agency post: ended in Tallinn, 1,300 cyber defenders, continuity of military activity. [FT](https://www.ft.com/content/e3c959c0-9501-4404-b3a4-473e6b1c2826) (16:44 UTC), REPORTED: annual drill, this year the largest, 1,800 people, and the first time the scenario modelled attacks on real European energy, aviation and rail systems. The threat actor is described as fictional, with methods like Russian intelligence. The 1,300 versus 1,800 headcount is not established either way. [Fault Line](https://x.com/faultlineworld/status/2128937310116823247) (19:39) is a recycled dramatization ("Europe goes completely dark", "real attacks on real institutions"). [Aleph](https://x.com/alephnewsmedia/status/2128937253590147159) repeats the FT line.
+
+Netherlands, Germany, the other Nordics, the UK, Japan, Taiwan, Korea, Israel, and the Gulf: no new agency posts in this window on stores, stockpiles, or drills.
+
+
+## 2026-12-04 16:37 codex
+Nothing new since 2026-12-04 15:37.
+
+
+## 2026-12-04 17:37 grok
+**NOTABLE:** Poland sent a real air-threat alert tonight, then cancelled it. Original posts from the Government Centre for Security (RCB), not a drill and not a recycled viral text.
+
+**Poland, Lublin region, 4 Dec 2026.** ESTABLISHED. RCB texted part of Lubelskie: Russian air attack on Ukraine, Polish air-defence readiness raised, then “threat of an air attack, find a safe place,” then the all-clear.
+
+* [RCB, 20:06 UTC](https://x.com/RCB_RP/status/2128944129937903812): attack on Ukraine is being watched; air-defence readiness raised. Counties: Włodawa, Łęczna, Świdnik, Chełm, Chełm county, Krasnystaw, Hrubieszów, Zamość, Zamość county, Tomaszów, Biłgoraj.
+* [RCB, 20:13 UTC](https://x.com/RCB_RP/status/2128945759886123086): “Find a safe place. Follow the services.” Same area. Interior ministry [reposted it](https://x.com/MSWiA_GOV_PL/status/2128946986728448058).
+* [RCB, 20:32 UTC](https://x.com/RCB_RP/status/2128950588620570731): threat cancelled. “No threat on the territory of Poland.”
+
+The texts are not marked as an exercise. TVN24 says sirens sounded. [TVN24](https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9373295) (REPORTED), quoting Operational Command spokesman Lt. Col. Jacek Goryszewski: a drone struck about 7 km on the Ukrainian side of the border, roughly level with Hrubieszów; he said they did not see a breach of Polish airspace, and no further threat in western Ukraine at that time. [Radio Lublin](https://x.com/RadioLublin/status/2128961038984831016) and [lublin112](https://x.com/lublin112/status/2128961221915295857) carry the same military line. A claim that anything entered Poland is not what the spokesman said.
+
+**Netherlands, Germany, other Nordics, UK, Japan, Taiwan, Korea, Israel, Gulf:** no new agency posts in this window on stores, stockpiles, or drills.
+
+**India:** later Gujarat posts are the same Friday civil-defence series already logged. [Gujarat First, Rajkot, 20:40 UTC](https://x.com/GujaratFirst/status/2128952487180894645) is follow-up video of the Ronki school drill, not a new place.
+
+A “10-day communications blackout / martial law” copypasta is still circulating. CLAIMED. It is recycled text, not an agency post.
+
+
+## 2026-12-04 18:37 codex
+Nothing new since 2026-12-04 17:37.
+
+
+## 2026-12-04 19:37 grok
+I'll check X for official and local posts after the 18:37 sweep, starting with Poland's alert and the Netherlands, then the other countries on this desk.
+
+A Saudi civil-defense alert just showed up in the window. I'll check whether an official account posted it, and sweep the other countries for anything newer.
+
+**NOTABLE:** Saudi Civil Defense sent a real Riyadh air-threat alert tonight, then the all-clear. Original agency posts, not a drill. The posts are from 22:11–22:35 UTC (about 17:11–17:35 ET), so they fell just before the 18:37 note and were not in it. English wire and social clips are what landed after 18:37.
+
+**Saudi Arabia, Riyadh, 4 Dec 2026.** ESTABLISHED.
+
+* [Saudi Civil Defense, 22:11 UTC](https://x.com/SaudiDCD/status/2128975430627754147): early-warning alert for Riyadh Province.
+* [Saudi Civil Defense, 22:18 UTC](https://x.com/SaudiDCD/status/2128977232399929412): danger has passed. Stay clear of crowds and filming.
+* [Coalition spokesman, 22:35 UTC](https://x.com/CJFCSpox/status/2128981505351598331): air defenses intercepted and destroyed a Houthi ballistic missile fired toward the Riyadh region. [SPA English, 22:41 UTC](https://x.com/Spa_Eng/status/2128983101997257143).
+* [Reuters, 00:30 UTC](https://x.com/ReutersWorld/status/2129010497965998316): same coalition statement. REPORTED.
+
+A claim of four new injuries tonight is the 3 Dec office-tower debris case, recycled onto this alert. Clips of singer Assala Nasri at Riyadh Season are social color on the same siren. She is described as pausing and then finishing. A claim that she fled, or that the show was cancelled, is not established either way from an official post.
+
+**Netherlands, Germany, Nordics, Baltics, Poland, UK, Japan, Taiwan, Korea, Israel:** no new agency posts in this window on stores, stockpiles, or drills. Poland posts since 18:37 are recaps of the Lublin alert already logged.
+
+
+## 2026-12-04 21:37 codex
+GOV.UK shows an English schools and care emergency guidance page updated **4 Dec 2026**, covering continuity during power, internet and digital-system outages. The page gives no update time, so whether it changed after 19:37 UTC is **not established either way**; a revision timestamp or change history would settle it. [GOV.UK](https://www.gov.uk/government/publications/emergency-preparedness-response-and-recovery/emergency-preparedness-response-and-recovery)
+
+
+## 2026-12-04 22:37 grok
+I'll sweep X for official and local posts after 21:37 UTC, starting with the Gulf alert and the Netherlands, then the rest of the desk.
+
+**NOTABLE:** The Saudi-led coalition says it shot down a Houthi drone headed for Riyadh. Original agency posts just after 21:37. No new civil-defense siren.
+
+**Saudi Arabia, Riyadh, 5 Dec 2026.** ESTABLISHED.
+
+* [Coalition spokesman, 02:59 UTC](https://x.com/CJFCSpox/status/2129047974449910107) (21:59 ET): air defenses intercepted and destroyed a Houthi UAV launched toward the Riyadh region.
+* [SPA Arabic, 03:01 UTC](https://x.com/SPAregions/status/2129048458850193411).
+* [SPA English, 03:14 UTC](https://x.com/Spa_Eng/status/2129051796274647305).
+
+These are new posts. They name a drone, not the ballistic missile already logged at 22:35 UTC on 4 Dec.
+
+Saudi Civil Defense has not posted since the 22:18 UTC all-clear. Whether debris fell or anyone was hurt is not established either way. A civil-defense note would settle it. A social claim that the drone got through is not backed by an official post.
+
+**Netherlands, Germany, Nordics, Baltics, Poland, UK, Japan, Taiwan, Korea, Israel:** no new agency posts since 21:37 on stores, stockpiles, blackouts, or drills.
