@@ -1,4 +1,6 @@
-import { createHash, randomBytes, randomUUID } from 'node:crypto';
+import { createHash, randomBytes, randomInt, randomUUID } from 'node:crypto';
+import { execFile } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import * as fs from 'node:fs/promises';
 import * as os from 'node:os';
 import * as path from 'node:path';
@@ -19,6 +21,30 @@ const clientHasLiveRefresh = (state, clientId, t) => Object.values(state.refresh
 const REFRESH_TOKEN_TTL_SECONDS = 30 * 24 * 60 * 60;
 const AUTH_CODE_TTL_SECONDS = 300;
 const AUTH_REQUEST_TTL_SECONDS = 600;
+// 12/5/2026 (FBI PSA self-check): the approve page used to be one button with no owner check, so anyone who found the
+// address could approve their own app and get PowerShell on the MSI. Now approving needs a 6-digit code that is sent only
+// to Jaron's phone (ntfy, through tools/ntfy-say.py, which loads the topic inside and never prints it). Fails closed:
+// no code sent = no approval. Wrong code 3 times = the request is gone. At most 6 codes per 10 minutes (no buzz spam).
+const OWNER_CODE_TRIES = 3;
+const OWNER_CODE_MAX_PER_WINDOW = 6;
+const OWNER_CODE_WINDOW_MS = 10 * 60 * 1000;
+const ownerCodeSends = [];
+const NTFY_SAY = process.env.HB_NTFY_SAY || path.join(os.homedir(), 'AI-Shared', 'tools', 'ntfy-say.py');
+const SCOOP_PY = path.join(os.homedir(), 'scoop', 'apps', 'python312', 'current', 'python.exe');
+const PYTHON = process.env.HB_PYTHON || (existsSync(SCOOP_PY) ? SCOOP_PY : 'python');
+
+function buzzJaron(title, message) {
+  return new Promise((resolve) => {
+    execFile(PYTHON, [NTFY_SAY, title, message], { timeout: 25000, windowsHide: true }, (error) => resolve(!error));
+  });
+}
+
+function ownerCodeAllowed(t = Date.now()) {
+  while (ownerCodeSends.length && t - ownerCodeSends[0] > OWNER_CODE_WINDOW_MS) ownerCodeSends.shift();
+  if (ownerCodeSends.length >= OWNER_CODE_MAX_PER_WINDOW) return false;
+  ownerCodeSends.push(t);
+  return true;
+}
 
 function stripTrailingSlash(value) {
   return String(value || '').replace(/\/$/, '');
@@ -363,7 +389,7 @@ export async function createOAuthService(options) {
     sendRedirect(res, redirect.toString());
   }
 
-  function consentPage(requestId, csrf, details) {
+  function consentPage(requestId, csrf, details, notice = '') {
     return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Authorize Grok Machine</title>
@@ -373,12 +399,15 @@ main{width:min(520px,100%);background:#111b21;border:1px solid #2c3d46;border-ra
 h1{font-size:24px;margin:0 0 10px}p{color:#b5c3ca}code{color:#b8e8ff;overflow-wrap:anywhere}.scope{background:#0b1115;border:1px solid #2c3d46;border-radius:10px;padding:12px;margin:18px 0}button{width:100%;border:0;border-radius:10px;background:#a5d4a7;color:#08120b;font:700 16px system-ui;padding:13px;cursor:pointer}small{color:#82949e}
 </style></head><body><main>
 <h1>Authorize Grok Machine</h1>
-<p><strong>Grok</strong> is requesting access to the paired Windows computer through the Grok Machine MCP server.</p>
+<p><strong>${escapeHtml(details.clientName || 'An app')}</strong> is asking to connect to the MSI.</p>
+<p>A 6-digit code was just sent to Jaron's phone. Only Jaron can approve this. If you are not Jaron, close this page.</p>
+${notice ? `<p><strong>${escapeHtml(notice)}</strong></p>` : ''}
 <div class="scope"><strong>Access requested</strong><br><code>${escapeHtml(details.scope)}</code><br><small>Resource: ${escapeHtml(details.resource)}</small></div>
 <form method="post" action="/oauth/authorize/approve">
 <input type="hidden" name="request_id" value="${escapeHtml(requestId)}">
 <input type="hidden" name="csrf" value="${escapeHtml(csrf)}">
-<button type="submit">Authorize Grok Machine</button>
+<input name="owner_code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="9" placeholder="6-digit code" required style="width:100%;box-sizing:border-box;margin:0 0 12px;padding:13px;border-radius:10px;border:1px solid #2c3d46;background:#0b1115;color:#e8eef2;font:700 20px system-ui;letter-spacing:4px;text-align:center">
+<button type="submit">Approve with the code</button>
 </form>
 </main></body></html>`;
   }
@@ -403,9 +432,23 @@ h1{font-size:24px;margin:0 0 10px}p{color:#b5c3ca}code{color:#b8e8ff;overflow-wr
     const scope = validScope(query.get('scope'));
     if (!scope) return fail('invalid_scope', `The requested scope must include ${REQUIRED_SCOPE}.`);
 
+    if (!ownerCodeAllowed()) {
+      sendHtml(res, 429, '<h1>Too many sign-in attempts right now</h1><p>Try again in a few minutes.</p>');
+      return;
+    }
+    const clientName = String(client.client_name || 'MCP client').slice(0, 80);
+    const ownerCode = String(randomInt(0, 1000000)).padStart(6, '0');
+    const sent = await buzzJaron('MSI sign-in code', `${ownerCode} approves "${clientName}" connecting to the MSI (10 min). If you did not start this, ignore it.`);
+    if (!sent) {
+      sendHtml(res, 503, '<h1>Could not send the code to Jaron&rsquo;s phone</h1><p>Nothing was approved. Try again in a minute.</p>');
+      return;
+    }
     const requestId = randomToken('gm_req');
     const csrf = randomToken('gm_csrf');
     state.authorizationRequests[requestId] = {
+      owner_code_hash: hash(ownerCode),
+      tries: 0,
+      client_name: clientName,
       client_id: requestedClientId,
       redirect_uri: redirectUri,
       code_challenge: codeChallenge,
@@ -418,7 +461,7 @@ h1{font-size:24px;margin:0 0 10px}p{color:#b5c3ca}code{color:#b8e8ff;overflow-wr
       expires_at: now() + AUTH_REQUEST_TTL_SECONDS,
     };
     await persist();
-    sendHtml(res, 200, consentPage(requestId, csrf, { scope: scope.join(' '), resource: requestedResource }));
+    sendHtml(res, 200, consentPage(requestId, csrf, { scope: scope.join(' '), resource: requestedResource, clientName }));
   }
 
   async function approveAuthorization(req, res) {
@@ -428,6 +471,21 @@ h1{font-size:24px;margin:0 0 10px}p{color:#b5c3ca}code{color:#b8e8ff;overflow-wr
     const pending = state.authorizationRequests[requestId];
     if (!pending || pending.expires_at <= now() || hash(csrf) !== pending.csrf_hash) {
       sendHtml(res, 400, '<h1>Expired or invalid authorization request</h1>');
+      return;
+    }
+    const given = String(body.get('owner_code') || '').replace(/\D/g, '');
+    if (!pending.owner_code_hash || hash(given) !== pending.owner_code_hash) {
+      pending.tries = (pending.tries || 0) + 1;
+      if (pending.tries >= OWNER_CODE_TRIES) {
+        delete state.authorizationRequests[requestId];
+        await persist();
+        sendHtml(res, 403, '<h1>Wrong code too many times</h1><p>Nothing was approved. Start the sign-in again.</p>');
+        return;
+      }
+      const freshCsrf = randomToken('gm_csrf');
+      pending.csrf_hash = hash(freshCsrf);
+      await persist();
+      sendHtml(res, 403, consentPage(requestId, freshCsrf, { scope: pending.scope, resource: pending.resource, clientName: pending.client_name }, `That code did not match. ${OWNER_CODE_TRIES - pending.tries} tries left.`));
       return;
     }
 
@@ -442,6 +500,7 @@ h1{font-size:24px;margin:0 0 10px}p{color:#b5c3ca}code{color:#b8e8ff;overflow-wr
     });
     delete state.authorizationRequests[requestId];
     await persist();
+    buzzJaron('MSI connected', `"${pending.client_name || 'An app'}" was approved with your code and can now use the MSI.`);
 
     const redirect = new URL(pending.redirect_uri);
     redirect.searchParams.set('code', code);

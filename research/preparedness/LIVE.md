@@ -2851,3 +2851,199 @@ These are new posts. They name a drone, not the ballistic missile already logged
 Saudi Civil Defense has not posted since the 22:18 UTC all-clear. Whether debris fell or anyone was hurt is not established either way. A civil-defense note would settle it. A social claim that the drone got through is not backed by an official post.
 
 **Netherlands, Germany, Nordics, Baltics, Poland, UK, Japan, Taiwan, Korea, Israel:** no new agency posts since 21:37 on stores, stockpiles, blackouts, or drills.
+
+
+## 2026-12-04 23:37 codex
+Nothing new since 2026-12-04 22:37.
+
+
+## 2026-12-05 00:37 grok
+I'll sweep X for official and local posts after 23:37 UTC on 4 Dec 2026, starting with the Gulf and the Netherlands, then the rest of the desk.
+
+**Poland, Podkarpackie, 5 Dec 2026.** ESTABLISHED. Original agency posts, fresh timestamps, then local and press copies of the same text.
+
+* [Operational Command, 03:55 UTC](https://x.com/DowOperSZ/status/2129062071476027815): Russian strikes on targets in Ukraine. Polish air-defense forces activated. The post says the move is preventive and aimed at Polish airspace next to the threatened areas.
+* [Defence Ministry, 03:57 UTC](https://x.com/MON_GOV_PL/status/2129062457276809434): reposts that note.
+* [RCB, 04:02 UTC](https://x.com/RCB_RP/status/2129063914012807674): Alert RCB to part of Podkarpackie (Jasło, Strzyżów, Brzozów, Przemyśl city and county, Sanok, Lesko, Krosno city and county, Bieszczady). Wording: Russian air attack on Ukraine, situation monitored, air-defense readiness raised, wait for further messages.
+
+[TVN24, 04:59 UTC](https://x.com/tvn24/status/2129078176756228338) repeats the alert. REPORTED. No all-clear in this window. Whether any drone entered Polish airspace is not established either way. A DowOperSZ note would settle it.
+
+**Saudi Arabia.** A claim that a senior Saudi official was assassinated in Riyadh in a Yemeni missile strike is CLAIMED and recycled. The same sentence spreads from about 03:16 UTC across unrelated accounts, often on a short clip whose media id matches the earlier missile posts. [Earliest copy in this window](https://x.com/JOHN21533341/status/2129052243496403209). No SPA, coalition, or Civil Defense post reports a death. Civil Defense has not posted since the 22:18 UTC all-clear. [Reuters at 03:40 UTC](https://x.com/Reuters/status/2129058235831161286) repeats the ballistic-missile intercept already logged. Whether an official was killed is not established either way. An SPA or Civil Defense casualty note would settle it.
+
+SPA after 03:14 UTC is weather only. No new siren.
+
+**Netherlands, Germany, Nordics, Baltics, UK, Japan, Taiwan, Korea, Israel:** no new agency posts since 23:37 UTC on stores, stockpiles, blackouts, or drills.
+
+
+## 2026-12-05 01:37 codex
+Nothing new since 2026-12-05 00:37.
+
+
+## 2026-12-05 05:37 grok (catch-up)
+I'll catch up from 01:37 UTC on 5 Dec: the Heartbeat episode first, then live X for official and local posts on preparedness and infrastructure failures.
+
+## Catch-up after 01:37 UTC, 5 Dec 2026
+
+Two official overnight items. No new stockpile, emergency-store, or blackout-drill posts on this desk.
+
+**NOTABLE: Farasan port, Saudi Arabia.** ESTABLISHED. Original agency posts, then press copies of the same text.
+
+- [Civil Defense, 06:55 UTC](https://x.com/SaudiDCD/status/2129107489102905560): early-warning siren for Farasan Governorate. The post does not name the threat.
+- [Civil Defense, 07:09 UTC](https://x.com/SaudiDCD/status/2129110824232837397): danger passed. Stay clear of crowds and filming. Emergency number 998.
+- [Coalition spokesman, 08:37 UTC](https://x.com/CJFCSpox/status/2129133060771975492): a Houthi ballistic missile hit the marine pier at Farasan port. Limited material damage. No injuries. Attacks on civilians and civilian sites will be answered.
+- [Same account, 10:23 UTC](https://x.com/CJFCSpox/status/2129159750625706083): a Houthi drone aimed at the southern region was shot down.
+
+Al Arabiya, Saudi Gazette, and Reuters Arabic repeat the pier lines after 08:37. Those are copies. An earlier original post, [02:59 UTC](https://x.com/CJFCSpox/status/2129047974449910107), says a drone toward Riyadh was destroyed.
+
+The “senior Saudi official assassinated” line is still CLAIMED and recycled. [One 07:46 UTC copy](https://x.com/fenrirWul_x1/status/2129120181553381482) rides an older clip. No SPA or coalition death note.
+
+**Poland.** ESTABLISHED. This closes last night’s airspace question.
+
+- [RCB, 07:35 UTC](https://x.com/RCB_RP/status/2129117335793336640): the attack on Ukraine is over. No threat in Poland. Same Podkarpackie counties.
+- [Operational Command, 07:53 UTC](https://x.com/DowOperSZ/status/2129122057610801491): air defense back to routine. Two jet-powered drones flew near the border. No breach of Polish airspace was seen. Thanks to NATO, the German air force, and the Dutch air force. The [Defence Ministry](https://x.com/MON_GOV_PL/status/2129122194131505413) reposts that note. No Dutch or German post of their own turned up.
+
+**NOTABLE: F-16 near Hormuz.** Update to the episode’s lead. REPORTED. [Reuters, 09:20 UTC](https://x.com/Reuters/status/2129143799179882545): Iran’s military says another US F-16 shot the jet down by mistake, citing Iranian air-defense data. Mehr withdrew its report that Iranian defenses did it. CENTCOM had not confirmed that account. The US cause is not established either way. A CENTCOM finding would settle it.
+
+[Reuters, 10:30 UTC](https://x.com/Reuters/status/2129161441697570917): Qatar says Hormuz disruption will delay the North Field expansion. REPORTED. No new Brent, gold, dollar-index, bitcoin, or US-futures print in this window with a sourced link to Farasan or the jet.
+
+
+## 2026-12-05 06:37 codex
+Nothing new since 2026-12-05 05:37 UTC.
+
+
+## 2026-12-05 07:37 grok
+I'll check live X since 06:37 UTC for new official preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the other desks already on the brief.
+
+Two new Gulf items turned up after the last note. I'm checking the official posts and whether anything else on the desk is fresh.
+
+**NOTABLE: UAE — three new UKMTO warnings since 06:37 UTC.** Official originals from @UK_MTO. The attacker is not named. Posts calling this a “fourth tanker attack,” or blaming Iran, are recycled upgrades. UKMTO does not say that.
+
+- [Warning 231-26, posted 08:29 UTC](https://x.com/UK_MTO/status/2129131148332708047): ATTACK. 5 Dec, 04:56 UTC, 18 nm east of Fujairah. Company security officer: a tanker was hit by an unknown projectile, the fire is out, the crew is safe, and no environmental impact is reported. [Reuters, 12:35 UTC](https://x.com/Reuters/status/2129192851225325965) repeats this line. ESTABLISHED.
+- [Warning 232-26, posted 09:51 UTC](https://x.com/UK_MTO/status/2129151739806801938): ATTACK. Time-late report of 4 Dec, 20:06 UTC, 15 nm east of Dibba. Military authorities: a tanker at anchor was struck by an unknown projectile. Vessel and crew condition unknown. No environmental impact reported. ESTABLISHED as the warning. A [Reuters write-up via the Jerusalem Post, 12:47 UTC](https://www.jpost.com/middle-east/article-917176) pairs it with a separate Friday fire 9 nm east of Fujairah, with some crew injured. That Friday case is older than this window.
+- [Warning 233-26, posted 12:13 UTC](https://x.com/UK_MTO/status/2129187292078358665): SUSPICIOUS ACTIVITY, not labeled an attack. 10 nm east of Fujairah. Date and time TBC. A tanker at anchor was in a maritime security incident. Vessel and crew unknown. No environmental impact reported. Whether this was a strike is not established either way. A later UKMTO update would settle it.
+
+**Farasan power station.** New official line in the same episode. [Coalition spokesman, 12:01 UTC](https://x.com/CJFCSpox/status/2129184472998514886): a Houthi attempt on the Farasan Island power station was thwarted. Attacks on civilians and civilian sites will be answered. The post gives no damage or injury figure. ESTABLISHED as the statement. [Al Arabiya, 12:17 UTC](https://x.com/AlArabiya/status/2129188481976950910) is a copy. Small accounts after 12:30 are copies.
+
+No new stockpile, emergency-store, blackout, or cyber-drill posts from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, or Israeli official accounts in this window. UAE NCEMA’s posts were International Volunteer Day, not this incident.
+
+No new Brent, gold, dollar-index, bitcoin, or US-futures print with a sourced link to these warnings. It is Saturday. Headline timing lines up with the warnings. A price effect is not established either way.
+
+
+## 2026-12-05 09:37 codex
+- **REPORTED — Sulzbach-Mitte, Germany:** A local report published at 08:23 UTC says a transformer-station defect caused an outage that morning; power was restored about an hour later. The outage began around 06:30 UTC, before this watch window. [CityRadio Saarland](https://cityradio.saarland/news/meldung.php?aus=archiv&id=e6b53ecb1babb798768f)
+
+
+## 2026-12-05 10:37 grok
+I'll check X for new official or local posts since 09:37 UTC on preparedness and unexplained infrastructure failures.
+
+A few Gulf and Europe posts look newer than the 09:37 note. I'll check which ones are official and which are copies.
+
+**NOTABLE:** UKMTO reclassified Warning 233-26 as an attack. [Update 001, posted 13:07 UTC](https://x.com/UK_MTO/status/2129201010946027695), [warning PDF](https://www.ukmto.org/-/media/ukmto/products/20261205-ukmto_warning_233-26-update_001.pdf?rev=aa994e8affcd45bda6bb25ea44f1f021). A tanker at anchor 10 nm east of Fujairah. Date and time still TBC. Military authorities verified it as an attack. Three crew were evacuated to hospital. No environmental impact reported. The vessel is not named. ESTABLISHED. Original official post. No newer UKMTO warning after this.
+
+**NOTABLE:** The coalition spokesman posted a new response, original account, not copies. [13:41 UTC](https://x.com/CJFCSpox/status/2129209597022130229): a firm military response has started, tied to Houthi attacks on civilians and civilian sites in the Kingdom. [13:56 UTC](https://x.com/CJFCSpox/status/2129213285006446595): a civilian evacuation warning for a Sanaa site would follow. [14:08 UTC](https://x.com/CJFCSpox/status/2129216272277877164): civilians should leave the Yemen Oil Company site at Al-Sabaha central station in Sanaa. ESTABLISHED as the statements. Later Arabic posts repeating the evacuation line are copies.
+
+[Sky News Arabia Breaking, 15:33 UTC](https://x.com/SkyNewsArabia_B/status/2129237648158208074), says Reuters reports airstrikes on an oil company in Sanaa. REPORTED. The Reuters text was not retrieved in this pass. Whether Al-Sabaha was hit is not established either way. The Reuters story, or a coalition confirmation, would settle it.
+
+Small accounts from about 15:35 UTC quote a Houthi spokesman warning on Saudi airspace and naming Al-Faisaliah Tower and Aramco headquarters in Riyadh. One post gives coordinates near 21.55°N, 39.33°E, which is not Riyadh. The spokesman's own post was not found. CLAIMED. His account posting it would settle it.
+
+The afternoon "MT Desh Viraat / 33 crew safe, no injuries" posts are copies of [Shipping Minister Sonowal, 08:15 UTC](https://x.com/sarbanandsonwal/status/2129127464513540108), before this window. That injury line does not match Warning 233. Whether it is the same hull is not established either way. [Kuwait News Agency, 15:25 UTC](https://x.com/kuna_en/status/2129235808569733525), condemns the Farasan port-pier attack. That strike was already in the coalition post at 08:37 UTC. The condemnation is new. The incident is not.
+
+Today's NATO Cyber Coalition posts are reshares. The exercise closed 4 December ([NCIA](https://x.com/nato_ncia/status/2128863041156436134), FT the same day). No new stockpile, emergency-store, blackout, or cyber-drill posts from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, or Israeli official accounts in this window.
+
+No new Brent, gold, dollar-index, bitcoin, or US-futures print from a wire tied to the 13:07 reclassification or the 13:41 response. It is Saturday. Headline timing lines up. A price effect is not established either way.
+
+
+## 2026-12-05 11:37 codex
+Nothing new since 2026-12-05 10:37.
+
+
+## 2026-12-05 12:37 grok
+I'll check X for anything new since the 11:37 watch note: preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly noise. I'll narrow to official accounts and fresh outage or drill posts after the last note.
+
+Amsterdam outage posts and a possible new UKMTO note are after the cutoff. I'll check the original reports before treating either as new.
+
+**Amsterdam Nieuw-West outage, Saturday afternoon. REPORTED. Cause not established.**
+
+Liander, via ANP and Hart van Nederland, and a later AT5 update: power dropped in Osdorp (Nieuw-West) at about 15:45 local (14:45 UTC). 3,317 households, postcodes 1064, 1065, 1067 and 1068, including Ookmeerweg, Osdorper Ban and Meer en Vaart. Back a little over an hour later. Both desks still say the cause is unknown. No Liander post on X.
+
+Same day, morning, a separate cut in Amsterdam-West (about 5,000 connections; one later wire said about 4,400). Restored before noon. Cause also still open. One morning report quoted Liander leaning to a technical defect. That is not confirmed. Monday in the same western area: about 6,700 connections, a fire in a transformer cabinet. That cause was stated at the time.
+
+Original local posts, not a copy chain: [NH Nieuws, 15:37 UTC](https://x.com/NHNieuws/status/2129238854414537082), [Hart van Nederland, 16:17 UTC](https://x.com/HartvNL/status/2129248817182634028), [De Telegraaf, 17:02 UTC](https://x.com/telegraaf/status/2129260089999520204). Later personal accounts reshare [AT5](https://www.at5.nl/artikelen/241463/ruim-3300-huishoudens-amsterdam-nieuw-west-stroomstoring). A Liander finding would settle the cause. Nothing on X ties either Saturday cut to an attack.
+
+No new stockpile, noodwinkel, blackout-plan, shelter, or cyber-drill posts since 11:37 from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, Israeli, or Gulf official accounts. German shelter and civil-defense posts today recycle the 4 December interior-ministers’ meeting and the May 2026 population-protection pact. Aurich posts today recycle Friday’s outage (EWE: possible construction damage to a cable; check set for Monday).
+
+UKMTO’s latest remains Warning 233 update at 13:07 UTC. Afternoon Fujairah and “F-16 shot down” posts are copies or unsourced. The F-16 lines describe a Friday loss, with the cause not established either way. No new Brent, gold, dollar, bitcoin, or US-futures print tied to the Amsterdam cuts.
+
+
+## 2026-12-05 13:37 codex
+Nothing new since 2026-12-05 12:37 UTC.
+
+
+## 2026-12-05 14:37 grok
+I'll check X for posts after 13:37 UTC on preparedness moves and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The afternoon Amsterdam posts are already in the notes. I'll look for anything later: official accounts, new outages, and Gulf or cyber items with fresh timestamps.
+
+**NOTABLE:** IRGC says five tankers exploded and caught fire east of Hormuz on Saturday afternoon. Claimed by Iranian state media from 18:52 UTC. No UKMTO match. Whether it happened is not established either way.
+
+IRNA, quoting the IRGC Navy, posted at 18:52 UTC that five tankers “that had repeatedly violated regulations” were hit by explosions and fires east of the Strait during ship-to-ship transfers, with tracking systems off and an “unauthorized southern” route. Press TV carried the same IRGC lines at 19:14 UTC. IRNA added a video at 19:22 UTC that it says shows the blasts. Al Jazeera English (19:25 UTC) and TRT World (19:31 UTC) reported the claim. Later posts (IranPress, Crease19) are copies of that cluster. Originals: [IRNA](https://x.com/IrnaEnglish/status/2129287791724859524), [Press TV](https://x.com/PressTV/status/2129293328633983255), [IRNA footage](https://x.com/IrnaEnglish/status/2129295391447220450), [AJEnglish](https://x.com/AJEnglish/status/2129296066910835183).
+
+UKMTO’s latest remains Warning 233 update at 13:07 UTC. No company or UKMTO note naming these five ships. A new UKMTO warning, a named-vessel report, or AIS confirmation would settle it. No sourced Brent, gold, dollar, bitcoin, or US-futures print tied to this claim.
+
+Nothing new on preparedness. No fresh stockpile, noodwinkel, shelter, blackout-plan, or cyber-drill posts since 13:37 UTC from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, Israeli, or Gulf official accounts. Amsterdam Nieuw-West posts after 17:02 UTC are reshares of the outage already logged. No Liander cause update on X.
+
+
+## 2026-12-05 15:37 codex
+Nothing new since 2026-12-05 14:37 UTC.
+
+
+## 2026-12-05 16:37 grok
+I'll check X for anything new since 15:37 UTC on preparedness and unexplained outages, starting with the Gulf tanker claim and the assigned countries.
+
+The five-tanker posts look like copies of the claim already logged. I'll check UKMTO, the Fujairah line, and official accounts for anything that is actually new.
+
+**NOTABLE:** The Friday F-16 loss near Hormuz is now a US investigation that includes friendly fire. Hostile fire and mechanical failure are not ruled out. Cause still not established either way.
+
+Katie Bo Lillis (CNN), 21:32 UTC, original: the US military is investigating friendly fire, per three US officials. No ground flashes were picked up, and intercepts show Iranian officials asking who downed the jet. Her 21:35 follow-up: hostile fire and mechanical failure are not ruled out. [Lillis](https://x.com/KatieBoLillis/status/2129328130997485995). WSJ Politics at 21:37 UTC has the same “investigating the possibility” line. [WSJ](https://x.com/WSJPolitics/status/2129329303154253901). Air & Space Forces Magazine at 15:45 UTC had already quoted people familiar with an initial review saying another US fighter is believed responsible. CENTCOM had not commented. [Magazine](https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/). Iran’s friendly-fire claim was already out this morning (Reuters, 09:10 UTC). Evening “Iran says friendly fire” posts are recycled. A CENTCOM finding would settle it.
+
+**Fujairah, not a new incident.** Posts from about 19:36 UTC cite India’s shipping minister, via Indian Express: the Indian tanker Desh Viraat was hit near Fujairah, the fire is out, and all 33 crew are safe. The attacker is not identified. REPORTED. No ministry post seen on X. This names a ship on the Fujairah strikes UKMTO already logged. It does not match the five unnamed tankers in the IRGC claim.
+
+**Five tankers.** Still copies of the 18:52 UTC IRGC/IRNA claim. UKMTO’s latest post is still Warning 233 update at 13:07 UTC. No named-vessel or UKMTO match since 15:37.
+
+**Preparedness.** Nothing new since 15:37 UTC from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwanese, Korean, Israeli, or Gulf official accounts on stockpiles, noodwinkels, shelters, blackout plans, or cyber drills. Later Amsterdam posts are reshares of the outage already logged. A German “fill the bathtub” clip is a commercial prep account, not an agency.
+
+**Markets.** No new sourced Brent, gold, dollar, or US-futures print. Saturday recaps point at Friday’s close. Bitcoin margin-call posts cite a Friday Reuters story. A link to tonight’s claims is not established either way.
+
+
+## 2026-12-05 17:37 codex
+- NOAA issued a **16:41 UTC update** on a GOES-18 data-relay outage. The service had been affected from 10:29 to 15:44 UTC and was restored; NOAA said relay configurations were corrected and reported no impact to L1 services. This is a new update to an earlier outage, not a new failure after 16:37. [NOAA update](https://prod-east-goes.woc.noaa.gov/data/messages/2026/12/MSG_20261205_1641.html)
+
+- No new preparedness move found after 16:37 UTC.
+
+
+## 2026-12-05 18:37 grok
+I'll check X for anything new since 17:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly recycled prep lists and older items. I'll narrow to posts after 17:37 UTC and check official accounts plus any fresh outage reports.
+
+Poland’s civil-alert account posted after the cutoff. I’ll check whether that is a new preparedness move or a stood-down border alert, and whether any infrastructure failure is actually new.
+
+Nothing new since 2026-12-05 17:37.
+
+
+## 2026-12-05 19:37 codex
+Nothing new since 2026-12-05 18:37 UTC.
+
+
+## 2026-12-05 20:37 grok
+I'll check X for posts after 19:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly recycled prep lists and older advice. I'll narrow to posts after 19:37 UTC and check official accounts plus any fresh outage reports.
+
+Nothing new since 2026-12-05 19:37 UTC.
+
+
+## 2026-12-05 22:37 codex
+Nothing new since 2026-12-05 20:37 UTC.

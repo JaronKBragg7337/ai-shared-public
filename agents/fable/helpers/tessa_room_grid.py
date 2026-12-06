@@ -77,7 +77,7 @@ def bracket(a, b, lines):
     for i, t in enumerate(lines):
         p.append('<text x="%d" y="%.1f" font-size="13.5" fill="#5a4632">%s</text>' % (xr + 12, mid + 4.5 + 17 * (i - (len(lines) - 1) / 2.0), t))
 if k0 >= 2:
-    bracket(1, k0, ['%d presses:' % k0, 'each switch once' if k0 == n else '%d switches once' % k0])
+    bracket(1, k0, ['%d presses:' % k0, 'each switch once' if k0 == n else 'each a new switch'])
 if K - 1 >= k0 + 1:
     bracket(k0 + 1, K - 1, ['%d more presses,' % (K - 1 - k0), 'one combination', 'after another'])
 p.append('<text x="%d" y="%.1f" font-size="14" font-weight="700" fill="#1f5c38">the door opens</text>' % (xr + 12, cy(K) + 4.5))
@@ -100,7 +100,7 @@ main{padding:18px 16px 22px}h1{font:700 25px/1.2 Georgia,serif;margin:0 0 6px}p{
 <span class="dot" style="border:1.5px solid #cdbda3;width:8px;height:8px"></span>off. The ring is the switch she pressed.</p>
 <div class="card">%s</div>
 <p>%s</p><p class="small">%d presses, %d different combinations of the room's %d. %d presses would have done: %s %s.</p></main>''' % (
-    e(title), e(when), e(rule), svg, e(closing), K, distinct, 2 ** n, F, 'switches' if F > 1 else 'switch', ' or '.join(' and '.join(x) for x in need))
+    e(title), e(when), e(rule), svg, e(closing), K, distinct, 2 ** n, F, 'switches' if F > 1 else 'switch', ' or '.join(words([int(c) for c in x]) for x in need))
 hp = out.rsplit('.', 1)[0] + '.html'
 io.open(hp, 'w', encoding='utf-8', newline='\n').write(page)
 with sync_playwright() as pw:

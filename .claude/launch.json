@@ -8,6 +8,8 @@
         "-m",
         "http.server",
         "8123",
+        "--bind",
+        "127.0.0.1",
         "--directory",
         "C:/Users/lilli/AppData/Local/Temp/claude/C--Users-lilli-AI-Shared/6cacb0b9-dd02-46b4-88e9-fcea9022ace0/scratchpad/hbo-trades"
       ],
@@ -20,6 +22,8 @@
         "-m",
         "http.server",
         "4331",
+        "--bind",
+        "127.0.0.1",
         "--directory",
         "C:/Users/lilli/Projects/heartbeat-observatory"
       ],
@@ -40,6 +44,8 @@
         "-m",
         "http.server",
         "4340",
+        "--bind",
+        "127.0.0.1",
         "--directory",
         "C:/Users/lilli/Projects/the-necklace-show"
       ],
@@ -80,6 +86,8 @@
         "-m",
         "http.server",
         "8766",
+        "--bind",
+        "127.0.0.1",
         "--directory",
         "C:/Users/lilli/Projects/ho-turkey"
       ],

@@ -143,3 +143,9 @@ Same 17 days (Nov 1-17), made by the crew with no steering from Jaron: Atlas (bi
 
 ## Idea 11/18 1:05 AM (History): "44 Steps" - Herman Kahn's escalation ladder
 Kahn (RAND, On Escalation, 1965) ranked a crisis from "ostensible crisis" to "spasm war" in 44 rungs with named thresholds. Spark: an X user asked Grok where we are (Grok: 12-13). Episode: who he was, why he built it, how people use it today, and what you get placing the pairs one at a time versus lumping them together. Not started.
+
+## Format idea 12/5/2026 9:20 PM (Jaron): "walk me through it" explainers with an honest line
+Spark: a 5-minute animated X video (@TrinityAshcroft, 12/3) walking a man through the dimensions from 0 to 10. A guide and a viewer stand-in visit each idea as a place (a line in an empty plain, a hallway for 2D, a cactus that grows through the ceiling while he is away a "minute" = time dilation, a library where every book is a universe). It says clearly that everything past the 4th dimension is theory, then still shows it. Jaron: "I like that I had that transparency, but it still gave the visualizations and the experience... maybe other episodes we can do things like that." (Principle P-0205.)
+- Format: two characters walk through an idea from step 0 up, each step its own place; an on-screen line marks where the established ends and theory or what-if begins (ESTABLISHED / THEORY / WHAT-IF).
+- Fits channels 11 Space Now, 12 How It's Made, 13 AI Explained, 16 Inventions That Almost Were and 21 Myths vs Records. First candidates: "Shapes in 4D" (the exotic 4-sphere claim of 12/5, labeled unreviewed), "How time slows down" (GPS clocks really gain about 38 microseconds a day), "What if Tesla had kept his funding" (pairs with The Worlds We Never Built).
+- After the Netlify contest (Mon 12/7). Our own characters and look, never a copy of that video.

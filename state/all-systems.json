@@ -1,8 +1,8 @@
 {
- "at": "2026-12-04T07:50:34",
+ "at": "2026-12-05T07:50:38",
  "dry": false,
  "summary": "1 broken: Logins",
- "took_s": 333,
+ "took_s": 337,
  "counts": {
   "ok": 57,
   "fixed": 0,
@@ -55,7 +55,7 @@
    "name": "The creature",
    "purpose": "her world (Cloudflare Worker) is up and her clock moves",
    "result": "OK",
-   "detail": "alive, tick 30468 (was 30449 at the last Creature Watch)",
+   "detail": "alive, tick 32748 (was 32728 at the last Creature Watch)",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -65,7 +65,7 @@
    "name": "The second creature (her shadows)",
    "purpose": "her nightly replay agrees with her record mark for mark; export and shadows ran",
    "result": "OK",
-   "detail": "replay verified to visit 12284; export and shadows ok",
+   "detail": "replay verified to visit 14284; export and shadows ok",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -125,7 +125,7 @@
    "name": "Sapling heartbeat",
    "purpose": "Sapling's training heartbeat",
    "result": "OK",
-   "detail": "asleep on purpose: it chose to sleep at 07:15 AM; its own wake starts it after midnight",
+   "detail": "asleep on purpose: it chose to sleep at 07:20 AM; its own wake starts it after midnight",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -235,7 +235,7 @@
    "name": "GPU heat",
    "purpose": "the MSI isn't overheating",
    "result": "OK",
-   "detail": "62C, 0% busy",
+   "detail": "48C, 0% busy",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -245,7 +245,7 @@
    "name": "Power and memory",
    "purpose": "plugged in, enough RAM",
    "result": "OK",
-   "detail": "plugged in, battery 98%, 11.5 GB RAM free",
+   "detail": "plugged in, battery 97%, 12.5 GB RAM free",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -275,7 +275,7 @@
    "name": "Logins",
    "purpose": "every login the system uses still works",
    "result": "BROKEN",
-   "detail": "needs Jaron: Claude chat -> MSI connector (Heartbeat MAI) (checked 2026-12-04 07:49; steps in RECONNECT.md) (still broken after re-ran tools/login-watch.py --quiet (a fresh check, no buzz); waited 5.0 min)",
+   "detail": "needs Jaron: Claude chat -> MSI connector (Heartbeat MAI) (checked 2026-12-05 07:49; steps in RECONNECT.md) (still broken after re-ran tools/login-watch.py --quiet (a fresh check, no buzz); waited 5.0 min)",
    "was": "",
    "fix_done": "re-ran tools/login-watch.py --quiet (a fresh check, no buzz)",
    "buzzes": false
@@ -315,7 +315,7 @@
    "name": "HB Watch Loop",
    "purpose": "answers Jaron's \"Tell Claude\" watch messages by ntfy",
    "result": "OK",
-   "detail": "last run 12-04 07:44, result 0",
+   "detail": "last run 12-05 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -325,7 +325,7 @@
    "name": "HB Key Drop",
    "purpose": "files and tests API keys Jaron pastes on his phone",
    "result": "OK",
-   "detail": "last run 12-04 07:44, result 0",
+   "detail": "last run 12-05 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -335,7 +335,7 @@
    "name": "Crew Publish",
    "purpose": "publishes the public system/crew page",
    "result": "OK",
-   "detail": "last run 12-04 07:45, result 267009",
+   "detail": "last run 12-05 07:45, result 267009",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -345,7 +345,7 @@
    "name": "MSI Beat",
    "purpose": "checks in with the off-MSI alarm on Cloudflare (quiet 20 min = one buzz)",
    "result": "OK",
-   "detail": "last run 12-04 07:45, result 0",
+   "detail": "last run 12-05 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -355,7 +355,7 @@
    "name": "HB Video Drop",
    "purpose": "picks up videos dropped for the site",
    "result": "OK",
-   "detail": "last run 12-04 07:42, result 0",
+   "detail": "last run 12-05 07:42, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -365,7 +365,7 @@
    "name": "HB Price Alerts",
    "purpose": "price alerts (money side)",
    "result": "OK",
-   "detail": "last run 12-04 07:41, result 0",
+   "detail": "last run 12-05 07:41, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -375,7 +375,7 @@
    "name": "Usage Snapshot",
    "purpose": "the AI usage meter",
    "result": "OK",
-   "detail": "last run 12-04 07:41, result 0",
+   "detail": "last run 12-05 07:41, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -385,7 +385,7 @@
    "name": "HB News Watchdog",
    "purpose": "buzzes if today's news isn't live (7 AM-noon)",
    "result": "OK",
-   "detail": "last run 12-04 07:45, result 0",
+   "detail": "last run 12-05 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -395,7 +395,7 @@
    "name": "MSI Connector Watch",
    "purpose": "buzzes if the connector/Cosmos/relay is down",
    "result": "OK",
-   "detail": "last run 12-04 07:44, result 0",
+   "detail": "last run 12-05 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -405,7 +405,7 @@
    "name": "Creature Watch",
    "purpose": "looks in on the creature (read-only)",
    "result": "OK",
-   "detail": "last run 12-04 07:33, result 0",
+   "detail": "last run 12-05 07:33, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -415,7 +415,7 @@
    "name": "HB Safety Signal",
    "purpose": "safety level from the DHS feed",
    "result": "OK",
-   "detail": "last run 12-04 07:29, result 0",
+   "detail": "last run 12-05 07:29, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -425,7 +425,7 @@
    "name": "MSI Status",
    "purpose": "writes state/MSI-STATUS.md",
    "result": "OK",
-   "detail": "last run 12-04 07:19, result 0",
+   "detail": "last run 12-05 07:19, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -435,7 +435,7 @@
    "name": "Sapling Watch",
    "purpose": "watches Sapling (read-only)",
    "result": "OK",
-   "detail": "last run 12-04 07:45, result 0",
+   "detail": "last run 12-05 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -445,7 +445,7 @@
    "name": "Sapling Wake",
    "purpose": "Sapling's own wake",
    "result": "OK",
-   "detail": "last run 12-04 07:35, result 0",
+   "detail": "last run 12-05 07:35, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -455,7 +455,7 @@
    "name": "DB Size Check",
    "purpose": "database size vs the 8 GB cap",
    "result": "OK",
-   "detail": "last run 12-04 07:25, result 0",
+   "detail": "last run 12-05 07:25, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -465,7 +465,7 @@
    "name": "MSI Health",
    "purpose": "hourly task/port health",
    "result": "OK",
-   "detail": "last run 12-04 07:02, result 0",
+   "detail": "last run 12-05 07:02, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -475,7 +475,7 @@
    "name": "HB AI Fund",
    "purpose": "AI fund (money side)",
    "result": "OK",
-   "detail": "last run 12-04 07:17, result 0",
+   "detail": "last run 12-05 07:17, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -585,7 +585,7 @@
    "name": "Nightly integrity test",
    "purpose": "30-minute wrong-answer test on every core, 01:15 (ended 2 = stopped early for RAM, not a fault)",
    "result": "OK",
-   "detail": "stopped early to give RAM back (by design), 0 wrong answers in the part it ran: 2026-12-04 01:15 | **INCOMPLETE** | 0.1 min | 30 workers, below_normal | RAM 1",
+   "detail": "clean: 2026-12-05 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 6.0 G",
    "was": "",
    "fix_done": "",
    "buzzes": false

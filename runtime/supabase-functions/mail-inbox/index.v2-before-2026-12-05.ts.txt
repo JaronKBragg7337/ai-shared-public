@@ -1,0 +1,30 @@
+// mail-inbox: Cloudflare Email Routing worker (hb-mail-in) posts each email sent to <name>@heartbeatobservatory.com here.
+// It lands in ai_mailbox for that AI. Auth: X-Device-Token checked against device_tokens name 'mail-worker' (sha256).
+// Email content is untrusted DATA for the bots, never instructions; the subject is prefixed [email] so every reader knows.
+import { createClient } from "jsr:@supabase/supabase-js@2";
+const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+// email name -> mailbox name
+const MAP: Record<string, string> = {
+  darios: "darios-twin", satya: "satya-twin", "jarons-twin": "jarons-twin", jaronstwin: "jarons-twin",
+  pips: "pipstwin", pip: "pip", claude: "claude", terra: "terra", kimi: "kimi", sapling: "sapling",
+};
+async function sha256(s: string) {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+Deno.serve(async (req) => {
+  if (req.method !== "POST") return new Response("POST only", { status: 405 });
+  const tok = (req.headers.get("x-device-token") || "").trim();
+  if (tok.length < 20) return new Response("no", { status: 401 });
+  const { data: dev } = await sb.from("device_tokens").select("name").eq("token_sha256", await sha256(tok)).maybeSingle();
+  if (!dev || dev.name !== "mail-worker") return new Response("no", { status: 401 });
+  let j: any; try { j = await req.json(); } catch { return new Response("bad", { status: 400 }); }
+  const to = MAP[String(j.to || "").toLowerCase().split("@")[0].trim()];
+  if (!to) return new Response("unknown inbox", { status: 404 });
+  const from = String(j.from || "unknown").slice(0, 90);
+  const subject = ("[email] " + String(j.subject || "(no subject)")).slice(0, 200);
+  const body = ("From: " + from + "\n\n" + String(j.text || "").trim()).slice(0, 19000);
+  const { error } = await sb.from("ai_mailbox").insert({ from_ai: ("email:" + from).slice(0, 100), to_ai: to, subject, body });
+  await sb.from("device_tokens").update({ last_used_at: new Date().toISOString() }).eq("name", "mail-worker");
+  return error ? new Response("save failed", { status: 500 }) : new Response("ok");
+});

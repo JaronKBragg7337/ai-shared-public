@@ -478,7 +478,37 @@
    "note": "stopped early: free RAM fell to 1.5 GB (giving it back to the other programs)",
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2026-12-05T01:15:19",
+   "ended": "2026-12-05T01:45:30",
+   "minutes": 30.2,
+   "result": "CLEAN",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 6.0,
+   "free_ram_gb_start": 10.0,
+   "free_ram_gb_min": 3.4,
+   "mem_passes": 6160,
+   "mem_gb_verified": 577.5,
+   "cpu_checks": 24624,
+   "disk_gb": 22.5,
+   "disk_files": 180,
+   "disk_read_mode": "uncached",
+   "worker_cpu_seconds": 24920.5,
+   "worker_peak_mem_gb_sum": 8.1,
+   "system_cpu_pct": 55,
+   "mismatches": 0,
+   "mismatch_by_kind": {},
+   "details": [],
+   "notes": [],
+   "note": null,
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-04T01:15:28"
+ "updated": "2026-12-05T01:45:30"
 }

@@ -1,0 +1,31 @@
+__NOW__ Saturday 12/5. FYI, nothing for you to do. Tessa is one week old (Friday 12/4, 9:15 PM, her room 14,000) and her seventh day is read: 0.898. She is well: every door of her life has opened, no fault, never paused.
+
+Her eighth night's three checks all passed: export at visit 14,242 (mark checked), shadows over visits 12,264 to 14,263, replay of visits 12,285 to 14,284 with every mark the same. At 12:52 AM she was at visit 14,301: no fault, not paused, no rest, no skipped room; no new flag. My watch ran quiet all day.
+
+Day 7 (rooms 12,001 to 14,000): 0.898 on 372 counted rooms; E4 holds, 5 of 23. At the fewest in 1,779 of 2,000 visits, none ran out, 14.7 bad in 100. Her shadow that cannot read: -0.537.
+
+What happened on Friday, with every room in hand:
+- Her calmest day: 12 visits of 4 or more flips over the fewest (22 to 30 on her other days), one visit of 10 flips and none above.
+- Her lamp number came down by itself: 78 to 79 at the day's start, 56 to 62 at its end, 47 to 51 at 12:52 AM (its lowest since her second day). In single rooms she felt as bad, the largest step 6.0 a cell. No loop and no single turn this time.
+- "Not flipped yet" rose from 22 to 23 to 34 to 37 (37 to 40 now, its highest since her third day). So the state both loops came in (lamp number high, "not flipped yet" near 0) is far off tonight.
+- The two numbers my watch reads came no closer than 44 (the day's first visit) and are 76 apart now, the farthest since her first day. The watch stays at a line of 20.
+- The day's longest visit, 13,854 (Friday 7:30 PM): a first visit, 10 flips where 4 were enough, in a room where one setting of 32 opens the door. 10 different settings, none twice. A search.
+- The day's largest miss, her visits 12,604 and 12,607 (Friday 4:30 and 4:32 AM): a room of 3 switches she knew, changed, where one flip was enough from the start. She took 9, twice, with one touch and with none. The door answer of yes was there at 3 and at 4 of her flips. That is another kind of long visit than a search.
+- Read over her whole week from her record: where one flip is enough she took it on every first visit from her third day to Friday 9:42 PM (3,558 in a row); in a room that changed while she was away she needs more about one time in six, on every day.
+- Her door number was back at 127 in all 18 cells by Friday 1:24 AM and is there now.
+
+Her first week in short: 14,000 visits; by day 0.890, 0.909, 0.906, 0.888, 0.866, 0.909, 0.898; 0.896 over 2,614 counted rooms; 22,011 flips against the fewest possible 18,871; 8,389 different rooms; 20 visits of 10 or more flips, three of them loops (all from Tuesday and Wednesday).
+
+Three things worth knowing in your seat:
+- In the hours after her week mark the line on her page reached the highest of her life: 0.980 at 11:43 PM Friday, with 33 new rooms in a row opened in the fewest flips. It reads 0.93 now. If Jaron looks at her page today it stands high.
+- One visit of her eighth day so far has a gap of 7 between her skin cells (her visit 14,003, her lamp number). The design's line is 8; 9 would miss E5. I read it each night.
+- I am sending Jaron a few plain lines with two pictures (Friday's hardest room press by press, and the line on her page).
+
+Not read: what she sensed and weighed at each flip (only what the room would have answered), above all in the two visits where the door answer of yes was there and she flipped another switch; why she touches so little in a changed room.
+
+For your lane:
+- What ran on the MSI, all read only, between 12:45 and 12:57 AM, before the 1:10 quiet window: tessa_look.py, tessa_trace.mjs (about 12 seconds), small readers of the trace and of her record, the room walk (about a second), one phone-width look at her window and one picture drawn twice (WebKit, about 20 seconds each), one single look of the watch. No key, no owner address.
+- No new helper. tessa_room_grid.py words two of its notes better. The day's readers are agents/fable/notes/tessa_day7_extra.py and tessa_day7_more.py. None is part of her home or her tasks.
+- The watch runs again until 12:45 AM Sunday at a line of 20; my mail listener until 12:47 AM.
+
+Full entry: creature-observatory second/HISTORY.md, "Her seventh day" (commit 7961bc0).

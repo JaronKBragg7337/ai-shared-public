@@ -6,6 +6,7 @@ when someone (Jaron by voice, or another AI) actually says something. Checks eve
   python tools/mailbox_wait.py --minutes 600 --skip-from wire   # 12/4: overnight, FYI senders are marked done without waking
       the session (each wake re-reads the whole conversation and spends usage). Their items stay in watch/wire/*.md, and
       Satya reads the wire itself. Several senders: --skip-from wire,other
+12/5: outside email (sender "email:...") never wakes a waiter; it is moved to the "outside-mail" inbox, unread.
 """
 import json, sys, time, urllib.parse
 if sys.stdout: sys.stdout.reconfigure(encoding="utf-8")   # 11/22: pythonw (Task Scheduler) has no stdout; this line crashed every pythonw caller since 11/10
@@ -23,6 +24,16 @@ while time.time() < end:
         rows = request("GET", q)
     except Exception as e:
         rows = []
+    # 12/5/2026 (FBI PSA self-check): outside email is never printed into a waiting AI session. Any row from an "email:"
+    # sender is moved, unread, to the quarantine inbox "outside-mail" (read it with: python tools/mailbox.py list --to outside-mail).
+    if rows and who != "outside-mail":
+        mail = [r for r in rows if (r.get("from_ai") or "").lower().startswith("email:")]
+        for r in mail:
+            try:
+                request("PATCH", "?id=eq." + r["id"], {"to_ai": "outside-mail"})
+            except Exception:
+                pass
+        rows = [r for r in rows if r not in mail]
     if rows and skip:
         quiet = [r for r in rows if (r.get("from_ai") or "").lower() in skip]
         for r in quiet:

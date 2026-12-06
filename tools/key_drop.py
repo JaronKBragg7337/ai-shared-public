@@ -154,6 +154,14 @@ def describe(path):
     return out
 
 
+# Keys that live outside ~/.secrets, so the scan above can't see them. Names only, never values. (12/5/2026, FBI PSA self-check)
+OUTSIDE_KEYS = [
+    ("MCP_AUTH_TOKEN", "MSI connector legacy bearer token (older way in, beside the connector's sign-in). "
+     "Read by runtime/grok-machine-mcp/server.mjs and smoke.mjs. Plan: retire it (private notes in research/security/)",
+     "runtime/grok-machine-mcp/.env", "in use (legacy), to retire"),
+]
+
+
 def inventory(force=False):
     """Names only (never values) -> key_inventory table + state/KEYS.md, whenever a key file changed."""
     files = {"keys.env": os.path.join(SEC, "keys.env"), "kraken.env": os.path.join(SEC, "kraken.env"), "Polymarket.txt": os.path.join(SEC, "Polymarket.txt")}
@@ -191,6 +199,9 @@ def inventory(force=False):
           "through heartbeatobservatory.com/admin/keys/ (Key Drop), so Jaron never has to tell you a key exists: check this list first.", "",
           "| Name | What | File | Status |", "|---|---|---|---|"]
     md += [f"| {r['name']} | {r['label']}: {r['what'][:120]} | {r['file']} | {r['status']} |" for r in rows]
+    md += ["", "## Keys kept outside ~/.secrets (listed by hand in tools/key_drop.py OUTSIDE_KEYS; Key Drop does not manage them)", "",
+           "| Name | What | File | Status |", "|---|---|---|---|"]
+    md += [f"| {n} | {w} | {f} | {s} |" for n, w, f, s in OUTSIDE_KEYS]
     open(os.path.join(ROOT, "state", "KEYS.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     open(stamp, "w").write(sig)
 

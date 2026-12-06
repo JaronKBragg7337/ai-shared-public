@@ -104,3 +104,9 @@ His words: "Don't set this as this is the plan. It's an idea I've been passing a
 **Fri 12/4 9:19 PM (Jaron + an idea from home):** the sled present opens with a choice. The SHORT path is a ride down the hill back to the tree; the LONG path is the endless slope with the leaderboard. Players can follow the top runs' ghosts to learn their route. Same hill for everyone each day (today's hill). In SLED.md.
 
 **Fri 12/4 9:20 PM (Jaron):** the sled is ONE decently sized mountain, the same every day, with several trails and hidden shortcuts that people find over time by riding and messing around. Endless = laps (a lift back to the top, each lap faster). Ghosts can reveal shortcuts. In SLED.md.
+
+## Workshop fairness: one of each (Jaron, Sat 12/5 9:11 AM, after playing it)
+Each elf packs one of every toy kind before repeating any kind; whatever they start with is fine; then a new round. Why: the time is mostly walking, and the bin nearest the sleigh (sailboats) would win by distance. Server-enforced; the phone shows which kinds are left. Matters for the planned workshop leaderboard.
+
+## Workshop fairness: each toy at its own table (Jaron, Sat 12/5 3:35 PM, from his iPhone)
+He carried a teddy bear (far from the ramp) to the bench right beside "TO THE SLEIGH" and it worked: "I can grab a toy and wrap it at any table... people grab a toy and then wrap it at the table closest to where the presents go and not at the table across from where the toys are." Rule: a toy is folded and packed only at its own table, the bench straight across from its bin. Together with one of each, every elf's round is the same walk, so the layout gives nobody an edge. The server refuses a fold at the wrong table; each bench gets a second work spot so two elves with the same toy never queue. "One last thing and I think it's airtight."

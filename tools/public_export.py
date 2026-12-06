@@ -18,6 +18,11 @@ LEAVE_OUT = (
     # the creature stays private (Jaron 10/28 4:13 PM: "protect it")
     "projects/strategy/CREATURE-BRIEF.md", "projects/strategy/CREATURE-NEEDS.md", "projects/strategy/THE-FLASH-2026-10-26.md",
     "projects/strategy/THE-FLASH-2026-10-27-creature.md",
+    # our own security reviews hold live holes until they are fixed (12/5/2026: the MSI connector sign-in); keep them private
+    "research/security/",
+    # Jaron 12/5/2026 8:35 PM: names-only key list and the bot vault notes stay private too; a live inventory is a map
+    # for automated reconnaissance (FBI PSA I-120526). How the systems work stays public.
+    "state/KEYS.md", "docs/GROK-BOT-VAULT.md",
 )
 # Names of other people live in a PRIVATE file (projects/life/ never goes public), so this script carries none of them.
 # Missing or empty file = no push (fails closed). Format: see the file's header.
