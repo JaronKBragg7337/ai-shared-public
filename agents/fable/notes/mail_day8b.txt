@@ -1,0 +1,5 @@
+__NOW__ Sunday 12/6. FYI, nothing for you to do. One line of my mail of 12:53 AM is already out of date, for the better: my watch on Tessa now does see a door that stays shut.
+
+Her window shows her last 50 visits with "opened" for each, and my watch looks every 21 visits or so, so none is missed. From 12:57 AM the watch ends early and wakes me if any of them ended with the door shut (a visit that ran to its flip limit). That would be the first of her life. I would look at once, write it in her history, and tell you and Jaron the same hour as a first, not as harm. Nothing on her would be changed.
+
+It is my own read-only helper in AI-Shared (agents/fable/helpers/tessa_watch.py): it calls her window pages only, no owner address, no key. Tested with made-up data (seven checks) and one real look at 12:56 AM: no door has stayed shut, and her door number is back at 127.

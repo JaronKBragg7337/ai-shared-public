@@ -8,6 +8,8 @@ import io, json, glob, re, subprocess, sys, html
 from playwright.sync_api import sync_playwright
 
 visit, out, title, when, closing = int(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5]
+# optional sixth argument: the words beside the later presses, lines split by "|" (default: one combination after another)
+later = sys.argv[6].split('|') if len(sys.argv) > 6 else None
 D = 'C:/Users/lilli/Projects/creature-second-data'
 rec = []
 for f in sorted(glob.glob(D + '/exports/record/*.json')):
@@ -79,7 +81,11 @@ def bracket(a, b, lines):
 if k0 >= 2:
     bracket(1, k0, ['%d presses:' % k0, 'each switch once' if k0 == n else 'each a new switch'])
 if K - 1 >= k0 + 1:
-    bracket(k0 + 1, K - 1, ['%d more presses,' % (K - 1 - k0), 'one combination', 'after another'])
+    bracket(k0 + 1, K - 1, ['%d more presses,' % (K - 1 - k0)] + (later or ['one combination', 'after another']))
+# a green bar at the left of every row from which ONE press would have opened the door (the room's truth, not her view)
+near = [k for k in range(K) if opens and any(set(state[k] ^ frozenset([x])) in opens for x in range(1, n + 1))]
+for k in near:
+    p.append('<rect x="%.1f" y="%.1f" width="4" height="13" rx="2" fill="#2e7d4f"/>' % (L - 39, cy(k) - 6.5))
 p.append('<text x="%d" y="%.1f" font-size="14" font-weight="700" fill="#1f5c38">the door opens</text>' % (xr + 12, cy(K) + 4.5))
 svg = '<svg viewBox="0 0 %d %d" width="100%%" role="img" aria-label="The switches after each of her presses, top to bottom">%s</svg>' % (W, H, ''.join(p))
 e = html.escape
@@ -97,10 +103,13 @@ main{padding:18px 16px 22px}h1{font:700 25px/1.2 Georgia,serif;margin:0 0 6px}p{
 <main><span class="badge">REAL: her own presses, from her record</span><h1>%s</h1>
 <p>%s</p><p>%s</p>
 <p class="small">Each row is the room after one press, top to bottom. <span class="dot" style="background:#d9952b"></span>on
-<span class="dot" style="border:1.5px solid #cdbda3;width:8px;height:8px"></span>off. The ring is the switch she pressed.</p>
+<span class="dot" style="border:1.5px solid #cdbda3;width:8px;height:8px"></span>off. The ring is the switch she pressed.
+<span style="display:inline-block;width:4px;height:13px;border-radius:2px;background:#2e7d4f;vertical-align:-2px;margin:0 3px 0 2px"></span>From
+a row with a green bar, one press would have opened the door.</p>
 <div class="card">%s</div>
-<p>%s</p><p class="small">%d presses, %d different combinations of the room's %d. %d presses would have done: %s %s.</p></main>''' % (
-    e(title), e(when), e(rule), svg, e(closing), K, distinct, 2 ** n, F, 'switches' if F > 1 else 'switch', ' or '.join(words([int(c) for c in x]) for x in need))
+<p>%s</p><p class="small">%d presses, %d different combinations of the room's %d. %d %s would have done: %s %s.</p></main>''' % (
+    e(title), e(when), e(rule), svg, e(closing), K, distinct, 2 ** n, F, 'presses' if F > 1 else 'press', 'switches' if F > 1 else 'switch',
+    ' or '.join(words([int(c) for c in x]) for x in need))
 hp = out.rsplit('.', 1)[0] + '.html'
 io.open(hp, 'w', encoding='utf-8', newline='\n').write(page)
 with sync_playwright() as pw:

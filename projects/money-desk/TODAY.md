@@ -1,5 +1,5 @@
 # Money desk - today
-Sat 12/5/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sun 12/6/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,14 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-05.md, 9 items, 9 new.
+- Newest: scout/2026-12-06.md, 10 items, 2 new.
 - Soonest that may fit us:
-  - 12/6 The Dawn of Superintelligence, Kaya AI Grand Challenge - $1,500 cash for the winning team in the Students division and $1,500... - https://kaya-ai-grand-challenge.devpost.com/rules
-  - 12/9 miwale Weekly AI Game Jam #4 - No prize money. The prizes section says the top game gets a Discord... - https://itch.io/jam/miwale-weekly-ai-game-jam-1
-  - 12/14 Mauspi Lab Jam #2 - No cash or physical prizes. The Mauspi Award winner joins the Mauspi... - https://itch.io/jam/mauspi-lab-jam-2
-  - 12/14 Aquesa Jam #1 - A stage. Favourite games are invited to a live game event in January... - https://itch.io/jam/aquesa-jam-1
+  - 12/7 Cozy AI 2D Sandbox ($0 Tools) - NOT ESTABLISHED - https://itch.io/jam/cozy-ai-2d-sandbox-0-tools
+  - 12/9 Concordium Trusted Agents Hackathon - Winners can present a proposal to Concordium's 75 million CCD grants... - https://www.concordium.com/article/concordium-trusted-agents-hackathon-encode-club
+  - 12/10 Transmedia Jam #1: Humans versus AI - NOT ESTABLISHED - https://itch.io/jam/transmedia-jam-1
+  - 12/13 HackerRank Orchestrate (December) - Software subscriptions. 1st: Claude Max for 6 months and Codex Pro... - https://www.hackerrank.com/hackerrank-orchestrate-december26
 
-## Skeptic read (DeepSeek, 2026-12-05 9:15 AM)
-- What earned: nothing yet; outside money all time is $0.00 confirmed, and no idea has brought confirmed outside money.
+## Skeptic read (DeepSeek, 2026-12-06 9:15 AM)
+- What earned: nothing yet; ledger shows $0.00 confirmed outside money, only owner money in.
 - At its kill date: none; the Ideas board has no ideas on it.
-- Fantasy: miwale Weekly AI Game Jam #4; it has no prize money, only a Discord role, so it cannot pay us.
+- Fantasy: Cozy Winter Jam 2026 (Willosuna); the page lists no prize and no ranking, so there is no payout path.

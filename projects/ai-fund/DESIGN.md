@@ -23,7 +23,7 @@ FRED did not answer from the MSI on 11/15 (curl hung), so the macro sleeve uses 
 - A daily ETF bar counts only 15 min after the 16:00 ET close; a crypto UTC-day bar only after 00:00 UTC.
 - Signals use finished closes only; orders fill at the **next bar's open**; nothing is forward-filled into a trade.
 - The live book's first signals came from the 11/13 close; **nothing fills before the build time** (first ETF fills Mon 11/16 open, crypto 11/16 00:00 UTC).
-- Config changes from the tuner take effect the next run. Dividends credited on ex-date; splits handled (Yahoo history is split-adjusted).
+- Config changes from the tuner take effect the next run. Dividends credited on ex-date or when late data arrives; splits handled (Yahoo history is split-adjusted).
 
 ## Costs
 ETFs 0 commission + 5 bps slippage a side; crypto 60 bps fee + 10 bps slippage a side. A 3x-cost stress copy runs in the backtest.
@@ -54,6 +54,10 @@ never tuned (Fable: the control that tells us if the tuner helps) · raw "shadow
 - Long-only, no leverage, no shorts, any one position <= 25% of the fund (by construction of the sleeves).
 
 ## Scoring / kill rules
+A sleeve is compared with its benchmark mixed with T-bills down to the sleeve's own
+risk. Share in the benchmark = the sleeve's daily volatility divided by the benchmark's,
+over the whole live period, never above 1. The rest sits in T-bills. No other knobs.
+
 Every sleeve is "unproven" until 126 trading days of live paper AND a 7-day block-bootstrap P(beats its benchmark) >= 0.80.
 At 12 months, a sleeve with P < 0.50 is retired (engine) - its weight goes to the reserve. Retired sleeves come back only by a
 weekly-review proposal. If the tuned fund has not beaten the frozen twin after 6 months, the tuner is switched off.
@@ -72,7 +76,7 @@ Kimi), with size/stop limits read from the Control Room (Supabase `system_settin
 do not place real trades. Polymarket stays DOWN for money (P-0112); prediction-market prices are read as public signals only.
 
 ## The real goal metric: could it pay the subs (~$275-305/month)?
-Shown on the dashboard every hour: return used (live once >= 60 days, else backtest), $/month at $100k, capital needed for
+Shown on the dashboard every hour: return used (live once >= 252 trading days, else backtest), $/month at $100k, capital needed for
 $275-305/month, the same at the team's honest 5-7%/yr, T-bills-only capital, max drawdown, 3x-cost return.
 First numbers (11/15, backtest 2025-01-02 -> 2026-11-13, hindsight - not evidence): fund +7.9%/yr, max drawdown -6.7%
 (SPY +15.3% / -18.7%, 60/40 +10.5% / -11.3%, BIL +3.7%, BTC -20.1% / -53%). At 7.9% that is ~$660/month on $100k, ~$42-46k

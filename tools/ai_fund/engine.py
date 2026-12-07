@@ -384,10 +384,21 @@ def step_book(name, b, pf, view, d, broker, cfg, eff_scale, not_before=0):
         if sp and d not in b.setdefault("splits_known", {}).get(s, []):
             b["pos"][s] *= sp
             b["cost"][s] = b["cost"].get(s, 0) / sp
-        dv = view.divs.get(s, {}).get(d)
-        if dv:
-            b["cash"] += b["pos"][s] * dv
-            b["trades"]["divs"] += b["pos"][s] * dv
+    hist = b.setdefault("pos_hist", {})  # shares held into the day, before fills
+    if b["pos"]:
+        hist[d] = dict(b["pos"])
+    for old in sorted(hist)[:-100]:
+        hist.pop(old)
+    paid = b.setdefault("divs_paid", {})
+    for x in sorted(hist):
+        for s, q in hist[x].items():
+            dv = view.divs.get(s, {}).get(x)
+            if dv and x not in paid.setdefault(s, []):
+                b["cash"] += q * dv
+                b["trades"]["divs"] += q * dv
+                paid[s].append(x)
+                if x < d:
+                    b.setdefault("late_divs", []).append([d, s, x, round(q * dv, 2)])
     # b. fills at the open (only orders created before this open)
     ref = view.bar(ETF_REF if asset == "etf" else CRYPTO_REF, d)
     if b["pending"] and ref and ref["t"] >= b["pending"]["created"] and ref["t"] >= not_before:
@@ -552,7 +563,7 @@ def metrics(eq, bil_ann=None):
     r = [vals[i] / vals[i - 1] - 1 for i in range(1, len(vals)) if vals[i - 1] > 0]
     days = (datetime.strptime(eq[-1][0], "%Y-%m-%d") - datetime.strptime(eq[0][0], "%Y-%m-%d")).days
     total = vals[-1] / vals[0] - 1
-    ann = (1 + total) ** (365 / days) - 1 if days >= 30 and total > -1 else None
+    ann = (1 + total) ** (365 / days) - 1 if days >= 365 and total > -1 else None
     vol = stdev(r) * math.sqrt(365) if len(r) > 5 else None
     peak, mdd = vals[0], 0.0
     for v in vals:

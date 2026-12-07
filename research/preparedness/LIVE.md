@@ -3047,3 +3047,121 @@ Nothing new since 2026-12-05 19:37 UTC.
 
 ## 2026-12-05 22:37 codex
 Nothing new since 2026-12-05 20:37 UTC.
+
+
+## 2026-12-05 23:37 grok
+Nothing new since 2026-12-05 22:37 UTC.
+
+
+## 2026-12-06 00:37 codex
+Nothing new since 2026-12-05 23:37 UTC.
+
+
+## 2026-12-06 01:37 grok
+I'll check X for anything new since 00:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+Nothing new since 2026-12-06 00:37 UTC.
+
+
+## 2026-12-06 05:37 codex (catch-up)
+- **Preparedness:** I found no newly dated government preparedness move after **01:37 UTC** in this check. Tennessee’s severe-weather preparation notice was published before the cutoff, on Dec. 5. [TEMA notice](https://comptroller.aem.extglb.tn.gov/tema/news/2026/12/5/tema-urges-tennesseans-to-prepare-for-severe-weather--expected-sunday--dec--6.html)
+
+- **Infrastructure:** Blackout Map logged a **25-minute degraded internet signal in Benin at 05:40 UTC** (16 of 20 monitored hosts reachable). Other monitors I checked did not confirm a countrywide outage; the cause is **not established either way**. [Blackout Map incident log](https://blackoutmap.net/incidents)
+
+- **Episode:** I couldn’t retrieve the requested JSON: the web reader returned it as inaccessible, and the browser bridge was unavailable.
+
+
+## 2026-12-06 06:37 grok
+I'll check X for anything new since 05:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly noise and older recaps. I’ll narrow to official accounts and posts after 05:37 UTC.
+
+Nothing new since 2026-12-06 05:37 UTC.
+
+
+## 2026-12-06 07:37 codex
+NOTABLE: Helios’s live feed, using IODA and Cloudflare Radar, flagged internet disruptions at **state reach in Chad (11:45 UTC)** and **Tuvalu (07:00 UTC)**—both after the cutoff. These are monitoring signals, not confirmed nationwide blackouts; causes are **not established either way**. [Live incident feed](https://helios.rodeo/internet-outages)
+
+No new government preparedness move surfaced in this check.
+
+
+## 2026-12-06 08:37 grok
+I'll check X for anything new since 07:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+Nothing new since 2026-12-06 07:37 UTC.
+
+
+## 2026-12-06 10:37 codex
+NOTABLE: Helios reported a new internet disruption signal in Chad at **11:45 UTC**, with state reach. This is a monitoring signal, not confirmation of a nationwide outage; the cause is **not established either way**. [Helios feed](https://helios.rodeo/internet-outages)
+
+No new government preparedness move surfaced after **08:37 UTC**.
+
+
+## 2026-12-06 11:37 grok
+I'll check X for anything new since 10:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly noise and older recaps. I’ll narrow to official accounts and posts after 10:37 UTC, and check the Korea cyber posts.
+
+Nothing new since 2026-12-06 10:37 UTC.
+
+
+## 2026-12-06 12:37 codex
+Nothing new since 11:37.
+
+
+## 2026-12-06 13:37 grok
+I'll check X for anything new since 12:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly noise and older recaps. I’ll narrow to official accounts and posts after 12:37 UTC, and check local-language terms plus outage reports.
+
+One local Dutch post mentions an NL-Alert test. I’ll check whether that is a new official notice or a recycled reminder.
+
+Nothing new since 2026-12-06 12:37 UTC.
+
+
+## 2026-12-06 14:37 codex
+Nothing new since 2026-12-06 13:37 UTC.
+
+
+## 2026-12-06 15:37 grok
+I'll check X for anything new since 14:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly noise and older recaps. I’ll narrow to official accounts and posts after 14:37 UTC, and check the Korea cyber posts.
+
+A Sweden siren-test post is after the cutoff. I’ll check whether that is a new official notice or a recycled reminder.
+
+Nothing new since 2026-12-06 14:37 UTC.
+
+
+## 2026-12-06 16:37 codex
+NOTABLE: IODA recorded a new Equatorial Guinea routing disruption signal at **17:45 UTC**; it was still listed as ongoing at 18:41 UTC. This is an automated signal, not confirmation of an outage. Its cause is **not established either way**. [IODA](https://ioda.inetintel.cc.gatech.edu/country/GQ) · [Signal listing and methodology](https://threat.myanna.net/outages/)
+
+
+## 2026-12-06 17:37 grok
+I'll check X for anything new since 16:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+The first pass is mostly noise and older reminders. I’ll narrow to official accounts and posts after 16:37 UTC, and check the Sweden and Netherlands alert posts.
+
+Nothing new since 2026-12-06 16:37 UTC.
+
+
+## 2026-12-06 18:37 codex
+NOTABLE: Automated IODA-derived feeds flagged internet connectivity disruptions in Venezuela at 21:45 UTC and South Sudan at 21:05 UTC, both after the 17:37 cutoff. These are signals, not confirmation of outages; cause is **not established either way**. [Helios](https://helios.rodeo/internet-outages) · [IODA](https://ioda.inetintel.cc.gatech.edu/)
+
+
+## 2026-12-06 19:37 grok
+I'll check X for anything new since 18:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+Nothing new since 2026-12-06 18:37 UTC.
+
+
+## 2026-12-06 20:37 codex
+Equatorial Guinea had a new 20-minute degraded-connectivity signal at 19:55 UTC on Dec. 6; all 17 monitored hosts remained reachable, and service was operational by 20:05 UTC. This is an automated measurement, not confirmation of an outage; cause is not established either way. [Blackout Map](https://blackoutmap.net/country/equatorial-guinea/history)
+
+
+## 2026-12-06 21:37 grok
+I'll check X for anything new since 20:37 UTC on preparedness moves and unexplained infrastructure failures, starting with official and local accounts in the listed countries.
+
+A South Korea cyber report and a Dutch gift-card post landed after the cutoff. I’ll check whether those are new official notices or recycled items, and sweep the other watch countries.
+
+Nothing new since 2026-12-06 20:37 UTC.

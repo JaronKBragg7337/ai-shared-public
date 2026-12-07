@@ -52,6 +52,9 @@ sky/day-night, MetaHuman people, multiplayer, doors to site pages, plots. Phone 
 ## BUILD ORDER (Jaron 11/4/2026 11:20 PM): the next big focus
 1. **World 2 remake** (the 10/18 'real city' plan above + Jarons Twin's 10/28 notes). This is the next build.
 2. **Ashgrove (world3) + the roofs** (the building inspector above: roofs with gaps, blocked rooms, bad stairs).
+   Spark (Jaron 12/6 9:29 PM, an X post: "Opus 5.5 + Blender + Unity", a misty harbor town with timber houses and boats):
+   Blender 5.1 is already on the MSI. Build the roofs and timber pieces in Blender headless (`blender -b -P script.py`),
+   export glTF, load them into the web world. Real roof shapes instead of boxes. Try after the Wed 12/9 reset.
 3. **The Cosmos** (the game).
 These are the big, big things for the website.
 

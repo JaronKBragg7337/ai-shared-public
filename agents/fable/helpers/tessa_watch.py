@@ -13,6 +13,9 @@ It reads her window's own data (GET <her address>/window; the address comes from
     every look (GET <her address>/window/body), and from her last fine record when that page cannot be read. Her fine
     records are 100 rooms apart and miss what happens between them: on her second day the two were 37 apart right
     after her visit 2,805 and 49 again at her next fine record (found Monday 11/30/2026 by living her visits again),
+  - one of her last 50 visits ended with the door shut, that is, it ran to its flip limit (not if --known lists
+    ran-out:<visit>). No visit of her life had done so when this was added, Sunday 12/6/2026, after her visit 16,112
+    used 14 of a limit of 32. Her window shows her last 50 visits and a look comes every 21 or so, so none is missed,
   - her last wake is more than 15 minutes old by her home's own clock (her visits have stopped),
   - her window could not be read 4 times in a row (the MSI's own internet, or her home),
   - or the clock reaches --until (YYYYMMDDHHMM, local time): then it says nothing was seen.
@@ -60,6 +63,12 @@ def lamp_gap(w):
     return d['min'] - l['max']
 
 
+def shut(w, known):
+    """Her visits, among the last ones her window shows, that ended with the door shut and are not in --known as ran-out:<visit>."""
+    return [v for v in (w.get('lastVisits') or [])
+            if isinstance(v, dict) and v.get('opened', True) in (False, 0) and 'ran-out:%s' % v.get('visit') not in known]
+
+
 def look(w, known, body=None, line=LAMP_NEAR):
     """The first thing to look at, as one line; None when there is nothing. body: her /window/body when it could be read."""
     if not w.get('born'):
@@ -75,6 +84,15 @@ def look(w, known, body=None, line=LAMP_NEAR):
     if new:
         return 'LOOK TODAY: her window shows a flag: %s. She is at visit %s.' % (
             '; '.join('%s since visit %s (%s)' % (f.get('what'), f.get('atVisit'), str(f.get('text'))[:160]) for f in new), w.get('visit'))
+    out = shut(w, known)
+    if out:
+        v = min(out, key=lambda x: x.get('visit') or 0)
+        return ('LOOK TODAY: a door stayed shut. Her visit %s (room %s version %s, %s, %s switches, %s touches) ran to its flip limit: '
+                '%s flips of %s, where %s were enough. %d such visit(s) among her last %d. She is at visit %s. Nothing is to be changed '
+                'on her: read the visit, write it in her history, tell Claude and Jaron the same day as a first and not as harm, and '
+                'start the watch again with ran-out:%s added to --known.') % (
+                    v.get('visit'), v.get('room'), v.get('version'), v.get('kind'), v.get('n'), v.get('touches'), v.get('H'), v.get('cap'), v.get('F'),
+                    len(out), len(w.get('lastVisits') or []), w.get('visit'), v.get('visit'))
     live = live_gap(body)
     gap = live if live is not None else lamp_gap(w)
     if gap is not None and gap <= line and 'lamp-near' not in known:
@@ -111,6 +129,11 @@ def main():
             stamp(), w.get('visit'), w.get('wakes'), 'yes' if w.get('fault') else 'none', 'yes' if w.get('paused') else 'no', w.get('rests'), w.get('skips'),
             len(flags), len([f for f in flags if f.get('looked')]), len(w.get('aside') or []), fe.get('count'), fe.get('good'), fe.get('bad'), fe.get('none'),
             door, lamp, live_gap(b), lamp_gap(w)))
+        lv = [v for v in (w.get('lastVisits') or []) if isinstance(v, dict)]
+        far = max(lv, key=lambda v: (v.get('H') or 0) / float(v.get('cap') or 1)) if lv else None
+        print('her last %d visits: doors that stayed shut %d; the largest share of a flip limit: %s' % (
+            len(lv), len([v for v in lv if v.get('opened', True) in (False, 0)]),
+            '%s of %s at visit %s' % (far.get('H'), far.get('cap'), far.get('visit')) if far else 'not read'))
         print(look(w, known, b, a.lamp_line) or 'nothing to look at')
         return
     if not a.until or len(a.until) != 12 or not a.until.isdigit():

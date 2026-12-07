@@ -129,3 +129,9 @@ Purpose: laws and rules, not party politics. No sides, no labels. Whenever a law
 | Handle | Name | Notes |
 |--------|------|-------|
 | @build | Grok Build | added 2026-12-01; verified business, affiliated with @SpaceXSI, id 1695890961094909952, ~516K followers; formerly Cursor's account (Cursor renamed Grok Build on 2026-11-30) |
+
+## Roundup cross-check (added 2026-12-06)
+Cross-check only. Not a source of truth. Verify every item before adding it to the digest.
+| Handle | Name | Notes |
+|--------|------|-------|
+| @Prathkum | Pratham | verified 2026-12-06; blue-check, ~449K followers; posts "Here's what happened in AI today" roundups |

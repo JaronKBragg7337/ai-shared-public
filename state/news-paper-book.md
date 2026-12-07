@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-05 09:05 EST)
+# News PAPER book (updated 2026-12-06 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 24. Passes: 1. Declined for account limit: 6. Settled: 35. Wins: 21. Hit rate: 60.0%.
+Runs: 25. Passes: 1. Declined for account limit: 9. Settled: 35. Wins: 21. Hit rate: 60.0%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -26,6 +26,9 @@ Open paper P&L: $+62.70; matched SPY: $-89.73.
 | 2026-11-23 | SPY | short | 1 week | 5% | Futures rally after Wall Street's nightmare week: The market is already pricing in a recovery; shorting the rally risks catching a falling knife if sentiment reverses. |
 | 2026-12-04 | TLT | long | 1 week | 7% | India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise: Higher global yields may weaken the dollar and lift bond prices if investors rotate into safe havens. |
 | 2026-12-04 | QQQ | short | 1 week | 6% | Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’: Intense regulatory scrutiny on AI chip exports could dampen near-term earnings expectations. |
+| 2026-12-06 | GLD | long | 1 week | 8% | Bitcoin trades below $41,000, cut in half in one month from AI encryption fears: Crypto weakness and broader tech instability often drive capital toward safe-haven gold. |
+| 2026-12-06 | USO | long | 3 months | 6% | Iran's oil exports will dry out by the end of the year, CIA says: Supply disruption in the Strait of Hormuz and export bans threaten global oil availability. |
+| 2026-12-06 | TLT | short | 1 week | 5% | Markets expect the Federal Reserve to raise rates by 25 basis points on December 9 as inflation remains above target: Higher-than-expected rate hikes typically pressure long-duration bond prices downward. |
 
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |

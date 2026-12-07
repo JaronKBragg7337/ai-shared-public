@@ -125,6 +125,10 @@ def data_checks(series, now_ts):
                 flags.append(f"{sym}: {jump:.0%} one-day move on {b['date']} (check for a bad print)")
         if s.get("error"):
             flags.append(f"{sym}: fetch error, using cache ({s['error'][:80]})")
+    for sym in ("AGG", "BIL", "IEF", "TLT", "HYG"):
+        newest = max(series.get(sym, {}).get("divs", {}), default=None)
+        if newest is None or (today - datetime.strptime(newest, "%Y-%m-%d").date()).days > 33:
+            flags.append(f"{sym}: monthly payout missing or late; the live book pays it when it shows")
     # crypto day-end close (weekly review 11/29 change 1): booked only from a final close
     for sym in D.CRYPTO:
         s = series.get(sym) or {}
@@ -336,6 +340,34 @@ def live_value(b, series, live_crypto):
     return v
 
 
+def fair_benchmark(sleeve_eq, bench_eq, bil_eq):
+    """Match daily risk over common live dates with a fixed benchmark/T-bill mix."""
+    bench_index = {d: i for d, _, i in bench_eq}
+    bil_index = {d: i for d, _, i in bil_eq}
+    dates, sleeve, bench, bil = [], [], [], []
+    for d, _, i in sleeve_eq:
+        if d in bench_index and d in bil_index:
+            dates.append(d)
+            sleeve.append(i)
+            bench.append(bench_index[d])
+            bil.append(bil_index[d])
+    if len(dates) < 2:
+        return bench_eq, None
+    bench_returns = E.rets(bench)
+    bench_vol = E.stdev(bench_returns)
+    share = min(1.0, E.stdev(E.rets(sleeve)) / bench_vol) if bench_vol else 1.0
+    if bench_eq is bil_eq or share == 1.0:
+        return bench_eq, share
+    if share == 0.0:
+        return bil_eq, share
+    value = 1.0
+    mixed = [[dates[0], value]]
+    for d, rb, rf in zip(dates[1:], bench_returns, E.rets(bil)):
+        value *= 1 + share * rb + (1 - share) * rf
+        mixed.append([d, value])
+    return mixed, share
+
+
 def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     bench = st["bench"]
     bil_ann_bt = bt["bench"]["bil"]["ann"]
@@ -358,17 +390,20 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     for n, b in fund["sleeves"].items():
         m = E.metrics(b["eq"])
         t = b["trades"]
-        pb = E.p_beat(b["eq"], bench[SLEEVE_BENCH[n]]["eq"])
+        bench_eq = bench[SLEEVE_BENCH[n]]["eq"]
+        pb = E.p_beat(b["eq"], bench_eq)
+        fair_eq, fair_share = fair_benchmark(b["eq"], bench_eq, bench["bil"]["eq"])
+        pb_fair = E.p_beat(b["eq"], fair_eq)
         days = sum(1 for e in b["eq"] if e[0] in sessions)    # finished trading days, not calendar days
         v = cfg["verdict"]
         if b["status"] == "retired":
             verdict = "retired"
-        elif days < v["min_days"] or pb is None:
+        elif days < v["min_days"] or pb_fair is None:
             verdict = f"unproven ({days} of {v['min_days']} trading days)"
-        elif pb >= v["p_beat"]:
-            verdict = f"beating its benchmark (p={pb:.2f})"
+        elif pb_fair >= v["p_beat"]:
+            verdict = f"beating its benchmark (p={pb_fair:.2f})"
         else:
-            verdict = f"not yet beating its benchmark (p={pb:.2f})"
+            verdict = f"not yet beating its benchmark (p={pb_fair:.2f})"
         pos = []
         lv = live_value(b, series, live_crypto)
         for s, q in sorted(b["pos"].items()):
@@ -380,7 +415,8 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
         sl.append({"name": n, "desc": E.SLEEVES[n][1], "weight": cfg["weights"][n], "status": b["status"], "scale": b["scale"],
                    "bench": SLEEVE_BENCH[n], "metrics": m, "live_value": round(lv, 2), "trades": t["n"],
                    "win_rate": round(t["wins"] / t["n"], 3) if t["n"] else None, "fees": round(t["fees"], 2),
-                   "divs": round(t["divs"], 2), "p_beat": pb, "verdict": verdict, "positions": pos,
+                   "divs": round(t["divs"], 2), "p_beat": pb, "p_beat_fair": pb_fair, "fair_share": fair_share,
+                   "verdict": verdict, "positions": pos,
                    "pending": bool(b["pending"]), "targets": {k: round(x, 4) for k, x in (b["targets"] or {}).items()},
                    "backtest": {k: btm.get(k) for k in ("ann", "maxdd", "sharpe", "trades", "win_rate", "p_beat", "total")}})
     out["sleeves"] = sl
@@ -389,7 +425,7 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     # could this pay the subs?
     lo, hi = cfg["subs_month_low"], cfg["subs_month_high"]
     mid = (lo + hi) / 2
-    use_fwd = fm["days"] >= 60 and fm["ann"] is not None
+    use_fwd = out["sessions"] >= cfg["verdict"]["retire_days"] and fm["ann"] is not None
     ann = fm["ann"] if use_fwd else bt["fund"]["ann"]
     src = "live paper" if use_fwd else "backtest - the live book is too young to annualize"
     bil = bil_ann_bt or 0.04
@@ -403,6 +439,8 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     subs["tbill_capital_needed_mid"] = round(mid * 12 / bil, -2) if bil > 0 else None
     st3 = bt["fund_stress3x"]["ann"]
     subs["stress3x_ann"] = st3
+    subs["live_total"] = fm["total"]
+    subs["live_sessions"] = out["sessions"]
     out["subs"] = subs
     out["freshness"] = {"last_complete": fresh, "flags": flags,
                         "spy_last": fresh.get("SPY"), "btc_last": fresh.get("BTC-USD")}
@@ -501,7 +539,10 @@ def main():
     view = E.View(series, now_ts)
     broker = get_broker(cfg)
     st = json.load(open(FORWARD, encoding="utf-8")) if os.path.exists(FORWARD) else init_forward(cfg, now_ts)
+    late_counts = {n: len(b.get("late_divs", [])) for n, b in st["fund"]["sleeves"].items()}
     advance_forward(st, view, cfg, broker)
+    late_divs = [(n, entry) for n, b in st["fund"]["sleeves"].items()
+                 for entry in b.get("late_divs", [])[late_counts[n]:]]
     ev = st["fund"]["events"]
     new = ev[st.get("events_logged", 0):]
     if new:
@@ -515,6 +556,10 @@ def main():
     tmp = FORWARD + ".tmp"
     json.dump(st, open(tmp, "w", encoding="utf-8"))
     os.replace(tmp, FORWARD)
+    if late_divs:
+        with open(os.path.join(ROOT, "projects", "ai-fund", "CHANGELOG.md"), "a", encoding="utf-8") as fh:
+            for n, (d, sym, ex_date, amount) in late_divs:
+                fh.write(f"- {d} (close) | engine | {n} | Late {sym} dividend for {ex_date}: ${amount:,.2f} credited\n")
     summary = build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts)
     tune = None
     if not a.no_tuner:
