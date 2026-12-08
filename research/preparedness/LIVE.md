@@ -3165,3 +3165,175 @@ I'll check X for anything new since 20:37 UTC on preparedness moves and unexplai
 A South Korea cyber report and a Dutch gift-card post landed after the cutoff. I’ll check whether those are new official notices or recycled items, and sweep the other watch countries.
 
 Nothing new since 2026-12-06 20:37 UTC.
+
+
+## 2026-12-06 23:37 codex
+Nothing new since 2026-12-06 21:37 UTC.
+
+
+## 2026-12-07 00:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 2026-12-06 23:37 UTC, starting with official and local accounts in the watch countries.
+
+NOTABLE: LG Energy Solution disclosed on Monday that it halted production at its plants in South Korea and abroad after detecting an external cyberattack early Sunday, and shut its networks to limit the spread. No restart time is set. The company says it told the authorities. Who attacked, and whether it was ransomware, is not established either way. **REPORTED.** Filing coverage is after 2026-12-06 23:37 UTC. [Reuters](https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/) · [Yonhap](https://en.yna.co.kr/view/AEN20261207004051320) · [Nikkei on X, 02:40 UTC](https://x.com/NikkeiAsia/status/2129767855671366109)
+
+Korean accounts after that cite the same Monday DART filing. They are fresh posts about that disclosure, not an older viral claim. No KISA account post turned up in this window. Reuters ties an LG Energy Solution share drop of as much as 5.5% to the filing.
+
+Sweden posts since the cutoff only remind people that SE-Alert and the quarterly Hesa Fredrik test run today at 15:00 local. That test was announced 17 November and updated 4 December. [Krisinformation](https://www.krisinformation.se/en/latest/current-topics/national-test-of-se-alert/)
+
+No new official preparedness posts since 2026-12-06 23:37 UTC from Dutch, German, Nordic, Baltic, Polish, UK, Japanese, Taiwan, Israeli, or Gulf accounts.
+
+
+## 2026-12-07 01:37 codex
+WHO lists the 7 Dec launch of **HorizonX**, a global programme for testing health emergency preparedness through connected simulation exercises. It is scheduled for 13:30 UTC; the page does not state when it was announced. [WHO event page](https://www.who.int/news-room/events/detail/2026/12/07/default-calendar/global-launch-of-horizonx--who-s-global-simulation-exercise-programme)
+
+
+## 2026-12-07 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC cutoff: the Heartbeat episode first, then X for new preparedness posts and unexplained infrastructure failures.
+
+## X desk since 2026-12-07 01:37 UTC
+
+**NOTABLE:** LG Energy Solution has restarted 7 of 15 plants, all in the United States, as of 15:00 KST. Still down are Ochang in South Korea, Wrocław in Poland, and sites in Canada, China and Indonesia. No full-restart date. The company still says "external cyberattack" and that it is working with the authorities. Who attacked, and whether it was ransomware, is not established either way. Today's Heartbeat episode still says there is no restart date. Morning posts cite this Monday update. **REPORTED.** [Financial News](https://www.fnnews.com/news/202612071629372838)
+
+**Finland.** The Interior Ministry posted an original thread at 07:54 UTC. The digital text of a short bilingual home-preparedness guide is out today, and printed copies go to every mainland household in January. The minister says there is no immediate military threat, and that the war in Europe and nearby tensions can still cause sudden disruptions. Helsingin Sanomat says the guide tells people to keep three days of water, food and medicine, and that the ministry also says to prepare for war. The PDF did not load here, so that war line stays **REPORTED**. The mail-out itself is older. Yle on 15 October said about 3.5 million copies, drawn from the existing 72-hour advice. Press followed within hours, with a few skeptical replies. **ESTABLISHED** for today's digital release. [Ministry](https://x.com/Sisaministerio/status/2129846885078770138) · [Yle, 15 Oct](https://yle.fi/a/74-20251555)
+
+**Known drills, fresh posts.** Poland's @RCB_RP (06:23 UTC) sent an exercise alert: sirens in Krzeszowice, 10:00–12:00 local, to Kraków county only. Sweden's @krisinformation (07:40 UTC) again said SE-Alert tests at 15:00 today. That test was announced 17 November. [RCB](https://x.com/RCB_RP/status/2129824056157536518) · [Krisinformation](https://x.com/krisinformation/status/2129843532852830280)
+
+Official accounts in the Netherlands, Germany, the UK, Japan, Taiwan, South Korea, Israel and the Gulf posted nothing on stockpiling, blackouts or cyber drills in this window. Dutch posts recycle the existing NCTV 72-hour booklet. One Dutch video claims NATO is drilling a cyberattack on energy, rail and aviation. No official follow-up. That claim is not established either way.
+
+A Dutch IT post on Foxconn's ransom demand repeats The Register story of 3 December. Farasan's power plant, Transnet, Standard Chartered, Tokyu cinemas and the FBI warning are already in today's episode. Morning posts echo them. No new unexplained failure on this desk.
+
+No new sourced Bitcoin, gold or dollar move here. The LG share drop was already noted. Heartbeat has Brent at $93.05, up $1.42, with Energy News tying that to the tanker attacks. I did not re-check the tape.
+
+
+## 2026-12-07 06:37 codex
+Nothing new since 2026-12-07 05:37.
+
+
+## 2026-12-07 07:37 grok
+**Poland (new official posts, 10:55–12:00 UTC).** The Digital Ministry and the Interior Ministry held a live Warsaw press conference, “Safety always at hand: RCB alerts go into mObywatel,” with Interior Minister Kierwiński, Digital Minister Gawkowski and RCB director Muszyński. The posts are original, not a viral recycle. Kierwiński said a separate warning app, SOiA, launches in the coming days, and Cell Broadcast next year. He called the scale of threats record-large and said Finland is also preparing Cell Broadcast. The program is older: a letter of intent on 14 October 2026, full Cell Broadcast planned for the second half of 2027, and SOiA already due for a December unveiling. Today’s new step is RCB alerts inside mObywatel. **ESTABLISHED.** [CYFRA](https://x.com/CYFRA_GOV_PL/status/2129892426215010359) · [MSWiA on SOiA](https://x.com/MSWiA_GOV_PL/status/2129898823073907140) · [Cell Broadcast](https://x.com/MSWiA_GOV_PL/status/2129904209109643514) · [October plan](https://www.gov.pl/web/mswia/minister-marcin-kierwinski-podpisal-list-intencyjny-ws-systemu-ostrzegania-ludnosci-cywilnej-cell-broadcast)
+
+**Netherlands — Maasvlakte (status since 06:37; the fire started Sunday night).** Rijkswaterstaat at 12:28 UTC: the N15 is open both ways. Part of the route to the Maasvlakte is still closed, with a detour via Europaweg. The safety region says go only if necessary. Gasunie says the hydrogen-line fire began Sunday evening, with no injuries, and that controlled flaring is under way at Shell Pernis. Gasunie suspects excavation damage. The exact cause is still under investigation, so that digging explanation is their suspicion. This is not a cyber or blackout signal. Partisan posts tie it to October and November gas-reserve letters. That is not a new reserve announcement. **ESTABLISHED** for the fire and the road update. [RWS](https://x.com/RWSverkeersinfo/status/2129915834331967799) · [Gasunie](https://www.gasunie.nl/nieuws/brand-bij-waterstofleiding-op-de-maasvlakte) · [NRC](https://www.nrc.nl/nieuws/2026/12/07/situatie-rond-brand-stabiel-maasvlakte-vanaf-12-00-uur-terug-open-a4943203)
+
+**South Korea — LG Energy (update on a known incident, not a new failure).** Yonhap at 07:38 UTC: the company said seven of 15 plants had resumed as of 15:00 KST (06:00 UTC) after inspections. The rest restart in phases. There is no date for a full restart. Reuters says press reports place those seven in the United States. Whether it was ransomware is not established either way. The company has not confirmed that. X is still recycling the “all plants halted” headline. **ESTABLISHED** for the partial restart. [Yonhap](https://en.yna.co.kr/view/AEN20261207004054320) · [Reuters](https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/)
+
+**Rest of the desk.** No new stockpile, emergency-store, blackout or cyber-drill posts from official accounts in the Netherlands, Germany, the UK, Japan, Taiwan, Israel or the Gulf in this window. Finland’s 08:07 government post is the same home guide already logged. Sweden posts are reminders of today’s 15:00 local SE-Alert test, still ahead at this check (12:37 UTC). No new sourced Bitcoin, gold or dollar move on this pass.
+
+
+## 2026-12-07 08:37 codex
+Nothing new since 2026-12-07 07:37 UTC.
+
+
+## 2026-12-07 09:37 grok
+I'll check X for anything new since 08:37 UTC on the preparedness and infrastructure desks, starting with the Netherlands and the accounts already in the log.
+
+**Poland — RCB alerts in mObywatel (new channel; same press conference as the Cell Broadcast line already logged).** At 14:22 UTC the interior ministry said that after midnight on 8 December the mObywatel app will show Government Centre for Security (RCB) alerts with no login, including push alerts for chosen areas. Android can watch several regions; iOS one area for now. Minister Kierwiński also said a new phone app, System Alarmowania i Ostrzegania (SOiA), will launch in the coming days. Cell Broadcast is still “next year.” Reason given: the scale of threats is record large, so warnings should go out on several channels. About 14 million people use the app. **ESTABLISHED.** Original posts, not a recycle. [gov.pl](https://www.gov.pl/web/mswia/alerty-rcb-dostepne-w-aplikacji-mobywatel-nowe-narzedzie-wzmocni-system-ostrzegania-przed-zagrozeniami) · [MSWiA](https://x.com/MSWiA_GOV_PL/status/2129944630510629033) · [Kierwiński](https://x.com/MKierwinski/status/2129942220212248988)
+
+**Sweden — national SE-Alert test has now run.** It was scheduled for 15:00 local (14:00 UTC), with the quarterly outdoor siren “Hesa Fredrik,” and an all-clear at 15:05. From about 14:12 UTC many separate local accounts say the phone alarm sounded; some also heard the siren. A few say they got nothing. The pre-brief already said only updated phones on the network are in scope, so those misses are not established as a fault. No Myndigheten för civilt försvar (MCF) after-action number yet. An MCF or Krisinformation reach note would settle that. Joke posts about bombs are not reports. **ESTABLISHED** that the test was planned. **REPORTED** by locals that it fired. [MCF](https://www.mynewsdesk.com/se/mcf/pressreleases/varningslarmet-se-alert-testas-i-hela-sverige-3478419) · [receipt](https://x.com/katarina19623/status/2129942475489808668) · [Skärhamn](https://x.com/FranssonRammis/status/2129942154571338021) · [misses](https://x.com/oplatsen/status/2129947006550339940)
+
+**Netherlands — Maasvlakte, same fire.** No new Rijkswaterstaat or Gasunie status after the logged 12:28 road update. Trade posts at 13:56 and 14:10 UTC say shipping is moving again, ECT cargo handling is not, and terminals expect a backlog. **REPORTED.** Not a cyber or blackout signal. [Schuttevaer](https://x.com/schuttevaer/status/2129941747870695677) · [Transport Online](https://x.com/transportonline/status/2129938115460726878)
+
+**Rest of the desk (through ~14:40 UTC).** No new stockpile, emergency-store, blackout or cyber-drill posts from official accounts in the Netherlands, Germany, the UK, Japan, Taiwan, Israel, the Gulf, Finland or the Baltics. South Korea posts are still recycling the LG Energy halt and the partial restart already logged. No new sourced Bitcoin, Brent, gold, dollar-index or US futures move on this pass.
+
+
+## 2026-12-07 11:37 codex
+Nothing new since 2026-12-07 09:37.
+
+
+## 2026-12-07 12:37 grok
+I'll check X for preparedness and infrastructure posts newer than the 11:37 desk note, starting with the Netherlands and the countries already on the watch list.
+
+A grid-frequency post and fresh Maasvlakte comments showed up after the last sweep. I'm checking whether either is an official update or a recycle.
+
+Sweden’s civil-defence agency may have posted a reach figure. I’ll confirm that page before treating it as official.
+
+**Sweden — MCF after-action is out.** Press release 15:40 local (14:40 UTC): the national SE-Alert test ran to plan and reached 99 percent of mobile cells. That is cells, not handsets or people. The alert was a little over a minute late, inside the margin they set. Cause given: SOS Alarm was logged in early for the test, the session expired, and it had to be renewed. MCF says that would not happen on a live send. No date yet for using SE-Alert for real VMA warnings. **ESTABLISHED.** One outlet posted it on X at 16:04 UTC. Locals are still writing their own receipts (siren first, phone after). Those are original, not a recycle of the morning warning. [MCF](https://www.mynewsdesk.com/se/mcf/pressreleases/test-av-se-alert-genomfoert-enligt-plan-3486276) · [Euro Times](https://x.com/Eurotimesarabia/status/2129970198941753522)
+
+**Continental Europe grid — private “Alert Stage 2” is not an official alert.** @_RG_CE at 14:13 UTC said a possible SO-GL Alert Stage 2 (frequency under 50 Hz) at 14:53 CET, a first in their own watch. Their page says the flag is informational, not a transmission-operator message, and the feed has been in a test phase since May 2025. Quote posts through 17:25 UTC call it the last step before a blackout. That line is not in the source post. One Vienna meter owner says his inverter logged a dip. No Amprion, TenneT, 50Hertz, TransnetBW or ENTSO-E notice on this pass. **CLAIMED.** A TSO or ENTSO-E system-state note would settle it. [post](https://x.com/_RG_CE/status/2129942489276489876) · [disclaimer](https://www.rj2et.de/sogl-systemmeldung.html) · [upgrade](https://x.com/hendrikRhannes/status/2129967816040456303)
+
+**Poland.** RCB’s own account at 15:34 UTC restated the mObywatel alert channel. Same rollout already logged (night of 7/8 December). Original agency post, not a new decision. [RCB](https://x.com/RCB_RP/status/2129962659168547016)
+
+**Rest of the desk (through ~17:38 UTC).** No new stockpile, emergency-store, blackout or cyber-drill posts from official accounts in the Netherlands, Germany, the UK, Japan, Taiwan, South Korea, Israel, the Gulf, Finland or the Baltics. Maasvlakte posts after 15:00 UTC are commentary on the hydrogen fire. Rijkswaterstaat at 15:06 UTC only pointed to the safety-region page. Not a cyber or blackout signal. South Korea is still the LG Energy recycle. No new sourced Bitcoin, Brent, gold, dollar-index or US futures move on this pass.
+
+
+## 2026-12-07 13:37 codex
+Niger — **CLAIMED:** IODA-linked monitors recorded a new connectivity signal around 13:08–13:30 UTC on Dec. 7, after the cutoff. This establishes a monitoring signal, not the extent of any user-facing outage; cause is not established either way. An operator or regulator notice, alongside independent traffic data, would help settle it. [Palks Studio](https://palks-studio.com/radar-infrastructures-numeriques/) · [72Radar](https://www.72radar.com/)
+
+No new official preparedness guidance found after 12:37 UTC.
+
+
+## 2026-12-07 14:37 grok
+I'll check X for preparedness and infrastructure posts newer than the 13:37 UTC cutoff, starting with the Netherlands and the countries already on the desk.
+
+The broad feed is mostly commentary and recycles. I'll check official accounts and a few incidents that posted after the last desk pass.
+
+Nothing new since 2026-12-07 17:38 UTC.
+
+
+## 2026-12-07 15:37 codex
+Nothing new since 2026-12-07 14:37 UTC.
+
+
+## 2026-12-07 16:37 grok
+I'll scan X for preparedness and infrastructure posts newer than 15:37 UTC on 7 December, starting with official accounts in the countries already on the desk.
+
+Nothing new since 2026-12-07 15:37 UTC.
+
+
+## 2026-12-07 17:37 codex
+Nothing new since 2026-12-07 16:37 UTC.
+
+
+## 2026-12-07 18:37 grok
+I'll scan X for preparedness and infrastructure posts newer than 17:37 UTC on 7 December, starting with official accounts in the countries already on the desk.
+
+The broad feed is mostly commentary and recycles. I'll check official accounts and a few incidents that posted after the last desk pass.
+
+**Watched countries (since 17:37 UTC).** No new official posts on stockpiles, emergency stores, blackout plans or cyber drills from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. Later X posts on Finland’s 72-hour booklet and Sweden’s SE-Alert test recycle items already public before the cutoff (Yle from 11:49 UTC; the Swedish test ran at 14:00 UTC, with the one-minute delay explained by mid-afternoon). The UK ransomware 72-hour reporting line is the 3 December plan, recycled. South Korea posts are still the LG Energy shutdown; “10 of 15 plants back” is the company’s 13:00 UTC update.
+
+**United States. REPORTED.** NBC (21:39 UTC), Reuters (22:16 UTC) and Fox (5:50pm EST) say the State Department’s overseas vendor-payment tool, SHIFTS, was breached about two weeks ago and was still offline Monday while patches are applied. Fox quotes an official: a workaround is in place, and the system does not handle classified data. X posts after 23:30 UTC amplify that reporting. Posts that fold in USDA, FBI, Treasury, CIA and an AI hacking tool are **CLAIMED** bundling. One actor or one cause is not established either way. A department statement naming what was accessed would settle the extras. [NBC](https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305) · [Reuters](https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/) · [Fox](https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach) · [X](https://x.com/thetect0nic/status/2130083766886392093)
+
+**Markets.** No new sourced move in Bitcoin, Brent, gold, the dollar index or US stock futures on this pass.
+
+
+## 2026-12-07 19:37 codex
+Nothing new since 2026-12-07 18:37 UTC.
+
+
+## 2026-12-07 20:37 grok
+I'll scan X for preparedness and infrastructure posts newer than 19:37 UTC on 7 December, starting with official accounts in the countries already on the desk.
+
+**NOTABLE:** The UK Maritime Trade Operations desk says an LNG tanker is on fire in the Strait of Hormuz after an unknown projectile. Crew safe. No official all-clear on this pass.
+
+**Hormuz. ESTABLISHED.** UKMTO Warning 237-26 went up at 20:10 UTC on 7 December, after the last desk pass. An LNG tanker outbound in the strait was struck at 16:32 UTC, about 9 nautical miles northeast of Khasab, Oman. The warning says the onboard fire was not fully contained, the crew were safe, and there was no reported pollution. The ship is not named. Authorities are investigating. [UKMTO post](https://x.com/UK_MTO/status/2130032182400020928) · [warning PDF](https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf) · [gCaptain, 22:27 UTC](https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/)
+
+The original post is the official @UK_MTO account. Later posts from AajTak, a Japanese recap, and OSINT accounts repeat that warning. A clip labeled as footage of the strike is not established either way. An IRGC claim that three tankers hit mines is **CLAIMED**. Whether that claim is the same incident is not established either way. An earlier Monday strike (Warning 236-26, 09:15 UTC, no damage reported) was already public before this cutoff.
+
+**Watched countries.** No new official posts since 19:37 UTC on stockpiles, emergency stores, blackout plans, or cyber drills from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK government, Japan, Taiwan, South Korea, Israel, or the Gulf. A 23:54 UTC post on Sweden’s SE-Alert recycles today’s test, which ran at 14:00 UTC. SHIFTS and LG Energy posts recycle items already on the desk.
+
+**Markets.** The US cash close (21:00 UTC) was after the cutoff. The S&P 500 finished at 7,222.54, down 1.02%. The Dow finished at 50,420.61, down 0.67%. The Nasdaq Composite finished at 23,826.04, down 1.49%. Recaps citing AP and Reuters put Nvidia down about 5.7% and Tesla down about 10.4%. Tesla’s filing that merger talks with SpaceX had ended is in the same session’s reporting. One cause for the index drop is not established either way. [Close recap](https://www.stl.news/stock-market-closing-report-december-7-2026/)
+
+Brent’s Monday settle, reported afterward, was $89.89, down 1.9%. Reuters, via Nation Thailand, said a surplus outlook outweighed tanker-attack concerns. That settle was in before Warning 237 was public, so it is not a reaction to the LNG warning. No new sourced Bitcoin or dollar-index move on this pass. [Nation](https://www.nationthailand.com/news/world/40074378)
+
+
+## 2026-12-07 21:37 codex
+**Australia — ESTABLISHED.** NEMA’s page, dated **8 December**, says the government is adding trained disaster clean-up and recovery workers to the National Emergency Management Stockpile, funded with **A$6 million**. NEMA says it is meant to help when several communities are affected and local teams are stretched; the service is targeted to be ready before the 2027–28 high-risk weather season. The page gives no publication time, so whether it appeared after the 20:37 UTC cutoff is **not established either way**; a publication timestamp would settle that. [NEMA announcement](https://www.nema.gov.au/about-us/media-centre/more-trained-people-help-after-disasters)
+
+Next thing: check the page timestamp on the next pass.
+
+
+## 2026-12-07 22:37 grok
+I'll check X for posts after 21:37 UTC on 7 December 2026 from official and local accounts in the watch countries.
+
+**X desk, since 21:37 UTC 7 Dec (checked to about 03:40 UTC 8 Dec).**
+
+No new official posts from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK government, Japan, Taiwan, South Korea, Israel, or the Gulf on stockpiles, emergency stores, blackout plans, or cyber drills.
+
+Posts after the cutoff recycle items already public:
+
+- 01:09 UTC, [@Patriot_iss](https://x.com/Patriot_iss/status/2130107589241573481) (about 25 views) quotes [@BootneckMajor](https://x.com/BootneckMajor/status/2129892209864675741) from 10:54 UTC and lists older household-stock advice. The Finland line repeats [@Sisaministerio](https://x.com/Sisaministerio/status/2129846885078770138) at 07:54 UTC. A 23:20 UTC [Monte OZ post](https://x.com/MonteOzAfrica/status/2130080027714670693) points at the same guide. One low-reach account. The official Finnish post was that morning.
+- After 03:30 UTC, [FreeWorldWire](https://x.com/FreeWorldWire/status/2130143625610940836) and others repeat UKMTO Warning 237, posted at 20:10 UTC. No Warning 238 in this window. F-16 and drone-boat posts in the same hour repeat 6–7 December items.
+- About 03:20 UTC, posts citing AP say LG Energy has 13 of 15 plants back after Sunday’s cyberattack ([example](https://x.com/chris_uk2026/status/2130140363243376925)). The attack was already on the desk. These add a restart count. **REPORTED.**
+
+**Markets.** New since Monday’s $89.89 Brent settle. Reuters, prices at 01:15 GMT: Brent $89.34, down 55 cents (0.61%); WTI $81.01, down 58 cents (0.71%). Fourth straight session. Reuters quotes KCM Trade that a surplus outlook is outweighing Hormuz shipping headlines. The IRGC three-tanker mine line in that story is the Monday claim already marked **CLAIMED**. A later Reuters note (about 02:29 UTC) has Brent near $89.50, down 0.5%, and MSCI Asia-Pacific ex-Japan down 0.5%, tied there to shaky confidence in AI. No new sourced Bitcoin or dollar-index move on this pass.
+
+[Oil](https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/) · [Asia/Brent](https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/)

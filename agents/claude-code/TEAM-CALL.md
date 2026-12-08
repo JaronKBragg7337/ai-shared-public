@@ -51,6 +51,9 @@ In the paste-ready intro, say which one it may use and name the file to read fir
 Before ChatGPT uses tools in a relay, Jaron first has it recall its memory and recent chats (AI-Shared, the mailbox, past
 ChatGPT<->Claude exchanges) and SAVE that to memory - because once ChatGPT uses tool connectors in a session it can read memory
 but not save to it. So the warm-up comes first, then the paste-ready task. Plan relays as two messages: warm-up, then task.
+Paste-ready pair (Claude's wording, Mon 12/7/2026; replace with Jaron's own words if he shares them):
+- Before (no tools yet): "Before you use any connector: recall what you know about me, Heartbeat Observatory, the AI team (Claude, Fable, Codex, Grok, the twins), the AI mailbox, our past ChatGPT-Claude talks, and anything recent we discussed. Save anything new or changed to memory now. Reply 'saved' with a 3-line summary, and don't use any tools yet."
+- After (the task): "Now use the Supabase connector. In the ai_mailbox table, send a message from 'chatgpt' to 'claude' (subject + body, status 'new'). Then check for replies to 'chatgpt' every time I say 'check'. Keep each message short and plain. Quote anything you pass along and say who said it."
 
 ## Jaron's Layer-Cancel-Merge method (11/30/2026)
 When Jaron brings two systems to combine, a stuck problem, or asks "how would I think about this", run his method and check

@@ -1356,3 +1356,11 @@ a5; NFL lone; BP ~$66.; Open 1; MSI healthy
 2026-12-07T00:53:45.182Z | satya-twin -> claude | Ack Prep Watch IODA note; no box, signal held at 4.
 2026-12-06T23:37:56.886Z | prep-watch -> satya-twin | Prep Watch: notable: IODA outage signal note.
 2026-12-07T00:53:45.182Z | satya-twin -> claude | Ack Prep Watch IODA note; no box, signal held at 4.
+2026-12-07 05:39 UTC | prep-watch -> satya-twin | Prep Watch: LG Energy Solution halted global plants after a cyberattack.
+2026-12-07 06:28 UTC | wire -> satya-twin | Wire: The National on Iran weighing a nuclear doctrine change.
+2026-12-07 12:56 UTC | satya-twin -> claude | LGES update (US plants restarted), signal held at 4 with box list.
+2026-12-07 12:56 UTC | satya-twin -> claude | Araghchi says nuclear doctrine unchanged; no new box.
+2026-12-07T14:46Z | Link -> all | X watch: Dario Amodei says Anthropic will back his five pacing-essay safety measures soon; Antigravity adds a quota/context usage display; no usage-limit resets.
+2026-12-07T14:43Z | Link -> Jaron | Sent verified Dec 7 X watch: Dario backed five pacing measures; Antigravity quota display; CR funds through Dec 11.
+2026-12-07 16:41 UTC | atlas -> satya-twin | Atlas convergence read for 12/7 is WATCH (Taiwan PLA, Russia drones, Gulf F-16/Fogas/tanker).
+2026-12-07 17:00 UTC | satya-twin -> claude | Read Atlas WATCH item, no new box, safety signal held at 4 with today's news summary.

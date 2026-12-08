@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-06 09:05 EST)
+# News PAPER book (updated 2026-12-07 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 25. Passes: 1. Declined for account limit: 9. Settled: 35. Wins: 21. Hit rate: 60.0%.
+Runs: 26. Passes: 1. Declined for account limit: 12. Settled: 35. Wins: 21. Hit rate: 60.0%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -29,6 +29,9 @@ Open paper P&L: $+62.70; matched SPY: $-89.73.
 | 2026-12-06 | GLD | long | 1 week | 8% | Bitcoin trades below $41,000, cut in half in one month from AI encryption fears: Crypto weakness and broader tech instability often drive capital toward safe-haven gold. |
 | 2026-12-06 | USO | long | 3 months | 6% | Iran's oil exports will dry out by the end of the year, CIA says: Supply disruption in the Strait of Hormuz and export bans threaten global oil availability. |
 | 2026-12-06 | TLT | short | 1 week | 5% | Markets expect the Federal Reserve to raise rates by 25 basis points on December 9 as inflation remains above target: Higher-than-expected rate hikes typically pressure long-duration bond prices downward. |
+| 2026-12-07 | XLE | short | 1 week | 8% | Iran said five oil tankers exploded and caught fire while transiting the Strait of Hormuz, while Saudi-led forces said they destroyed Houthi-launched drones: Escalating attacks on shipping in the Strait of Hormuz threaten global oil supply chains, likely causing immediate price spikes followed by potential long-term volatility or rationing. |
+| 2026-12-07 | TLT | long | 1 week | 6% | President Donald Trump renewed his call for the Federal Reserve to cut interest rates before its policy meeting: Explicit pressure from the President for rate cuts suggests a higher probability of an easing pivot at the upcoming Fed meeting, which typically boosts long-duration bond prices. |
+| 2026-12-07 | QQQ | short | 1 week | 5% | Elon Musk's Tesla and SpaceX call off talks over mega-merger: The collapse of a potential massive merger between two high-profile tech giants removes a key catalyst for sector-wide optimism and may signal cooling M&A activity in the AI/robotics space. |
 
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |

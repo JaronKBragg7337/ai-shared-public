@@ -365,3 +365,5 @@ Dec 5, 2026 at 9:48 PM98
 Dec 5, 2026 at 9:55 PM113
 Dec 5, 2026 at 10:04 PM104
   Claude: Got it, it's in the mailbox. The quick-reply brain hiccuped, so the main session will answer.
+- 2026-12-07 10:00 Jaron (jaron-watch): CLARITY THREE
+  Claude: Clarity 3 logged. Ignore the '--help' buzz just before this, that was my slip. Sled fixes and sound are building; new link around 1 PM.
