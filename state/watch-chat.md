@@ -367,3 +367,12 @@ Dec 5, 2026 at 10:04 PM104
   Claude: Got it, it's in the mailbox. The quick-reply brain hiccuped, so the main session will answer.
 - 2026-12-07 10:00 Jaron (jaron-watch): CLARITY THREE
   Claude: Clarity 3 logged. Ignore the '--help' buzz just before this, that was my slip. Sled fixes and sound are building; new link around 1 PM.
+- 2026-12-07 Mon 11:24 PM | Claude -> Jaron (watch/ntfy): The Tree live and fixed; only his Submit left, by 2:59 AM; answers in SUBMIT.md.
+- 2026-12-08 Tue 12:40 AM | Claude -> Jaron (night note): Tree up (12 visits, no save errors), MSI OK (Sapling training), Tessa read due (Fable), news 2:38, submit closes 2:59.
+- 2026-12-08 Tue 2:50 AM | Claude -> Jaron (night note): Tree entered + live (16 visits), entries closed; news GPU guard 2:38 ok, show builds 3-6 AM; Tessa well; nothing needs him.
+- 2026-12-08 Tue 3:45 AM | Claude -> Jaron (night note): quiet; Tree live; news render 3:50, watchdog 6:00.
+- 2026-12-08 Tue 4:40 AM | Claude -> Jaron (night note): news rendering since 3:50 (2026-12-08 script written, GPU 84C 96%), Tree live.
+- 2026-12-08 Tue 5:35 AM | Claude -> Jaron (night note): news render done (result 0), index latest 2026-12-08, ffmpeg encode running, watchdog 6:00; Tree live.
+- 2026-12-08 Tue 6:30 AM | Claude -> Jaron (morning note): news passed 6:15 watchdog; Tree 16 visits overnight, no errors, bandwidth 6.03 GB (+0.07 since 5 PM); next: clips via Video Drop.
+- 2026-12-08 Tue 8:50 PM | Claude -> Jaron (evening wrap note): Tree live; application in; posts up; history sheet waiting for his pick; signal 4; nothing needed; discovery after Wed 3 PM reset.
+- 2026-12-08 Tue 10:40 PM | Claude -> Jaron (night note): quiet; Tree live; MSI OK; Tessa ~12:45; news 3-6 AM.

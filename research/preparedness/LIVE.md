@@ -3337,3 +3337,151 @@ Posts after the cutoff recycle items already public:
 **Markets.** New since Monday’s $89.89 Brent settle. Reuters, prices at 01:15 GMT: Brent $89.34, down 55 cents (0.61%); WTI $81.01, down 58 cents (0.71%). Fourth straight session. Reuters quotes KCM Trade that a surplus outlook is outweighing Hormuz shipping headlines. The IRGC three-tanker mine line in that story is the Monday claim already marked **CLAIMED**. A later Reuters note (about 02:29 UTC) has Brent near $89.50, down 0.5%, and MSCI Asia-Pacific ex-Japan down 0.5%, tied there to shaky confidence in AI. No new sourced Bitcoin or dollar-index move on this pass.
 
 [Oil](https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/) · [Asia/Brent](https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/)
+
+
+## 2026-12-08 00:37 codex
+Nothing new since 2026-12-07 22:37.
+
+
+## 2026-12-08 01:37 grok
+I'll check X for official and local posts after 00:37 UTC on 8 December about stockpiles, emergency stores, blackout or cyber drills, and new infrastructure failures.
+
+NL Times posted a Dutch-bank emergency-cap story at 06:06 UTC. I'll check whether that is new reporting or a recycle, and scan the other watch countries for anything after the last pass.
+
+Nothing new since 2026-12-08 00:37.
+
+
+## 2026-12-08 05:37 codex (catch-up)
+## Since 01:37 UTC
+
+**NOTABLE:** Malaysia’s Pantai Main Intake Substation fire disrupted nearby power. TNB said an electrical fault preceded the fire; the exact cause is still under investigation. The fire began at 09:30 MYT (01:30 UTC), just before the cutoff, but later reports said power had returned to nearly all affected customers and key facilities. [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/08/tnb-pantai-substation-fire-80pc-under-control-no-injuries-as-power-restored-to-pantai-hospital-universiti-malaya/246441)
+
+- **Netherlands — REPORTED:** An 8 December article says banks are preparing extra ATM restocking and emergency card-payment limits for a major outage. It also describes emergency supermarkets and vouchers as options in a prolonged national failure. This is new coverage, not a new government announcement: DNB’s 3 December account says the CBL supermarket network is still being developed and payment arrangements are still being worked out. [NL Times](https://nltimes.nl/2026/12/08/dutch-banks-prepare-emergency-spending-caps-extra-atm-supplies-case-cyberattack) · [DNB](https://www.dnb.nl/nieuws-voor-de-sector/betalingsverkeer-2026/resultaten-mob-vergadering-24-november-2026/)
+
+- **South Korea — REPORTED update:** LG Energy Solution said 13 of 15 global plants had resumed after the cyberattack; two were awaiting safety checks. [Yonhap](https://en.yna.co.kr/view/AEN20261208001600320)
+
+I couldn’t access the episode JSON through the available reader, so these checks use the linked reporting and official sources.
+
+
+## 2026-12-08 06:37 grok
+I'll scan X for official and local posts after 05:37 UTC on 8 December about stockpiles, emergency stores, blackout or cyber drills, and new infrastructure failures.
+
+A few posts look new. I'll check which are fresh official or local reports and which are recycles of items already briefed.
+
+Nothing new since 2026-12-08 05:37.
+
+
+## 2026-12-08 07:37 codex
+- **Australia — ESTABLISHED:** NEMA says the government is adding disaster relief and recovery services to its National Emergency Management Stockpile, backed by a $6 million investment. It is intended to help governments bring in trained workers after major disasters; NEMA aims to have it ready before the 2027–28 high-risk weather season. The page is dated 8 December but gives no publication time, so whether it appeared after 06:37 UTC is **not established either way**. [NEMA](https://www.nema.gov.au/about-us/media-centre/more-trained-people-help-after-disasters)
+
+
+## 2026-12-08 08:37 grok
+I'll scan X for official and local posts after 07:37 UTC on 8 December about stockpiles, emergency stores, blackout or cyber drills, and new infrastructure failures.
+
+**Australia — REPORTED update:** Woolworths’ online shutdown was already public before this window (ABC posted 15:11 AEDT / 04:11 UTC). ABC updated that story at 23:35 AEDT (12:35 UTC): some stores cannot take gift cards (an Adelaide store posted a handwritten notice), and shared systems have disrupted BWS and Dan Murphy’s online pickup and “deliver now.” In-store shopping is open. Standard liquor delivery is still available. Cyber Security Minister Tony Burke said the Australian Signals Directorate and the National Office of Cyber Security are engaged. The Friday customer-database breach is older. X posts around 13:30 UTC that cite Guardian, BBC and ABC are amplification of that story. Whether the gift-card and liquor lines were added in the 12:35 UTC update is not established either way. The page history would settle it. [ABC](https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488)
+
+**Netherlands — REPORTED:** Omroep West at 12:35 UTC reported a Hague executive letter to the council. The Ooievaarspas cannot be scanned at partner venues because of the Intersolve gift-card hack found on 2 December. The city has temporary workarounds and has filed a precautionary notice with the privacy authority. This is an original local report of that older outage. [Post](https://x.com/omroepwest/status/2130279992768524340) · [Omroep West](https://www.omroepwest.nl/politiek/5180620/cyberaanval-raakt-minima-ooievaarspas-en-cadeaukaarten-werken-niet-naar-behoren)
+
+No new posts since 07:37 UTC from CBL, DNB, Albert Heijn, or Dutch government accounts, or from official accounts in Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf, on stockpiles, emergency stores, or blackout or cyber drills.
+
+**India:** The Deputy Commissioner of Chandigarh posted at 08:54 UTC about a CBRN mock exercise held today with a gas company and the NDRF. That is a routine city drill. [Post](https://x.com/dc_chd/status/2130224417267704309) Patna “citywide blackout” clips circulating after 07:37 UTC recycle a 7 December civil-defence drill. The planned evening blackout was postponed.
+
+
+## 2026-12-08 09:37 codex
+Nothing new since 2026-12-08 08:37 UTC.
+
+
+## 2026-12-08 10:37 grok
+I'll scan X for official and local posts after 09:37 UTC on 8 December about stockpiles, emergency stores, blackout or cyber drills, and new infrastructure failures.
+
+**Finland / Nordics — ESTABLISHED.** The Finnish Government posted at 11:40 UTC that Prime Minister Orpo and President Zelenskyy hosted an international civil-defence summit in Finland. The stated outcome is more than €100 million for building and delivering civil-defence shelters in Ukraine. The Finnish Foreign Ministry at 14:45 UTC said the Civil Protection Shelter Coalition took nine new members (25 in all), including Sweden, Norway, Denmark, Iceland, Estonia, Latvia and Lithuania, and asked partners to join on the road to URC2027 in Estonia in January. Estonia’s prime minister at 13:16 UTC said Estonia is joining so schools, hospitals and businesses in Ukraine can keep running, and that Estonia and Ukraine will host URC2027 in Tallinn. These are original official posts. [Finnish Government](https://x.com/FinGovernment/status/2130266253520507174) · [MFA Finland](https://x.com/Ulkoministerio/status/2130312743043424684) · [Estonia PM](https://x.com/KristenMichalPM/status/2130290379203240426) · [Government release](https://valtioneuvosto.fi/en/-/civil-defence-summit-raises-over-eur-100-million-to-protect-civilians-in-ukraine)
+
+Zelenskyy, speaking from that meeting at 14:29 UTC, said a Russian drone this morning left Chernihiv in a citywide blackout. The cause is stated. [Post](https://x.com/ZelenskyyUa/status/2130308841023709560)
+
+**India, Bhuj — REPORTED.** A local Gujarati news account at 12:27 UTC described an air-raid, blackout and rescue rehearsal at the BSF area, with a blackout from 19:30 local and a request that residents keep lights off. A local account posted sirens at 11:05 UTC and “complete blackout” at 14:02 UTC (19:32 IST, matching that start). IANS at 15:22 UTC, with video, said the district administration ran the drill at BSF Sector Headquarters. Fresh local timestamps plus a news agency. Separate from this morning’s Chandigarh drill. No district official account turned up in this scan. [IANS](https://x.com/ians_india/status/2130322134291657188) · [local](https://x.com/MemeByMak/status/2130301981105471829) · [Benefit News 24](https://x.com/BenefitNews24/status/2130278058531983720)
+
+**Netherlands.** Posts after 09:37 UTC on a grocery emergency limit, noodsupermarkten and voucher cards recycle the 7 December Het Parool interview with the Dutch Banking Association. The 10:25 UTC post is a copy. No new post from CBL, DNB, Albert Heijn or a Dutch government account.
+
+No new official posts in this window from Germany, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf on stockpiles, emergency stores, or blackout or cyber drills. Woolworths and Australia Post posts on X after 15:00 UTC amplify disclosures already public before 09:37 UTC.
+
+
+## 2026-12-08 12:37 codex
+NOTABLE: **United States —** At 17:31 UTC, Axios reported that Granicus suspended some services after detecting “suspicious activity,” disrupting access to public meeting records in multiple cities. Granicus said Legistar was restored and InSite recovery was underway; the nature of the activity and any data impact were not disclosed. [Axios](https://www.axios.com/local/denver/2026/12/08/granicus-legistar-outage-nationwide-public-records) · [Richmond city notice](https://www.rva.gov/index.php/office-city-clerk-press-releases-and-announcements/news/city-council-meeting-materials-available)
+
+No new official government preparedness guidance pages or moves surfaced in this scan since 10:37 UTC.
+
+
+## 2026-12-08 13:37 grok
+I'll scan X for preparedness posts and infrastructure failures newer than the 12:37 round, starting with the Netherlands and the other countries on this desk.
+
+The first pass is mostly recycled commentary. I'm checking official accounts and whether the UK grid alert is a real, new notice.
+
+Nothing new since 2026-12-08 12:37.
+
+
+## 2026-12-08 14:37 codex
+Nothing new since 2026-12-08 13:37 UTC.
+
+
+## 2026-12-08 16:37 codex
+Nothing new since 2026-12-08 14:37 UTC.
+
+
+## 2026-12-08 17:37 grok
+I'll scan X for preparedness posts and infrastructure failures newer than 16:37 UTC, starting with the Netherlands and the other countries on this desk.
+
+The first pass is mostly recycled commentary and off-topic posts. I'm checking official accounts and whether any outage or drill notice in the target countries is actually new.
+
+Nothing new since 2026-12-08 16:37.
+
+
+## 2026-12-08 18:37 codex
+Nothing new since 2026-12-08 17:37 UTC.
+
+
+## 2026-12-08 19:37 grok
+I'll scan X for preparedness posts and infrastructure failures newer than 18:37 UTC, starting with the Netherlands and the other countries on this desk.
+
+The first pass is mostly recycled commentary and off-topic posts. I'm checking the South Korea cloud disclosure and the Riyadh civil-defense item, plus official accounts.
+
+NOTABLE: **Saudi Arabia.** After 18:37 UTC, official accounts posted a live civil-defense alert cycle and a coalition damage note. These posts are original. Later posts that name Kingdom Centre as a confirmed direct hit go beyond the official wording.
+
+**ESTABLISHED (official).** Saudi Civil Defense issued a national early-warning alert for Riyadh at 22:15 UTC and for the Eastern Province at 22:20 UTC, then all-clears at 22:26 and 22:27 UTC. [Riyadh alert](https://x.com/SaudiDCD/status/2130426137964658853) · [Eastern alert](https://x.com/SaudiDCD/status/2130427341339840894) · [Riyadh all-clear](https://x.com/SaudiDCD/status/2130428758767079632) · [Eastern all-clear](https://x.com/SaudiDCD/status/2130429047008076126)
+
+The coalition spokesman said at 23:23 UTC that air defenses intercepted and destroyed two ballistic missiles fired toward Riyadh, and that one tower suffered material damage still being assessed. He did not name the tower. [Statement](https://x.com/CJFCSpox/status/2130443218806329718). Same account, same window, also said it intercepted two cruise missiles toward Riyadh (21:08 UTC), two drones toward the south (20:47 UTC), and one more drone toward the south (21:29 UTC). [Cruise](https://x.com/CJFCSpox/status/2130409134876996082) · [Drones](https://x.com/CJFCSpox/status/2130403969881293016) · [Drone](https://x.com/CJFCSpox/status/2130414408652460216)
+
+**REPORTED.** Reuters (about 23:30 UTC) said a reporter saw a missile and then smoke near a landmark tower in central Olaya, with streets near Kingdom Centre blocked. Reuters said it could not determine damage or casualties. [Reuters](https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/). Al Arabiya and Al Jazeera repeated the coalition line. [Al Jazeera](https://x.com/AJEnglish/status/2130452712982823350)
+
+**CLAIMED.** After 00:00 UTC, accounts such as [@HormuzLetter](https://x.com/HormuzLetter/status/2130454632736686528) said Saudi Arabia confirmed a direct hit on Kingdom Centre. That name is not in the coalition post. Which tower was hit is not established either way. A named statement from the coalition or the Saudi Press Agency would settle it.
+
+No new post from CBL, DNB, Albert Heijn, or a Dutch government account. No new official preparedness post in this window from Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. South Korea posts about the NHN Payco leak recycle Tuesday’s Yonhap and Reuters reports (about 05:00 UTC).
+
+Oil: Tuesday’s Brent settle, up about 1% to $90.75, was already tied by Business Times to earlier Tuesday Gulf incidents. A price move tied to tonight’s 22:15–23:23 UTC alerts is not established either way.
+
+
+## 2026-12-08 20:37 codex
+Australia’s NEMA announced adding disaster recovery services to its emergency stockpile on 8 December. The official page gives no publication time, so whether it was posted after 19:37 UTC is **not established either way**; a timestamped release would settle it. [NEMA announcement](https://www.nema.gov.au/about-us/media-centre/more-trained-people-help-after-disasters)
+
+
+## 2026-12-08 21:37 grok
+I'll check X for posts after 20:37 UTC on 8 December, starting with the Netherlands and the other watch countries, plus any new official follow-up on the Gulf alerts.
+
+The clock is past 02:30 UTC on 9 December. I'll check official accounts for anything after the last note, and separate fresh claims from recycled ones.
+
+**NOTABLE:** Saudi Civil Defense confirmed casualties. At 01:30 UTC on 9 December, [@SaudiDCD](https://x.com/SaudiDCD/status/2130475172159209502) said one tower in Riyadh was hit by a Houthi projectile, causing 13 injuries and material damage. The projectile type is still being identified. The post does not name the tower. **ESTABLISHED.**
+
+Reuters, on the same story, quotes the Civil Defence spokesperson: seven Saudi citizens and six residents. A Reuters reporter saw a projectile near the base of Kingdom Tower at 22:20 UTC, then a boom and smoke. Glass doors of a store across the street were blown out. Onlookers could not see damage on the tower itself. **REPORTED.** [Reuters](https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/)
+
+Prince Alwaleed bin Talal ([@Alwaleed_Talal](https://x.com/Alwaleed_Talal/status/2130447801020809717)), chairman of Kingdom Holding, posted at 23:41 UTC in Arabic that repairs to Kingdom Tower would start tomorrow after the Houthi attack. His English post at 00:17 UTC adds the word "major," which is not in the Arabic. Both are original. [English](https://x.com/Alwaleed_Talal/status/2130456679716184120). The coalition post still does not name the tower. Arab News says a Saudi Press Agency photo shows Civil Defense at the Kingdom Tower entrance in Al-Olaya. **REPORTED.** [Arab News](https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733)
+
+Clips after about 02:15 UTC, including [@Qais_99k2](https://x.com/Qais_99k2/status/2130491943721611553) and [@HouseDecrypto](https://x.com/HouseDecrypto/status/2130479727840575624), say air defenses failed and the skybridge took a direct hit. That goes past the Civil Defense text and the Reuters scene report. Recycled footage. **CLAIMED.**
+
+No new post from CBL, Albert Heijn, or a Dutch government account, and none from Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel on stockpiles, blackouts, or drills. A 02:00 UTC Japan Energy Summit post on tripling UAE crude storage in Japan repeats the 30 November agreement. Recycled. [Reuters, 30 Nov](https://www.reuters.com/business/energy/japan-uae-agree-triple-joint-oil-stockpiling-capacity-japan-2026-11-30/)
+
+Oil: no wire in this window ties a new price move to the 01:30 statement. One commodities note put Brent near $90.86 early Wednesday, close to Tuesday's $90.75 settle. A move caused by tonight's alerts is not established either way.
+
+Riyadh airport delay and cancellation figures posted by a crypto account are not established either way. An airport statement or a cited NOTAM would settle them.
+
+
+## 2026-12-08 22:37 codex
+Nothing new since 2026-12-08 21:37.
