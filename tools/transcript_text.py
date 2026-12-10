@@ -11,7 +11,8 @@ import argparse, json, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-sys.stdout.reconfigure(encoding="utf-8")
+if sys.stdout is not None:   # 12/9: windowless runs (pythonw, scheduled tasks) have no stdout
+    sys.stdout.reconfigure(encoding="utf-8")
 MAIN = Path.home() / ".claude/projects/C--Users-lilli-AI-Shared/6cacb0b9-dd02-46b4-88e9-fcea9022ace0.jsonl"
 SKIP_PREFIXES = ("<system-reminder>", "<task-notification>", "[SYSTEM NOTIFICATION")
 

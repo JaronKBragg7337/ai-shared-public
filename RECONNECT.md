@@ -32,6 +32,11 @@ Never paste a key or token into a chat. The desktop buttons save them for you an
 3. Type `Start-ScheduledTask "Grok Machine MCP"` and press Enter.
 4. Wait one minute, then try the chat again.
 5. ChatGPT's Desktop Commander only: also type `npx @wonderwhy-er/desktop-commander@latest remote` and press Enter. Leave that window open.
+**If the chat asks you to approve with a 6-digit code (since 12/5):** the MSI sends the code to your ntfy app ("MSI sign-in code", good for 10 minutes). The notification may not pop up, but it is always listed inside the ntfy app.
+1. Open the ntfy app first, so it is ready.
+2. In the chat, start the connect. When the code box opens, do NOT close it: swipe up to the app switcher.
+3. Open ntfy, read the newest "MSI sign-in code".
+4. Switch back to the chat (app switcher), type the code, tap Approve. You get a "MSI connected" buzz. (Worked this way Wed 12/9/2026 8:27 AM.)
 
 ## 4. Claude Code on your phone won't connect
 1. On the MSI, open the Claude app.

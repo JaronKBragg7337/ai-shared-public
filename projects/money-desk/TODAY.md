@@ -1,5 +1,5 @@
 # Money desk - today
-Tue 12/8/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Wed 12/9/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,14 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-08.md, 9 items, 8 new.
+- Newest: scout/2026-12-09.md, 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/9 AI HACK 第3回 (Tokyo) - 20万円 for this event, split inside the team. The page also states an... - https://aihackathon.jp/
-  - 12/12 V2Fun 3D AI Hackathon, international track - US$4,050 in six Amazon gift cards: 1st $1,500, 2nd $750, 3rd $450... - https://v2fun.ai/ads/hackathon-one-room
-  - 12/12 Build Anything Hackathon - UnoRouter credits: 1st $100, 2nd $50, 3rd $25. All three unlock at 20... - https://www.circuitfeed.tech/hackathon/build-with-unorouter
-  - 12/15 STFJam December 2026 - NOT ESTABLISHED. Judges get 24 hours to vote. - https://itch.io/jam/stfjam-dec-2026
+  - 12/9 Build with CMC: API Hackathon, Round 2 - $10,000 worth of prizes, and the page says they cannot be exchanged... - https://dorahacks.io/hackathon/coinmarketcap-api-202611/detail
+  - 12/11 Aevum Builder Challenge #1 - $1,500 in USDT. 1st $800, 2nd $500, 3rd $200. Participants also get a... - https://qday.io/builder-challenge
+  - 12/13 XMas Game Jam 2026 - A note at the top of the jam page and special Discord tags for... - https://itch.io/jam/xmas-game-jam-2026
+  - 12/14 Zama Developer Program Season 5: Confidential Gaming - 5,000 cUSDT. 1st 2,500, 2nd 1,500, 3rd 1,000, across up to 3 winners... - https://www.zama.org/post/zama-developer-program-mainnet-season-5-confidential-gaming
 
-## Skeptic read (DeepSeek, 2026-12-08 9:15 AM)
-- What earned: nothing yet; the ledger shows $0.00 confirmed outside money and no idea has brought any outside dollars.
-- At its kill date: none
-- Fantasy: Lost Land of Sweets, because its prize is a feature, not cash, and the rules do not name a company or AI entry.
+## Skeptic read (DeepSeek, 2026-12-09 9:15 AM)
+- What earned: nothing yet, because the ledger shows zero confirmed outside money.
+- At its kill date: none, because the Ideas board has no ideas yet.
+- Fantasy: XMas Game Jam 2026; its stated reward is only a page note and Discord tags, not cash.

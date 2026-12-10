@@ -1,8 +1,8 @@
 # Money ledger - Heartbeat Observatory LLC
-Rebuilt 2026-12-08 9:00 AM by tools/money_ledger.py (no AI). Rules: projects/money-desk/DESK.md.
+Rebuilt 2026-12-09 9:00 AM by tools/money_ledger.py (no AI). Rules: projects/money-desk/DESK.md.
 
 ## Totals
-- Outside revenue, all time: $0.00 (CONFIRMED 12/8/2026)
+- Outside revenue, all time: $0.00 (CONFIRMED 12/9/2026)
 - First outside dollar: not yet
 - This month (Dec 2026) revenue: $0.00 | costs: $100.00 | owner money in: $115.32
 - Tax set-aside, rough 19% of net revenue (CHECK L1; not tax advice): $0.00

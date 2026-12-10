@@ -8,7 +8,7 @@
   "M": "about half a day",
   "L": "multi-session build"
  },
- "count": 238,
+ "count": 239,
  "items": [
   {
    "id": "U-01",
@@ -2867,6 +2867,17 @@
    "fits": "build: Fable 5.2 starts (Jaron 11/21: Anthropic models do better at world builds); brief projects/printer-remake/BRIEF.md",
    "source": "Jaron 2026-11-21 10:24 PM",
    "status": "starts Sun 11/22 ~5:47 AM after the news; Fable stops by 9:15 AM (WiFi move)"
+  },
+  {
+   "id": "S-SELFHOST-LIBS",
+   "area": "Site",
+   "page": "Whole site (worlds, hub, World 2, games, labs, news)",
+   "page_url": "/",
+   "title": "Self-host the outside code libraries (three.js 0.182, supabase-js 2, the Draco decoder) on our own domain instead of cdn.jsdelivr.net. 69 files import from it; on 12/9 ~9:25 PM jsdelivr reset connections for a few minutes (MSI and outside both), so World 2 and the engine hub would not have loaded for visitors. hb-supabase.js already falls back (esm.sh first). Copy the exact versions into /vendor/, point imports there, keep a CDN fallback where a dynamic import allows it, and check every page at phone width.",
+   "size": "M",
+   "fits": "chore/build: Sonnet or Codex (mechanical swap + a page-by-page phone check)",
+   "source": "Claude 2026-12-09 9:28 PM (jsdelivr blip seen during the town-roofs live check)",
+   "status": "DECIDED (Jaron 12/9 9:43 PM: 'we definitely shouldn't be relying on something like that when it comes to a world. If that means we start making our own at some point.'). Step 1 self-host the exact versions; longer term our own engine (Ashgrove already runs on its own WebGL engine and kept working during the blip)."
   }
  ]
 }

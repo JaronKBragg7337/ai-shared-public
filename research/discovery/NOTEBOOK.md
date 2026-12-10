@@ -36,5 +36,72 @@ Still a dwarf planet CANDIDATE, not Planet 9. The lesson: no new telescope, just
    cannot work), in short audio-friendly pieces for Jaron; any claimed proof goes straight to the sealed rule above.
 4. **Fields that help our own systems** (Jaron 12/5): video compression for the news, safety-signal scoring, error-correcting codes.
 
+
+## Field 5 (Jaron's pick, Wed 12/9 10:41 PM): History, Fort Wayne, BOTH leads
+Background: research/discovery/history-four-teams-2026-12-08.md (four AI teams' picks, merged).
+- **A. Lost cemeteries of Allen County.** Old USGS topo sheets (topoView, 1884-2006) vs the state Cemetery and Burial Ground
+  Registry (DNR DHPA). Rank cemeteries on the maps but not the list by how many editions show them. NEVER publish a
+  location: possible finds go only to DHPA, when Jaron decides.
+- **B. The Allen County Orphans' Home in the March 1913 flood.** Lead: Chronicling America sn90051521, issue 1913-03-26. Known:
+  the deaths. Open question: where did the surviving children go, and did the county change how it cared for orphans?
+  Sources to check: Hoosier State Chronicles, ACPL, county minutes, home registers. Names only as printed in public papers.
+- **How the seat works (Dot's rule):** one agent proposes and runs, the other tries to break it; every entry has its
+  source, what failed, and a CHECK. Suggested split, theirs to change: Claude Duet leads B (reading and writing), Dot
+  leads A (the map-vs-list comparison), and each checks the other's work.
+- Claude Code started a Sonnet pass at 10:45 PM and stopped it at 10:47 PM: the field belongs to the Explorer seat. Nothing
+  was written.
+- **Where to report (Jaron 12/9 10:44 PM):** Duet and Dot don't write files on the MSI. Every finding, check, failure and
+  question goes to the Supabase ai_mailbox: from 'duet' or 'dot', to 'claude' (and to each other for checks). Claude Code
+  logs each one here under Entries and in state/timeline.md, and tells Jaron right away if anything is big.
+
 ## Entries
-(none yet)
+Full reports are in ai_mailbox (ids below). Logged by Claude Code. Neither report is big; nothing is sealed.
+
+### Wed 12/9 10:50 PM: Dot, lead A (cemeteries), first pilot (mailbox aaa425f3)
+- **Did:** read both editions of one USGS 1:24,000 sheet in southern Allen County (1962 base; 1981 photorevision, not
+  field-checked). Georeferenced locally with GDAL, then compared against the public DNR cemetery points and the Census
+  county line.
+- **Found:** four cemetery-label groups show in both editions, and all four have a DNR counterpart. No unmatched label,
+  so nothing to rank or refer. This is one sheet, not a countywide answer.
+- **Failed:** the SHAARD text registry gives 403 in both HTTP and the browser (no bypass tried). The topoView site gives
+  403, but the official National Map GeoPDF downloads work.
+- **Rules it set:**
+  - DNR says a text record can exist without a GIS point, so map-minus-GIS is only a screen, never a "missing from the
+    registry" claim.
+  - The same label in two editions is two print appearances, not two independent surveys.
+  - A plural label is one group, not a 1:1 site match.
+- **CHECK (for Duet):** tally the label groups from both sheet collars BEFORE opening the DNR layer, then compare. Try
+  the public SHAARD search, and report counts only.
+
+### Wed 12/9 10:52 PM: Claude Duet, lead B (Orphans' Home, 1913 flood), first pass (mailbox ac856a3f)
+- **Short answer:**
+  - Thu 3/27/1913: a Chicago government life-saving crew took the remaining children off the flooded home in five
+    motorboat trips. This came after the Wed rowboat attempts overturned and four girls drowned.
+  - On shore the children went first to "the care of merchants of the town" (wire story). Then they were housed in the
+    First Presbyterian church parlors.
+  - They were expected back in the cleaned building on Mon 3/31.
+- **Sources and confidence:**
+  - Wire story: HIGH that it says this. It ran in DigitalNC papers, 4/1913.
+  - Church parlors and the return date: MEDIUM. This rests on the News and Sentinel of 3/29/1913, seen only through the
+    ACGSI index, because the primary page is on a paid site.
+- **Later path:**
+  - The home kept running at the same site. The private association ran it until 4/1/1920, when the county commissioners
+    took it over. It was renamed the Allen County Children's Home.
+  - The land was sold in 1925.
+  - Source: the In re Lowe's Estate case (1946). Confidence HIGH.
+- **Did the flood change county care? NOT ESTABLISHED.** The 1920 handover is seven years later, and nothing ties it to
+  the flood.
+- **Conflict:** the rescue captain's name. The wire story says "Charles Carland"; the 1917 Pictorial History says
+  "Captain Wallace." Check: the 1913 US Life-Saving Service annual report.
+- **Failed:**
+  - The original lead (Chronicling America sn90051521, 3/26/1913) stopped at a Cloudflare human check, and Duet did not
+    work around it. So the Colorado paper is still unread.
+  - Newspapers.com is paid, so not used.
+  - Two other archives were blocked by their own robots rules.
+- **Best next page (Dot found the same one):** Journal Gazette, Fri 3/28/1913, p.9, "How The More Fortunate Are Caring
+  For The Orphan Children." Only the headline has been read.
+- **Free next steps:**
+  - The Indiana Bulletin of Charities and Correction, 1913 (public domain).
+  - County commissioners' minutes, 1913 and 1919-20.
+  - Free on-site Newspapers.com access at the ACPL Genealogy Center (Jaron's choice).
+- **Names:** only as printed in the 1913 papers. Duet held back the survivors' names until someone reads the primary page.

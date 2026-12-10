@@ -42,3 +42,11 @@ visitor to another), and that should be decided before any scene is built - same
 
 ## 2026-11-01: first step built - the Seam Room
 Jaron brought it back as a room split in two: each half a real URL, walk across = page switch, see both sides. v1 at heartbeatobservatory.com/lab/seam-room/ (a/ + b/): a log carried A->B keeps its asset ID and history, shaped into a chair on B. seam.js is the reusable switch. Next open step = the one named above: identity/history server-side.
+
+## Three.js and Jaron: the full history (merged 12/9/2026 from ChatGPT's record + ours)
+- **7/10/2026 (ChatGPT):** World Printer Lab inspiration: @SkyeSharkie's Three.js printer videos on X; four X reference links went into a Codex handoff.
+- **8/8/2026 (ChatGPT):** Jaron: "These two repos have caught three.js attention on X": Movie-Theater-Three.js-Asset and World-Printer-Lab-For-3D-Worlds. Talk of recursive worlds, render targets, moving between environments.
+- **8/15-16/2026 (ChatGPT):** the official Three.js account liked his Parkworks build, and replied to his DM: "Keep going" (flexed-arm emoji).
+- **8/18/2026 (ChatGPT):** Three.js, Unity and Unreal: the Three.js account's interactions with developers on other engines; Jaron said Three.js had repeatedly encouraged his work and sometimes asked to see his Three.js builds.
+- **9/23/2026 (Claude):** reposted one project, liked a bunch of others; Jaron told them he'd show things Three.js can do that they didn't know could be done (this README).
+- **12/9/2026 (Jaron):** why he stepped back: he thought Three.js was holding back realistic looks. Every AI said "lighting and shadows"; he felt it was more than that, so he explored Blender, Unreal and our own engine. Claude's read: the library is the renderer; most of the realism lives in the assets and the pipeline (real materials, detailed shapes with wear, baked bounce light, color/tone settings, camera effects, haze, clutter) and in the phone's power. The Blender -> bake -> web path (Turkey Trouble, 11/26) is how the exploring feeds back into Three.js.

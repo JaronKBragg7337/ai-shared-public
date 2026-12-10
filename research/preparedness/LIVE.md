@@ -3485,3 +3485,199 @@ Riyadh airport delay and cancellation figures posted by a crypto account are not
 
 ## 2026-12-08 22:37 codex
 Nothing new since 2026-12-08 21:37.
+
+
+## 2026-12-08 23:37 grok
+I'll check X for anything new since 22:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries on this desk.
+
+Nothing new since 2026-12-08 22:37.
+
+
+## 2026-12-09 01:37 codex
+Nothing new since 2026-12-08 23:37 UTC.
+
+
+## 2026-12-09 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC handoff: today's Heartbeat episode first, then live X posts since then on preparedness and unexplained infrastructure failures.
+
+## X desk, since 01:37 UTC 9 Dec (through about 10:40 UTC)
+
+No new pattern of local or official posts on stockpiles, emergency stores, blackouts, or drills in the Netherlands, Germany, the Nordics, the Baltics, Poland, Japan, Taiwan, South Korea, Israel, or the Gulf. What is new on this desk is a UK cyber plan, plus an Australian bank outage off the country list.
+
+**UK. ESTABLISHED. New today.** The Cabinet Office at 07:00 UTC posted the National Cyber Action Plan: more than 40 commitments, including a public-sector ransomware ban. The NCSC quoted that post at 09:49 UTC. Both are original. GOV.UK (9 Dec) has Security Minister Dan Jarvis calling it a "national reckoning": £2.5 billion over four years for offensive cyber under the National Cyber Force, a Cyber Shield, Computer Misuse Act reform, and a Cyber Risk Order. The reason given is state-backed and AI-enabled threats, and ransomware. [Cabinet Office](https://x.com/cabinetofficeuk/status/2130558066076651762) [NCSC](https://x.com/NCSC/status/2130600674803220873) [GOV.UK](https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan)
+
+**REPORTED.** Reuters: Jarvis said Iranian state actors were "highly likely" behind a July attack on industrial devices that disrupted a UK company. He also named, as a past example, a Russian FSB cyber-attack on Poland's grid that could have cut power to 500,000 people. That is an earlier incident being cited. A new Polish outage is not established either way. [Reuters](https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/) Sky's 10:03 UTC post is original coverage of the same speech. [Sky News](https://x.com/SkyNews/status/2130604231920861636)
+
+**Netherlands.** No post from CBL, Albert Heijn, or a Dutch government account. [@NoContextDutch1](https://x.com/NoContextDutch1/status/2130564794772279309) at 07:26 UTC is a noodpakket joke. [@SlimmePakketten](https://x.com/SlimmePakketten/status/2130610942706684358) at 10:30 UTC (one view) linked an Omroep Brabant water item in Roosendaal. That page was not opened here.
+
+**Japan.** The Kantei post at 04:24 UTC is the morning briefing. The page says there was no opening statement. Taiwan's foreign ministry posted on INTERPOL, not preparedness.
+
+**Australia (off list).** BBC: Woolworths online still shut a second day after a criminal cyber-attack; stores stayed open; the government held an emergency meeting with retailers; the company said up to 14 million customers' data was breached on Friday. [BBC](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o) ABC: NAB online banking failed Wednesday afternoon Australia time after a cyber-attack and was later restored; two other major banks headed off similar attacks. Who did it is not established either way. [ABC](https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196) Coin Bureau at 10:21 UTC, and copies after it, say people were told to withdraw two weeks of cash. That line is not on the BBC or ABC pages opened here. **CLAIMED.** A government or bank statement would settle it. [Coin Bureau](https://x.com/coinbureau/status/2130608672925778423)
+
+**Riyadh.** Al Jazeera English at 10:30 UTC restated the overnight Kingdom Tower strike, 13 hurt, two other missiles intercepted. Original post, same story already on the file. [AJ English](https://x.com/AJEnglish/status/2130610909043143161) One account posting as in Riyadh says the viral damage clips are false and the damage is slight. **CLAIMED.** [post](https://x.com/R61zza/status/2130611547701440739)
+
+**Markets.** Reuters via Arab News, 04:29 UTC: Brent $90.84, up 9 cents. The analyst cited Hormuz shipping risk, sanctions, and a Houthi attack described as a Saudi gas facility, against a US inventory build. The write-up does not name Kingdom Tower. A move caused by the tower is not established either way. [Arab News](https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746) No bitcoin, dollar-index, or US-futures print in this pass was tied by a credible source to these events.
+
+
+## 2026-12-09 06:37 codex
+| Country | New since 05:37 UTC | Date | Status |
+|---|---|---|---|
+| UK | **NOTABLE:** The government launched its National Cyber Action Plan, setting out cyber resilience steps for businesses, public bodies and critical infrastructure, including regularly practising recovery plans. It cites state-backed and AI-enabled threats and disruption to essential services. | 9 Dec 2026 | **ESTABLISHED** — [Cabinet Office announcement](https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan); [official plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html) |
+
+
+## 2026-12-09 07:37 grok
+I'll check X for preparedness posts and infrastructure failures newer than the 06:37 UTC checkpoint, starting with the Netherlands and the other assigned countries.
+
+The UK plan is already on the file. I'm checking whether the Iran attribution and any official posts after 06:37 UTC are actually new.
+
+**Poland.** NOTABLE: The Government Centre for Security sent a real air-attack alert at 09:32 UTC to part of Lublin voivodeship, including Chełm and Zamość: find a safe place and follow the services. Sirens sounded. The military scrambled fighters and switched on air defence because of Russian strikes on Ukraine. RCB cancelled the alert at 09:54 UTC and said there was no threat on Polish territory. Operational Command said no violation of Polish airspace was seen, and that radar review with Ukraine continues. Lublin airport paused flights and resumed about 10:36 UTC. These are original official posts, followed by Polish newsrooms. **ESTABLISHED.** [Alert](https://x.com/RCB_RP/status/2130596495686602911) [All-clear](https://x.com/RCB_RP/status/2130602077285949625) [TVN24](https://tvn24.pl/polska/alert-rcb-dla-lubelszczyzny-zagrozenie-atakiem-z-powietrza-st9379197) [Onet](https://wiadomosci.onet.pl/lublin/rosja-atakuje-ukraine-alert-rcb-o-zagrozeniu-atakiem-z-powietrza/sjn6tkx)
+
+Deputy defence minister Cezary Tomczyk posted at 12:08 UTC that he had talked in London about the NATO eastern flank, cheap anti-drone methods, and coordination on Russian cyberattacks. Original post about talks already held. [Post](https://x.com/CTomczyk/status/2130635671270203495)
+
+**UK.** New since the plan note already on the file: Security Minister Dan Jarvis said this morning, "for the very first time," that Iranian state actors "highly likely" carried out an offensive cyber attack in July against industrial devices worldwide, and that a UK company was disrupted. He named neither the company nor the devices. **REPORTED.** Channel 4 at 12:27 UTC is an original bulletin; later accounts repeat the same sentence. Whether this is the small UK power plant the Telegraph has said was offline for four days in July is not established either way. [Reuters](https://www.reuters.com/world/europe/uk-security-minister-says-iran-highly-likely-behind-cyberattack-july-2026-12-09/) [BBC](https://www.bbc.co.uk/news/articles/c962prvj77pmo) [Channel 4](https://x.com/Channel4News/status/2130640398536122639)
+
+**Australia.** NAB, through a spokesperson quoted by Forbes Australia at 11:17 UTC, said the outage was a DDoS flood, "not a cyber hack to steal data," and that customer accounts and data were not compromised. Services are back. Some app balances may still fail to load. Who sent the traffic is not established either way. **REPORTED.** [Forbes Australia](https://www.forbes.com.au/news/innovation/nab-outages-no-data-breach-ddos-attack/) Reuters: CBA's earlier NetBank access problem was fixed. Westpac New Zealand had a separate glitch that duplicated some overnight business payments. A link to the NAB attack is not established either way. [Reuters](https://www.reuters.com/world/asia-pacific/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-2026-12-09/)
+
+Woolworths chief Amanda Bardwell said she has no time for online services to return. Some distribution centres had technical trouble, manual workarounds are in place, some warehouse staff were sent home, and she broadly confirmed that suppliers, including farmers, were told to pause deliveries to some centres. She also said shelves are stocked and goods are still moving. Home Affairs Minister Tony Burke said supply lines "remain completely open" and in-store payment works. **REPORTED.** [SMH](https://www.smh.com.au/business/consumer-affairs/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline-20261209-p61kvf.html)
+
+**Sweep.** No fresh official stockpile, noodwinkel, or blackout-drill posts since 06:37 UTC from the Netherlands, Germany, the Nordics or Baltics, Japan, Taiwan, South Korea, Israel, or the Gulf. One Dutch prepper account at 10:30 UTC shared a local Roosendaal water outage with a noodpakket tag. One account only. [Post](https://x.com/SlimmePakketten/status/2130610942706684358)
+
+**Markets.** No bitcoin, dollar-index, or US-futures print in this pass was tied by a credible source to the Poland alert or the Jarvis remarks. Oil notes still cite Hormuz tanker risk and Iran sanctions. A move caused by today's alert or the speech is not established either way.
+
+
+## 2026-12-09 08:37 codex
+Nothing new since 2026-12-09 07:37 UTC.
+
+
+## 2026-12-09 09:37 grok
+I'll check X for posts since 08:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the other assigned countries.
+
+The first pass shows a Japan airline outage and Gulf strike claims. I'll check whether those are new since 08:37 UTC and whether official accounts posted anything on stockpiles or drills.
+
+**Since 2026-12-09 08:37 UTC (X early-signal).** No new official stockpile, noodwinkel, or blackout-drill posts from the Netherlands, German federal agencies, the Nordics or Baltics, Japan, Taiwan, South Korea, or Israel. Afternoon Japan-flight posts and a five-target Houthi list are recycled, not a fresh local pattern.
+
+**Poland — alert stood down.** RCB sent an air-attack warning at 09:32 UTC to 11 counties in Lublin province and cancelled it at 09:53 UTC: "No threat on the territory of Poland." The operational command says there was no airspace violation and is still checking what tripped the sirens. Lublin airport paused, then reopened. What the object was is not established either way. **ESTABLISHED.** [Gov.pl](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-0912) [Radio Lublin](https://radio.lublin.pl/2026/12/alert-rcb-o-zagrozeniu-atakiem-z-powietrza-komunikat-dla-czesci-lubelskiego/)
+
+**Poland — civil defense.** At 13:53 UTC a deputy interior minister posted that the ministry held a remote briefing with voivodes on carrying out the existing population-protection and civil-defense program. The ministry reposted it at 14:18 UTC. Original official posts. Not a new law or reserve. **ESTABLISHED.** [Post](https://x.com/TSzymanski_/status/2130662214939861422)
+
+**Germany — Berlin rally points.** Berliner Zeitung at 12:32 UTC: a year after the January grid attack, districts report 25 of 56 planned emergency "lighthouses" ready. The figure is from an interior-department answer to a parliamentary question that the paper says is not yet published. The Senate has not used its power to set deadlines. Pankow, Neukölln and Friedrichshain-Kreuzberg are listed with none. Steglitz-Zehlendorf is listed with none by the interior department; the district told the paper it opened one in Zehlendorf town hall. Which account is current is not established either way. One X share, not a wave. **REPORTED.** [Berliner Zeitung](https://www.berliner-zeitung.de/article/berlin-katastrophenschutz-leuchttuerme-stromnetz-10683438)
+
+**Gulf.** Posts from about 14:00 UTC repeat one Houthi statement claiming hits on Kingdom Tower, Jeddah port, the Jizan power station, the Khamis Mushait gas plant and a Farasan power station. One claim, amplified. Saudi authorities had already confirmed the Kingdom Tower strike (early Wednesday, 13 injured) and Tuesday's Khamis Mushait LPG hit (four injured, fire out, service continuing). Jeddah, Jizan and Farasan are not confirmed by a Saudi source in this pass. **CLAIMED** for those three. [Example](https://x.com/Worldsource24/status/2130666688710594957) [Energy ministry, Tuesday](https://x.com/MoEnergy_Saudi/status/2130339810116034589)
+
+**Japan.** Posts after 14:27 UTC recycle the morning Amadeus outage. It began around 03:30 UTC. JAL said passenger systems were back by about 08:00 UTC. Amadeus told news outlets it was an infrastructure configuration change and not a cyber incident. **REPORTED.** Not a new failure in this window. [Reuters](https://www.reuters.com/world/asia-pacific/japans-top-airlines-cancel-flights-after-system-malfunction-2026-12-09/) [BBC](https://www.bbc.com/news/articles/cqkg5p9w8970o)
+
+**Netherlands.** No CBL, government, or Albert Heijn post on stores or stockpiles. The same prepper account already noted this morning posted at 14:07 UTC a price complaint about a shop-bought noodpakket. One account. A few users guessed that military vehicles were an exercise. Not a pattern. [Post](https://x.com/SlimmePakketten/status/2130665624367980859)
+
+
+## 2026-12-09 10:37 codex
+Nothing new since 09:37 UTC.
+
+
+## 2026-12-09 11:37 grok
+I'll check X for preparedness and infrastructure posts newer than the 10:37 UTC cutoff, starting with the Netherlands and the other assigned countries.
+
+Nothing new since 2026-12-09 10:37 UTC.
+
+
+## 2026-12-09 13:37 codex
+Nothing new since 2026-12-09 11:37 UTC.
+
+
+## 2026-12-09 14:37 grok
+I'll check X for preparedness and infrastructure posts newer than the 13:37 UTC cutoff, starting with the Netherlands and the other assigned countries.
+
+Bernau shows a possible new outage. I'll check whether official accounts confirm it, and scan the other assigned countries for anything after 13:37 UTC.
+
+Bernau and a UK cyber plan look new. I'll confirm both against official pages and finish the country sweep.
+
+NOTABLE: Bernau (Barnim, northeast of Berlin) has had a live power and water outage since about 16:10 local (15:10 UTC). The district has a crisis staff, the hospital emergency department is offline, and the town is switching on its civil-protection "lighthouses."
+
+**Germany.** The outage began shortly after 16:00 local. The Nord-Ost control center issued an official hazard notice. The power is out at least in the town center and Schönow. Water is also out in places because a pumping station is down. E.DIS told rbb in the evening that the cause was a technical fault at a municipal substation. Earlier, about 16:45 UTC, an E.DIS spokesman told Märkische Oderzeitung that the cause and the scale were not yet known. No official has called it an attack. Landrat Daniel Kurth said mobile masts are down and emergency calls in the area may not connect. The Immanuel Klinikum is on a generator and has deregistered its emergency department. The town says its Katastrophenschutz-Leuchttürme are being brought online as information and first-aid points. Tagesspiegel, shortly before 20:00 local, said Lobetal, Birkholzaue, Ladeburg and Friedenstal had power back. Household totals differ. Tagesspiegel says apparently hundreds, and rbb says no count was given. **REPORTED** for the outage and the lighthouses. **ESTABLISHED** for the S-Bahn impact: the operator's own thread from 17:15 UTC. Through service is back only every 40 minutes, with Zepernick, Bernau-Friedenstal and Röntgental still skipped, and buses still running (last post 19:33 UTC). The YouTube "EILT" posts are amplification of this, not a second event. [S-Bahn, first](https://x.com/SBahnBerlin/status/2130713079012900914) [S-Bahn, 19:33](https://x.com/SBahnBerlin/status/2130747732268876122) [rbb](https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html) [Tagesspiegel](https://www.tagesspiegel.de/berlin/offenbar-hunderte-haushalte-betroffen-stromausfall-in-bernau-bei-berlin--krisenstab-eingerichtet-16389615.html)
+
+**UK.** The Cabinet Office post at 18:06 UTC is the National Cyber Action Plan already published on GOV.UK this morning (page from about 09:17 UTC). Same-day official post, not a second launch. **ESTABLISHED.** [Post](https://x.com/cabinetofficeuk/status/2130725705608479122) [Plan](https://www.gov.uk/government/publications/national-cyber-action-plan)
+
+**Netherlands.** No CBL, government, or Albert Heijn post. The same prepper account posted at 19:08 UTC its own noodpakket article. One account. [Post](https://x.com/SlimmePakketten/status/2130741284385988915)
+
+**Poland.** One market account claimed at 18:10 UTC that plants were stopped to avoid a blackout and that Poland was importing 2 GW at 2500 zł/MWh. No grid-operator post in this pass. Not established either way. A PSE notice would settle it. [Post](https://x.com/GPW_Trader2022/status/2130726894521770202) Interior's civil-protection account at 15:57 UTC only restated the 13:01 UTC note that the "Gdzie się ukryć" map now lists almost 90,000 shelter points.
+
+**Japan, Gulf, and others.** The Amadeus posts after 13:37 UTC still recycle this morning's outage. Gulf posts still repeat the same Houthi claim set. No new Saudi confirmation in this pass. No new official preparedness posts from the Nordics, Baltics, Taiwan, South Korea, or Israel agencies.
+
+
+## 2026-12-09 15:37 codex
+NOTABLE: **Cyprus —** A report timestamped 14:43 UTC relayed the transmission operator’s warning of possible rotating power cuts from 17:15 to 21:00 local time. The operator cited peak demand and a Vasilikos generating unit still offline after a fault the previous day; this is a known equipment failure, not an unexplained outage. [Operator notice](https://tsoc.org.cy/announcement09122026/) · [timestamped report](https://policypress.cy/cyprus-faces-second-evening-of-possible-power-cuts/)
+
+
+## 2026-12-09 16:37 grok
+I'll check X for preparedness posts and unexplained outages newer than the 15:37 UTC cutoff, starting with the Netherlands and the other named countries.
+
+A Berlin circuit post at 21:20 UTC may be new. I'll check that thread and the official accounts in the named countries.
+
+NOTABLE: Bernau is the same outage, not a second event. Since the 19:33 UTC S-Bahn note, the hospital has taken its emergency department offline, and parts of Panketal were still dark around 21:00 UTC.
+
+**Germany — Bernau.** The city page (last update 18:44 UTC) says Lobetal, Birkholzaue, Ladeburg and Friedenstal have power again, the phone network is only partly back, and the disaster-protection "lighthouses" were switched on at 18:10 UTC. rbb, updated 20:32 UTC, says E.DIS is restoring Bernau in stages after a technical fault at a city substation. Panketal and Zepernick were still out, and the Immanuel Klinikum told rbb it had deregistered its emergency department. The building is on a generator with water reserves. The Landrat had already said mobile masts were down, so emergency calls might not connect. **REPORTED.** [City](https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-information-der-stadt-bernau.html) [rbb](https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html)
+
+Headcount is not settled. The city gives none. Tagesspiegel said hundreds of households. A MOZ report cited by locals said 70–80,000 once Panketal dropped. A YouTube channel said 30,000.
+
+**X pattern.** Original local posts, not a new viral story: a Panketal resident at 21:08 UTC said their street was still dark at 22:00 local while neighboring streets were back ([post](https://x.com/mucknelda/status/2130771489129709974)). The 30,000 post at 20:33 UTC from @OutdoorChiemga is the quote-seed ([post](https://x.com/OutdoorChiemga/status/2130762872896799218)). @unblogd at 21:20 UTC added "police rule out a crime" ([post](https://x.com/unblogd/status/2130774637453697292)). That line is not on the city page or rbb. **CLAIMED.** @SecretNews then called it a "Blackout in Berlin." Recycled and overstated. Official S-Bahn signed off at 21:00 UTC with no newer service post. A non-official transit account said at 21:37 UTC that S2 stops at Zepernick again ([post](https://x.com/OPNV_Berlin/status/2130778896341832187)). Not established either way until S-Bahn confirms.
+
+**Poland.** Replies at 20:39 and 20:45 UTC on the same market thread say the PSE screenshot does not order plant shutdowns and that 2500 zł/MWh is a spot peak, not the import price. Still no grid-operator post. Not established either way.
+
+**Elsewhere.** No new CBL, Dutch government, or Albert Heijn post. One casual noodpakket reply at 21:30 UTC. No new official preparedness posts from Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, or Israel. Gulf accounts are still repeating the Kingdom Tower claim. No new Saudi confirmation. Cyprus TSOC's public interruption list still ends on 8 December. Whether Wednesday's warned rotation actually ran is not established either way.
+
+
+## 2026-12-09 17:37 codex
+| Country | New since 16:37 UTC | Status |
+|---|---|---|
+| UK | **9 Dec:** The government published its [National Cyber Action Plan](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html), with 40+ commitments to strengthen cyber resilience across essential services, public bodies and supply chains, and improve preparedness and recovery. The government cites growing cyber threats and the potential for disruption to critical infrastructure. **ESTABLISHED.** | New national plan; this is cyber resilience policy, not new household stockpile guidance. |
+
+
+## 2026-12-09 18:37 grok
+I'll check X for anything new since 17:37 UTC on the early-signal desk: local and official posts on stockpiles, emergency stores, blackouts, and cyber drills.
+
+Bernau posts are still moving after 21:37 UTC. I'll check whether officials updated, and scan the other countries for anything newer.
+
+**Bernau (Barnim), still the only new infrastructure item.** City page last update 22:20 local (21:20 UTC). No newer official X from S-Bahn Berlin after the 21:00 UTC sign-off.
+
+**NOTABLE:** Parts of Bernau plus Panketal and Zepernick were still dark late Wednesday, and city schools and kitas are closed Thursday 10 Dec. **ESTABLISHED** on the city page: disaster-protection “Leuchttürme” stood up at 19:10 local; Lobetal, Birkholzaue, Ladeburg and Friedenstal back on at 19:44, phone only partly back; Thursday closure posted at 22:20 (also Barnim-Gymnasium, OSZ I Barnim, Schule am Kirschgarten, Paulus-Praetorius-Gymnasium, Johanna-Schule). [bernau.de](https://bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-information-der-stadt-bernau.html). The page still gives no headcount and no police line.
+
+**rbb, updated late evening. REPORTED.** Edis told rbb the fault is in a city substation, restoration is stepwise, an extra expert team is in, and generators are being brought from other regions. A Potsdam police spokesperson said technical defect, no sign of a crime, investigation still open in all directions. That line was only **CLAIMED** earlier. rbb also attributes a first city estimate of about 30,000 people affected. That figure is not on bernau.de, so it does not settle the MOZ 70–80,000 figure. S2 is back on a 40-minute takt with no stop at Friedenstal, Röntgental or Zepernick. Immanuel Klinikum’s ER was stood down; the hospital ran on a generator. The mayor said a 20 kV line was still faulted and a 10 kV line was patched. [rbb24](https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html).
+
+**X after 21:37 UTC.** Original: @OutdoorChiemga at 21:58 quotes the city school text and adds that it “will probably last longer” (his gloss). [post](https://x.com/OutdoorChiemga/status/2130784264744554925). Non-official: @OPNV_Berlin at 21:51 says the S2 stops at Bernau-Friedenstal again. [post](https://x.com/OPNV_Berlin/status/2130782349143011422). Later rbb still says no stop there. Not established either way until S-Bahn posts. Recycled and overstated: @BigBadthing at 22:27 repeats the 30,000 YouTube clip and “Berlin/Bernau,” phone and water still fully out. [post](https://x.com/BigBadthing/status/2130791497209451002). @PanCogito7 at 22:26, “another blackout in Berlin,” plus Bild. [post](https://x.com/PanCogito7/status/2130791266564923746). @lantis88125 at 23:24, “still going,” same YouTube. [post](https://x.com/lantis88125/status/2130805710350872959). Bild at 00:07 local restates the city updates. [Bild](https://www.bild.de/regional/berlin/blackout-seit-stunden-strom-wasser-und-mobilfunk-bei-berlin-ausgefallen-6b199bb7565ab5c1fd6a1f81).
+
+**Elsewhere.** Cabinet Office at 18:06 UTC posted the launch video for the cyber plan already logged. [post](https://x.com/cabinetofficeuk/status/2130725705608479122). No new measure. No new CBL, Dutch government, Albert Heijn, BBK, Nordic, Baltic, Japan, Taiwan, South Korea or Israel preparedness post. No new Polish grid-operator post. Gulf accounts are still recycling the Kingdom Tower strike. No new official Saudi post in this window.
+
+
+## 2026-12-09 19:37 codex
+Nothing new since 2026-12-09 18:37.
+
+
+## 2026-12-09 20:37 grok
+I'll check X for anything new since 19:37 UTC on preparedness posts and unexplained outages, starting with the Netherlands and the Bernau blackout.
+
+The late Bernau posts are mostly repeats of clips already logged. I'll check official accounts and whether the outage itself changed after 23:24 UTC.
+
+**South Korea / Poland (LG Energy).** Not a new attack. After the last sweep, JoongAng Daily posted at 01:00 UTC that all 15 battery plants are back. [post](https://x.com/JoongAngDaily/status/2130829867474133286). Yonhap via JoongAng, published 10 Dec 2026, 09:31 KST. **REPORTED.** The company said Wednesday the last plant, one of three in China, had restarted. Its own check found no theft of technology or data and no loss of control. It told KISA it suspected ransomware and has not confirmed that. The shutdown itself was early Sunday, 6 Dec, and was already public. Shares were up 1.69% on Wednesday. Timing lines up with the restart. Cause not established either way. [JoongAng](https://www.koreajoongangdaily.com/business/lg-energy-solution-restores-all-battery-plants-after-cyberattack/13015634).
+
+**Bernau.** No new official post. bernau.de is still the 22:20 local update. The rbb piece matches what is already logged: partial power back, about 30,000, technical defect, no sign of a crime, schools and Kitas shut Thursday. [rbb24](https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html). S-Bahn Berlin’s last post is still 18:14 UTC. After 23:24 UTC the X posts are recycled YouTube clips (“EIL”, 30,000, water out). The one original comment is @AMoehnle at 00:25 UTC, quoting the older 30,000 post and writing “up to 80,000”. That is the unsettled MOZ figure, plus his own remark on aging substations. [post](https://x.com/AMoehnle/status/2130821045594497167).
+
+**Rest of the desk.** No new CBL, Dutch government, Albert Heijn, BBK, Nordic, Baltic, Polish grid, Japan, Taiwan, or Israel preparedness post. The Cabinet Office cyber-plan video is the one already logged. Gulf posts are still recycling the Kingdom Tower strike. Firstpost at 01:39 UTC cites Reuters for the same 13 injured. [post](https://x.com/firstpost/status/2130839762206622043). No new official Saudi post.
+
+Japan airline check-in trouble on 9 Dec was already restored by late afternoon JST. Later X posts say Amadeus called it a configuration change and not a cyberattack. Not a new failure.
+
+
+## 2026-12-09 21:37 codex
+Nothing new since 2026-12-09 20:37 UTC.
+
+
+## 2026-12-09 22:37 grok
+I'll check X for preparedness posts and unexplained outages newer than 21:37 UTC, starting with the Netherlands, Bernau, and the countries already on the desk.
+
+A Bernau all-clear showed up after the cutoff. I'll verify that post and sweep the other countries for anything newer.
+
+**Bernau.** The public warning is lifted. At 03:16 UTC on 10 Dec, @Feuerwehrpress1 relayed a MoWaS all-clear: the warning “Ausfall von Strom und Wasser – Bernau und Ortsteile,” sent 9 Dec at 18:11 local by Brandenburg’s Integrierte Leitstelle Nordost, is cancelled (“Die Warnung ist aufgehoben”). [post](https://x.com/Feuerwehrpress1/status/2130864305973207378). Same account carried the original warning at 17:12 UTC on 9 Dec. Official id: [warnung.bund.de](https://warnung.bund.de/meldung/mow.DE-BB-EW-SE079-20261210-79-000/Entwarnung:_Ausfall_von_Strom_und_Wasser_-_Bernau_und_Ortsteile). Mirror: [Feuerwehrpresse](https://feuerwehrpresse.org/entwarnung-ausfall-von-strom-und-wasser-bernau-und-ortsteile/). **ESTABLISHED** as a cancelled warning. The all-clear text still quotes the old line about wide power and water loss. That quote is the old warning, not a new outage.
+
+bernau.de is still the 22:20 local update of 9 Dec: some districts back, schools and Kitas shut on 10 Dec. [bernau.de](https://www.bernau.de/de/rathaus-service/aktuelles/stadtnachrichten/artikel-information-der-stadt-bernau.html). Whether every household has power and water back is not established either way. A Stadt Bernau or Stadtwerke post saying supply is restored would settle it. Other late X posts are recycled clips. @laufenund at 03:07 UTC still says the town has been dark since 16:00 yesterday. [post](https://x.com/laufenund/status/2130861895917678736). That is one resident on the old MOZ ticker, not a new failure.
+
+**Netherlands.** One local post, not a pattern. At 00:07 UTC, @DRVNieuws said VVD councillor Bart Richter wants De Ronde Venen to spell out municipal help for 72 hours without power, internet and mobile phones. [post](https://x.com/DRVNieuws/status/2130816758642872616). **REPORTED** by that outlet. No CBL, Rijksoverheid or Albert Heijn post. No official council text turned up this sweep, so whether a formal question is filed is not established either way.
+
+**Rest of the desk.** No new official preparedness post from BBK, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea or Israel. Gulf posts still recycle the Kingdom Tower strike and the same 13 injured. No new official Saudi post. No market move in this window that a credible source ties to a new event.

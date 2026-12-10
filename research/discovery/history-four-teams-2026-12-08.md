@@ -28,3 +28,6 @@ Opus said the dwarf-planet find was "three amateurs using Claude on Rubin data, 
 2. **Second checks from the hometown archives**: ACPL's county histories and directories plus the old newspapers (the Orphans' Home 1913 story as the first written piece).
 Later, global: GLOBALISE once its portal opens 12/10.
 Hard lines: no publishing grave locations (DHPA only); living people's details private; treat traumatic records with respect; follow each archive's rules; anything breakthrough-level stays private until an expert checks it (P-0179). Starts after the Wed 12/9 3 PM usage reset.
+
+## Jaron's pick (12/9 10:41 PM): BOTH
+Lost cemeteries (Allen County first) + the Orphans' Home 1913 story. Goes to the Explorer seat (Claude Duet + Dot): NOTEBOOK.md Field 5. (A Sonnet pass started 10:45 PM was stopped at 10:47 PM; nothing written.)

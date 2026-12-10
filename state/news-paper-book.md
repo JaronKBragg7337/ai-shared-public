@@ -1,19 +1,20 @@
-# News PAPER book (updated 2026-12-08 09:05 EST)
+# News PAPER book (updated 2026-12-09 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 27. Passes: 1. Declined for account limit: 12. Settled: 39. Wins: 24. Hit rate: 61.5%.
+Runs: 28. Passes: 1. Declined for account limit: 12. Settled: 41. Wins: 24. Hit rate: 58.5%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
-Settled paper P&L: $+227.46; matched SPY: $-236.03.
-Open paper P&L: $+41.13; matched SPY: $-128.73.
+Settled paper P&L: $+202.11; matched SPY: $-255.91.
+Open paper P&L: $+48.32; matched SPY: $-77.72.
 
 ## Waiting for entry close
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
 |---|---|---|---|---|---|
-| 2026-12-08 | XLE | short | 1 week | 8% | Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz: Friendly fire incident in the Strait of Hormuz raises geopolitical tension and potential supply chain disruptions for oil exports. |
+| 2026-12-09 | QQQ | short | 1 week | 8% | Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges: Indictment suggests supply chain disruption for tech-heavy QQQ. |
+| 2026-12-09 | TLT | long | 1 week | 5% | Trump reportedly emails Federal Reserve governors directly to press for lower interest rates: Political pressure on Fed could lead to rate cuts boosting bonds. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
@@ -34,19 +35,18 @@ Open paper P&L: $+41.13; matched SPY: $-128.73.
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | TLT | long | 1 month | 5% | 2026-11-27 $81.27 | 2026-12-07 $80.63 | $-3.94 | $-4.93 | Trump proposing new tariffs on 14 partners including China and European Union: New trade barriers typically increase inflationary pressure, prompting investors to seek safe-haven bonds. |
-| 2026-12-01 | USO | long | 1 week | 5% | 2026-12-01 $143.55 | 2026-12-07 $135.47 | $-28.14 | $-12.12 | Iran ramped up attacks around the Strait of Hormuz, according to a regional security report: Escalating tensions in the Strait of Hormuz threaten oil supply chains, potentially driving crude prices higher. |
-| 2026-12-01 | TLT | short | 1 week | 5% | 2026-12-01 $79.88 | 2026-12-07 $80.63 | $-4.69 | $-12.12 | Euro zone inflation eases from three-year high - but rate hike still looms: Persistent inflation risks and potential for further central bank tightening could weigh on bond prices. |
-| 2026-12-02 | XLE | short | 1 week | 8% | 2026-12-02 $63.64 | 2026-12-07 $62.49 | $+14.46 | $-19.19 | Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade: Legislative efforts to restrict funding for the ongoing conflict in the Middle East could reduce demand for energy exports and increase geopolitical risk premiums. |
-| 2026-12-02 | TLT | long | 1 week | 6% | 2026-12-02 $79.80 | 2026-12-07 $80.63 | $+6.24 | $-14.39 | Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96: The passing of a market icon often triggers a reassessment of valuation models and may lead to increased demand for safe-haven assets like long-term bonds. |
-| 2026-12-02 | QQQ | short | 1 week | 5% | 2026-12-02 $666.26 | 2026-12-07 $644.16 | $+16.59 | $-11.99 | Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China - US politics live: Allegations of chip diversion to a geopolitical rival raise concerns about supply chain security and potential regulatory crackdowns on the semiconductor sector. |
-| 2026-12-03 | QQQ | short | 1 week | 8% | 2026-12-03 $672.16 | 2026-12-07 $644.16 | $+33.33 | $-19.52 | US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing: Contradictions and testimony pressure on Jensen Huang suggest regulatory headwinds for the semiconductor sector. |
-| 2026-12-03 | XLE | long | 1 week | 6% | 2026-12-03 $62.83 | 2026-12-07 $62.49 | $-3.25 | $-14.64 | Brent crude rose toward $95.70 a barrel as attacks on Gulf shipping increased concerns about Middle Eastern supply disruptions: Escalating Houthi missile activity and regional instability threaten oil supply chains, supporting higher energy prices. |
-| 2026-12-03 | GLD | long | 1 week | 5% | 2026-12-03 $342.82 | 2026-12-07 $346.38 | $+5.19 | $-12.20 | Russia’s war against Ukraine could spread across the globe, US warns: Geopolitical escalation risks and potential global conflict dynamics typically drive investors toward safe-haven assets like gold. |
-| 2026-12-04 | XLE | short | 1 week | 8% | 2026-12-04 $62.91 | 2026-12-07 $62.49 | $+5.34 | $-7.63 | Trump signs Baaja energy permitting bill into law despite environmental concerns: Permitting approval for new projects in Mexico could increase regional supply and cap prices. |
-| 2026-12-05 | QQQ | short | 1 week | 5% | 2026-12-07 $644.16 | 2026-12-07 $644.16 | $-0.00 | $+0.00 | Nvidia delays filing quarterly report amid board investigation of CEO Huang: Investigation and delayed filings suggest near-term earnings uncertainty for the semiconductor sector. |
-| 2026-12-05 | XLE | short | 1 week | 3% | 2026-12-07 $62.49 | 2026-12-07 $62.49 | $-0.00 | $+0.00 | Gunmen attack copper and gold mine in Pakistan and take foreign hostages: Hostage situation at a major mining operation creates immediate supply disruption risk for global commodities. |
-| 2026-12-05 | GLD | long | 1 week | 2% | 2026-12-07 $346.38 | 2026-12-07 $346.38 | $+0.00 | $+0.00 | Five staff dead at Russian nuclear arms research facility in unspecified incident: Escalating geopolitical instability and nuclear incidents often drive safe-haven demand for gold. |
+| 2026-11-26 | TLT | long | 1 month | 5% | 2026-11-27 $81.27 | 2026-12-08 $80.38 | $-5.48 | $-2.72 | Trump proposing new tariffs on 14 partners including China and European Union: New trade barriers typically increase inflationary pressure, prompting investors to seek safe-haven bonds. |
+| 2026-12-02 | XLE | short | 1 week | 8% | 2026-12-02 $63.64 | 2026-12-08 $62.66 | $+12.32 | $-15.70 | Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade: Legislative efforts to restrict funding for the ongoing conflict in the Middle East could reduce demand for energy exports and increase geopolitical risk premiums. |
+| 2026-12-02 | TLT | long | 1 week | 6% | 2026-12-02 $79.80 | 2026-12-08 $80.38 | $+4.36 | $-11.77 | Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96: The passing of a market icon often triggers a reassessment of valuation models and may lead to increased demand for safe-haven assets like long-term bonds. |
+| 2026-12-02 | QQQ | short | 1 week | 5% | 2026-12-02 $666.26 | 2026-12-08 $649.73 | $+12.41 | $-9.81 | Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China - US politics live: Allegations of chip diversion to a geopolitical rival raise concerns about supply chain security and potential regulatory crackdowns on the semiconductor sector. |
+| 2026-12-03 | QQQ | short | 1 week | 8% | 2026-12-03 $672.16 | 2026-12-08 $649.73 | $+26.70 | $-16.04 | US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing: Contradictions and testimony pressure on Jensen Huang suggest regulatory headwinds for the semiconductor sector. |
+| 2026-12-03 | XLE | long | 1 week | 6% | 2026-12-03 $62.83 | 2026-12-08 $62.66 | $-1.62 | $-12.03 | Brent crude rose toward $95.70 a barrel as attacks on Gulf shipping increased concerns about Middle Eastern supply disruptions: Escalating Houthi missile activity and regional instability threaten oil supply chains, supporting higher energy prices. |
+| 2026-12-03 | GLD | long | 1 week | 5% | 2026-12-03 $342.82 | 2026-12-08 $344.61 | $+2.61 | $-10.02 | Russia’s war against Ukraine could spread across the globe, US warns: Geopolitical escalation risks and potential global conflict dynamics typically drive investors toward safe-haven assets like gold. |
+| 2026-12-04 | XLE | short | 1 week | 8% | 2026-12-04 $62.91 | 2026-12-08 $62.66 | $+3.18 | $-4.09 | Trump signs Baaja energy permitting bill into law despite environmental concerns: Permitting approval for new projects in Mexico could increase regional supply and cap prices. |
+| 2026-12-05 | QQQ | short | 1 week | 5% | 2026-12-07 $644.16 | 2026-12-08 $649.73 | $-4.32 | $+2.23 | Nvidia delays filing quarterly report amid board investigation of CEO Huang: Investigation and delayed filings suggest near-term earnings uncertainty for the semiconductor sector. |
+| 2026-12-05 | XLE | short | 1 week | 3% | 2026-12-07 $62.49 | 2026-12-08 $62.66 | $-0.82 | $+1.34 | Gunmen attack copper and gold mine in Pakistan and take foreign hostages: Hostage situation at a major mining operation creates immediate supply disruption risk for global commodities. |
+| 2026-12-05 | GLD | long | 1 week | 2% | 2026-12-07 $346.38 | 2026-12-08 $344.61 | $-1.02 | $+0.89 | Five staff dead at Russian nuclear arms research facility in unspecified incident: Escalating geopolitical instability and nuclear incidents often drive safe-haven demand for gold. |
+| 2026-12-08 | XLE | short | 1 week | 8% | 2026-12-08 $62.66 | 2026-12-08 $62.66 | $-0.00 | $+0.00 | Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz: Friendly fire incident in the Strait of Hormuz raises geopolitical tension and potential supply chain disruptions for oil exports. |
 
 ## Settled calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
@@ -90,11 +90,13 @@ Open paper P&L: $+41.13; matched SPY: $-128.73.
 | 2026-11-29 | GLD | long | 1 week | 7% | 2026-11-30 $332.15 | 2026-12-07 $346.38 | $+29.99 | $-11.25 | North Korean leader Kim Jong-un said nuclear non-proliferation had collapsed and called for expanded nuclear-weapons capabilities: Escalating rhetoric from North Korea regarding nuclear weapons expansion increases geopolitical risk premiums on safe-haven assets. |
 | 2026-11-29 | TLT | short | 1 week | 6% | 2026-11-30 $81.51 | 2026-12-07 $80.63 | $+6.48 | $-9.64 | U.S. inflation remained elevated, strengthening expectations of Federal Reserve rate hikes in December and early 2027: Higher-than-expected inflation data suggests the Fed will keep rates restrictive longer, which typically pressures bond prices. |
 | 2026-11-30 | XLE | long | 1 week | 7% | 2026-11-30 $62.22 | 2026-12-07 $62.49 | $+3.04 | $-11.25 | Houthis say they targeted Saudi gas facilities and port of Jeddah - bbc https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss · cnbc https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html: Direct attacks on Saudi energy infrastructure and port logistics threaten global oil supply chains, supporting crude prices. |
+| 2026-12-01 | USO | long | 1 week | 5% | 2026-12-01 $143.55 | 2026-12-08 $137.17 | $-22.22 | $-9.94 | Iran ramped up attacks around the Strait of Hormuz, according to a regional security report: Escalating tensions in the Strait of Hormuz threaten oil supply chains, potentially driving crude prices higher. |
+| 2026-12-01 | TLT | short | 1 week | 5% | 2026-12-01 $79.88 | 2026-12-08 $80.38 | $-3.13 | $-9.94 | Euro zone inflation eases from three-year high - but rate hike still looms: Persistent inflation risks and potential for further central bank tightening could weigh on bond prices. |
 
 ## Settled by horizon
 | horizon | Calls | Wins | Paper P&L | Matched SPY P&L |
 |---|---|---|---|---|
-| 1 week | 39 | 24 | $+227.46 | $-236.03 |
+| 1 week | 41 | 24 | $+202.11 | $-255.91 |
 | 1 month | 0 | 0 | $+0.00 | $+0.00 |
 | 3 months | 0 | 0 | $+0.00 | $+0.00 |
 
@@ -104,8 +106,8 @@ Open paper P&L: $+41.13; matched SPY: $-128.73.
 | SPY | 0 | 0 | $+0.00 | $+0.00 |
 | QQQ | 10 | 6 | $+80.80 | $-72.14 |
 | XLE | 6 | 3 | $+14.85 | $-28.79 |
-| USO | 8 | 7 | $+116.77 | $-48.13 |
+| USO | 9 | 7 | $+94.55 | $-58.07 |
 | GLD | 8 | 3 | $-21.15 | $-7.11 |
 | ITA | 0 | 0 | $+0.00 | $+0.00 |
-| TLT | 6 | 5 | $+39.91 | $-67.93 |
+| TLT | 7 | 5 | $+36.78 | $-77.87 |
 | UUP | 1 | 0 | $-3.72 | $-11.93 |

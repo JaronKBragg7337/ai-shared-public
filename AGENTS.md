@@ -61,6 +61,7 @@ independent), build it and keep pushing the next step until the real limit is fo
 ## Read more ONLY when...
 | When you are about to... | Read first |
 |---|---|
+| need something said in a past conversation (incl. text inside screenshots Jaron sent) | `python -B tools/recall.py search "<words>" --repo` (private index at ~/.recall, outside repos, sensitive numbers blanked; never paste its output publicly) |
 | produce a probability, forecast or market read | `ESTIMATION-ISOLATION.md` (estimators never see positions or this folder) |
 | trade, or change a trading number | Control Room: heartbeatobservatory.com/admin/control/ (Supabase `system_settings`; scripts read it via `tools/settings.py`). Don't hard-code a new limit - add a row. |
 | change a Grok Bot bot | `projects/control-room/BUILD-SHEETS.md` + `instructions/` (their real text; edited in the Grok Bot app - by Jaron, or by the bot itself when told in chat, 10/17) |
