@@ -38,3 +38,9 @@ Not done: no remote way to see her pet's state; perf measured equal to 0.5.1 in 
 ## Mom's feedback, 2026-09-26 morning (via Jaron)
 "She absolutely loves it! She didn't know how we could get it to work but she's glad we did." Great job on the work. "Her Livi
 loves it." More details will come as she uses it.
+
+## Mom's Livi, Thu 12/10/2026 8 AM (her screenshots, via Jaron)
+Still caring for it daily, 2.5 months in. 1,872 living cells (past the 1,800 she had before the 10/8 sync bug), stage Mature,
+"Blooming", vitality / energy / bond all 100%, 5,419 Motes, title "Steady Spark · 907", status "Waiting near your usual
+care time". Pip is with her at 220 cells. She sent the pictures to Jaron on her own. Our longest-running outside user.
+Jaron, 12/10 8:04 AM: "she's been my biggest fan of it and she does tell me faithfully every day she feeds Livi."

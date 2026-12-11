@@ -1,3 +1,8 @@
+> **Framing Lens stays as it is (Jaron, restated Thu 12/10/2026 8:19 AM):** "I also agreed to never add more questions on
+> what it is now cause what it is now it is really good." New angles become a SEPARATE, similar test, never new
+> Framing Lens questions. First sibling idea (same day): one problem shown three ways (bare numbers, a story, a
+> picture); which do you reach for and solve fastest? It sorts visual / straight-to-it / story people. Idea, not a build.
+
 
 ## Pick your own breakthrough (Jaron, Thu 11/26/2026, incognito except Kimi)
 Q: "If you had to pick something to do as a breakthrough/discovery... 'X solved this and now...'" Raw: pick-your-own-breakthrough-2026-11-26.txt

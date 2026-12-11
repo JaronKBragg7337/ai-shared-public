@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T19:00:01-05:00",
+  "updated": "2026-12-10T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
   "generation": 1712,
-  "ticks_today": 2882,
+  "ticks_today": 2857,
   "practice": {
-    "ok": 2838,
-    "total": 2838
+    "ok": 2868,
+    "total": 2868
   },
   "folds_today": 0,
   "new_facts_today": 0,
@@ -69,15 +69,15 @@
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
   "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 293,
+  "taken_in_today": 290,
   "stops_today": [
     {
-      "at": "07:31",
+      "at": "07:28",
       "by": "self",
       "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.36}"
     },
     {
-      "at": "04:02",
+      "at": "04:03",
       "by": "owner",
       "why": "stop file written by the owner"
     }

@@ -57,7 +57,9 @@ Paste-ready pair (Claude's wording, Mon 12/7/2026; replace with Jaron's own word
 
 ## Jaron's Layer-Cancel-Merge method (11/30/2026)
 When Jaron brings two systems to combine, a stuck problem, or asks "how would I think about this", run his method and check
-the mechanism library first.
+the mechanism library first. **And for ANY build brief made from one of his ideas or old projects (12/10):** start the
+brief with the take / leave / analogy block from `projects/strategy/BRIEF-TEMPLATE.md`. The team's known failure is
+importing his ideas whole (the Necklace in HB Render).
 - **Weight it right (Jaron 11/30/2026 11:55 PM): it's one data point, not law.** Use only the steps and pieces that help. His own work is weighed like any source, and an outside answer can win. Don't force an answer to sound like him.
 - **The method:** `research/jaron-method/METHOD.md` (his words, the steps, the output template). Give it to a crew seat with
   `python tools/team_ask.py <seat> <prompt_file> <out_file> --method`: this puts METHOD.md plus the library's best-matching

@@ -36,7 +36,7 @@ The baseline follows Epic's [path tracer][ue-path] and [rendering support tables
 | E-R13 Bloom, glare, lens and grading effects | Post process | Post process | Compositor | + passes | MISSING | [src/post.wgsl][post] only denoises and tone maps. Add an ordered effects/compositor graph with bypass and linear-light handling. |
 | E-R14 Render layers, AOVs and object masks | Movie/render passes | Render/custom passes | Layers/Cryptomatte | Render targets/+ | PARTIAL | [src/render.js][render] has internal albedo/normal buffers and raw accumulation readback. Add exported depth, motion, IDs, light groups and compositing passes. |
 | E-R15 Images and animation export | Movie Render Queue | + Recorder | Render output | Capture/+ encode | PARTIAL | [tools/render.mjs][still], PNG; [tools/clip.mjs][clip], PNG frames and ffmpeg MP4. Add EXR, alpha, image sequences with metadata, HDR and selectable delivery codecs. |
-| E-R16 2D, sprites, text and vector overlays | UI/Paper2D | 2D/UI tools | Grease Pencil/text | Sprites/text/+ | PARTIAL | [src/necklace-overlay.js][overlay] draws history overlays. Add general sprites, text, vector shapes, 2D animation and resolution-independent composition. |
+| E-R16 2D, sprites, text and vector overlays | UI/Paper2D | 2D/UI tools | Grease Pencil/text | Sprites/text/+ | PARTIAL | [src/trails-overlay.js][overlay] draws event-log trail overlays. Add general sprites, text, vector shapes, 2D animation and resolution-independent composition. |
 
 ## Materials and lighting
 
@@ -206,7 +206,7 @@ These are **our distinctive combination and direction**, not unsupported claims 
 
 | Capability | State | Evidence and direction |
 |---|---|---|
-| Ask a drop where it came from and what happened | HAVE | [src/history.js][history], story/stateAt/eventsBetween; [web/necklace.html][necklace]; [mcp/server.mjs][mcp]. Keep the link between a picture and the events that produced it. |
+| Ask a drop where it came from and what happened | HAVE | [src/history.js][history], eventsFor/stateAt/eventsBetween; [web/trails.html][trails]; [mcp/server.mjs][mcp]. Keep the link between a picture and the events that produced it. |
 | Explain flow changes and wet ground with recorded numbers | HAVE | [src/history.js][history], whyFlow/sandAt/sandPoint; [src/stats.js][stats]. Explanations describe the model and sampled record, not proof of what real water must do. |
 | History for every system, with explicit coverage | PARTIAL | [src/history.js][history] samples selected free particles; [src/scene.js][scene] enables history on the GPU container path. Add solids, animation, audio and vision; declare sample rates, precision, unrecorded regions and dropped events. |
 | Seen, rebuilt, patched and made labels that follow objects | PARTIAL | Outside-engine seed: [lab/bedroom-unified/history.js][vision]. It records these bases and separate actor/cause links. [tools/anything-writer.mjs][writer] reports asset/procedural/skipped sources, but engine scenes do not yet share the vision labels. |
@@ -315,11 +315,11 @@ Keep a trace from each row ID to its implementation, supported backends, usable 
 [camera]: ../../../Projects/hb-render/src/camera-path.js
 [procedural]: ../../../Projects/hb-render/src/procedural.js
 [assembler]: ../../../Projects/hb-render/src/assembler.js
-[overlay]: ../../../Projects/hb-render/src/necklace-overlay.js
+[overlay]: ../../../Projects/hb-render/src/trails-overlay.js
 [web]: ../../../Projects/hb-render/web/index.html
 [anything]: ../../../Projects/hb-render/web/anything.html
 [phone]: ../../../Projects/hb-render/web/phone-test.html
-[necklace]: ../../../Projects/hb-render/web/necklace.html
+[trails]: ../../../Projects/hb-render/web/trails.html
 [mcp]: ../../../Projects/hb-render/mcp/server.mjs
 [writer]: ../../../Projects/hb-render/tools/anything-writer.mjs
 [still]: ../../../Projects/hb-render/tools/render.mjs

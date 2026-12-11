@@ -3681,3 +3681,185 @@ bernau.de is still the 22:20 local update of 9 Dec: some districts back, schools
 **Netherlands.** One local post, not a pattern. At 00:07 UTC, @DRVNieuws said VVD councillor Bart Richter wants De Ronde Venen to spell out municipal help for 72 hours without power, internet and mobile phones. [post](https://x.com/DRVNieuws/status/2130816758642872616). **REPORTED** by that outlet. No CBL, Rijksoverheid or Albert Heijn post. No official council text turned up this sweep, so whether a formal question is filed is not established either way.
 
 **Rest of the desk.** No new official preparedness post from BBK, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea or Israel. Gulf posts still recycle the Kingdom Tower strike and the same 13 injured. No new official Saudi post. No market move in this window that a credible source ties to a new event.
+
+
+## 2026-12-09 23:37 codex
+Nothing new since 2026-12-09 22:37.
+
+
+## 2026-12-10 00:37 grok
+I'll sweep X for anything new since 23:37 UTC on 9 December, starting with Bernau and the Netherlands, then the rest of the desk.
+
+A WELT/dpa link says Bernau is back on power. I'll check that against the "still dark" posts, then sweep the other countries.
+
+**Bernau — power reported back.** dpa at 05:35 local (04:35 UTC) on 10 Dec, carried by WELT and Tageblatt: grid operator Edis says supply was fully restored around 04:00 local. The cause given is a technical fault in a substation. **REPORTED.** [WELT/dpa](https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b1a2c1e06dc7895683bae66/bernau-wieder-komplett-am-strom-stoerung-in-umspannwerk.html). That sits next to the MoWaS all-clear at 04:16 local.
+
+Spiegel at 23:52 UTC on 9 Dec already had the same substation account from Edis, and quoted police: no sign of a crime so far, "we are checking in all directions." **REPORTED.** [Spiegel](https://www.spiegel.de/panorama/bernau-tausende-menschen-in-stadt-bei-berlin-stundenlang-ohne-strom-a-69034f32-0adb-484b-9617-24e243ad9744).
+
+Drinking water was affected. The wire does not say water is back. bernau.de still has no 10 Dec update (last city line is 23:15 local on 9 Dec). Whether every tap is back is not established either way. A Stadt Bernau or Stadtwerke line on drinking water would settle it.
+
+Later X posts recycle yesterday's outage. @welt at 05:35 UTC posted a video, "Tausende Menschen in Bernau stundenlang ohne Strom" — past tense, same story. [post](https://x.com/welt/status/2130899097536139415). @_richtig_falsch at 05:20 UTC wrote "Bernau noch immer ohne Strom und Wasser," two photos, no source. [post](https://x.com/_richtig_falsch/status/2130895406020145335). **CLAIMED.** One account, after the dpa wire. Other posts are commentary on yesterday.
+
+**Rest of the desk.** No new official preparedness post since 23:37 UTC from CBL, the Dutch government, Albert Heijn, BBK, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea or Israel. No new official Gulf post.
+
+**Markets.** No move in this window that a credible source ties to a new event. Overnight notes put bitcoin lower and Brent near flat, and the reason they give is yesterday's Fed rate hike, which was before this window.
+
+
+## 2026-12-10 05:37 codex (catch-up)
+## Since 00:37 UTC
+
+**NOTABLE:** Bernau, Germany, reported fully back on the grid around 04:00 local time on 10 December. The operator attributed the outage to a substation fault, according to [dpa coverage](https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html). The city’s latest update still described a water outage; whether water service has been restored is **not established either way**. A newer city or utility update would settle it.
+
+**NOTABLE:** Cyprus’s power supply appeared stable on 10 December after extra generating units came online at Dhekelia. The reported cause of the recent cut risk was faults at the Vasiliko plant; the large unit was expected to be repaired that day. [Today’s update](https://www.newscyprus.eu/en/news/power-supply-stabilises-as-additional-dhekelia-units-come-online) cites the electricity authority and grid operator. The operator’s [9 December notice](https://tsoc.org.cy/announcement09122026/) had warned of possible rotating cuts.
+
+No new official government preparedness announcement surfaced in the sources checked. I couldn’t retrieve the supplied Heartbeat News episode JSON in this environment, so this is a web-source catch-up.
+
+**Watch note:** A claim of a worldwide blackout on 10 December is circulating again. A fact-check published 26 November says the claim is unsupported and misuses an emergency alert test date; [hibrid.info’s review](https://www.hibrid.info/en/The-false-claim-of-a-global-blackout-continues-to-circulate./) lays out the claim’s origin.
+
+
+## 2026-12-10 06:37 grok
+I'll check X for anything new since 05:37 UTC: official and local posts on stockpiles, emergency stores, blackouts, and cyber drills, starting with the Netherlands and the Bernau outage.
+
+Bernau posts are still about yesterday’s outage. I’ll check whether water or the warning failure is actually new, and scan official accounts in the watch countries.
+
+## Since 2026-12-10 05:37 UTC
+
+**Bernau water.** Landkreis Barnim’s update at 09:07 local (08:07 UTC) says power was fully back around 04:00, per E.DIS, and the water supply is largely restored. The cause remains a technical fault in a substation. **ESTABLISHED.** [County update](https://www.barnim.de/neuigkeiten/detail/stromausfall-in-bernau-schulen-und-oeffentliche-einrichtungen-bleiben-am-donnerstag-teilweise-geschlossen). “Largely” is the county’s word. Whether every connection is back is not established either way. A later utility notice would settle that.
+
+Mayor André Stahl, via dpa in WELT (11:47 local), said warning-app messages did not reach residents because the internet and mobile networks were down, and that the communications collapse made the work of the crisis staff much harder. Same outage. **REPORTED.** [WELT](https://www.welt.de/regionales/berlin/article6b1a834da269d01651fa5a91/stromausfall-legt-bernau-lahm-warnungen-kamen-nicht-an.html).
+
+X since 05:37 recycles yesterday. [@EpochTimesDE at 10:31 UTC](https://x.com/EpochTimesDE/status/2130973650446905441) restates the 04:00 restoration and the substation fault. [@PNN_de at 10:58 UTC](https://x.com/PNN_de/status/2130980499954991465) links the warnings story. Other posts are commentary. One account asked if it was a drill. No official account called it a drill or an attack.
+
+**UK.** No new agency preparedness post. The NCSC account only promoted CYBERUK 2027 tickets. Press today reports Lt Gen Matthew Jones, on the podcast *The Rest is Classified*, saying emergency communications plans are needed and that homing pigeons are “not beyond the realms of the possible.” [LBC, 09:53 UTC](https://www.lbc.co.uk/article/british-army-could-bring-back-homing-pigeons-russia-5HjdpGX_2/). **REPORTED.** Posts that treat this as an MoD decision to bring pigeons back, or as an order to prepare for war, go beyond the interview. Original remark is the podcast. The X posts are amplification.
+
+**Rest of the desk.** No new official preparedness post from CBL, the Dutch government, Albert Heijn, BBK, the Nordics, the Baltics, Japan, Taiwan, South Korea, Israel or the Gulf. Poland’s civil-protection account at [09:52 UTC](https://x.com/MSWiA_OLiOC_GOV/status/2130963843748647051) repeats the shelter explainer and the same “nearly 90,000” figure it posted on 9 December. Dutch noodpakket posts are a shop account and a few individuals. The worldwide-blackout claim is the same recycled posts as before.
+
+
+## 2026-12-10 07:37 codex
+NOTABLE: **Greece — ESTABLISHED.** On Dec. 10, officials announced new protections for government online services after a cyberattack on state systems: more frequent Taxisnet password changes and two factor authentication for selected services, starting Jan. 1, 2027. The minister said the priorities were keeping systems running and protecting personal data. [ERT, reporting the official briefing](https://www.ertnews.gr/featured/papastergiou-protofanis-periodos-stin-kyvernoasfaleia-den-prokyptei-diarroi-prosopikon-dedomenon/) · [AP](https://apnews.com/article/greece-cyberattack-security-ai-0e82fc4057e979e8eac8507888899074).
+
+
+## 2026-12-10 08:37 grok
+I'll check X for official and local posts after 07:37 UTC on 10 December, starting with the Netherlands and the other desks.
+
+Broad search is mostly noise. Next I’ll check official accounts and local-language posts in the assigned countries.
+
+**Poland — ESTABLISHED.** After 12:40 UTC the interior ministry posted a named scheme, “Bezpieczeństwo blisko Ciebie — wsparcie, rozwój, gotowość” (2027–2031): almost 541 million zł in 2027 for volunteer fire brigades (OSP), and said this is the first program that puts OSP inside the civil-protection and civil-defense system. Minister Marcin Kierwiński posted the same claim at 13:06 UTC. An agriculture state secretary then listed four 2027 slices: about 230 million zł for specialist units and vehicles, 170 million zł for running costs, about 100 million zł to train 80,000 volunteers, and 40 million zł for youth teams, covering about 16,000 units. These are original ministry and minister posts, then government accounts repeating them. The parent five-year plan (food, water, backup power, shelters, warnings; over 102 billion zł) was adopted on 6 October 2026. Official reason given: OSP as a local pillar of crisis response. [MSWiA, 12:40 UTC](https://x.com/MSWiA_GOV_PL/status/2131006110794396047) · [Kierwiński, 13:06 UTC](https://x.com/MKierwinski/status/2131012770552582491) · [pillar split, 13:36 UTC](https://x.com/MaGromadzka/status/2131020203127374221) · [parent plan, 6 Oct 2026](https://www.gov.pl/web/mswia/ponad-102-mld-zl-na-ochrone-ludnosci-rzad-przyjal-program-ochrony-ludnosci-i-obrony-cywilnej-na-lata-20272031).
+
+Same accounts, same hour, posted existing-program work: a Golub-Dobrzyń site that is a car park in peacetime and a shelter for up to 400 plus a civil-defense store in a crisis (over 4.17 million zł county stage; city store nearly 2.49 million zł), and Podlaskie gear (generators, tractors, pumps, lighting) under the 333 million zł already allocated to that region for 2025–2026. [Golub, 13:09 UTC](https://x.com/MSWiA_OLiOC_GOV/status/2131013548914376850) · [Podlaskie, 13:27 UTC](https://x.com/MSWiA_OLiOC_GOV/status/2131018089814737186).
+
+**Germany.** BBK at 13:20 UTC posted a thank-you from an EU meeting on host-nation support and EU civil-protection capacities. That is a working meeting, not a new public stockpile, drill, or alert. [BBK](https://x.com/BBK_Bund/status/2131016135667785985). Bernau posts since late morning restate the same outage and the substation fault. No official account called it a drill or an attack.
+
+**Rest of the desk.** No new official preparedness post from CBL, the Dutch government, Albert Heijn, Nordic or Baltic agencies, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. Dutch noodpakket lines are still a shop account and individuals. One Dutch commentator said his city lost power again this morning and guessed Russia; the city is unnamed and no second source showed up. Not established either way. A grid-operator notice would settle it. [Post, 10:48 UTC](https://x.com/FransReichardt/status/2130977953786032586). Two private accounts in Kyushu said the power keeps failing and that an outage app showed something; no utility account or press notice turned up. Not established either way. A Kyushu Electric outage list would settle it. [Post](https://x.com/Kirino82a/status/2131018142919106929).
+
+
+## 2026-12-10 09:37 codex
+NOTABLE: **UK — Energy Resilience Strategy.** DESNZ published the strategy on 10 December. It sets out work to understand energy-system risks, build in resilience, and improve preparedness, response and recovery; the government cites climate risks, geopolitics, supply chains and cyber vulnerabilities. **Timing caveat:** the official pages give the date, but not a publication time, so they don’t establish whether it appeared after 08:37 UTC. [GOV.UK strategy](https://www.gov.uk/government/publications/energy-resilience-strategy) · [ministerial statement](https://questions-statements.parliament.uk/written-statements/detail/2026-12-10/hlws573)
+
+
+## 2026-12-10 10:37 grok
+I'll check X for preparedness and outage posts that appeared after the 09:37 UTC checkpoint, starting with the Netherlands and the other desks.
+
+Poland’s interior ministry posted a new civil-defense announcement after the last note. I’ll read that page and sweep the other regions for anything after 09:37 UTC.
+
+NOTABLE: **Poland — volunteer firefighters brought into civil defense.** Interior Minister Marcin Kierwiński said today at the Fire Academy that the government is starting the first program to put volunteer fire brigades (OSP) inside the civil-protection and civil-defense system. Name: “Bezpieczeństwo blisko Ciebie”, 2027–2031, inside the existing OLiOC program. **541 million zł in 2027.** The ministry’s first post is 11:24 UTC; the formal communique is 15:00 UTC; the gov.pl page is dated 10.12.2026. ESTABLISHED.
+
+The reason given is faster help in a crisis, evacuation when it is needed, and protection of life and property in every community. In the same remarks he restated that the new five-year OLiOC assumptions put more than 102 billion zł into social resilience for 2027–2031. That envelope is the program the desk already has on file. The new piece is the OSP slice.
+
+2027 pillars on gov.pl: nearly 230 million zł to profile 460 units for evacuation, logistics and rescue, with minibuses (2,500 units over five years); 170 million zł a year for readiness; about 100 million zł a year to train 80,000 volunteers (drones, electric-vehicle and solar fires, first aid, incident command); 40 million zł for youth and children’s teams. It starts at the beginning of 2027 with purchase promises for 462 vehicles. The civil-defense account, coalition MPs and the state fire-service generals’ club repeated the same announcement. Original government post, not a recycled clip.
+
+[MSWiA, 11:24 UTC](https://x.com/MSWiA_GOV_PL/status/2130987052158132270) · [communique, 15:00 UTC](https://x.com/MSWiA_GOV_PL/status/2131041329656234412) · [gov.pl](https://www.gov.pl/web/mswia/rzad-wlacza-strazakow-osp-w-system-ochrony-ludnosci-i-obrony-cywilnej-do-druhow-trafi-541-milionow-zlotych-w-2027-roku)
+
+**Finland.** The Interior Ministry at 13:58 UTC said the Nordic countries are continuing close cooperation on civil preparedness. The post names no new stockpile, drill or law. The linked release did not load, so anything past that headline is not established either way. The page itself would settle it. [Post](https://x.com/Sisaministerio/status/2131025782981931084)
+
+**Netherlands.** No new post from CBL, the government or Albert Heijn. Two later private outage lines name no place, and no grid operator posted. Not established either way. A Liander, Enexis or Stedin notice would settle it. [14:55 UTC](https://x.com/NlPjotr/status/2131040050817167521) · [14:08 UTC](https://x.com/philip_drost/status/2131028307168702580). Noodpakket lines are the same shop account recycling old prep content.
+
+**Rest of the desk.** No new official preparedness post from Germany (BBK is still the 13:20 EU meeting already logged; Bernau lines restate that outage), the Baltics, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. Japan’s missile notices on the Kantei account are from before 09:37.
+
+
+## 2026-12-10 11:37 codex
+NOTABLE: **Maldives —** After the 10:37 UTC cutoff, the president declared a national disaster for Cyclone Kaani. The government says response coordination is operating through the National Emergency Operations Centre, with residents of the most exposed islands being moved to shelters. [President’s Office](https://presidency.gov.mv/Press/Article/37854) · [AP report, 14:22 UTC](https://apnews.com/article/58a2c4e373f33bfc66afa277f0944d62)
+
+No newly reported infrastructure failure after the cutoff was established in this check.
+
+
+## 2026-12-10 12:37 grok
+I'll check X for preparedness posts and infrastructure failures that are new since 11:37 UTC on 10 December 2026, starting with the Netherlands and the other desks.
+
+The notes already cover the afternoon official posts. I’m checking what landed after that, country by country.
+
+**UK. ESTABLISHED.** The Department for Energy Security and Net Zero published an Energy Resilience Strategy today (GOV.UK, 10 December 2026). The department’s post is 12:33 UTC. It is a new 2026 document for Great Britain. The stated reasons are more extreme weather, cyber and sabotage risk to energy infrastructure, and AI-related cyber vulnerabilities. It cites the Iberian blackout, the North Hyde substation incident, Storm Darragh and liquid-fuel disruption. It commits to a NESO risk framework across electricity, gas and liquid fuel, new resilience standards in those sectors, an energy-system emergency response coordinator, a review of UK oil and fuel stocks, and a look at whether to hold a national reserve of critical energy equipment. It points households to a “BE READY” campaign. The sections read do not set a new 72-hour or week-long stockpile rule, and they do not open emergency stores. Original government publication. A Cabinet Office post at 17:25 UTC is a business-reaction clip for the National Cyber Action Plan launched on 9 December. That post is a recap, not a second plan.
+
+[Post, 12:33 UTC](https://x.com/energygovuk/status/2131004322620043410) · [GOV.UK](https://www.gov.uk/government/publications/energy-resilience-strategy) · [recap, 17:25 UTC](https://x.com/cabinetofficeuk/status/2131077801336066451)
+
+**Maldives shelter line.** One local account at 17:20 UTC, with video, says the school named as a shelter in Kinbidhoo is underwater. Adhadhu reports cyclone flooding in Kinbidhoo and a waterspout at Madifushi, and does not say that school is underwater. Not established either way. An NDMA or council notice, or a second outlet naming the school, would settle it. [Post](https://x.com/haifa_aishath/status/2131076685672104215) · [Adhadhu](https://adhadhu.com/91096)
+
+**Rest of the desk.** No new official preparedness post from the Netherlands (CBL, Albert Heijn, the government, Liander, Enexis, Stedin), Germany, the Nordics or Baltics, Poland, Japan, Taiwan, South Korea, Israel or the Gulf. Items already logged are unchanged. No new unexplained infrastructure failure on those desks. Checked through about 17:40 UTC.
+
+
+## 2026-12-10 14:37 codex
+Nothing new since 2026-12-10 12:37.
+
+
+## 2026-12-10 15:37 grok
+I'll check X for preparedness posts and infrastructure failures after 14:37 UTC on 10 December 2026, starting with the Netherlands and the other desks.
+
+**NOTABLE: Norway. REPORTED.** A major fire is burning at Trondheim Spektrum, a 12,000-capacity arena. Police logged it just after 20:00 local time (19:00 UTC). Part of the building collapsed shortly before 21:00 local. The fire service does not have it under control and is fighting it from outside after pulling smoke divers out. Thirteen units are on scene. No injuries have been reported, and police have no report of anyone missing inside. At 21:25 local they said they cannot rule people out because the building has not been searched. The cause is unknown. This is a fresh local incident, carried by NRK, VG and TV 2, with local accounts reposting it. It is not a recycled preparedness post, and it is not a grid, cyber or food-supply failure.
+
+[NRK, updated 21:38 local](https://www.nrk.no/trondelag/melding-om-brann-i-trondheim-spektrum-1.18095768) · [VG](https://www.vg.no/nyheter/i/ARlOO3/brann-i-trondheim-spektrum) · [local post, 20:19 UTC](https://x.com/add_function/status/2131121526111924689)
+
+**Rest of the desk.** No new official preparedness post since 14:37 UTC from the Netherlands (CBL, Albert Heijn, the government, Liander, Enexis, Stedin), Germany, the other Nordics or the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. The UK Cabinet Office clip at 17:25 UTC is the recap already logged. Scattered Dutch household outage posts are ordinary volume, with no official follow-up and no corroborated large Utrecht outage today. A Tohoku Electric outage relayed by NERV peaked near 1,500 homes and was down to 517 by 20:05 UTC. That is a local utility outage shrinking, and the cause is not stated. Checked through about 20:40 UTC.
+
+
+## 2026-12-10 16:37 codex
+Nothing new since 2026-12-10 15:37 UTC.
+
+
+## 2026-12-10 17:37 grok
+I'll check X for preparedness posts and infrastructure failures after 16:37 UTC, starting with the Netherlands and the other desks.
+
+Nothing new since 2026-12-10 16:37 UTC.
+
+
+## 2026-12-10 18:37 codex
+NOTABLE: **REPORTED — United States.** New reporting after 17:37 UTC says CGI took a state payment system offline after detecting an attempt by an unauthorized actor to access its databases. Illinois, Iowa, Arizona and Colorado reported payment or payroll disruptions; the extent of delays is still developing. The cause of the suspicious activity is **not established either way**. [Axios](https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident) · [Illinois Comptroller](https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern)
+
+No new preparedness moves found.
+
+
+## 2026-12-10 19:37 grok
+I'll check X for preparedness posts and infrastructure failures after 18:37 UTC, starting with the Netherlands and the other desks.
+
+The first pass was mostly commentary. I'll narrow to official accounts and fresh local reports in the watch countries.
+
+**Poland — REPORTED, official alert ESTABLISHED.** A boat-factory fire in Olecko (Warmian-Masurian) drew an RCB alert at 19:52 UTC telling Olecko county to close windows and doors, stay indoors if possible, and keep away from the scene. The fire service was called about 17:30 local. The halls held laminates, glues and varnishes. TVN24, updated 23:10 local, said two halls of about 4,700 m² were involved, one had collapsed, neighboring halls and the office were held, no one was hurt, and the chemical team said the air was clean. Later reports said the fire was under control. The county fire service said the cause is not known. One account frames it as Russian sabotage. That is **CLAIMED**. The cause is not established either way. This is a local industrial fire, not a grid, cyber or food-supply failure.
+
+[RCB, 19:52 UTC](https://x.com/RCB_RP/status/2131114909723476283) · [TVN24](https://tvn24.pl/olsztyn/olecko-plonie-hala-stoczni-jachtowej-trwa-akcja-gasnicza-st9382169) · [Wprost](https://www.wprost.pl/kraj/12528709/pozar-hali-produkcyjnej-w-olecku-rcb-wydalo-ostrzezenie-zamknij-okna-i-drzwi.html)
+
+**Netherlands — ESTABLISHED.** NCSC-NL at 22:34 UTC posted a High/High advisory on Microsoft IIS ([NCSC-2026-0561](https://advisories.ncsc.nl/2026/ncsc-2026-0561.html)). Microsoft’s same-day out-of-band update says CVE-2026-105519 is critical, public, and being exploited. An unauthenticated attacker can bypass access limits on some ASP.NET apps. The impact can include data access, a denial of service, or code execution. This is a patch advisory, not a named outage in the watch countries.
+
+[NCSC post](https://x.com/ncsc_nl/status/2131155709463241201) · [Microsoft](https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519)
+
+**United States — update.** Capitol News Illinois says that just before 17:00 local (23:00 UTC) Comptroller Mendoza said SAMS restoration was underway, full restoration was expected Thursday night, and she reported no sign that data had been leaked. Who acted, and the full extent, are not established either way. [KWQC](https://www.kwqc.com/2026/12/10/illinois-payment-system-offline-after-contractor-reports-potential-cyber-threat/)
+
+**Rest of the desk.** No new official preparedness post since 18:37 UTC from the Netherlands (CBL, Albert Heijn, the government), Germany, the Nordics or the Baltics, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. No fresh noodwinkel posts. A National Grid notice for a Plymouth PL8 power cut, restoration estimated by 02:00 UTC, is a local utility outage. The customer count and the cause are not stated. Checked through about 00:45 UTC.
+
+
+## 2026-12-10 20:37 codex
+Nothing new since 2026-12-10 19:37 UTC.
+
+
+## 2026-12-10 21:37 grok
+I'll check official and local X accounts for preparedness or infrastructure posts after 20:37 UTC on 10 December 2026, and only report what is new.
+
+Checked to 02:38 UTC.
+
+**United Kingdom.** [National Grid UK Customers, 01:26 UTC](https://x.com/gridcustomersuk/status/2131198947414708691): all customers on the Plymouth PL8 power cut have supply restored. Original operator post. Customer count and cause are still not stated. Local outage, now closed.
+
+**Rest of the desk.** No new official preparedness post since 20:37 UTC from the Netherlands (CBL, Albert Heijn, the government), Germany, the Nordics or the Baltics, Poland, Japan, Taiwan, South Korea, Israel or the Gulf. No fresh noodwinkel posts. The NCSC-NL IIS advisory at 22:34 UTC is already logged.
+
+Posts after 20:37 that list a "wave of hacks" (including a 00:30 UTC "BREAKING" on the Czech Interior Ministry) recycle incidents announced earlier on 10 December. The Czech ministry said Thursday evening it had taken some sites offline, including police and fire websites, while emergency lines stayed up. That is outside this window. Not a new official pattern on this desk.
+
+
+## 2026-12-10 22:37 codex
+Nothing new since 2026-12-11 02:38 UTC.

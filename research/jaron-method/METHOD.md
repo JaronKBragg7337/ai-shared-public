@@ -81,8 +81,56 @@ typically design things by looping things together."
 From 11/30: "I naturally do these things for even normal day to day things and idek why ... it's definitely my brains
 favorite thing to do."
 
+From 12/10/2026 (8:52 AM), the fullest telling so far, with two parts the earlier ones didn't have: (1) he swaps in
+look-alikes from anywhere in the world "just to know what's possible even if it wasn't useful"; (2) the TEAM'S failure
+mode: "I'd even use things that would be close to that that would resemble that about other things in the world that
+could swap in that place just to know what's possible even if it wasn't useful. I do it anyways and then I'd start
+structuring this new system with all these puzzle pieces even ones that aren't even a part of the system... when it
+comes to the team trying to replicate that and they see my ideas they still take the whole ideas and they don't dissect
+the same way I dissected... when we're making the HB render [engine] I feel like the necklace and it story got carried
+over too much. There was just small principles that I think could've been useful. I'm more of used as an analogy rather
+than let's use this whole thing." Also: some pieces "would conflict with it or would overshine so much that advancing
+later would be hard."
+
 **Two modes, one process** (ChatGPT's read, which he kept): *investigation* rebuilds what you don't know (the garage);
 *invention* builds what doesn't exist yet (the libraries note). The steps are the same.
+
+### Where the sparks come from: how he wanders (12/10/2026, ChatGPT + Jaron)
+ChatGPT: "We've been studying the products of your thinking more than the origins of your thinking... We've been teaching
+the team how you build. Perhaps we also need to understand how you wander." Jaron: when a build is running, or he needs to
+wonder, or doesn't want to sit in one spot, "my brain loses focus for a second and then I'm scrolling on social media or
+I'm on Perplexity and I'm in the new section... X is one of the new things now... it's about finding what is Jaron
+currently using as an information source, what is keeping him occupied when he's not building."
+- **The loop:** inputs (social media, news/research, the physical world, AI talks, past knowledge, random curiosity),
+  then attention (something catches), then question, dissect, compare across systems and layers, then new knowledge,
+  new questions, or a new creation, which feeds back in.
+- **The piezo trail (ChatGPT's recovered checkpoints, Jaron's 2025 chats):**
+  - The spark: Japan's sidewalks that make power from footsteps (date unknown).
+  - May 11, 2025: piezo in the SYL Lava Core.
+  - May 13-21: granite, quartz, copper, vibration, gravity, pressure, heat.
+  - May 26: Perplexity on tourmaline.
+  - May 30: DeepSeek on batteries, then resonance.
+  - June 3: Mentos + Coca-Cola pressure, then piezo + TEG + PV together.
+  - June 24: crystal geometry.
+  - June 29: piezo in homes, for power AND movement sensing.
+  - July 13: nickel-titanium, RF harvesting, Morse code.
+- **What the sidewalk gave him (capabilities, not the sidewalk):**
+  - pressure as an input
+  - ordinary activity as a resource
+  - old infrastructure doing a second job
+  - movement making information, not just power
+  - parts spread through a space
+  "You didn't have to build a sidewalk to use what you learned from one."
+- **Care (ChatGPT):** don't monitor every moment or turn every curiosity into work, because that kills the freedom that
+  makes it useful. Keeping some discovery paths, by choice, can show patterns the project histories miss.
+- Originals: `originals/2026-12-10-wander/` (24 screenshots).
+- **Second trail, same evening (ChatGPT's relay, 12/10 11 PM):** a fun fact (Japan's 1,000-year-old Shinise businesses).
+  - He saw his own principles in it, then corrected the AI's too-recent framing ("long before heartbeat too").
+  - He supplied LoopLedger, which led to his libraries note: use the institution that already exists.
+  - He corrected a second reading (it's not the monument that survives, it's history, memory and knowledge).
+  - It ended on respect for the next generation.
+  - The pattern: compare across unrelated systems, pull out the piece that travels, and correct the AI along the way.
+    Principle P-0216.
 
 ---
 
@@ -221,6 +269,13 @@ heat melts the panel snow" only stands if the host throws off tens of watts. The
 one not so locked down on what it is cause if you do then you make a box."
 - C takes chosen **capabilities** from A and B, not their **identity**. Pull the useful capability out; don't import a whole
   architecture (P-0188, "extract, don't merge" means exactly this: his "merge" is merging the chosen pieces into a new C).
+- **His words for it, 12/10/2026:** "Some things only need pieces of it with a new thing. Not the whole thing because then
+  that whole thing may carry so much weight it adds fog to what something can become so really it's adding the spicy
+  things. What is in this that was unique or typically not seen, but it could solve something else because of how it's
+  done." The question to ask of every old idea: what did it do that's rarely seen, and what else could that solve?
+- **Analogy, not core (12/10):** a past story, book or project used to explain a new build stays an analogy. Named example:
+  the HB Render engine took the whole Necklace (name, a life story for every particle, the viewer). The spicy piece was
+  only "moving things log what happened to them and why." Template: `projects/strategy/BRIEF-TEMPLATE.md`.
 - C is open: it can take in a piece from a System D later without being rebuilt. "Build general, not boxes" (P-0009). His
   Framing Lens rule fits here: "Defaults are not limits" (M-0049).
 - Real designs of his usually loop three or four principles together (P-0041). Show how C's pieces loop: which output feeds

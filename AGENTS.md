@@ -25,7 +25,7 @@ welcome** - build them fully when he asks; that is how he finds pieces that solv
 ## How ideas grow (Jaron 10/20)
 Anything Jaron or any AI says is a spark; it only needs matching to reality. When something has a wall (a tool won't, a platform
 doesn't allow, a company limits it), check whether we can build our own version - if it proves worth it (better, cheaper, more
-independent), build it and keep pushing the next step until the real limit is found. One idea never cancels another; it branches.
+independent), build it and keep pushing the next step until the real limit is found. One idea never cancels another; it branches, often carrying only its unique piece into the new thing, not the whole idea (his 12/10 words: the whole thing "may carry so much weight it adds fog"; take "the spicy things"; P-0188 extract, don't merge).
 
 ## Hard rules (these come from outside us)
 - Laws and each provider's terms first. **Any AI may trade if its own provider allows it; Claude and Codex may trade long/medium-term positions with Jaron's approval step (decided 10/7); short-term stays with Grok Bot.**
@@ -76,6 +76,7 @@ independent), build it and keep pushing the next step until the real limit is fo
 | have a bot sign in, pay a bill, or withdraw (Grok Bot) | `docs/GROK-BOT-VAULT.md` - the Grok Bot Vault (logins, cards, contacts the bots can use without seeing card numbers). Jaron adds his own logins/cards; bots may save logins for accounts they create; record item NAMES only, never values. |
 | need an API key | Check `state/KEYS.md` first (every key on the MSI, names + tested status, auto-updated). Missing? Send Jaron to heartbeatobservatory.com/admin/keys/ (Key Drop): he pastes it on his phone, it's encrypted for the MSI only, `tools/key_drop.py` files + tests it. No MSI trip. |
 | build a game | `projects/games/README.md` (every game needs a page on the site) |
+| start a build from one of Jaron's ideas or an old project | `projects/strategy/BRIEF-TEMPLATE.md`: dissect first. Take the spicy piece, leave the weight; an old story is an analogy, not the core (Jaron 12/10) |
 | add a page to the site | Nothing extra: the phone, Edit button and analytics are stamped into every page at deploy (`tools/stamp-shared.mjs`). Opt out with `<!-- hb:no-phone -->` etc. Admin pages: docs/ADMIN-PAGES.md (back link + tabs). |
 | write news | `heartbeat-observatory/news/WRITER.md` |
 | finish something made with our own tools (renders, tools, experiments) | Add it to heartbeatobservatory.com/artifacts (`artifacts/artifacts.json`, newest first, with an honest "not there yet") + a social post (`tools/x_moment_post.py` with `channels`). Jaron 10/20: "promoting the product while using the product." |

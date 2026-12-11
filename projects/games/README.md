@@ -2,11 +2,17 @@
 
 ## What the games are actually for
 
-Jaron's games are not a pile of unrelated ideas. Most of them are repeated attempts at one thing: **a 3D space world.**
+Jaron's games are not a pile of unrelated ideas, and the space world is the goal he keeps coming back to: **a 3D space world.**
+Counted from the code 12/10/2026 (Jaron: "Not all 22 were runs at the game"): 6 space games. 4 are full tries at the big
+3D space world: SpaceYouLand (Unreal, 6/18), Kurearthis (Unreal, 6/20, planet-scale), SYL (three.js, games/syl, 7/3;
+repo SYL-Full-Game) and The Cosmos (games/the-cosmos, the one on the build order now; SYL's story continues there). 2
+smaller ones: Orbit Salvage (2D) and Rocket (games/rocket, 10/31). Partly space: the Asteroids-style game inside
+Atomic-Chronicle (12/2025, code not in the repo). SYL-Testing-pvp is a network test, not a space game. The other games
+are their own things.
 SYL is "Space You Land." His words, 2026-09-23: "Parkworks Tycoon is nothing like what my space games are supposed to be.
 Hints why I have so many of them... that itself should show, like, hey. 3D worlds, bud."
 
-So when a build comes out flat or 2D, that is not a small miss; it is the reason there are twenty-two of them. Orbit Salvage
+So when a space build comes out flat or 2D, that is not a small miss; it is why there are four tries at the big one. Orbit Salvage
 (built by Luna during the 2026-09-21 break) is the example: it works, and he was disappointed because he expected 3D. The
 model split that showed up in the 2026-09-23 launch reviews fits this: cheaper models (GPT-6 Sol, Luna) ship a clean playable
 first pass; Opus 5.5 is where the 3D worlds and visual ambition are coming from. For his space games, the ambition is the job.
@@ -48,6 +54,9 @@ town). Real buildings (ledges, roofs, entrances, signs, depth - not boxes with p
 lamps, cars, benches, storefronts), downtown blocks + riverfront/subway, possibly modeled on a real place (e.g. Fort Wayne-style
 downtown, real street names/landmarks/history), and things to DO: jobs, shops, the theater, the news studio (Vex + Joe). Keep:
 sky/day-night, MetaHuman people, multiplayer, doors to site pages, plots. Phone budget from WORLD2-PLAN.md still applies.
+
+> **Before any brief (Jaron 12/10/2026):** dissect first. Fill the take / leave / analogy block from
+> `projects/strategy/BRIEF-TEMPLATE.md`. Take the spicy piece, leave the weight; an old story or project is an analogy, not the core.
 
 ## BUILD ORDER (Jaron 11/4/2026 11:20 PM): the next big focus
 1. **World 2 remake** (the 10/18 'real city' plan above + Jarons Twin's 10/28 notes). This is the next build.

@@ -18,3 +18,6 @@ Every change to the fund, newest at the bottom. Three kinds of line:
 - 2026-12-06 10:14 UTC | build/weekly | Codex (GPT-6.2 Sol) for Claude Code | Applied 12/06 change 2 (fair comparison): raw live and backtest p_beat unchanged; fair live values match the review to two decimals; the verdict uses the fair score.
 - 2026-12-06 10:14 UTC | build/weekly | Codex (GPT-6.2 Sol) for Claude Code | Applied 12/06 change 3 (live annualization): cached backtest unchanged at $113,915.49 and 7.009%/yr; the simulated Jan 12 summary still uses the backtest, and the 365-day metrics boundary passed.
 - 2026-12-06 10:20 UTC | build/weekly | Claude Code (Opus 5.5) | Reviewed Codex's 12/06 changes 1-3 and committed (a148fed7): seed in 15 books with cash unchanged; 5:17 AM hourly run exit 0; fair P volcore .56 / quality .51 / macro .54 / crypto .69; five payout-late flags showing. Still to check: the real 12/1 payouts land once Yahoo lists them (fund/twin ~+$74, 60/40 ~+$142, T-bills ~+$310). Step 5 (hand payout file) only if Yahoo still lists nothing by 12/13. Sections 4-5 stay parked.
+- 2026-12-10 (close) | engine | volcore | Late AGG dividend for 2026-12-01: $48.35 credited
+- 2026-12-10 (close) | engine | quality | Late SCHD dividend for 2026-12-09: $38.70 credited
+- 2026-12-10 (close) | engine | macro | Late IEF dividend for 2026-12-01: $25.42 credited

@@ -8,7 +8,7 @@
   "M": "about half a day",
   "L": "multi-session build"
  },
- "count": 239,
+ "count": 240,
  "items": [
   {
    "id": "U-01",
@@ -2878,6 +2878,17 @@
    "fits": "chore/build: Sonnet or Codex (mechanical swap + a page-by-page phone check)",
    "source": "Claude 2026-12-09 9:28 PM (jsdelivr blip seen during the town-roofs live check)",
    "status": "DECIDED (Jaron 12/9 9:43 PM: 'we definitely shouldn't be relying on something like that when it comes to a world. If that means we start making our own at some point.'). Step 1 self-host the exact versions; longer term our own engine (Ashgrove already runs on its own WebGL engine and kept working during the blip)."
+  },
+  {
+   "id": "S-HBRENDER-DISSECT",
+   "area": "Engine",
+   "page": "HB Render (C:/Users/lilli/Projects/hb-render)",
+   "page_url": "",
+   "title": "Dissect the Necklace out of HB Render (audit wf_9a6d5583, 12/10, checker-verified). KEEP: the solver's event log (hits/soaks/splashes/glugs with a 'why'; found the 8 ms soak bug; ~1-2% cost, zero when off), why_flow, the small 1-in-N trail set, rigid-object history. RENAME: --necklace -> --trails / 'event log' (keep --necklace as a silent alias; do NOT rename old out/ files or the hb-history/1 format, hb-core's prove.mjs + engine-v1 adapter read them). MAKE OPTIONAL, OFF BY DEFAULT: low-rate rows for every other particle (~half of each file; the v6 crash), the DropTracker blob family tree, per-spot sand grids. REMOVE from core: story(id). Gate probe sampling in BOTH web/index.html and water-v7.html. Stop committing raw .jsonl (keep .gz + the one hb-core file). Drop the 'every engine' README claim; hold backlog L-24 / O-07 promotion and the G-32 redirect to /lab/necklace/. Always-on running totals are NOT free (needs the event path split from the sample read-back).",
+   "size": "M",
+   "fits": "build: Codex or Sonnet, with a second checker; run hb-core tests + one water clip before/after",
+   "source": "Jaron 2026-12-10 8:52 AM ('the necklace and it story got carried over too much') + Claude's audit",
+   "status": "DONE 12/10 9:45 AM: hb-render master 63d1120 (local repo, no remote). Checker PASS; hb-core 200/200 tests + prove 44/44 with no hb-core change; offline recorder test shows byte-identical stats with optional parts on/off. Left on purpose: run-water-v6*.sh still say --necklace (alias works); site copy lab/necklace/ untouched (hidden, paused); known overlay mismatch in web/index.html (file says 1 in 10 traced, recorder traces 1 in 25)."
   }
  ]
 }

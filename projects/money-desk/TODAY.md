@@ -1,5 +1,5 @@
 # Money desk - today
-Wed 12/9/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Thu 12/10/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,14 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-09.md, 6 items, 6 new.
+- Newest: scout/2026-12-10.md, 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/9 Build with CMC: API Hackathon, Round 2 - $10,000 worth of prizes, and the page says they cannot be exchanged... - https://dorahacks.io/hackathon/coinmarketcap-api-202611/detail
-  - 12/11 Aevum Builder Challenge #1 - $1,500 in USDT. 1st $800, 2nd $500, 3rd $200. Participants also get a... - https://qday.io/builder-challenge
-  - 12/13 XMas Game Jam 2026 - A note at the top of the jam page and special Discord tags for... - https://itch.io/jam/xmas-game-jam-2026
-  - 12/14 Zama Developer Program Season 5: Confidential Gaming - 5,000 cUSDT. 1st 2,500, 2nd 1,500, 3rd 1,000, across up to 3 winners... - https://www.zama.org/post/zama-developer-program-mainnet-season-5-confidential-gaming
+  - 12/18 Gnome Tavern Hackathon - $40,000 paid in GNOT. Upfront: 1st $2,000, 2nd $1,000, and 14 Builder... - https://dorahacks.io/hackathon/gnome-tavern/detail
+  - 12/19 Cortensor Hackathon #5 - $1,150 proposed, paid in $COR. 1st $500, 2nd $300, 3rd $200, 4th... - https://dorahacks.io/hackathon/2418/detail
+  - 12/24 Terminal 3 Build+Scale Agent Micro Grant - A cash micro-grant pool of $1,800 for the top 2. The split is NOT... - https://dorahacks.io/hackathon/t3-build-scale-grant/detail
+  - 12/31 Cold Case Jam 2026 - No cash and no judging. A valid entry gets a Discord role, a listing... - https://itch.io/jam/cold-case-jam-2026
 
-## Skeptic read (DeepSeek, 2026-12-09 9:15 AM)
-- What earned: nothing yet, because the ledger shows zero confirmed outside money.
-- At its kill date: none, because the Ideas board has no ideas yet.
-- Fantasy: XMas Game Jam 2026; its stated reward is only a page note and Discord tags, not cash.
+## Skeptic read (DeepSeek, 2026-12-10 9:15 AM)
+- What earned: nothing yet - $0.00 confirmed outside money; Stripe is not live and no outside payments exist.
+- At its kill date: none - the Ideas board has no ideas, so no kill dates apply.
+- Fantasy: Cold Case Jam 2026 - no cash and no judging, only Discord role and listings.
