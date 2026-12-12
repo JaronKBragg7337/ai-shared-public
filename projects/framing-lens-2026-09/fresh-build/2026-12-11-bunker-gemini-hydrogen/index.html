@@ -1,0 +1,2918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>UNDERHOLD — Subterranean Survival &amp; Defense</title>
+  <style>
+    :root {
+      --bg: #0c0e14;
+      --panel: #151924;
+      --panel-2: #1c2231;
+      --border: #2c3549;
+      --text: #eef2f9;
+      --muted: #8e9ab3;
+      --amber: #f5a623;
+      --green: #4cd97b;
+      --blue: #46b2ff;
+      --cyan: #4deeea;
+      --red: #ff5768;
+      --purple: #b47cff;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      touch-action: none;
+    }
+    #app {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+    }
+    canvas#gameCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: grab;
+    }
+    canvas#gameCanvas:active {
+      cursor: grabbing;
+    }
+
+    /* Top HUD */
+    .hud-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: calc(var(--safe-top) + 6px) 10px 6px;
+      background: linear-gradient(180deg, rgba(10,12,18,0.94) 0%, rgba(10,12,18,0.75) 75%, rgba(10,12,18,0) 100%);
+      pointer-events: none;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hud-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      pointer-events: auto;
+    }
+    .res-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      flex: 1;
+    }
+    .res-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(21, 25, 36, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 12px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      white-space: nowrap;
+    }
+    .res-pill .rate {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .res-pill .rate.pos { color: var(--green); }
+    .res-pill .rate.neg { color: var(--red); }
+
+    .hud-actions {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(21, 25, 36, 0.92);
+      color: var(--text);
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .icon-btn:active { transform: scale(0.94); }
+    .icon-btn.active { border-color: var(--amber); color: var(--amber); }
+
+    /* Threat Bar */
+    .threat-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(21, 25, 36, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px 10px;
+      font-size: 11px;
+      pointer-events: auto;
+    }
+    .threat-track {
+      flex: 1;
+      height: 7px;
+      background: #0c0f17;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid #262e40;
+    }
+    .threat-fill {
+      height: 100%;
+      width: 10%;
+      background: linear-gradient(90deg, #f5a623, #ff5768);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+    .raid-alert-btn {
+      background: var(--red);
+      color: #fff;
+      border: none;
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      animation: pulse 1.2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.85; }
+    }
+
+    /* Bottom Action Bar */
+    .hud-bottom {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 8px 10px calc(var(--safe-bottom) + 8px);
+      background: linear-gradient(0deg, rgba(10,12,18,0.96) 0%, rgba(10,12,18,0.8) 75%, rgba(10,12,18,0) 100%);
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      z-index: 20;
+      pointer-events: none;
+    }
+    .nav-btn {
+      pointer-events: auto;
+      position: relative;
+      flex: 1;
+      max-width: 96px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 7px 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(21, 25, 36, 0.94);
+      color: var(--text);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.1s, border-color 0.15s;
+    }
+    .nav-btn:active { transform: scale(0.95); }
+    .nav-btn .ico { font-size: 17px; line-height: 1; }
+    .nav-btn.highlight { border-color: var(--amber); }
+    .badge {
+      position: absolute;
+      top: -5px;
+      right: -4px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--red);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--bg);
+    }
+
+    /* Raid HUD Overlay */
+    #raidHud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 25;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    #raidHud.active { display: flex; }
+    .raid-top {
+      padding: calc(var(--safe-top) + 8px) 12px 8px;
+      background: linear-gradient(180deg, rgba(14,10,18,0.95), rgba(14,10,18,0));
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: auto;
+    }
+    .raid-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .raid-stage-pill {
+      background: rgba(255, 87, 104, 0.2);
+      border: 1px solid var(--red);
+      color: #ff9aa5;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .raid-bottom {
+      padding: 10px 10px calc(var(--safe-bottom) + 10px);
+      background: linear-gradient(0deg, rgba(12,14,20,0.96), rgba(12,14,20,0.75) 80%, rgba(12,14,20,0));
+      pointer-events: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .deploy-tray {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .deploy-tray::-webkit-scrollbar { display: none; }
+    .deploy-card {
+      flex: 0 0 auto;
+      min-width: 84px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11px;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .deploy-card.selected {
+      border-color: var(--amber);
+      background: rgba(245, 166, 35, 0.16);
+    }
+    .deploy-card.disabled {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    /* Slide-up Bottom Sheet / Drawer */
+    .drawer-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(5, 7, 12, 0.62);
+      z-index: 40;
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: 100%;
+      max-width: 560px;
+      max-height: 82dvh;
+      background: var(--panel);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-radius: 20px 20px 0 0;
+      padding: 12px 14px calc(var(--safe-bottom) + 14px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow: hidden;
+      animation: slideUp 0.2s ease-out;
+    }
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .drawer-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .drawer-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .drawer-body {
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-right: 2px;
+    }
+
+    /* Cards & Controls inside Drawer */
+    .card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .card-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.1s, opacity 0.15s;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: var(--amber); color: #12141a; }
+    .btn-green { background: var(--green); color: #0b1610; }
+    .btn-blue { background: var(--blue); color: #08131d; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-ghost { background: #262e42; color: var(--text); border: 1px solid var(--border); }
+    .btn-sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.07);
+      color: var(--text);
+    }
+    .tag.good { background: rgba(76, 217, 123, 0.16); color: var(--green); }
+    .tag.warn { background: rgba(245, 166, 35, 0.16); color: var(--amber); }
+    .tag.bad { background: rgba(255, 87, 104, 0.18); color: #ff8e99; }
+    .tag.info { background: rgba(70, 178, 255, 0.16); color: var(--blue); }
+
+    .flow-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      background: rgba(12, 14, 20, 0.55);
+      padding: 6px 9px;
+      border-radius: 8px;
+      border: 1px solid #262e40;
+    }
+    .muted { color: var(--muted); font-size: 12px; }
+
+    /* Center Modal (Tutorial / Offline Catchup / Raid Summary) */
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 8, 13, 0.78);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 440px;
+      max-height: 85dvh;
+      overflow-y: auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    }
+    .modal h2 {
+      margin: 0;
+      font-size: 19px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .step-item {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    .step-ico {
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    /* Toast */
+    .toast-wrap {
+      position: absolute;
+      top: calc(var(--safe-top) + 86px);
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 70;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: none;
+      width: min(92vw, 380px);
+      align-items: center;
+    }
+    .toast {
+      background: rgba(21, 25, 36, 0.96);
+      border: 1px solid var(--amber);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+      animation: fadeToast 2.8s ease forwards;
+      text-align: center;
+    }
+    @keyframes fadeToast {
+      0% { opacity: 0; transform: translateY(-8px); }
+      10% { opacity: 1; transform: translateY(0); }
+      82% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Bunker Top HUD -->
+  <div id="bunkerHudTop" class="hud-top">
+    <div class="hud-row">
+      <div class="res-strip" id="resStrip"></div>
+      <div class="hud-actions">
+        <button class="icon-btn" id="btnSpeed" title="Game Speed">1x</button>
+        <button class="icon-btn" id="btnMute" title="Toggle Sound">🔊</button>
+        <button class="icon-btn" id="btnHelp" title="How to Play">?</button>
+      </div>
+    </div>
+    <div class="threat-bar-wrap" id="threatWrap">
+      <span>👽 Alien Threat</span>
+      <div class="threat-track"><div class="threat-fill" id="threatFill"></div></div>
+      <span id="threatPct" style="min-width:34px;text-align:right;font-weight:700;">0%</span>
+      <button class="raid-alert-btn" id="btnTriggerRaid" style="display:none;">DEFEND!</button>
+    </div>
+  </div>
+
+  <!-- Bunker Bottom Navigation -->
+  <div id="bunkerHudBottom" class="hud-bottom">
+    <button class="nav-btn" id="navCrew">
+      <span class="ico">👥</span>
+      <span>Crew</span>
+    </button>
+    <button class="nav-btn" id="navDoor">
+      <span class="ico">🚪</span>
+      <span>Door</span>
+      <span class="badge" id="doorBadge" style="display:none;">0</span>
+    </button>
+    <button class="nav-btn" id="navExpedition">
+      <span class="ico">🧭</span>
+      <span>Surface</span>
+      <span class="badge" id="expBadge" style="display:none;">!</span>
+    </button>
+    <button class="nav-btn" id="navArmory">
+      <span class="ico">🛠️</span>
+      <span>Gear</span>
+    </button>
+    <button class="nav-btn" id="navBots">
+      <span class="ico">🤖</span>
+      <span>AI Bots</span>
+    </button>
+  </div>
+
+  <!-- Raid HUD -->
+  <div id="raidHud">
+    <div class="raid-top">
+      <div class="raid-banner">
+        <span class="raid-stage-pill" id="raidStageLabel">SURFACE DEFENSE — 3/4 ARENA</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <span class="res-pill" id="raidGateHp">🛡️ Gate: 100%</span>
+          <button class="icon-btn" id="btnRaidMute">🔊</button>
+        </div>
+      </div>
+      <div class="threat-bar-wrap">
+        <span id="raidWaveLabel">Wave 1/3</span>
+        <div class="threat-track"><div class="threat-fill" id="raidProgressFill" style="background:linear-gradient(90deg,#46b2ff,#4cd97b);"></div></div>
+        <span id="raidEnemiesLeft">0 left</span>
+      </div>
+    </div>
+    <div class="raid-bottom">
+      <div id="raidHint" class="muted" style="text-align:center;">Tap a glowing pad on the battlefield to deploy defenses, crew, or AI bots.</div>
+      <div class="deploy-tray" id="deployTray"></div>
+    </div>
+  </div>
+
+  <!-- Slide-up Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop">
+    <div class="drawer">
+      <div class="drawer-header">
+        <div class="drawer-title" id="drawerTitle">Panel</div>
+        <button class="drawer-close" id="drawerClose">✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+  </div>
+
+  <!-- Center Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-wrap" id="toastWrap"></div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  /* =========================================================
+     1. AUDIO SYNTHESIS (Web Audio API, no external files)
+     ========================================================= */
+  const AudioFX = {
+    ctx: null,
+    muted: false,
+    init() {
+      if (!this.ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) this.ctx = new AC();
+      }
+      if (this.ctx && this.ctx.state === 'suspended') {
+        this.ctx.resume().catch(() => {});
+      }
+    },
+    play(type) {
+      if (this.muted) return;
+      this.init();
+      if (!this.ctx) return;
+      const now = this.ctx.currentTime;
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      osc.connect(gain);
+      gain.connect(this.ctx.destination);
+
+      if (type === 'tap') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(320, now + 0.06);
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+        osc.start(now); osc.stop(now + 0.06);
+      } else if (type === 'build') {
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(160, now);
+        osc.frequency.exponentialRampToValueAtTime(340, now + 0.14);
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+        osc.start(now); osc.stop(now + 0.16);
+      } else if (type === 'dig') {
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(110, now);
+        osc.frequency.exponentialRampToValueAtTime(55, now + 0.18);
+        gain.gain.setValueAtTime(0.12, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+        osc.start(now); osc.stop(now + 0.18);
+      } else if (type === 'laser') {
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(760, now);
+        osc.frequency.exponentialRampToValueAtTime(180, now + 0.09);
+        gain.gain.setValueAtTime(0.05, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        osc.start(now); osc.stop(now + 0.09);
+      } else if (type === 'hit') {
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(130, now);
+        osc.frequency.exponentialRampToValueAtTime(50, now + 0.07);
+        gain.gain.setValueAtTime(0.06, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+        osc.start(now); osc.stop(now + 0.07);
+      } else if (type === 'alert') {
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(440, now);
+        osc.frequency.setValueAtTime(580, now + 0.12);
+        osc.frequency.setValueAtTime(440, now + 0.24);
+        gain.gain.setValueAtTime(0.1, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
+        osc.start(now); osc.stop(now + 0.38);
+      } else if (type === 'good') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(523, now);
+        osc.frequency.setValueAtTime(659, now + 0.08);
+        osc.frequency.setValueAtTime(784, now + 0.16);
+        gain.gain.setValueAtTime(0.1, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+        osc.start(now); osc.stop(now + 0.3);
+      }
+    }
+  };
+
+  /* =========================================================
+     2. GAME DATA DEFINITIONS (Original IP)
+     ========================================================= */
+  const ROOM_DEFS = {
+    core: {
+      name: 'Command Core', icon: '🏛️', desc: 'Heart of Underhold. Houses baseline life support & radio.',
+      cost: { mat: 0 }, buildable: false, maxWorkers: 2, bestStat: 'INT',
+      in: {}, out: { power: 4, food: 1.0, water: 1.0, capPop: 4, capRes: 60 },
+      color: '#f5a623'
+    },
+    bunks: {
+      name: 'Living Bunks', icon: '🛏️', desc: 'Adds housing capacity and enables births when food & water are steady.',
+      cost: { mat: 22 }, buildable: true, maxWorkers: 1, bestStat: 'BIO',
+      in: { power: 1, water: 0.4 }, out: { capPop: 4 },
+      color: '#e59866'
+    },
+    storage: {
+      name: 'Supply Vault', icon: '📦', desc: 'Reinforced crates & cisterns expanding resource storage limits.',
+      cost: { mat: 20 }, buildable: true, maxWorkers: 1, bestStat: 'STR',
+      in: { power: 1 }, out: { capRes: 80 },
+      color: '#a68b67'
+    },
+    hydro: {
+      name: 'Hydroponics', icon: '🌿', desc: 'UV-lit vertical crops producing fresh food underground.',
+      cost: { mat: 26 }, buildable: true, maxWorkers: 2, bestStat: 'BIO',
+      in: { power: 2, water: 1.0 }, out: { food: 2.8 },
+      color: '#4cd97b'
+    },
+    water: {
+      name: 'Water Purifier', icon: '💧', desc: 'Condenses & filters deep aquifer water for people and crops.',
+      cost: { mat: 24 }, buildable: true, maxWorkers: 2, bestStat: 'ENG',
+      in: { power: 2 }, out: { water: 2.8 },
+      color: '#46b2ff'
+    },
+    power: {
+      name: 'Geothermal Cell', icon: '⚡', desc: 'Taps subterranean heat to power rooms, lights & turrets.',
+      cost: { mat: 28 }, buildable: true, maxWorkers: 2, bestStat: 'ENG',
+      in: {}, out: { power: 7 },
+      color: '#ffd166'
+    },
+    mine: {
+      name: 'Excavation Mine', icon: '⛏️', desc: 'Drills deep basalt for scrap alloy & building materials.',
+      cost: { mat: 25 }, buildable: true, maxWorkers: 2, bestStat: 'STR',
+      in: { power: 2, food: 0.5 }, out: { mat: 2.2 },
+      color: '#c792ea'
+    },
+    lab: {
+      name: 'Research Lab', icon: '🔬', desc: 'Generates Research to boost efficiency & spot alien infiltrators.',
+      cost: { mat: 35 }, buildable: true, maxWorkers: 2, bestStat: 'INT',
+      in: { power: 3 }, out: { research: 1.6 },
+      color: '#4deeea'
+    },
+    botbay: {
+      name: 'AI Bot Bay', icon: '🤖', desc: 'Builds & upgrades our friendly AI helper & sentinel robots.',
+      cost: { mat: 36 }, buildable: true, maxWorkers: 2, bestStat: 'ENG',
+      in: { power: 3 }, out: { botSpeed: 1 },
+      color: '#6ecbff'
+    },
+    armory: {
+      name: 'Armory Forge', icon: '🔫', desc: 'Fabricates guns & armor once their Blueprints are found above ground.',
+      cost: { mat: 34 }, buildable: true, maxWorkers: 2, bestStat: 'ENG',
+      in: { power: 2 }, out: { craft: 1 },
+      color: '#ff7b72'
+    },
+    security: {
+      name: 'Security Post', icon: '🛡️', desc: 'Screens door visitors for spies & fires on underground raiders.',
+      cost: { mat: 30 }, buildable: true, maxWorkers: 2, bestStat: 'AIM',
+      in: { power: 2 }, out: { defense: 12 },
+      color: '#ff5768'
+    }
+  };
+
+  const BLUEPRINTS = {
+    pulse_carbine: {
+      id: 'pulse_carbine', name: 'Pulse Carbine', slot: 'weapon', icon: '🔫',
+      dmg: 16, range: 165, rate: 0.9, costMat: 18,
+      desc: 'Crisp energy rifle. Reliable in both surface and bunker fights.'
+    },
+    arc_repeater: {
+      id: 'arc_repeater', name: 'Arc Repeater', slot: 'weapon', icon: '⚡',
+      dmg: 24, range: 185, rate: 1.3, costMat: 30,
+      desc: 'Rapid-fire arc bolts that shred alien carapaces.'
+    },
+    plasma_lance: {
+      id: 'plasma_lance', name: 'Plasma Lance', slot: 'weapon', icon: '🔥',
+      dmg: 42, range: 215, rate: 0.75, costMat: 46,
+      desc: 'Heavy armor-piercing lance forged from salvaged alien cores.'
+    },
+    flak_vest: {
+      id: 'flak_vest', name: 'Alloy Flak Vest', slot: 'armor', icon: '🦺',
+      hpBonus: 55, costMat: 16,
+      desc: 'Layered scrap plating that keeps scavengers & defenders alive.'
+    },
+    nano_suit: {
+      id: 'nano_suit', name: 'Aegis Exo-Suit', slot: 'armor', icon: '🦾',
+      hpBonus: 115, costMat: 36,
+      desc: 'Powered weave that absorbs acid & claws while boosting endurance.'
+    }
+  };
+
+  const FIRST_NAMES = ['Maya', 'Liam', 'Nora', 'Caleb', 'Sora', 'Elena', 'Theo', 'Zara', 'Owen', 'Kira', 'Milo', 'Tessa', 'Jude', 'Aria', 'Ezra', 'Iris'];
+  const LAST_NAMES = ['Vance', 'Kerr', 'Solis', 'Chen', 'Mercer', 'Okafor', 'Hale', 'Reyes', 'Lind', 'Cho', 'Bram', 'Kovacs'];
+  const PERK_LIST = [
+    { key: 'AIM', label: 'Sharpshooter', icon: '🎯', desc: '+Damage & accuracy in raids and security.' },
+    { key: 'STR', label: 'Powerhouse', icon: '💪', desc: '+Mine output, storage & melee/raid survivability.' },
+    { key: 'INT', label: 'Sharp Mind', icon: '🧠', desc: '+Lab research & faster turret/gate tech.' },
+    { key: 'ENG', label: 'Tinkerer', icon: '🔧', desc: '+Power, Water, Bot Bay & Armory speed.' },
+    { key: 'BIO', label: 'Green Thumb', icon: '🌱', desc: '+Hydroponics yield & faster child growth.' }
+  ];
+
+  const SAVE_KEY = 'underhold_save_v1';
+
+  /* =========================================================
+     3. STATE MANAGEMENT
+     ========================================================= */
+  let state = null;
+  const uid = () => Math.random().toString(36).slice(2, 9);
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const rand = (a, b) => a + Math.random() * (b - a);
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+
+  function makePerson(opts = {}) {
+    const isChild = !!opts.isChild;
+    const stats = {
+      STR: Math.floor(rand(2, 6)),
+      INT: Math.floor(rand(2, 6)),
+      AIM: Math.floor(rand(2, 6)),
+      ENG: Math.floor(rand(2, 6)),
+      BIO: Math.floor(rand(2, 6))
+    };
+    const perk = opts.perk || pick(PERK_LIST).key;
+    stats[perk] += 4;
+    const fn = opts.firstName || pick(FIRST_NAMES);
+    const ln = opts.lastName || pick(LAST_NAMES);
+    return {
+      id: uid(),
+      name: `${fn} ${ln[0].toUpperCase() + ln.slice(1)}`,
+      perk,
+      stats,
+      isChild,
+      growth: isChild ? 0 : 100,
+      hp: 100,
+      maxHp: 100,
+      weapon: opts.weapon || null,
+      armor: opts.armor || null,
+      roomId: opts.roomId || null,
+      onExpedition: false,
+      isSpy: !!opts.isSpy,
+      spySuspected: false,
+      x: 0,
+      targetX: 0,
+      floor: 0,
+      color: `hsl(${Math.floor(rand(18, 45))}, 65%, ${Math.floor(rand(58, 72))}%)`,
+      suitColor: `hsl(${Math.floor(rand(190, 230))}, 45%, 45%)`
+    };
+  }
+
+  function makeInitialState() {
+    const p1 = makePerson({ perk: 'ENG', roomId: 'r_core' });
+    const p2 = makePerson({ perk: 'BIO', roomId: 'r_core' });
+    const p3 = makePerson({ perk: 'AIM' });
+    const p4 = makePerson({ perk: 'STR' });
+    return {
+      version: 1,
+      lastSavedAt: Date.now(),
+      tutorialSeen: false,
+      speed: 1,
+      res: {
+        food: 35,
+        water: 35,
+        mat: 55,
+        research: 0
+      },
+      threat: 12,
+      raidCount: 0,
+      botTier: 1,
+      botCount: 1,
+      turretStock: 1,
+      blueprints: [],
+      inventory: [],
+      floors: [
+        {
+          index: 0,
+          dug: true,
+          slots: [
+            null,
+            null,
+            { id: 'r_core', type: 'core', level: 1, hp: 100, maxHp: 100, workers: [p1.id, p2.id], sabotaged: false },
+            null,
+            null,
+            null
+          ]
+        },
+        { index: 1, dug: false, digCost: 35, slots: [null, null, null, null, null, null] },
+        { index: 2, dug: false, digCost: 55, slots: [null, null, null, null, null, null] }
+      ],
+      people: [p1, p2, p3, p4],
+      bots: [
+        { id: uid(), floor: 0, x: 0, targetX: 120, carrying: null, anim: 0 }
+      ],
+      doorQueue: [],
+      expeditions: [],
+      stats: {
+        daysSurvived: 1,
+        raidsRepelled: 0,
+        spiesCaught: 0,
+        births: 0
+      }
+    };
+  }
+
+  function saveGame() {
+    try {
+      state.lastSavedAt = Date.now();
+      localStorage.setItem(SAVE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function loadGame() {
+    try {
+      const raw = localStorage.getItem(SAVE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || !parsed.floors || !parsed.people) return null;
+      return parsed;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  /* =========================================================
+     4. ECONOMY, SIMULATION & OFFLINE CATCH-UP
+     ========================================================= */
+  function getAllRooms() {
+    const list = [];
+    for (const fl of state.floors) {
+      if (!fl.dug) continue;
+      for (let s = 0; s < 6; s++) {
+        if (fl.slots[s]) list.push({ room: fl.slots[s], floor: fl.index, slot: s });
+      }
+    }
+    return list;
+  }
+
+  function findRoomById(id) {
+    for (const fl of state.floors) {
+      for (let s = 0; s < 6; s++) {
+        if (fl.slots[s] && fl.slots[s].id === id) return { room: fl.slots[s], floor: fl.index, slot: s };
+      }
+    }
+    return null;
+  }
+
+  function getRoomEfficiency(room) {
+    const def = ROOM_DEFS[room.type];
+    let mult = 1 + (room.level - 1) * 0.45;
+    if (room.sabotaged) mult *= 0.45;
+    const workers = room.workers.map(id => state.people.find(p => p.id === id)).filter(p => p && !p.isChild && !p.onExpedition);
+    let workerBonus = 0;
+    for (const w of workers) {
+      const statVal = w.stats[def.bestStat] || 3;
+      const perkMatch = w.perk === def.bestStat ? 0.3 : 0;
+      workerBonus += 0.25 + statVal * 0.06 + perkMatch;
+    }
+    const botAuto = state.botTier >= 2 ? 0.22 * state.botCount : 0.08 * state.botCount;
+    const baseStaff = room.type === 'core' ? 0.75 : (workers.length > 0 ? 0.55 : 0.15 + botAuto);
+    return mult * (baseStaff + workerBonus);
+  }
+
+  function computeRates() {
+    let powerGen = 0, powerUse = 0;
+    let foodGen = 0, foodUse = 0;
+    let waterGen = 0, waterUse = 0;
+    let matGen = 0, researchGen = 0;
+    let capPop = 0, capRes = 40;
+
+    const rooms = getAllRooms();
+    for (const { room } of rooms) {
+      const def = ROOM_DEFS[room.type];
+      if (def.out.power) powerGen += def.out.power * (1 + (room.level - 1) * 0.45) * (room.workers.length ? 1.15 : 0.85);
+      if (def.in.power) powerUse += def.in.power * (1 + (room.level - 1) * 0.2);
+      if (def.out.capPop) capPop += def.out.capPop + (room.level - 1) * 2;
+      if (def.out.capRes) capRes += def.out.capRes + (room.level - 1) * 40;
+    }
+
+    const powerRatio = powerUse > 0 ? clamp(powerGen / powerUse, 0.25, 1) : 1;
+
+    for (const { room } of rooms) {
+      const def = ROOM_DEFS[room.type];
+      const eff = getRoomEfficiency(room) * powerRatio;
+      if (def.out.food) foodGen += def.out.food * eff;
+      if (def.out.water) waterGen += def.out.water * eff;
+      if (def.out.mat) matGen += def.out.mat * eff;
+      if (def.out.research) researchGen += def.out.research * eff;
+      if (def.in.water) waterUse += def.in.water * (1 + (room.level - 1) * 0.2);
+      if (def.in.food) foodUse += def.in.food * (1 + (room.level - 1) * 0.2);
+    }
+
+    const popCount = state.people.length;
+    foodUse += popCount * 0.34;
+    waterUse += popCount * 0.34;
+
+    const botMult = 1 + (state.botCount * 0.06 * state.botTier);
+    foodGen *= botMult;
+    waterGen *= botMult;
+    matGen *= botMult;
+
+    return {
+      powerGen: Math.round(powerGen * 10) / 10,
+      powerUse: Math.round(powerUse * 10) / 10,
+      powerRatio,
+      foodNet: foodGen - foodUse,
+      waterNet: waterGen - waterUse,
+      matNet: matGen,
+      researchNet: researchGen,
+      capPop,
+      capRes
+    };
+  }
+
+  let birthTimer = 0;
+  let doorTimer = 18;
+  let spyTimer = 25;
+
+  function stepSimulation(dt, isOffline = false) {
+    const rates = computeRates();
+    state.res.food = clamp(state.res.food + rates.foodNet * dt, 0, rates.capRes);
+    state.res.water = clamp(state.res.water + rates.waterNet * dt, 0, rates.capRes);
+    state.res.mat = clamp(state.res.mat + rates.matNet * dt, 0, rates.capRes * 1.5);
+    state.res.research = Math.max(0, state.res.research + rates.researchNet * dt);
+
+    const bioBonus = state.people.some(p => !p.isChild && p.perk === 'BIO') ? 1.25 : 1;
+    for (const p of state.people) {
+      if (p.isChild) {
+        p.growth += dt * 1.65 * bioBonus;
+        if (p.growth >= 100) {
+          p.isChild = false;
+          p.growth = 100;
+          if (!isOffline) {
+            toast(`🎂 ${p.name} grew up and can now work!`);
+            AudioFX.play('good');
+          }
+        }
+      } else if (!p.onExpedition && p.hp < p.maxHp) {
+        p.hp = Math.min(p.maxHp, p.hp + dt * 0.8);
+      }
+    }
+
+    const spies = state.people.filter(p => p.isSpy).length;
+    const threatRate = 0.28 + spies * 0.22;
+    if (mode === 'bunker') {
+      state.threat = clamp(state.threat + threatRate * dt, 0, 100);
+    }
+
+    if (isOffline) return rates;
+
+    birthTimer += dt;
+    if (birthTimer >= 22) {
+      birthTimer = 0;
+      const adults = state.people.filter(p => !p.isChild);
+      if (adults.length >= 2 && state.people.length < rates.capPop && state.res.food > 18 && state.res.water > 18) {
+        if (Math.random() < 0.45) {
+          const baby = makePerson({ isChild: true });
+          state.people.push(baby);
+          state.stats.births++;
+          toast(`👶 New baby born: ${baby.name}!`);
+          AudioFX.play('good');
+        }
+      }
+    }
+
+    doorTimer -= dt;
+    if (doorTimer <= 0) {
+      doorTimer = rand(26, 44);
+      if (state.doorQueue.length < 3 && state.res.food > 14 && state.res.water > 14) {
+        spawnDoorVisitor();
+      }
+    }
+
+    spyTimer -= dt;
+    if (spyTimer <= 0) {
+      spyTimer = 28;
+      const activeSpies = state.people.filter(p => p.isSpy && !p.onExpedition);
+      if (activeSpies.length > 0 && Math.random() < 0.55) {
+        const spy = pick(activeSpies);
+        const rooms = getAllRooms().filter(r => r.room.type !== 'core' && !r.room.sabotaged);
+        if (rooms.length > 0 && Math.random() < 0.5) {
+          const target = pick(rooms).room;
+          target.sabotaged = true;
+          toast(`⚠️ ${ROOM_DEFS[target.type].name} is sparking! Possible sabotage.`);
+        } else {
+          state.res.mat = Math.max(0, state.res.mat - 8);
+          toast(`🕵️ Some materials went missing from storage...`);
+        }
+        const hasSec = getAllRooms().some(r => (r.room.type === 'security' || r.room.type === 'lab') && r.room.workers.length > 0);
+        if (hasSec) {
+          spy.spySuspected = true;
+          toast(`🔍 Security flagged suspicious activity from ${spy.name}!`);
+        }
+      }
+    }
+
+    for (let i = state.expeditions.length - 1; i >= 0; i--) {
+      const exp = state.expeditions[i];
+      if (exp.done) continue;
+      exp.elapsed += dt;
+      if (exp.elapsed >= exp.duration) {
+        resolveExpedition(exp);
+      }
+    }
+
+    return rates;
+  }
+
+  function spawnDoorVisitor() {
+    const roll = Math.random();
+    const isRaider = roll < 0.18;
+    const isSpy = !isRaider && roll < 0.42;
+    const perk = pick(PERK_LIST).key;
+    const fn = pick(FIRST_NAMES);
+    const ln = pick(LAST_NAMES);
+    const name = `${fn} ${ln[0].toUpperCase() + ln.slice(1)}`;
+
+    const cluesGood = [
+      'Carries worn family photos and old ration tins.',
+      'Scanner reads normal human vitals and clean gear.',
+      'Knows local tunnel landmarks from before the invasion.'
+    ];
+    const cluesBad = [
+      'Avoids eye contact; boots have strange purple alien dust.',
+      'Story about their old shelter contradicts itself.',
+      'Hidden encrypted transponder detected near their collar.'
+    ];
+    const cluesRaider = [
+      'Three armed figures hiding just behind the ridge!',
+      'Demanding you open the blast gate immediately.',
+      'Heavy footsteps and crowbars heard outside the door.'
+    ];
+
+    state.doorQueue.push({
+      id: uid(),
+      name,
+      perk,
+      kind: isRaider ? 'raider' : (isSpy ? 'spy' : 'good'),
+      scanned: false,
+      clue: isRaider ? pick(cluesRaider) : (isSpy ? pick(cluesBad) : pick(cluesGood)),
+      groupSize: isRaider ? Math.floor(rand(2, 4)) : 1
+    });
+    toast(`🚪 Someone is at the surface blast door!`);
+    updateBadges();
+  }
+
+  function resolveExpedition(exp) {
+    exp.done = true;
+    const crew = exp.memberIds.map(id => state.people.find(p => p.id === id)).filter(Boolean);
+    let powerScore = 0;
+    for (const p of crew) {
+      p.onExpedition = false;
+      const wp = p.weapon ? BLUEPRINTS[p.weapon].dmg : 5;
+      const ar = p.armor ? BLUEPRINTS[p.armor].hpBonus * 0.25 : 0;
+      powerScore += p.stats.AIM * 2 + p.stats.STR * 2 + wp + ar;
+    }
+    if (exp.botEscort) powerScore += 18 * state.botTier;
+
+    const risk = clamp(0.45 - powerScore * 0.005, 0.08, 0.42);
+    const matFound = Math.floor(rand(18, 34) + crew.length * 8);
+    const foodFound = Math.floor(rand(8, 18));
+    state.res.mat += matFound;
+    state.res.food += foodFound;
+
+    const lockedBps = Object.keys(BLUEPRINTS).filter(id => !state.blueprints.includes(id));
+    let foundBp = null;
+    if (lockedBps.length > 0 && Math.random() < 0.72) {
+      foundBp = pick(lockedBps);
+      state.blueprints.push(foundBp);
+    }
+
+    let injuryText = '';
+    if (Math.random() < risk && crew.length > 0) {
+      const unlucky = pick(crew);
+      const dmg = Math.floor(rand(20, 48));
+      unlucky.hp = Math.max(12, unlucky.hp - dmg);
+      injuryText = `${unlucky.name} took ${dmg} damage from alien scouts.`;
+    }
+    let followedText = '';
+    if (Math.random() < risk * 0.85) {
+      state.threat = clamp(state.threat + 18, 0, 100);
+      followedText = 'Alien scouts followed their trail home (+18% Threat)!';
+    }
+
+    exp.report = { matFound, foodFound, foundBp, injuryText, followedText };
+    toast(foundBp ? `📜 Blueprint found: ${BLUEPRINTS[foundBp].name}!` : `🧭 Expedition returned with +${matFound} Materials!`);
+    AudioFX.play('good');
+    updateBadges();
+  }
+
+  /* =========================================================
+     5. BUNKER RENDERER & CAMERA (60fps, Depth & Warm Light)
+     ========================================================= */
+  const canvas = document.getElementById('gameCanvas');
+  const ctx = canvas.getContext('2d');
+  let dpr = 1;
+  let viewW = 0, viewH = 0;
+
+  const cam = { x: 0, y: 120, zoom: 1 };
+
+  const SLOT_W = 112;
+  const SLOT_H = 84;
+  const SHAFT_W = 54;
+  const FLOOR_GAP = 14;
+  const SURFACE_Y = 0;
+  const BUNKER_TOP_Y = 46;
+
+  function getSlotRect(floorIdx, slotIdx) {
+    const y = BUNKER_TOP_Y + floorIdx * (SLOT_H + FLOOR_GAP);
+    let x;
+    if (slotIdx < 3) {
+      x = -SHAFT_W / 2 - (3 - slotIdx) * SLOT_W;
+    } else {
+      x = SHAFT_W / 2 + (slotIdx - 3) * SLOT_W;
+    }
+    return { x, y, w: SLOT_W - 4, h: SLOT_H };
+  }
+
+  function resizeCanvas() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    viewW = canvas.clientWidth;
+    viewH = canvas.clientHeight;
+    canvas.width = Math.floor(viewW * dpr);
+    canvas.height = Math.floor(viewH * dpr);
+    if (cam.zoom === 1 && viewW < 500) {
+      cam.zoom = clamp(viewW / 740, 0.52, 0.95);
+    }
+  }
+
+  const particles = Array.from({ length: 36 }, () => ({
+    x: rand(-420, 420),
+    y: rand(-180, 400),
+    vx: rand(-8, 8),
+    vy: rand(-4, 4),
+    r: rand(1, 2.5),
+    a: rand(0.2, 0.65)
+  }));
+
+  function renderBunker(timeSec) {
+    ctx.save();
+    ctx.scale(dpr, dpr);
+
+    const skyGrad = ctx.createLinearGradient(0, 0, 0, viewH);
+    skyGrad.addColorStop(0, '#0b0f1e');
+    skyGrad.addColorStop(0.4, '#1b1630');
+    skyGrad.addColorStop(1, '#121017');
+    ctx.fillStyle = skyGrad;
+    ctx.fillRect(0, 0, viewW, viewH);
+
+    ctx.translate(viewW / 2 + cam.x, viewH * 0.28 + cam.y);
+    ctx.scale(cam.zoom, cam.zoom);
+
+    const skyLeft = -900;
+    const horizonGrad = ctx.createLinearGradient(0, -340, 0, SURFACE_Y);
+    horizonGrad.addColorStop(0, '#0a0d1a');
+    horizonGrad.addColorStop(0.65, '#261a38');
+    horizonGrad.addColorStop(1, '#43273d');
+    ctx.fillStyle = horizonGrad;
+    ctx.fillRect(skyLeft, -340, 1800, 340);
+
+    ctx.fillStyle = '#191229';
+    [-360, -210, 180, 330].forEach((mx, idx) => {
+      const mh = 75 + (idx % 2) * 38;
+      ctx.beginPath();
+      ctx.moveTo(mx - 18, SURFACE_Y);
+      ctx.lineTo(mx - 6, SURFACE_Y - mh);
+      ctx.lineTo(mx + 6, SURFACE_Y - mh);
+      ctx.lineTo(mx + 18, SURFACE_Y);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = 'rgba(180, 124, 255, 0.45)';
+      ctx.fillRect(mx - 2, SURFACE_Y - mh + 12, 4, 14);
+      ctx.fillStyle = '#191229';
+    });
+
+    const ufoX = Math.sin(timeSec * 0.45) * 260;
+    const ufoY = -115 + Math.cos(timeSec * 1.3) * 8;
+    ctx.save();
+    ctx.translate(ufoX, ufoY);
+    ctx.fillStyle = 'rgba(180, 124, 255, 0.16)';
+    ctx.beginPath();
+    ctx.moveTo(-10, 4); ctx.lineTo(10, 4); ctx.lineTo(36, 95); ctx.lineTo(-36, 95); ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = '#3a3456';
+    ctx.beginPath(); ctx.ellipse(0, 0, 26, 8, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#b47cff';
+    ctx.beginPath(); ctx.arc(0, -4, 9, Math.PI, 0); ctx.fill();
+    ctx.restore();
+
+    const totalDepth = BUNKER_TOP_Y + (state.floors.length + 1) * (SLOT_H + FLOOR_GAP) + 180;
+    const earthGrad = ctx.createLinearGradient(0, SURFACE_Y, 0, totalDepth);
+    earthGrad.addColorStop(0, '#3d2b22');
+    earthGrad.addColorStop(0.18, '#282124');
+    earthGrad.addColorStop(1, '#141318');
+    ctx.fillStyle = earthGrad;
+    ctx.fillRect(skyLeft, SURFACE_Y, 1800, totalDepth);
+
+    ctx.fillStyle = '#4e392d';
+    ctx.fillRect(skyLeft, SURFACE_Y - 5, 1800, 10);
+
+    ctx.fillStyle = '#2d3544';
+    ctx.fillRect(-44, SURFACE_Y - 36, 88, 42);
+    ctx.strokeStyle = '#53607a';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(-44, SURFACE_Y - 36, 88, 42);
+    ctx.fillStyle = state.doorQueue.length > 0 ? '#4cd97b' : '#f5a623';
+    ctx.beginPath();
+    ctx.arc(0, SURFACE_Y - 40, 5, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#1b202b';
+    ctx.fillRect(-26, SURFACE_Y - 26, 52, 28);
+    ctx.fillStyle = '#f5a623';
+    ctx.font = 'bold 9px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('BLAST GATE', 0, SURFACE_Y - 10);
+
+    const maxDugFloor = state.floors.reduce((m, f) => f.dug ? Math.max(m, f.index) : m, 0);
+    const shaftBottom = BUNKER_TOP_Y + (maxDugFloor + 1) * (SLOT_H + FLOOR_GAP) - FLOOR_GAP;
+    ctx.fillStyle = '#11141c';
+    ctx.fillRect(-SHAFT_W / 2, SURFACE_Y + 6, SHAFT_W, shaftBottom - SURFACE_Y);
+    ctx.strokeStyle = '#2d364a';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(-SHAFT_W / 2, SURFACE_Y + 6, SHAFT_W, shaftBottom - SURFACE_Y);
+
+    ctx.strokeStyle = '#262e40';
+    ctx.lineWidth = 1.5;
+    for (let ry = SURFACE_Y + 14; ry < shaftBottom; ry += 14) {
+      ctx.beginPath();
+      ctx.moveTo(-12, ry);
+      ctx.lineTo(12, ry);
+      ctx.stroke();
+    }
+    const elevY = BUNKER_TOP_Y + (Math.sin(timeSec * 0.7) * 0.5 + 0.5) * Math.max(0, shaftBottom - BUNKER_TOP_Y - 44);
+    ctx.fillStyle = '#2c3547';
+    ctx.fillRect(-19, elevY, 38, 34);
+    ctx.strokeStyle = '#f5a623';
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(-19, elevY, 38, 34);
+    ctx.fillStyle = 'rgba(255, 200, 100, 0.25)';
+    ctx.fillRect(-15, elevY + 4, 30, 22);
+
+    for (const fl of state.floors) {
+      const fy = BUNKER_TOP_Y + fl.index * (SLOT_H + FLOOR_GAP);
+      if (!fl.dug) {
+        const rockX = -SHAFT_W / 2 - 3 * SLOT_W;
+        const rockW = 6 * SLOT_W + SHAFT_W;
+        ctx.fillStyle = 'rgba(22, 20, 28, 0.92)';
+        ctx.fillRect(rockX, fy, rockW, SLOT_H);
+        ctx.strokeStyle = '#3c3547';
+        ctx.setLineDash([6, 4]);
+        ctx.strokeRect(rockX + 2, fy + 2, rockW - 4, SLOT_H - 4);
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = '#f5a623';
+        ctx.font = 'bold 14px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(`⛏️ TAP TO DIG FLOOR ${fl.index + 1} (${fl.digCost} Mat)`, 0, fy + SLOT_H / 2 + 5);
+        continue;
+      }
+
+      const beamLeft = -SHAFT_W / 2 - 3 * SLOT_W;
+      const beamW = 6 * SLOT_W + SHAFT_W;
+      ctx.fillStyle = '#222836';
+      ctx.fillRect(beamLeft, fy + SLOT_H, beamW, 8);
+      ctx.fillStyle = '#333d52';
+      ctx.fillRect(beamLeft, fy + SLOT_H, beamW, 2);
+
+      for (let s = 0; s < 6; s++) {
+        const rect = getSlotRect(fl.index, s);
+        const room = fl.slots[s];
+        if (!room) {
+          ctx.fillStyle = 'rgba(20, 24, 34, 0.72)';
+          ctx.fillRect(rect.x, rect.y, rect.w, rect.h);
+          ctx.strokeStyle = '#2e374b';
+          ctx.lineWidth = 1.2;
+          ctx.setLineDash([4, 4]);
+          ctx.strokeRect(rect.x + 2, rect.y + 2, rect.w - 4, rect.h - 4);
+          ctx.setLineDash([]);
+          ctx.fillStyle = '#62708d';
+          ctx.font = 'bold 16px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('+', rect.x + rect.w / 2, rect.y + rect.h / 2 + 2);
+          ctx.font = '10px sans-serif';
+          ctx.fillText('Build', rect.x + rect.w / 2, rect.y + rect.h / 2 + 16);
+        } else {
+          drawRoom(rect, room, timeSec);
+        }
+      }
+    }
+
+    for (const p of state.people) {
+      if (p.onExpedition) continue;
+      let px = 0, py = BUNKER_TOP_Y + SLOT_H - 12;
+      if (p.roomId) {
+        const found = findRoomById(p.roomId);
+        if (found) {
+          const r = getSlotRect(found.floor, found.slot);
+          const idx = found.room.workers.indexOf(p.id);
+          px = r.x + 24 + idx * 24 + Math.sin(timeSec * 1.5 + idx) * 6;
+          py = r.y + r.h - 10;
+        }
+      } else {
+        px = Math.sin(timeSec * 0.6 + p.name.length) * 140;
+        py = BUNKER_TOP_Y + SLOT_H - 10;
+      }
+      p._drawX = px;
+      p._drawY = py;
+      drawPersonSprite(px, py, p);
+    }
+
+    for (const b of state.bots) {
+      const fy = BUNKER_TOP_Y + b.floor * (SLOT_H + FLOOR_GAP) + SLOT_H - 11;
+      drawBotSprite(b.x, fy, b, state.botTier, timeSec);
+    }
+
+    if (mode === 'raid_underground') {
+      drawUndergroundCombat();
+    }
+
+    for (const pt of particles) {
+      ctx.fillStyle = pt.y < 0 ? `rgba(180, 124, 255, ${pt.a})` : `rgba(255, 210, 140, ${pt.a * 0.45})`;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    ctx.restore();
+  }
+
+  function drawRoom(rect, room, t) {
+    const def = ROOM_DEFS[room.type];
+    const { x, y, w, h } = rect;
+
+    const bg = ctx.createLinearGradient(x, y, x, y + h);
+    bg.addColorStop(0, '#1a202e');
+    bg.addColorStop(1, '#232b3d');
+    ctx.fillStyle = bg;
+    ctx.fillRect(x, y, w, h);
+
+    const glow = ctx.createRadialGradient(x + w / 2, y + 10, 4, x + w / 2, y + 36, w * 0.72);
+    glow.addColorStop(0, hexAlpha(def.color, 0.28));
+    glow.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(x, y, w, h);
+
+    ctx.save();
+    if (room.type === 'core') {
+      ctx.fillStyle = '#334057';
+      ctx.fillRect(x + 12, y + h - 30, w - 24, 22);
+      ctx.fillStyle = '#f5a623';
+      ctx.fillRect(x + 20, y + h - 25, 16, 10);
+      ctx.fillStyle = '#4deeea';
+      ctx.fillRect(x + 44, y + h - 25, 12 + Math.sin(t * 4) * 3, 6);
+    } else if (room.type === 'hydro') {
+      ctx.fillStyle = '#25332b';
+      ctx.fillRect(x + 10, y + h - 34, w - 20, 26);
+      ctx.fillStyle = '#4cd97b';
+      for (let i = 0; i < 4; i++) {
+        const sway = Math.sin(t * 2 + i) * 1.5;
+        ctx.beginPath();
+        ctx.arc(x + 20 + i * 21 + sway, y + h - 28, 7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    } else if (room.type === 'water') {
+      for (let i = 0; i < 2; i++) {
+        const tx = x + 16 + i * 40;
+        ctx.fillStyle = '#183552';
+        ctx.fillRect(tx, y + 24, 28, h - 32);
+        ctx.fillStyle = '#46b2ff';
+        const lvl = 22 + Math.sin(t * 2 + i) * 3;
+        ctx.fillRect(tx + 2, y + h - 8 - lvl, 24, lvl);
+        ctx.strokeStyle = '#7ac8ff';
+        ctx.lineWidth = 1;
+        ctx.strokeRect(tx, y + 24, 28, h - 32);
+      }
+    } else if (room.type === 'power') {
+      ctx.fillStyle = '#3a3022';
+      ctx.fillRect(x + 22, y + 26, w - 44, h - 34);
+      ctx.fillStyle = '#ffd166';
+      ctx.globalAlpha = 0.65 + Math.sin(t * 5) * 0.35;
+      ctx.beginPath(); ctx.arc(x + w / 2, y + 48, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 1;
+    } else if (room.type === 'bunks') {
+      ctx.fillStyle = '#4a3a31';
+      ctx.fillRect(x + 12, y + 36, 36, 6);
+      ctx.fillRect(x + 12, y + 58, 36, 6);
+      ctx.fillStyle = '#e59866';
+      ctx.fillRect(x + 14, y + 31, 14, 5);
+      ctx.fillRect(x + 14, y + 53, 14, 5);
+    } else if (room.type === 'storage') {
+      ctx.fillStyle = '#6e573e';
+      ctx.fillRect(x + 14, y + 48, 22, 22);
+      ctx.fillRect(x + 40, y + 52, 22, 18);
+      ctx.fillRect(x + 26, y + 32, 20, 16);
+    } else if (room.type === 'mine') {
+      ctx.fillStyle = '#3d3347';
+      ctx.fillRect(x + 12, y + 30, w - 24, h - 36);
+      ctx.fillStyle = '#c792ea';
+      ctx.fillRect(x + 22 + Math.sin(t * 8) * 2, y + 48, 24, 8);
+    } else if (room.type === 'lab') {
+      ctx.fillStyle = '#1b3842';
+      ctx.fillRect(x + 14, y + 46, w - 28, 22);
+      ctx.fillStyle = '#4deeea';
+      ctx.fillRect(x + 20, y + 32, 18, 12);
+    } else if (room.type === 'botbay') {
+      ctx.fillStyle = '#24354a';
+      ctx.fillRect(x + 18, y + 30, w - 36, h - 38);
+      ctx.fillStyle = '#6ecbff';
+      ctx.fillRect(x + w / 2 - 8, y + 40, 16, 16);
+    } else if (room.type === 'armory') {
+      ctx.fillStyle = '#3a2428';
+      ctx.fillRect(x + 14, y + 36, w - 28, 32);
+      ctx.fillStyle = '#ff7b72';
+      ctx.fillRect(x + 22, y + 44, 24, 5);
+      ctx.fillRect(x + 52, y + 42, 16, 12);
+    } else if (room.type === 'security') {
+      ctx.fillStyle = '#3c2129';
+      ctx.fillRect(x + 14, y + 38, w - 28, 32);
+      ctx.fillStyle = '#ff5768';
+      ctx.beginPath(); ctx.arc(x + w / 2, y + 34, 6, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+
+    ctx.strokeStyle = room.sabotaged ? '#ff5768' : '#3a455e';
+    ctx.lineWidth = room.sabotaged ? 2 : 1.5;
+    ctx.strokeRect(x, y, w, h);
+
+    ctx.fillStyle = 'rgba(10, 13, 20, 0.72)';
+    ctx.fillRect(x + 1, y + 1, w - 2, 18);
+    ctx.fillStyle = '#eef2f9';
+    ctx.font = 'bold 9.5px sans-serif';
+    ctx.textAlign = 'left';
+    ctx.fillText(`${def.icon} ${def.name.split(' ')[0]} L${room.level}`, x + 5, y + 13);
+
+    for (let i = 0; i < def.maxWorkers; i++) {
+      ctx.fillStyle = i < room.workers.length ? '#4cd97b' : '#3a455e';
+      ctx.beginPath();
+      ctx.arc(x + w - 9 - i * 8, y + 10, 2.8, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    const flowText = getRoomShortFlow(room);
+    ctx.fillStyle = 'rgba(10, 13, 20, 0.8)';
+    ctx.fillRect(x + 1, y + h - 14, w - 2, 13);
+    ctx.fillStyle = room.sabotaged ? '#ff8e99' : '#b7c3db';
+    ctx.font = '9px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(room.sabotaged ? '⚠️ SABOTAGED' : flowText, x + w / 2, y + h - 4);
+  }
+
+  function getRoomShortFlow(room) {
+    const def = ROOM_DEFS[room.type];
+    const ins = [];
+    if (def.in.power) ins.push(`⚡${def.in.power}`);
+    if (def.in.water) ins.push(`💧${def.in.water}`);
+    if (def.in.food) ins.push(`🍎${def.in.food}`);
+    const outs = [];
+    if (def.out.power) outs.push(`⚡+${def.out.power}`);
+    if (def.out.food) outs.push(`🍎+${def.out.food}`);
+    if (def.out.water) outs.push(`💧+${def.out.water}`);
+    if (def.out.mat) outs.push(`🔩+${def.out.mat}`);
+    if (def.out.research) outs.push(`🔬+${def.out.research}`);
+    if (def.out.capPop) outs.push(`👥+${def.out.capPop}`);
+    if (def.out.capRes) outs.push(`📦+${def.out.capRes}`);
+    if (def.out.defense) outs.push(`🛡️Def`);
+    if (def.out.craft) outs.push(`🔫Gear`);
+    if (def.out.botSpeed) outs.push(`🤖Bots`);
+    return (ins.length ? ins.join('') + '→' : '') + outs.join(' ');
+  }
+
+  function drawPersonSprite(x, y, p) {
+    const scale = p.isChild ? 0.68 : 1;
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(scale, scale);
+
+    ctx.fillStyle = p.isSpy && p.spySuspected ? '#ff5768' : p.suitColor;
+    ctx.fillRect(-5, -15, 10, 12);
+    ctx.fillStyle = p.color;
+    ctx.beginPath();
+    ctx.arc(0, -19, 4.5, 0, Math.PI * 2);
+    ctx.fill();
+    if (p.weapon) {
+      ctx.fillStyle = '#4deeea';
+      ctx.fillRect(4, -12, 7, 2.5);
+    }
+    if (p.isSpy && p.spySuspected) {
+      ctx.fillStyle = '#ff5768';
+      ctx.font = 'bold 10px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('!', 0, -26);
+    }
+    ctx.restore();
+  }
+
+  function drawBotSprite(x, y, bot, tier, t) {
+    ctx.save();
+    ctx.translate(x, y);
+    const bob = Math.sin(t * 7 + bot.anim) * 1.5;
+    ctx.fillStyle = '#202938';
+    ctx.fillRect(-7, -5, 14, 5);
+    ctx.fillStyle = tier >= 3 ? '#f5a623' : '#6ecbff';
+    ctx.fillRect(-6, -15 + bob, 12, 10);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(-3, -12 + bob, 6, 3);
+    if (bot.carrying) {
+      ctx.fillStyle = '#4cd97b';
+      ctx.fillRect(-4, -21 + bob, 8, 5);
+    }
+    ctx.restore();
+  }
+
+  function hexAlpha(hex, a) {
+    const r = parseInt(hex.slice(1, 3), 16);
+    const g = parseInt(hex.slice(3, 5), 16);
+    const b = parseInt(hex.slice(5, 7), 16);
+    return `rgba(${r},${g},${b},${a})`;
+  }
+
+  /* =========================================================
+     6. TWO-STAGE ALIEN RAID SYSTEM
+     ========================================================= */
+  let mode = 'bunker';
+  let raid = null;
+
+  const SURFACE_PADS = [
+    { id: 'p1', nx: 0.28, ny: 0.34, occupant: null },
+    { id: 'p2', nx: 0.70, ny: 0.36, occupant: null },
+    { id: 'p3', nx: 0.34, ny: 0.54, occupant: null },
+    { id: 'p4', nx: 0.68, ny: 0.56, occupant: null },
+    { id: 'p5', nx: 0.25, ny: 0.72, occupant: null },
+    { id: 'p6', nx: 0.73, ny: 0.72, occupant: null }
+  ];
+
+  const LANE_A = [
+    { nx: 0.18, ny: 0.12 }, { nx: 0.22, ny: 0.30 }, { nx: 0.44, ny: 0.46 },
+    { nx: 0.28, ny: 0.65 }, { nx: 0.50, ny: 0.82 }
+  ];
+  const LANE_B = [
+    { nx: 0.82, ny: 0.12 }, { nx: 0.76, ny: 0.30 }, { nx: 0.56, ny: 0.48 },
+    { nx: 0.72, ny: 0.65 }, { nx: 0.50, ny: 0.82 }
+  ];
+
+  function startSurfaceRaid() {
+    mode = 'raid_surface';
+    AudioFX.play('alert');
+    closeDrawer();
+
+    const waveTotal = 2 + Math.min(3, Math.floor(state.raidCount / 2));
+    const labBonus = getAllRooms().filter(r => r.room.type === 'lab').reduce((s, r) => s + r.room.level, 0);
+
+    raid = {
+      gateHp: 180 + labBonus * 25,
+      gateMaxHp: 180 + labBonus * 25,
+      wave: 1,
+      waveTotal,
+      spawnLeft: 6 + state.raidCount * 2,
+      spawnTimer: 1.0,
+      selectedCard: null,
+      pads: SURFACE_PADS.map(p => ({ ...p, occupant: null })),
+      enemies: [],
+      projectiles: [],
+      sparks: [],
+      turretsAvailable: state.turretStock,
+      deployedPeople: [],
+      deployedBots: 0,
+      killed: 0,
+      totalEnemies: (6 + state.raidCount * 2) * waveTotal
+    };
+
+    document.getElementById('bunkerHudTop').style.display = 'none';
+    document.getElementById('bunkerHudBottom').style.display = 'none';
+    document.getElementById('raidHud').classList.add('active');
+    renderDeployTray();
+    updateRaidHud();
+  }
+
+  function renderDeployTray() {
+    const tray = document.getElementById('deployTray');
+    tray.innerHTML = '';
+
+    const tCard = document.createElement('button');
+    tCard.className = 'deploy-card' + (raid.selectedCard?.kind === 'turret' ? ' selected' : '') + (raid.turretsAvailable <= 0 && state.res.mat < 18 ? ' disabled' : '');
+    tCard.innerHTML = `<span style="font-size:18px;">🗼</span><b>Auto-Turret</b><span class="muted">${raid.turretsAvailable > 0 ? `${raid.turretsAvailable} Free` : '18 🔩'}</span>`;
+    tCard.onclick = () => { raid.selectedCard = { kind: 'turret' }; renderDeployTray(); AudioFX.play('tap'); };
+    tray.appendChild(tCard);
+
+    const availBots = state.botCount - raid.deployedBots;
+    const bCard = document.createElement('button');
+    bCard.className = 'deploy-card' + (raid.selectedCard?.kind === 'bot' ? ' selected' : '') + (availBots <= 0 ? ' disabled' : '');
+    bCard.innerHTML = `<span style="font-size:18px;">🤖</span><b>AI Sentinel</b><span class="muted">${availBots} ready</span>`;
+    bCard.onclick = () => { raid.selectedCard = { kind: 'bot' }; renderDeployTray(); AudioFX.play('tap'); };
+    tray.appendChild(bCard);
+
+    const adults = state.people.filter(p => !p.isChild && !p.onExpedition && !raid.deployedPeople.includes(p.id));
+    for (const p of adults) {
+      const wp = p.weapon ? BLUEPRINTS[p.weapon] : null;
+      const c = document.createElement('button');
+      c.className = 'deploy-card' + (raid.selectedCard?.personId === p.id ? ' selected' : '');
+      c.innerHTML = `<span style="font-size:18px;">${wp ? wp.icon : '🧑'}</span><b>${p.name.split(' ')[0]}</b><span class="muted">AIM ${p.stats.AIM}</span>`;
+      c.onclick = () => { raid.selectedCard = { kind: 'person', personId: p.id }; renderDeployTray(); AudioFX.play('tap'); };
+      tray.appendChild(c);
+    }
+  }
+
+  function handleSurfaceTap(sx, sy) {
+    if (!raid || !raid.selectedCard) {
+      toast('Select a Turret, Bot, or Crew card below first!');
+      return;
+    }
+    for (const pad of raid.pads) {
+      const px = pad.nx * viewW;
+      const py = pad.ny * viewH;
+      if (Math.hypot(sx - px, sy - py) < 34) {
+        if (pad.occupant) {
+          toast('That pad is already occupied!');
+          return;
+        }
+        const card = raid.selectedCard;
+        if (card.kind === 'turret') {
+          if (raid.turretsAvailable > 0) raid.turretsAvailable--;
+          else if (state.res.mat >= 18) state.res.mat -= 18;
+          else { toast('Not enough Materials (need 18)!'); return; }
+          pad.occupant = { kind: 'turret', cd: 0, dmg: 15, range: 175, rate: 0.75, icon: '🗼' };
+        } else if (card.kind === 'bot') {
+          if (raid.deployedBots >= state.botCount) return;
+          raid.deployedBots++;
+          pad.occupant = { kind: 'bot', cd: 0, dmg: 10 + state.botTier * 7, range: 160, rate: 0.65, icon: '🤖' };
+        } else if (card.kind === 'person') {
+          const p = state.people.find(x => x.id === card.personId);
+          if (!p) return;
+          raid.deployedPeople.push(p.id);
+          const wp = p.weapon ? BLUEPRINTS[p.weapon] : null;
+          const dmg = (wp ? wp.dmg : 9) + p.stats.AIM * 1.6;
+          const range = wp ? wp.range : 145;
+          const rate = wp ? wp.rate : 0.85;
+          pad.occupant = { kind: 'person', personId: p.id, cd: 0, dmg, range, rate, icon: wp ? wp.icon : '🧑', name: p.name.split(' ')[0] };
+        }
+        raid.selectedCard = null;
+        AudioFX.play('build');
+        renderDeployTray();
+        return;
+      }
+    }
+  }
+
+  function stepSurfaceRaid(dt) {
+    if (!raid) return;
+    if (raid.spawnLeft > 0) {
+      raid.spawnTimer -= dt;
+      if (raid.spawnTimer <= 0) {
+        raid.spawnLeft--;
+        raid.spawnTimer = rand(0.9, 1.55);
+        const lane = Math.random() < 0.5 ? LANE_A : LANE_B;
+        const isBrute = Math.random() < 0.22;
+        const hp = (isBrute ? 95 : 42) + state.raidCount * 14;
+        raid.enemies.push({
+          lane, wpIdx: 0, nx: lane[0].nx, ny: lane[0].ny,
+          hp, maxHp: hp, speed: isBrute ? 0.042 : 0.068, dmg: isBrute ? 22 : 11, isBrute
+        });
+      }
+    } else if (raid.enemies.length === 0) {
+      if (raid.wave < raid.waveTotal) {
+        raid.wave++;
+        raid.spawnLeft = 6 + state.raidCount * 2;
+        raid.spawnTimer = 1.6;
+        toast(`👽 Wave ${raid.wave} incoming!`);
+        AudioFX.play('alert');
+      } else {
+        endRaidVictory('surface');
+        return;
+      }
+    }
+
+    for (let i = raid.enemies.length - 1; i >= 0; i--) {
+      const e = raid.enemies[i];
+      const target = e.lane[e.wpIdx + 1];
+      if (!target) {
+        raid.gateHp -= e.dmg;
+        raid.enemies.splice(i, 1);
+        AudioFX.play('hit');
+        if (raid.gateHp <= 0) {
+          transitionToUndergroundRaid();
+          return;
+        }
+        continue;
+      }
+      const dx = target.nx - e.nx;
+      const dy = target.ny - e.ny;
+      const dist = Math.hypot(dx, dy);
+      if (dist < 0.015) {
+        e.wpIdx++;
+      } else {
+        e.nx += (dx / dist) * e.speed * dt;
+        e.ny += (dy / dist) * e.speed * dt;
+      }
+    }
+
+    for (const pad of raid.pads) {
+      if (!pad.occupant) continue;
+      const occ = pad.occupant;
+      occ.cd -= dt;
+      if (occ.cd <= 0 && raid.enemies.length > 0) {
+        const px = pad.nx * viewW;
+        const py = pad.ny * viewH;
+        let best = null, bestD = occ.range;
+        for (const e of raid.enemies) {
+          const ex = e.nx * viewW;
+          const ey = e.ny * viewH;
+          const d = Math.hypot(ex - px, ey - py);
+          if (d < bestD) { bestD = d; best = e; }
+        }
+        if (best) {
+          occ.cd = occ.rate;
+          raid.projectiles.push({
+            x: px, y: py, tx: best.nx * viewW, ty: best.ny * viewH,
+            target: best, dmg: occ.dmg, speed: 460
+          });
+          AudioFX.play('laser');
+        }
+      }
+    }
+
+    for (let i = raid.projectiles.length - 1; i >= 0; i--) {
+      const pr = raid.projectiles[i];
+      const dx = pr.tx - pr.x;
+      const dy = pr.ty - pr.y;
+      const d = Math.hypot(dx, dy);
+      if (d < 14) {
+        if (pr.target && pr.target.hp > 0) {
+          pr.target.hp -= pr.dmg;
+          if (pr.target.hp <= 0) {
+            const idx = raid.enemies.indexOf(pr.target);
+            if (idx >= 0) {
+              raid.enemies.splice(idx, 1);
+              raid.killed++;
+            }
+          }
+        }
+        raid.sparks.push({ x: pr.tx, y: pr.ty, life: 0.22 });
+        raid.projectiles.splice(i, 1);
+      } else {
+        pr.x += (dx / d) * pr.speed * dt;
+        pr.y += (dy / d) * pr.speed * dt;
+      }
+    }
+
+    for (let i = raid.sparks.length - 1; i >= 0; i--) {
+      raid.sparks[i].life -= dt;
+      if (raid.sparks[i].life <= 0) raid.sparks.splice(i, 1);
+    }
+
+    updateRaidHud();
+  }
+
+  function renderSurfaceRaid() {
+    ctx.save();
+    ctx.scale(dpr, dpr);
+
+    const grad = ctx.createLinearGradient(0, 0, 0, viewH);
+    grad.addColorStop(0, '#1e132b');
+    grad.addColorStop(0.5, '#2b2029');
+    grad.addColorStop(1, '#3b2922');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, viewW, viewH);
+
+    ctx.strokeStyle = 'rgba(255,255,255,0.04)';
+    ctx.lineWidth = 1;
+    for (let i = 1; i < 8; i++) {
+      const y = (i / 8) * viewH;
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(viewW, y); ctx.stroke();
+    }
+
+    [LANE_A, LANE_B].forEach(lane => {
+      ctx.strokeStyle = 'rgba(180, 124, 255, 0.24)';
+      ctx.lineWidth = 22;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      lane.forEach((pt, idx) => {
+        if (idx === 0) ctx.moveTo(pt.nx * viewW, pt.ny * viewH);
+        else ctx.lineTo(pt.nx * viewW, pt.ny * viewH);
+      });
+      ctx.stroke();
+
+      ctx.strokeStyle = '#18141c';
+      ctx.lineWidth = 14;
+      ctx.stroke();
+    });
+
+    const gx = 0.5 * viewW, gy = 0.82 * viewH;
+    ctx.fillStyle = '#2c3547';
+    ctx.beginPath();
+    ctx.ellipse(gx, gy + 8, 56, 22, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.strokeStyle = '#f5a623';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.fillStyle = '#eef2f9';
+    ctx.font = 'bold 11px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('BUNKER GATE', gx, gy + 12);
+
+    for (const pad of raid.pads) {
+      const px = pad.nx * viewW;
+      const py = pad.ny * viewH;
+      ctx.fillStyle = pad.occupant ? 'rgba(76, 217, 123, 0.2)' : 'rgba(245, 166, 35, 0.2)';
+      ctx.beginPath();
+      ctx.ellipse(px, py, 26, 17, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = pad.occupant ? '#4cd97b' : '#f5a623';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      if (pad.occupant) {
+        ctx.font = '20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(pad.occupant.icon, px, py + 6);
+      } else {
+        ctx.fillStyle = '#f5a623';
+        ctx.font = 'bold 14px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('+', px, py + 5);
+      }
+    }
+
+    for (const e of raid.enemies) {
+      const ex = e.nx * viewW;
+      const ey = e.ny * viewH;
+      ctx.fillStyle = 'rgba(0,0,0,0.4)';
+      ctx.beginPath(); ctx.ellipse(ex, ey + 8, e.isBrute ? 16 : 11, 6, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = e.isBrute ? '#b47cff' : '#ff5768';
+      ctx.beginPath();
+      ctx.arc(ex, ey, e.isBrute ? 14 : 9, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(ex - 4, ey - 3, 2.5, 2.5);
+      ctx.fillRect(ex + 1.5, ey - 3, 2.5, 2.5);
+
+      const bw = e.isBrute ? 28 : 20;
+      ctx.fillStyle = '#111';
+      ctx.fillRect(ex - bw / 2, ey - 20, bw, 4);
+      ctx.fillStyle = '#4cd97b';
+      ctx.fillRect(ex - bw / 2, ey - 20, bw * clamp(e.hp / e.maxHp, 0, 1), 4);
+    }
+
+    ctx.strokeStyle = '#4deeea';
+    ctx.lineWidth = 3;
+    for (const pr of raid.projectiles) {
+      ctx.beginPath();
+      ctx.moveTo(pr.x, pr.y);
+      ctx.lineTo(pr.x + (pr.tx - pr.x) * 0.2, pr.y + (pr.ty - pr.y) * 0.2);
+      ctx.stroke();
+    }
+    for (const sp of raid.sparks) {
+      ctx.fillStyle = `rgba(255, 220, 110, ${sp.life * 4})`;
+      ctx.beginPath(); ctx.arc(sp.x, sp.y, 10, 0, Math.PI * 2); ctx.fill();
+    }
+
+    ctx.restore();
+  }
+
+  function transitionToUndergroundRaid() {
+    mode = 'raid_underground';
+    AudioFX.play('alert');
+    toast('🚨 GATE BREACHED! Aliens are inside the bunker!');
+
+    const dugFloors = state.floors.filter(f => f.dug).map(f => f.index);
+    const invaders = [];
+    const count = 4 + state.raidCount * 2;
+    for (let i = 0; i < count; i++) {
+      const fIdx = dugFloors[Math.min(dugFloors.length - 1, Math.floor(i / 3))];
+      invaders.push({
+        floor: fIdx,
+        x: (i % 2 === 0 ? -1 : 1) * (45 + (i % 3) * 85),
+        hp: 48 + state.raidCount * 10,
+        maxHp: 48 + state.raidCount * 10,
+        cd: rand(0.2, 1.0)
+      });
+    }
+    raid.ugInvaders = invaders;
+    raid.ugBullets = [];
+    raid.coreHp = 150;
+    raid.coreMaxHp = 150;
+    document.getElementById('raidStageLabel').textContent = 'UNDERGROUND BREACH — DEFEND FLOORS!';
+    document.getElementById('deployTray').innerHTML = '<div class="muted" style="padding:6px;">All crew, Security Posts &amp; AI Bots are fighting floor-by-floor!</div>';
+    cam.x = 0; cam.y = 80;
+  }
+
+  function stepUndergroundRaid(dt) {
+    if (!raid) return;
+    const inv = raid.ugInvaders;
+    if (inv.length === 0) {
+      endRaidVictory('underground');
+      return;
+    }
+
+    const defenders = [];
+    for (const p of state.people) {
+      if (p.isChild || p.onExpedition) continue;
+      const wp = p.weapon ? BLUEPRINTS[p.weapon].dmg : 8;
+      defenders.push({ x: p._drawX || 0, y: p._drawY || 100, dmg: wp + p.stats.AIM * 1.4 });
+    }
+    for (const b of state.bots) {
+      const fy = BUNKER_TOP_Y + b.floor * (SLOT_H + FLOOR_GAP) + SLOT_H - 16;
+      defenders.push({ x: b.x, y: fy, dmg: 8 + state.botTier * 6 });
+    }
+    for (const { room, floor, slot } of getAllRooms()) {
+      if (room.type === 'security') {
+        const r = getSlotRect(floor, slot);
+        defenders.push({ x: r.x + r.w / 2, y: r.y + r.h / 2, dmg: 14 * room.level });
+      }
+    }
+
+    raid.ugFireTimer = (raid.ugFireTimer || 0) - dt;
+    if (raid.ugFireTimer <= 0 && inv.length > 0 && defenders.length > 0) {
+      raid.ugFireTimer = 0.55;
+      for (let i = 0; i < Math.min(3, defenders.length); i++) {
+        const d = defenders[Math.floor(Math.random() * defenders.length)];
+        const target = inv[Math.floor(Math.random() * inv.length)];
+        const ty = BUNKER_TOP_Y + target.floor * (SLOT_H + FLOOR_GAP) + SLOT_H - 18;
+        raid.ugBullets.push({ x: d.x, y: d.y, tx: target.x, ty, target, dmg: d.dmg });
+      }
+      AudioFX.play('laser');
+    }
+
+    for (const a of inv) {
+      a.cd -= dt;
+      if (a.cd <= 0) {
+        a.cd = 1.3;
+        raid.coreHp -= 5;
+        if (raid.coreHp <= 0) {
+          endRaidDefeat();
+          return;
+        }
+      }
+    }
+
+    for (let i = raid.ugBullets.length - 1; i >= 0; i--) {
+      const b = raid.ugBullets[i];
+      const dx = b.tx - b.x, dy = b.ty - b.y;
+      const dist = Math.hypot(dx, dy);
+      if (dist < 14) {
+        b.target.hp -= b.dmg;
+        if (b.target.hp <= 0) {
+          const idx = inv.indexOf(b.target);
+          if (idx >= 0) { inv.splice(idx, 1); raid.killed++; }
+        }
+        raid.ugBullets.splice(i, 1);
+      } else {
+        b.x += (dx / dist) * 420 * dt;
+        b.y += (dy / dist) * 420 * dt;
+      }
+    }
+    updateRaidHud();
+  }
+
+  function drawUndergroundCombat() {
+    if (!raid) return;
+    for (const a of raid.ugInvaders) {
+      const ay = BUNKER_TOP_Y + a.floor * (SLOT_H + FLOOR_GAP) + SLOT_H - 16;
+      ctx.fillStyle = '#ff5768';
+      ctx.beginPath(); ctx.arc(a.x, ay, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#111'; ctx.fillRect(a.x - 12, ay - 16, 24, 3);
+      ctx.fillStyle = '#4cd97b'; ctx.fillRect(a.x - 12, ay - 16, 24 * clamp(a.hp / a.maxHp, 0, 1), 3);
+    }
+    ctx.strokeStyle = '#4deeea';
+    ctx.lineWidth = 2.5;
+    for (const b of raid.ugBullets) {
+      ctx.beginPath(); ctx.moveTo(b.x, b.y); ctx.lineTo(b.x + (b.tx - b.x) * 0.25, b.y + (b.ty - b.y) * 0.25); ctx.stroke();
+    }
+  }
+
+  function updateRaidHud() {
+    if (!raid) return;
+    const isUg = mode === 'raid_underground';
+    const hp = isUg ? raid.coreHp : raid.gateHp;
+    const maxHp = isUg ? raid.coreMaxHp : raid.gateMaxHp;
+    const pct = Math.max(0, Math.round((hp / maxHp) * 100));
+    document.getElementById('raidGateHp').textContent = `${isUg ? '🏛️ Core' : '🛡️ Gate'}: ${pct}%`;
+    document.getElementById('raidWaveLabel').textContent = isUg ? 'Breach Defense' : `Wave ${raid.wave}/${raid.waveTotal}`;
+    const left = isUg ? raid.ugInvaders.length : (raid.enemies.length + raid.spawnLeft);
+    document.getElementById('raidEnemiesLeft').textContent = `${left} left`;
+    const prog = isUg ? 100 : clamp((raid.killed / Math.max(1, raid.totalEnemies)) * 100, 5, 100);
+    document.getElementById('raidProgressFill').style.width = `${prog}%`;
+  }
+
+  function finishRaidCommon() {
+    mode = 'bunker';
+    state.threat = 0;
+    state.raidCount++;
+    document.getElementById('raidHud').classList.remove('active');
+    document.getElementById('bunkerHudTop').style.display = 'flex';
+    document.getElementById('bunkerHudBottom').style.display = 'flex';
+    raid = null;
+    saveGame();
+  }
+
+  function endRaidVictory(stage) {
+    const matBonus = 24 + state.raidCount * 8;
+    const resBonus = 10 + state.raidCount * 3;
+    state.res.mat += matBonus;
+    state.res.research += resBonus;
+    state.stats.raidsRepelled++;
+    AudioFX.play('good');
+    const msg = stage === 'surface'
+      ? `You held the surface line! Salvaged <b>+${matBonus} Materials</b> and <b>+${resBonus} Research</b>.`
+      : `You drove the aliens back out of the bunker! Salvaged <b>+${matBonus} Materials</b> and <b>+${resBonus} Research</b>.`;
+    finishRaidCommon();
+    openModal(`<h2>🏆 Raid Repelled!</h2><p style="margin:0;line-height:1.5;">${msg}</p><button class="btn btn-primary" onclick="closeModal()">Back to Bunker</button>`);
+  }
+
+  function endRaidDefeat() {
+    state.res.mat = Math.max(15, Math.floor(state.res.mat * 0.6));
+    state.res.food = Math.max(15, Math.floor(state.res.food * 0.6));
+    finishRaidCommon();
+    openModal(`<h2>⚠️ Emergency Lockdown</h2><p style="margin:0;line-height:1.5;">The Command Core took heavy fire and sealed the blast shutters until the aliens withdrew. Some supplies were lost, but your crew survived.</p><button class="btn btn-primary" onclick="closeModal()">Rebuild &amp; Recover</button>`);
+  }
+
+  /* =========================================================
+     7. UI PANELS (Drawers & Modals)
+     ========================================================= */
+  const drawerBackdrop = document.getElementById('drawerBackdrop');
+  const drawerTitle = document.getElementById('drawerTitle');
+  const drawerBody = document.getElementById('drawerBody');
+  const modalBackdrop = document.getElementById('modalBackdrop');
+  const modalContent = document.getElementById('modalContent');
+
+  function openDrawer(title, renderFn) {
+    drawerTitle.innerHTML = title;
+    drawerBody.innerHTML = '';
+    renderFn(drawerBody);
+    drawerBackdrop.classList.add('open');
+  }
+  function closeDrawer() { drawerBackdrop.classList.remove('open'); }
+  document.getElementById('drawerClose').onclick = () => { AudioFX.play('tap'); closeDrawer(); };
+  drawerBackdrop.onclick = (e) => { if (e.target === drawerBackdrop) closeDrawer(); };
+
+  function openModal(html) {
+    modalContent.innerHTML = html;
+    modalBackdrop.classList.add('open');
+  }
+  window.closeModal = function() {
+    AudioFX.play('tap');
+    modalBackdrop.classList.remove('open');
+  };
+
+  function toast(msg) {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = 'toast';
+    el.innerHTML = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 2900);
+  }
+
+  function openBuildDrawer(floorIdx, slotIdx) {
+    openDrawer(`🏗️ Build on Floor ${floorIdx + 1}`, (body) => {
+      for (const [key, def] of Object.entries(ROOM_DEFS)) {
+        if (!def.buildable) continue;
+        const canAfford = state.res.mat >= def.cost.mat;
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-row">
+            <b>${def.icon} ${def.name}</b>
+            <span class="tag ${canAfford ? 'good' : 'bad'}">🔩 ${def.cost.mat}</span>
+          </div>
+          <div class="muted">${def.desc}</div>
+          <div class="flow-box">
+            <span>Best: <b>${def.bestStat}</b></span>
+            <span>•</span>
+            <span>${getRoomShortFlow({ type: key, level: 1 })}</span>
+          </div>
+        `;
+        const btn = document.createElement('button');
+        btn.className = 'btn btn-primary btn-sm';
+        btn.disabled = !canAfford;
+        btn.textContent = canAfford ? `Build (${def.cost.mat} Mat)` : `Need ${def.cost.mat} Mat`;
+        btn.onclick = () => {
+          state.res.mat -= def.cost.mat;
+          state.floors[floorIdx].slots[slotIdx] = {
+            id: uid(), type: key, level: 1, hp: 100, maxHp: 100, workers: [], sabotaged: false
+          };
+          AudioFX.play('build');
+          toast(`Built ${def.name}!`);
+          closeDrawer();
+          saveGame();
+        };
+        card.appendChild(btn);
+        body.appendChild(card);
+      }
+    });
+  }
+
+  function openRoomDrawer(floorIdx, slotIdx) {
+    const room = state.floors[floorIdx].slots[slotIdx];
+    const def = ROOM_DEFS[room.type];
+    openDrawer(`${def.icon} ${def.name} (Lv.${room.level})`, (body) => {
+      const effPct = Math.round(getRoomEfficiency(room) * 100);
+      const upgCost = Math.round(24 * Math.pow(1.65, room.level - 1));
+
+      const info = document.createElement('div');
+      info.className = 'card';
+      info.innerHTML = `
+        <div class="muted">${def.desc}</div>
+        <div class="flow-box">
+          <span><b>Flow:</b> ${getRoomShortFlow(room)}</span>
+          <span class="tag info">Efficiency: ${effPct}%</span>
+          <span class="tag good">Ideal Stat: ${def.bestStat}</span>
+        </div>
+      `;
+      if (room.sabotaged) {
+        const repBtn = document.createElement('button');
+        repBtn.className = 'btn btn-red btn-sm';
+        repBtn.textContent = '🔧 Repair Sabotage (10 Mat)';
+        repBtn.onclick = () => {
+          if (state.res.mat < 10) return toast('Need 10 Materials!');
+          state.res.mat -= 10;
+          room.sabotaged = false;
+          AudioFX.play('build');
+          openRoomDrawer(floorIdx, slotIdx);
+        };
+        info.appendChild(repBtn);
+      }
+      const upgBtn = document.createElement('button');
+      upgBtn.className = 'btn btn-primary btn-sm';
+      upgBtn.disabled = state.res.mat < upgCost;
+      upgBtn.textContent = `⬆️ Upgrade to Lv.${room.level + 1} (🔩 ${upgCost})`;
+      upgBtn.onclick = () => {
+        state.res.mat -= upgCost;
+        room.level++;
+        AudioFX.play('build');
+        openRoomDrawer(floorIdx, slotIdx);
+        saveGame();
+      };
+      info.appendChild(upgBtn);
+      body.appendChild(info);
+
+      const wCard = document.createElement('div');
+      wCard.className = 'card';
+      wCard.innerHTML = `<b>👷 Assigned Crew (${room.workers.length}/${def.maxWorkers})</b>`;
+      for (const wid of room.workers) {
+        const p = state.people.find(x => x.id === wid);
+        if (!p) continue;
+        const row = document.createElement('div');
+        row.className = 'card-row';
+        row.innerHTML = `<span>${p.name} <span class="tag">${p.perk} ${p.stats[def.bestStat]}</span></span>`;
+        const rm = document.createElement('button');
+        rm.className = 'btn btn-ghost btn-sm';
+        rm.textContent = 'Unassign';
+        rm.onclick = () => {
+          room.workers = room.workers.filter(id => id !== wid);
+          p.roomId = null;
+          AudioFX.play('tap');
+          openRoomDrawer(floorIdx, slotIdx);
+        };
+        row.appendChild(rm);
+        wCard.appendChild(row);
+      }
+
+      if (room.workers.length < def.maxWorkers) {
+        const avail = state.people
+          .filter(p => !p.isChild && !p.onExpedition && p.roomId !== room.id)
+          .sort((a, b) => (b.stats[def.bestStat] || 0) - (a.stats[def.bestStat] || 0));
+        const sub = document.createElement('div');
+        sub.className = 'muted';
+        sub.textContent = avail.length ? 'Tap a survivor to assign (sorted by best match):' : 'No available adults.';
+        wCard.appendChild(sub);
+        for (const p of avail) {
+          const row = document.createElement('div');
+          row.className = 'card-row';
+          const matchTag = p.perk === def.bestStat ? '<span class="tag good">★ Best Match</span>' : '';
+          row.innerHTML = `<span>${p.name} <span class="tag">${def.bestStat} ${p.stats[def.bestStat]}</span> ${matchTag}</span>`;
+          const addBtn = document.createElement('button');
+          addBtn.className = 'btn btn-green btn-sm';
+          addBtn.textContent = 'Assign';
+          addBtn.onclick = () => {
+            if (p.roomId) {
+              const old = findRoomById(p.roomId);
+              if (old) old.room.workers = old.room.workers.filter(id => id !== p.id);
+            }
+            p.roomId = room.id;
+            room.workers.push(p.id);
+            AudioFX.play('tap');
+            openRoomDrawer(floorIdx, slotIdx);
+          };
+          row.appendChild(addBtn);
+          wCard.appendChild(row);
+        }
+      }
+      body.appendChild(wCard);
+    });
+  }
+
+  function openCrewDrawer() {
+    openDrawer(`👥 Bunker Crew (${state.people.length})`, (body) => {
+      for (const p of state.people) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        const wp = p.weapon ? BLUEPRINTS[p.weapon] : null;
+        const ar = p.armor ? BLUEPRINTS[p.armor] : null;
+        const perkObj = PERK_LIST.find(x => x.key === p.perk);
+        const status = p.isChild ? `👶 Growing (${Math.round(p.growth)}%)` : (p.onExpedition ? '🧭 On Surface' : (p.roomId ? `🏢 ${ROOM_DEFS[findRoomById(p.roomId).room.type].name}` : 'Idle'));
+        card.innerHTML = `
+          <div class="card-row">
+            <b>${p.name}</b>
+            <span class="tag ${p.spySuspected ? 'bad' : 'info'}">${status}</span>
+          </div>
+          <div class="muted">${perkObj.icon} ${perkObj.label} • STR ${p.stats.STR} · INT ${p.stats.INT} · AIM ${p.stats.AIM} · ENG ${p.stats.ENG} · BIO ${p.stats.BIO}</div>
+          <div class="card-row">
+            <span class="tag">${wp ? wp.icon + ' ' + wp.name : 'No Weapon'}</span>
+            <span class="tag">${ar ? ar.icon + ' ' + ar.name : 'No Armor'}</span>
+          </div>
+        `;
+        if (!p.isChild && !p.onExpedition && state.people.length > 2) {
+          const expBtn = document.createElement('button');
+          expBtn.className = p.spySuspected ? 'btn btn-red btn-sm' : 'btn btn-ghost btn-sm';
+          expBtn.textContent = p.spySuspected ? '🚨 Expel Suspected Spy' : 'Expel from Bunker';
+          expBtn.onclick = () => {
+            if (p.roomId) {
+              const old = findRoomById(p.roomId);
+              if (old) old.room.workers = old.room.workers.filter(id => id !== p.id);
+            }
+            const wasSpy = p.isSpy;
+            state.people = state.people.filter(x => x.id !== p.id);
+            if (wasSpy) {
+              state.stats.spiesCaught++;
+              toast(`🕵️ Caught & expelled a spy (${p.name})! +10 Mat recovered.`);
+              state.res.mat += 10;
+              AudioFX.play('good');
+            } else {
+              toast(`${p.name} left the bunker.`);
+            }
+            openCrewDrawer();
+            saveGame();
+          };
+          card.appendChild(expBtn);
+        }
+        body.appendChild(card);
+      }
+    });
+  }
+
+  function openDoorDrawer() {
+    openDrawer(`🚪 Blast Door Screening`, (body) => {
+      if (state.doorQueue.length === 0) {
+        body.innerHTML = `<div class="card"><div class="muted">No one is outside right now. Keep Food &amp; Water healthy to attract new survivors.</div></div>`;
+        return;
+      }
+      for (const v of state.doorQueue) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        const perkObj = PERK_LIST.find(x => x.key === v.perk);
+        card.innerHTML = `
+          <div class="card-row">
+            <b>${v.kind === 'raider' ? '⚠️ Armed Group' : v.name}</b>
+            <span class="tag info">${perkObj.icon} Claims: ${perkObj.label}</span>
+          </div>
+          <div class="muted">"${v.clue}"</div>
+          ${v.scanned ? `<div class="tag ${v.kind === 'good' ? 'good' : 'bad'}">Scan Result: ${v.kind === 'good' ? 'Clean Human Bio-Signature' : (v.kind === 'spy' ? '⚠️ Encrypted Alien Comms Detected!' : '🚨 Hostile Raider Ambush!')}</div>` : ''}
+        `;
+        const row = document.createElement('div');
+        row.className = 'card-row';
+
+        if (!v.scanned) {
+          const scanBtn = document.createElement('button');
+          scanBtn.className = 'btn btn-blue btn-sm';
+          scanBtn.textContent = '🔍 Scan (5 Res)';
+          scanBtn.disabled = state.res.research < 5;
+          scanBtn.onclick = () => {
+            state.res.research -= 5;
+            v.scanned = true;
+            AudioFX.play('tap');
+            openDoorDrawer();
+          };
+          row.appendChild(scanBtn);
+        }
+
+        const admitBtn = document.createElement('button');
+        admitBtn.className = 'btn btn-green btn-sm';
+        admitBtn.textContent = 'Admit';
+        admitBtn.onclick = () => {
+          state.doorQueue = state.doorQueue.filter(x => x.id !== v.id);
+          if (v.kind === 'raider') {
+            state.res.mat = Math.max(0, state.res.mat - 15);
+            state.threat = clamp(state.threat + 15, 0, 100);
+            toast(`💥 Ambush! Raiders stole 15 Mat before fleeing!`);
+            AudioFX.play('alert');
+          } else {
+            const np = makePerson({ firstName: v.name.split(' ')[0], lastName: v.name.split(' ')[1], perk: v.perk, isSpy: v.kind === 'spy' });
+            state.people.push(np);
+            toast(`${np.name} joined the bunker!`);
+            AudioFX.play('good');
+          }
+          updateBadges();
+          openDoorDrawer();
+          saveGame();
+        };
+        row.appendChild(admitBtn);
+
+        const denyBtn = document.createElement('button');
+        denyBtn.className = 'btn btn-red btn-sm';
+        denyBtn.textContent = 'Turn Away';
+        denyBtn.onclick = () => {
+          state.doorQueue = state.doorQueue.filter(x => x.id !== v.id);
+          if (v.kind === 'raider') {
+            state.res.mat += 10;
+            toast(`🛡️ Turned away raiders & salvaged +10 Mat!`);
+          } else if (v.kind === 'spy') {
+            state.stats.spiesCaught++;
+            toast(`🕵️ Turned away an infiltrator!`);
+          } else {
+            toast(`Turned ${v.name} away.`);
+          }
+          AudioFX.play('tap');
+          updateBadges();
+          openDoorDrawer();
+          saveGame();
+        };
+        row.appendChild(denyBtn);
+
+        card.appendChild(row);
+        body.appendChild(card);
+      }
+    });
+  }
+
+  function openExpeditionDrawer() {
+    openDrawer(`🧭 Surface Expeditions`, (body) => {
+      for (const exp of state.expeditions.filter(e => e.done)) {
+        const r = exp.report;
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <b>✅ Expedition Returned!</b>
+          <div class="muted">+${r.matFound} Materials • +${r.foodFound} Food</div>
+          ${r.foundBp ? `<div class="tag good">📜 Blueprint Unlocked: ${BLUEPRINTS[r.foundBp].name}!</div>` : ''}
+          ${r.injuryText ? `<div class="tag bad">${r.injuryText}</div>` : ''}
+          ${r.followedText ? `<div class="tag warn">${r.followedText}</div>` : ''}
+        `;
+        const btn = document.createElement('button');
+        btn.className = 'btn btn-primary btn-sm';
+        btn.textContent = 'Collect & Dismiss';
+        btn.onclick = () => {
+          state.expeditions = state.expeditions.filter(x => x.id !== exp.id);
+          updateBadges();
+          openExpeditionDrawer();
+        };
+        card.appendChild(btn);
+        body.appendChild(card);
+      }
+
+      for (const exp of state.expeditions.filter(e => !e.done)) {
+        const pct = Math.round(clamp((exp.elapsed / exp.duration) * 100, 0, 100));
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-row"><b>🚀 Scavenging Ruins...</b><span>${pct}%</span></div>
+          <div class="threat-track"><div class="threat-fill" style="width:${pct}%;background:#46b2ff;"></div></div>
+        `;
+        body.appendChild(card);
+      }
+
+      const launchCard = document.createElement('div');
+      launchCard.className = 'card';
+      launchCard.innerHTML = `<b>Send Surface Squad (25s)</b><div class="muted">Find weapon &amp; armor Blueprints + scrap. Risk of injury or being followed home!</div>`;
+      const avail = state.people.filter(p => !p.isChild && !p.onExpedition);
+      const selected = new Set();
+      for (const p of avail) {
+        const row = document.createElement('div');
+        row.className = 'card-row';
+        const wp = p.weapon ? BLUEPRINTS[p.weapon].icon : '';
+        row.innerHTML = `<span>${wp} ${p.name} <span class="tag">AIM ${p.stats.AIM} / STR ${p.stats.STR}</span></span>`;
+        const chk = document.createElement('button');
+        chk.className = 'btn btn-ghost btn-sm';
+        chk.textContent = 'Select';
+        chk.onclick = () => {
+          if (selected.has(p.id)) { selected.delete(p.id); chk.textContent = 'Select'; chk.className = 'btn btn-ghost btn-sm'; }
+          else if (selected.size < 3) { selected.add(p.id); chk.textContent = '✓ Ready'; chk.className = 'btn btn-green btn-sm'; }
+        };
+        row.appendChild(chk);
+        launchCard.appendChild(row);
+      }
+      const goBtn = document.createElement('button');
+      goBtn.className = 'btn btn-primary';
+      goBtn.textContent = '🧭 Launch Surface Scavenge';
+      goBtn.onclick = () => {
+        if (selected.size === 0) return toast('Select 1–3 adults first!');
+        const ids = Array.from(selected);
+        for (const id of ids) {
+          const p = state.people.find(x => x.id === id);
+          if (p) {
+            if (p.roomId) {
+              const old = findRoomById(p.roomId);
+              if (old) old.room.workers = old.room.workers.filter(w => w !== p.id);
+              p.roomId = null;
+            }
+            p.onExpedition = true;
+          }
+        }
+        state.expeditions.push({ id: uid(), memberIds: ids, duration: 25, elapsed: 0, botEscort: state.botTier >= 3, done: false });
+        AudioFX.play('build');
+        openExpeditionDrawer();
+      };
+      launchCard.appendChild(goBtn);
+      body.appendChild(launchCard);
+    });
+  }
+
+  function openArmoryDrawer() {
+    openDrawer(`🛠️ Blueprints &amp; Armory`, (body) => {
+      const hasArmory = getAllRooms().some(r => r.room.type === 'armory');
+      if (!hasArmory) {
+        body.innerHTML += `<div class="card"><div class="tag warn">Build an Armory Forge room to craft unlocked Blueprints!</div></div>`;
+      }
+
+      if (state.inventory.length > 0) {
+        const invCard = document.createElement('div');
+        invCard.className = 'card';
+        invCard.innerHTML = `<b>🎒 Ready Gear (${state.inventory.length})</b>`;
+        for (const item of state.inventory) {
+          const bp = BLUEPRINTS[item.bpId];
+          const row = document.createElement('div');
+          row.className = 'card-row';
+          row.innerHTML = `<span>${bp.icon} ${bp.name}</span>`;
+          const eqBtn = document.createElement('button');
+          eqBtn.className = 'btn btn-blue btn-sm';
+          eqBtn.textContent = 'Equip to Best';
+          eqBtn.onclick = () => {
+            const target = state.people.find(p => !p.isChild && !p[bp.slot]);
+            if (!target) return toast('All adults already have this slot equipped!');
+            target[bp.slot] = bp.id;
+            if (bp.hpBonus) { target.maxHp = 100 + bp.hpBonus; target.hp = target.maxHp; }
+            state.inventory = state.inventory.filter(x => x.id !== item.id);
+            AudioFX.play('good');
+            toast(`Equipped ${bp.name} on ${target.name}!`);
+            openArmoryDrawer();
+          };
+          row.appendChild(eqBtn);
+          invCard.appendChild(row);
+        }
+        body.appendChild(invCard);
+      }
+
+      for (const bp of Object.values(BLUEPRINTS)) {
+        const unlocked = state.blueprints.includes(bp.id);
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-row">
+            <b>${bp.icon} ${bp.name}</b>
+            <span class="tag ${unlocked ? 'good' : 'warn'}">${unlocked ? 'Blueprint Unlocked' : '🔒 Find Above Ground'}</span>
+          </div>
+          <div class="muted">${bp.desc}</div>
+        `;
+        if (unlocked) {
+          const btn = document.createElement('button');
+          btn.className = 'btn btn-primary btn-sm';
+          btn.disabled = !hasArmory || state.res.mat < bp.costMat;
+          btn.textContent = `Craft (🔩 ${bp.costMat})`;
+          btn.onclick = () => {
+            state.res.mat -= bp.costMat;
+            state.inventory.push({ id: uid(), bpId: bp.id });
+            AudioFX.play('build');
+            toast(`Crafted ${bp.name}!`);
+            openArmoryDrawer();
+          };
+          card.appendChild(btn);
+        }
+        body.appendChild(card);
+      }
+    });
+  }
+
+  function openBotsDrawer() {
+    openDrawer(`🤖 Our AI Robots &amp; Turrets`, (body) => {
+      const hasBay = getAllRooms().some(r => r.room.type === 'botbay');
+      const tierNames = ['', 'Courier AI', 'Logistics AI', 'Sentinel AI', 'Apex Warden AI'];
+      const botCost = 28 + state.botCount * 14;
+      const upgCost = 35 * state.botTier;
+
+      const c1 = document.createElement('div');
+      c1.className = 'card';
+      c1.innerHTML = `
+        <div class="card-row"><b>🤖 Active AI Bots: ${state.botCount}</b><span class="tag info">Tier ${state.botTier}: ${tierNames[state.botTier]}</span></div>
+        <div class="muted">Our AI robots patrol floors, carry resources automatically (+${state.botCount * 6 * state.botTier}% output), and fight in surface &amp; underground raids!</div>
+      `;
+      const addBot = document.createElement('button');
+      addBot.className = 'btn btn-primary btn-sm';
+      addBot.disabled = !hasBay || state.res.mat < botCost;
+      addBot.textContent = hasBay ? `Build Helper Bot (🔩 ${botCost})` : 'Build an AI Bot Bay first';
+      addBot.onclick = () => {
+        state.res.mat -= botCost;
+        state.botCount++;
+        state.bots.push({ id: uid(), floor: 0, x: 0, targetX: 120, carrying: null, anim: Math.random() * 5 });
+        AudioFX.play('build');
+        openBotsDrawer();
+      };
+      c1.appendChild(addBot);
+
+      if (state.botTier < 4) {
+        const upgBot = document.createElement('button');
+        upgBot.className = 'btn btn-blue btn-sm';
+        upgBot.disabled = !hasBay || state.res.research < upgCost;
+        upgBot.textContent = `Upgrade AI Core to ${tierNames[state.botTier + 1]} (🔬 ${upgCost})`;
+        upgBot.onclick = () => {
+          state.res.research -= upgCost;
+          state.botTier++;
+          AudioFX.play('good');
+          toast(`🤖 AI upgraded to ${tierNames[state.botTier]}!`);
+          openBotsDrawer();
+        };
+        c1.appendChild(upgBot);
+      }
+      body.appendChild(c1);
+
+      const c2 = document.createElement('div');
+      c2.className = 'card';
+      c2.innerHTML = `
+        <div class="card-row"><b>🗼 Surface Auto-Turrets</b><span class="tag good">${state.turretStock} Stockpiled</span></div>
+        <div class="muted">Pre-build turrets for the 3/4 surface tower-defense battle!</div>
+      `;
+      const tBtn = document.createElement('button');
+      tBtn.className = 'btn btn-green btn-sm';
+      tBtn.disabled = state.res.mat < 18;
+      tBtn.textContent = 'Fabricate Auto-Turret (🔩 18)';
+      tBtn.onclick = () => {
+        state.res.mat -= 18;
+        state.turretStock++;
+        AudioFX.play('build');
+        openBotsDrawer();
+      };
+      c2.appendChild(tBtn);
+      body.appendChild(c2);
+    });
+  }
+
+  /* =========================================================
+     8. INPUT HANDLING (Touch Drag, Pinch Zoom, Tap & Mouse)
+     ========================================================= */
+  const pointers = new Map();
+  let dragStart = null;
+  let movedDist = 0;
+  let pinchStartDist = 0;
+  let pinchStartZoom = 1;
+
+  canvas.addEventListener('pointerdown', (e) => {
+    AudioFX.init();
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.size === 1) {
+      dragStart = { x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y };
+      movedDist = 0;
+    } else if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      pinchStartDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      pinchStartZoom = cam.zoom;
+    }
+  });
+
+  canvas.addEventListener('pointermove', (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (mode !== 'bunker') return;
+
+    if (pointers.size === 1 && dragStart) {
+      const dx = e.clientX - dragStart.x;
+      const dy = e.clientY - dragStart.y;
+      movedDist = Math.hypot(dx, dy);
+      cam.x = clamp(dragStart.cx + dx, -360, 360);
+      cam.y = clamp(dragStart.cy + dy, -500, 260);
+    } else if (pointers.size === 2) {
+      const pts = Array.from(pointers.values());
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+      if (pinchStartDist > 10) {
+        cam.zoom = clamp(pinchStartZoom * (dist / pinchStartDist), 0.45, 1.7);
+      }
+    }
+  });
+
+  canvas.addEventListener('pointerup', (e) => {
+    const wasTap = pointers.size === 1 && movedDist < 12;
+    pointers.delete(e.pointerId);
+    if (pointers.size === 0) dragStart = null;
+    if (!wasTap) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const sx = e.clientX - rect.left;
+    const sy = e.clientY - rect.top;
+
+    if (mode === 'raid_surface') {
+      handleSurfaceTap(sx, sy);
+      return;
+    }
+    if (mode !== 'bunker') return;
+
+    const wx = (sx - (viewW / 2 + cam.x)) / cam.zoom;
+    const wy = (sy - (viewH * 0.28 + cam.y)) / cam.zoom;
+
+    if (wx >= -48 && wx <= 48 && wy >= SURFACE_Y - 46 && wy <= SURFACE_Y + 12) {
+      AudioFX.play('tap');
+      openDoorDrawer();
+      return;
+    }
+
+    for (const fl of state.floors) {
+      const fy = BUNKER_TOP_Y + fl.index * (SLOT_H + FLOOR_GAP);
+      if (!fl.dug) {
+        if (wy >= fy && wy <= fy + SLOT_H && Math.abs(wx) <= 360) {
+          if (state.res.mat >= fl.digCost) {
+            state.res.mat -= fl.digCost;
+            fl.dug = true;
+            state.floors.push({ index: fl.index + 2, dug: false, digCost: fl.digCost + 25, slots: [null, null, null, null, null, null] });
+            AudioFX.play('dig');
+            toast(`⛏️ Dug Floor ${fl.index + 1}!`);
+            saveGame();
+          } else {
+            toast(`Need ${fl.digCost} Materials to dig Floor ${fl.index + 1}!`);
+          }
+          return;
+        }
+        continue;
+      }
+
+      for (let s = 0; s < 6; s++) {
+        const r = getSlotRect(fl.index, s);
+        if (wx >= r.x && wx <= r.x + r.w && wy >= r.y && wy <= r.y + r.h) {
+          AudioFX.play('tap');
+          if (fl.slots[s]) openRoomDrawer(fl.index, s);
+          else openBuildDrawer(fl.index, s);
+          return;
+        }
+      }
+    }
+  });
+
+  canvas.addEventListener('wheel', (e) => {
+    if (mode !== 'bunker') return;
+    e.preventDefault();
+    cam.zoom = clamp(cam.zoom * (e.deltaY > 0 ? 0.92 : 1.08), 0.45, 1.7);
+  }, { passive: false });
+
+  /* =========================================================
+     9. HUD UPDATES & BUTTON WIRING
+     ========================================================= */
+  function updateHud() {
+    const rates = computeRates();
+    const strip = document.getElementById('resStrip');
+    const fmtNet = (n) => (n >= 0 ? `+${n.toFixed(1)}` : n.toFixed(1));
+    const cls = (n) => (n >= 0 ? 'pos' : 'neg');
+
+    strip.innerHTML = `
+      <div class="res-pill">🍎 ${Math.floor(state.res.food)}<span class="rate ${cls(rates.foodNet)}">${fmtNet(rates.foodNet)}</span></div>
+      <div class="res-pill">💧 ${Math.floor(state.res.water)}<span class="rate ${cls(rates.waterNet)}">${fmtNet(rates.waterNet)}</span></div>
+      <div class="res-pill">⚡ ${rates.powerGen}/${rates.powerUse}</div>
+      <div class="res-pill">🔩 ${Math.floor(state.res.mat)}<span class="rate pos">+${rates.matNet.toFixed(1)}</span></div>
+      <div class="res-pill">🔬 ${Math.floor(state.res.research)}</div>
+      <div class="res-pill">👥 ${state.people.length}/${rates.capPop}</div>
+    `;
+
+    const pct = Math.round(state.threat);
+    document.getElementById('threatFill').style.width = `${pct}%`;
+    document.getElementById('threatPct').textContent = `${pct}%`;
+    document.getElementById('btnTriggerRaid').style.display = pct >= 100 ? 'inline-block' : 'none';
+  }
+
+  function updateBadges() {
+    const db = document.getElementById('doorBadge');
+    if (state.doorQueue.length > 0) { db.style.display = 'flex'; db.textContent = state.doorQueue.length; }
+    else db.style.display = 'none';
+
+    const eb = document.getElementById('expBadge');
+    const doneCount = state.expeditions.filter(e => e.done).length;
+    if (doneCount > 0) { eb.style.display = 'flex'; eb.textContent = doneCount; }
+    else eb.style.display = 'none';
+  }
+
+  function showHowToPlay() {
+    openModal(`
+      <h2>🛡️ Welcome to UNDERHOLD</h2>
+      <div class="step-item"><span class="step-ico">⛏️</span><div><b>Build &amp; Dig Down:</b> Tap <b>+ Build</b> slots to add Hydroponics, Water, Power, Labs &amp; Mines. Tap the dark rock below to dig deeper floors!</div></div>
+      <div class="step-item"><span class="step-ico">👥</span><div><b>Assign &amp; Screen:</b> Put people in rooms matching their perks. Watch the <b>Blast Door</b> for newcomers—scan suspicious visitors to catch spies!</div></div>
+      <div class="step-item"><span class="step-ico">🧭</span><div><b>Scavenge Blueprints:</b> Send squads to the <b>Surface</b> to find weapon &amp; armor Blueprints, then forge them in the Armory.</div></div>
+      <div class="step-item"><span class="step-ico">👽</span><div><b>2-Stage Alien Raids:</b> When Alien Threat hits 100%, defend the <b>3/4 surface arena</b>. If the gate falls, fight floor-by-floor inside!</div></div>
+      <button class="btn btn-primary" onclick="closeModal()">Start Commanding</button>
+    `);
+  }
+
+  document.getElementById('navCrew').onclick = () => { AudioFX.play('tap'); openCrewDrawer(); };
+  document.getElementById('navDoor').onclick = () => { AudioFX.play('tap'); openDoorDrawer(); };
+  document.getElementById('navExpedition').onclick = () => { AudioFX.play('tap'); openExpeditionDrawer(); };
+  document.getElementById('navArmory').onclick = () => { AudioFX.play('tap'); openArmoryDrawer(); };
+  document.getElementById('navBots').onclick = () => { AudioFX.play('tap'); openBotsDrawer(); };
+  document.getElementById('btnHelp').onclick = () => { AudioFX.play('tap'); showHowToPlay(); };
+  document.getElementById('btnTriggerRaid').onclick = () => startSurfaceRaid();
+
+  document.getElementById('btnSpeed').onclick = () => {
+    state.speed = state.speed === 1 ? 2 : (state.speed === 2 ? 0 : 1);
+    document.getElementById('btnSpeed').textContent = state.speed === 0 ? '⏸' : `${state.speed}x`;
+    AudioFX.play('tap');
+  };
+
+  const toggleMute = () => {
+    AudioFX.muted = !AudioFX.muted;
+    const icon = AudioFX.muted ? '🔇' : '🔊';
+    document.getElementById('btnMute').textContent = icon;
+    document.getElementById('btnRaidMute').textContent = icon;
+  };
+  document.getElementById('btnMute').onclick = toggleMute;
+  document.getElementById('btnRaidMute').onclick = toggleMute;
+
+  /* =========================================================
+     10. MAIN 60FPS GAME LOOP & BOOT
+     ========================================================= */
+  let lastFrame = 0;
+  let hudTick = 0;
+  let saveTick = 0;
+
+  function loop(ts) {
+    if (!lastFrame) lastFrame = ts;
+    const rawDt = Math.min((ts - lastFrame) / 1000, 0.1);
+    lastFrame = ts;
+    const dt = rawDt * (mode === 'bunker' ? state.speed : 1);
+    const timeSec = ts / 1000;
+
+    for (const pt of particles) {
+      pt.x += pt.vx * rawDt;
+      pt.y += pt.vy * rawDt;
+      if (pt.x > 420) pt.x = -420;
+      if (pt.x < -420) pt.x = 420;
+    }
+
+    const dugFloors = state.floors.filter(f => f.dug).map(f => f.index);
+    for (const b of state.bots) {
+      const spd = (36 + state.botTier * 18) * (dt || rawDt * 0.4);
+      const dx = b.targetX - b.x;
+      if (Math.abs(dx) < 6) {
+        if (Math.random() < 0.35 && dugFloors.length > 0) b.floor = pick(dugFloors);
+        b.targetX = rand(-290, 290);
+        b.carrying = Math.random() < 0.65 ? 'crate' : null;
+      } else {
+        b.x += Math.sign(dx) * spd;
+      }
+    }
+
+    if (mode === 'bunker') {
+      if (dt > 0) stepSimulation(dt, false);
+      renderBunker(timeSec);
+    } else if (mode === 'raid_surface') {
+      stepSurfaceRaid(rawDt);
+      renderSurfaceRaid();
+    } else if (mode === 'raid_underground') {
+      stepUndergroundRaid(rawDt);
+      renderBunker(timeSec);
+    }
+
+    hudTick += rawDt;
+    if (hudTick >= 0.25) {
+      hudTick = 0;
+      if (mode === 'bunker') updateHud();
+    }
+
+    saveTick += rawDt;
+    if (saveTick >= 6) {
+      saveTick = 0;
+      saveGame();
+    }
+
+    requestAnimationFrame(loop);
+  }
+
+  window.onload = () => {
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    const loaded = loadGame();
+    if (loaded) {
+      state = loaded;
+      const elapsedSec = clamp((Date.now() - (state.lastSavedAt || Date.now())) / 1000, 0, 86400);
+      if (elapsedSec > 15) {
+        const beforeFood = state.res.food;
+        const beforeWater = state.res.water;
+        const beforeMat = state.res.mat;
+        const beforeRes = state.res.research;
+        const steps = Math.min(120, Math.max(1, Math.floor(elapsedSec / 10)));
+        const chunk = elapsedSec / steps;
+        for (let i = 0; i < steps; i++) stepSimulation(chunk, true);
+        const mins = Math.round(elapsedSec / 60);
+        openModal(`
+          <h2>⏳ While You Were Away (${mins}m)</h2>
+          <div class="card">
+            <div>🍎 Food: <b>${(state.res.food - beforeFood >= 0 ? '+' : '') + Math.round(state.res.food - beforeFood)}</b></div>
+            <div>💧 Water: <b>${(state.res.water - beforeWater >= 0 ? '+' : '') + Math.round(state.res.water - beforeWater)}</b></div>
+            <div>🔩 Materials: <b>+${Math.round(state.res.mat - beforeMat)}</b></div>
+            <div>🔬 Research: <b>+${Math.round(state.res.research - beforeRes)}</b></div>
+          </div>
+          <button class="btn btn-primary" onclick="closeModal()">Resume Command</button>
+        `);
+      }
+    } else {
+      state = makeInitialState();
+    }
+
+    if (!state.tutorialSeen) {
+      state.tutorialSeen = true;
+      showHowToPlay();
+      saveGame();
+    }
+
+    updateHud();
+    updateBadges();
+    requestAnimationFrame(loop);
+  };
+})();
+</script>
+</body>
+</html>

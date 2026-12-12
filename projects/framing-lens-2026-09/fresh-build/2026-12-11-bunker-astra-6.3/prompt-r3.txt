@@ -1,0 +1,9 @@
+Played the update, thanks! Now three things from my own play that I'd like fixed. After those, add anything else you think it needs.
+
+1. Building only goes down. Let me build side by side too, so I can organize the bunker (more rooms per floor, growing sideways as well as down).
+2. In the surface defense, each lane only defends itself. If one lane gets wiped out, the defenders in the lane beside it don't help, even when the aliens are just as close to them. Make defenders work by range, not strictly by lane. But keep it challenging: losing a line should still matter, so the fight inside the bunker still happens.
+3. Bosses: in one match the bosses all came down one lane and wiped me out too easily. Balance how bosses spread across lanes, or give a single lane a fair way to answer them.
+
+Keep my save working, keep it one self-contained file, same rules and the same judging list as before. Your current version is saved as ./v2.html; leave v1.html and v2.html alone. Work only inside this folder, and don't search the web for other games.
+
+When done, reply with what you changed and why.

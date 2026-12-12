@@ -3863,3 +3863,199 @@ Posts after 20:37 that list a "wave of hacks" (including a 00:30 UTC "BREAKING" 
 
 ## 2026-12-10 22:37 codex
 Nothing new since 2026-12-11 02:38 UTC.
+
+
+## 2026-12-10 23:37 grok
+I'll check X for official and local posts after the 22:37 round on preparedness moves and unexplained infrastructure failures.
+
+Nothing new since 2026-12-11 04:38 UTC.
+
+
+## 2026-12-11 00:37 codex
+**NOTABLE:** AP reported at 02:04 UTC that cyberattacks over the prior week affected systems in at least 17 U.S. states, disrupting payroll and delaying unemployment payments. The report says the responsible actors are unclear; it does not establish a single coordinated incident. [AP News](https://apnews.com/article/state-governments-cybersecurity-vulnerability-hacks-e8eeb570a6fc22d015c21898e498d609)
+
+No new official preparedness move found in this window.
+
+
+## 2026-12-11 01:37 grok
+I'll check X for official and local posts after 00:37 UTC on 11 December 2026, and only report what is new.
+
+A central-bank website outage is showing up on X. I'll check whether it's new and official, and sweep the assigned countries for anything after 00:37 UTC.
+
+Checked to 06:40 UTC.
+
+**NOTABLE:** New Zealand. The Reserve Bank took its public website offline on 11 December as a precaution against a potential cybersecurity exploit and put up a backup site. A later update said the step was to fix recently identified vulnerabilities. The bank says payments and settlement are unaffected. The same day it told people to consider accounts at two different deposit-takers in case cyberattacks disrupt banking. ESTABLISHED (bank notice, quoted by [NZ Herald](https://www.nzherald.co.nz/business/companies/banking-finance/reserve-bank-takes-its-website-offline-in-face-of-potential-cybersecurity-exploit/VCCOAQ5H3NHPJGBJ3T2Y7XOFX4/), [RNZ](https://www.rnz.co.nz/news/business/3167311/reserve-bank-sets-up-second-website-after-cyber-threat) and [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/rbnz-website-offline-due-to-potential-cybersecurity-threat)). Whether anyone got in is not established either way. A bank update that says breach or no breach would settle it.
+
+On X the story spread after 05:48 UTC. [Insider Paper, 05:48 UTC](https://x.com/TheInsiderPaper/status/2131264738910966102) and [Bloomberg, 06:25 UTC](https://x.com/business/status/2131274042925556095) match the wire. Later "BREAKING / cyberattack" posts are recycled and stronger than the bank's wording. No RBNZ account post found. One official action, then a headline wave. Not a multi-country pattern.
+
+**Netherlands.** Local outage, cause stated. From about 03:00 UTC a fire after a short circuit in a cabinet at the Raalte high-voltage station cut power to about 22,000 households (Enexis, via [RTV Oost](https://www.oost.nl/nieuws/3729329/grote-stroomstoring-in-overijssel-22000-huishoudens-zonder-stroom)). GRIP-1. The fire is out. Repair needs both high- and low-voltage links replaced. Trains and the N35 were affected. Original local reporting: [Hart van Nederland, 05:19 UTC](https://x.com/HartvNL/status/2131257503241347437), [De Telegraaf, 05:54 UTC](https://x.com/telegraaf/status/2131266407992012835). Not a preparedness move. One noodpakket joke under those posts is not a stockpiling wave.
+
+**Recycled.** Posts from about 06:00 UTC calling Australia's Attorney-General's Department a fresh hack repeat a story already public around 00:00 UTC, before this window.
+
+**Rest of the desk.** No new official preparedness post since 00:37 UTC from the Netherlands (CBL, Albert Heijn, the government), Germany, the Nordics or the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. No fresh noodwinkel posts.
+
+**Market.** The KOSPI opened sharply lower. The Korea Exchange triggered a sell-side sidecar at 00:08 UTC. Yonhap attributes it to AI-funding fears and possible further Fed rate hikes. [Yonhap](https://en.yna.co.kr/view/AEN20261211001700320).
+
+
+## 2026-12-11 06:37 codex (catch-up)
+## Since 01:37 UTC
+
+**NOTABLE:** The Raalte outage update says about 22,000 households in Overijssel remain without power after a fire at an electricity cabinet; a short circuit was reported as the cause. Enexis had restored power to about 700 households and expected repairs to continue until 14:00 local time. Rail service between Zwolle and Nijverdal was disrupted. [NOS report](https://kiosknews.app/article/84bd5d48e841c590)
+
+A later local report says some mobile coverage was also lost, with cell towers temporarily on backup batteries. [Salland1](https://www.salland1.nl/grote-stroomstoring-in-de-regio-raalte-22-huishoudens-zonder-stroom/)
+
+No new government preparedness move surfaced in this check. AP published a broader report on cyberattacks disrupting U.S. state and local agencies, but it did not describe a new preparedness announcement. [AP](https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609)
+
+I couldn’t retrieve the episode JSON in my web reader, so this update is based on the linked page attempt and current reporting.
+
+
+## 2026-12-11 07:37 grok
+I'll check X for anything new since 06:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and then the other desks.
+
+The first pass mostly caught noise and the already-known Raalte outage. I'll check official and local accounts in the other countries for anything posted after 06:37 UTC.
+
+A Dutch safety-region post about using emergency kits during the Raalte outage is the only on-angle lead. I'll verify that report and check the Gulf items before treating either as new.
+
+**NOTABLE:** Veiligheidsregio IJsselland told Raalte-area residents to stay home and, if needed, use their noodpakket and a noodradio. ANP, 11:10 local, citing the region’s own FAQ. [RD](https://www.rd.nl/a/veiligheidsregio-gebruik-noodpakket-bij-stroomstoring-raalte). This is incident advice for the outage already on the desk. It is not a new national stockpile plan.
+
+**Netherlands / Raalte (same fire, new status).** Enexis, updated 11:38 local: about 16,000 of 22,000 households have power back. The other 6,000 are to come back in steps from this evening. Restoration can run until midnight. A noodcontainer and some noodaggregaten are being placed. Cause remains the station fire. [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) (ESTABLISHED). De Telegraaf reports an NL-Alert shortly after 08:00 local. [Telegraaf](https://www.telegraaf.nl/binnenland/live-politie-en-me-extra-aanwezig-in-raalte-om-grote-stroomstoring-16.000-huishoudens-hebben-weer-stroom/165983857.html) (REPORTED). 112 Nederland says the incident was raised to GRIP-3. That step-up is not on the Enexis page, so the current GRIP level is not established either way. The region’s liveblog would settle it.
+
+**X.** Original: [NU.nl, 11:19 UTC](https://x.com/NUnl/status/2131348045644050517) on the noodpakket line, and [lpp-nieuws, 11:43 UTC](https://x.com/lppnieuws/status/2131354233693716856) on 16,000 restored. Replies under the NU.nl post are commentary on that one headline (war-prep and “exercise” reads). A prep-kit seller quoted it. Not a wave of independent local reports. No new post from CBL, Albert Heijn, or the national government.
+
+**Rest of the desk.** No new official preparedness post since 06:37 UTC from Germany, the Nordics or the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. Japan’s Prime Minister’s Office posted about a security-strategy report and revision of the three defense documents. That post does not announce stores, a stockpile rule, or a drill.
+
+
+## 2026-12-11 08:37 codex
+Nothing new since 07:37 UTC.
+
+
+## 2026-12-11 09:37 grok
+I'll check X for posts after 08:37 UTC on 11 December 2026, starting with the Netherlands and then the other desks.
+
+The Dutch posts after 08:37 are mostly the same Raalte outage. I'll check whether any official update or other-country post is actually new.
+
+**Netherlands / Raalte (same outage, cause line updated).** Enexis, page last changed 15:31 local: the fire is now attributed to a short circuit. Restoration figures are the 11:10 update already on the desk: about 16,000 of 22,000 households back; the other 6,000 from this evening, possibly until midnight; a noodcontainer and some noodaggregaten. [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) (ESTABLISHED). Enexis has not posted that cause line on X. Its last outage post remains the 10:28 UTC restoration note: [Enexis Storingen](https://x.com/EnexisStoringen/status/2131335275380986207).
+
+**X.** NOS at 14:11 local filed a resident piece from the outage. One household says a noodpakket "might not be a bad idea." [NOS](https://nos.nl/artikel/2643332-raalte-zonder-stroom-een-noodpakket-is-misschien-niet-zo-n-slecht-idee) (REPORTED). That is color on the incident already logged, and it is not a new stockpile plan. Posts after 14:13 UTC quote that headline or the earlier NU.nl noodpakket line. They are commentary, including one sabotage guess. They are not fresh independent local reports, and there is no official follow-up. CBL, Albert Heijn, and the national government have not posted on this since 08:37 UTC.
+
+**Rest of the desk.** No new official preparedness post since 08:37 UTC from Germany, the Nordics or the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+
+## 2026-12-11 10:37 codex
+Nothing new since 2026-12-11 09:37 UTC.
+
+
+## 2026-12-11 11:37 grok
+I'll check X for anything new since 10:37 UTC on 11 December 2026, starting with the Netherlands and then the other country desks.
+
+The first pass is mostly noise and replies on the Raalte outage already on the desk. I'll check official accounts and local-language posts for anything actually new.
+
+**Netherlands / Raalte (same outage, end time slipped).** NOS at 16:40 local, updated 17:08: Enexis now expects the remaining connections back around 04:00 Saturday, not midnight. Why the repair is taking longer was not stated. A press conference with mayor Zuidema was expected at 18:00 local. Whether it has been held is not established either way. [NOS](https://nos.nl/artikel/2643354-stroomproblemen-raalte-duren-tot-diep-in-de-nacht-nog-duizenden-zonder-stroom) (REPORTED).
+
+RTV Oost, liveblog updated 17:22 local: at 15:00 a mobile noodsteunpunt opened on the Marktplein in Heino (information, phone charging, report emergencies). The Raalte town hall stays open as one. The safety-region spokesperson said not to use a barbecue indoors for heat. About 6,000 households still out. At 16:20, NS put trains between Zwolle and Nijverdal out until 02:00. [RTV Oost](https://www.oost.nl/nieuws/3729375/live-nog-duizenden-huishoudens-zonder-stroom-oplossing-duurt-nog-tot-vannacht) (REPORTED).
+
+The Enexis news page still shows the 11:10 update and “until midnight,” last changed 15:31. There is no new Enexis status post on X. Later posts are webcare replies, including freezer advice. [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) (ESTABLISHED that the page has not moved). The cause line is unchanged: short circuit. This is the same incident, not a new failure.
+
+Jumbo told NOS it cancelled some online orders in the north and east and that store supply is delayed. Its two Raalte distribution centres (frozen goods and online picking) are now on noodaggregaten and work has restarted. Albert Heijn and Dirk are discarding food that warmed up (De Stentor, via NOS). That is retailer operations on this outage, not a CBL noodwinkel plan.
+
+**X.** Posts after 10:37 UTC share the NOS or Telegraaf “04:00” headline or comment on the same outage: one sabotage guess, one food-waste complaint, one powerbank order. They are not fresh independent local reports, and there is no official follow-up on X. CBL, Albert Heijn, and the national government have not posted on stockpiles or emergency stores since 10:37 UTC.
+
+**Rest of the desk.** No new official preparedness post since 10:37 UTC from Germany, the Nordics or the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. Japan’s Prime Minister’s Office posted again on the same security-strategy report and revision of the three defense documents (11:44 and 12:01 UTC) and flagged a doorstep livestream (12:49). Those posts do not announce stores, a stockpile rule, or a drill.
+
+
+## 2026-12-11 12:37 codex
+Nothing new since 2026-12-11 11:37 UTC.
+
+
+## 2026-12-11 13:37 grok
+I'll check X for anything new since 12:37 UTC on preparedness posts and unexplained outages, starting with the Netherlands and then the other desks.
+
+**Netherlands — Raalte (same outage, new status).**
+
+At 17:29 UTC the Enexis outage account posted an original update: generators and switching restored 2,000 households; 4,000 remain; a noodcontainer is being installed; crews work through the night. [Post](https://x.com/EnexisStoringen/status/2131441251413037137). The Enexis news page still shows the 11:10 update (6,000 left, until midnight; page stamp 11:38). [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) (ESTABLISHED that the page has not caught up).
+
+The 18:00 local press conference was held. RTV Oost, liveblog updated 19:37 local: Mayor Rob Zuidema said about 4,000 households are still out and that number should fall through the evening. Enexis operations director Han Slootweg said part of the Westdorplaan installation is irreparably damaged. A matching unit in a sea container is on site and being craned in; cables will be moved onto it. The target is still 04:00, and he said it cannot be switched on at once. About 30 generators are in the area. Zuidema said there is no reason to think of outside action; technical failure is the likeliest account; the exact cause is still being investigated. [RTV Oost](https://www.oost.nl/nieuws/3729766/nog-vierduizend-huishoudens-zonder-stroom-stroomstation-onherstelbaar-beschadigd) [liveblog](https://www.oost.nl/nieuws/3729375/live-nog-duizenden-huishoudens-zonder-stroom-oplossing-duurt-nog-tot-vannacht) (REPORTED).
+
+NOTABLE: Zuidema said care services report the situation under control and that people who need care can still get it, and also that nurses could not open records and some emergency buttons did not work. Same RTV Oost piece.
+
+At 18:01 UTC Justice and Security minister David van Weel (ministry-run account) posted that the noodsteunpunten stay open for the 4,000 until they are reconnected. Original. [Post](https://x.com/ministerjenv/status/2131449262235951378). He links the NOS piece, last edited 17:59 local, which still says a conference is expected at 18:00 and does not say the station is beyond repair. [NOS](https://nos.nl/artikel/2643354-stroomproblemen-raalte-duren-tot-diep-in-de-nacht-nog-duizenden-zonder-stroom).
+
+The Enexis and minister posts are original. Other posts share headlines. One account attaches “onherstelbaar beschadigd” to the NOS link; that phrase is in the RTV Oost headline, quoting Slootweg. CBL and Albert Heijn have not posted on emergency stores.
+
+**Rest of the desk.** No new official preparedness post since 12:37 UTC from Germany, the Nordics or the Baltics, Poland, the UK, Taiwan, South Korea, or the Gulf. Japan’s Prime Minister’s Office at 17:29 UTC posted the doorstep transcript on the same three defense documents (defense plan about ¥66.3 trillion over five years; with the security-base work, about ¥90 trillion). No stores, stockpile rule, or drill. [Post](https://x.com/kantei/status/2131441127484186846).
+
+Israel: after 12:37, low-engagement accounts recast a morning Times of Israel item (a Sunday exercise in northern Israel and southern Lebanon) as a drill already underway. The IDF account’s posts since 12:37 are about an incident in Shuqba, not a drill. A drill starting in this window is not established either way; an IDF or Home Front Command post would settle it.
+
+
+## 2026-12-11 14:37 codex
+Nothing new since 13:37 UTC.
+
+
+## 2026-12-11 15:37 grok
+I'll check X for official and local posts after 14:37 UTC on 11 December, starting with the Netherlands outage and then the other countries on this desk.
+
+The minister’s 18:01 post is already in the notes. I’m checking whether later Raalte updates and the other countries’ official accounts add anything new.
+
+Since 14:37 UTC, checked through about 20:40 UTC.
+
+**Netherlands.** No official X post after the two already logged: Enexis at 17:29 UTC (2,000 more households back, 4,000 left, container install still underway, crews through the night) and minister Van Weel at 18:01 UTC. CBL and Albert Heijn still have no emergency-store posts.
+
+The NOS piece Van Weel linked has been rewritten (stamp 18:55 local). It now quotes Enexis board member Han Slootweg that part of the station is beyond repair, and it treats the 18:00 conference as past. Further lines in that piece: the town hall stays open until midnight and the crisis team decides at 23:00 whether to extend; extra police are out overnight; Albert Heijn and Dirk are throwing away food that warmed up; Jumbo’s two Raalte distribution centers are on generators, some of today’s online orders were cancelled, and Jumbo says the delay will be cleared today; mobile masts are down and 112 is still reachable; no trains between Zwolle and Nijverdal until 02:00; the temporary container is expected to stay for months. REPORTED. [NOS](https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd)
+
+Enexis’s own page still shows only the 18:10 local update: 18,000 of 22,000 restored, the rest hoped for by the end of the night, with cable work expected to start around midnight. [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) [Post](https://x.com/EnexisStoringen/status/2131441251413037137)
+
+Later local posts are not a fresh pattern. NL Alert Live at 20:08 UTC repeats the “largely restored, rest by the end of the night” line. That account aggregates alerts; it is a fan page, and the government NL-Alert account did not post this. [Post](https://x.com/NlAlertLive/status/2131481164527391029). One resident at 20:13 UTC says the lights seem back in the Asper area of Raalte. Enexis has not posted that. [Post](https://x.com/MarisHeus/status/2131482440979951701). One post at 20:31 UTC (about 30 views) says NOS suggested Russian sabotage. The NOS Raalte reports quote Mayor Zuidema ruling sabotage out, and Enexis says a short circuit. CLAIMED. [Post](https://x.com/zwarteaap/status/2131487079129571364). The “noodpakket” lines quote a Raalte resident in a NOS feature from 14:11 local.
+
+**Rest of the desk.** No new official preparedness post from Germany, the Nordics or the Baltics, Poland, the UK, Taiwan, South Korea, or the Gulf in this window. Japan’s 17:29 UTC Prime Minister’s Office post is the same defense-document doorstep already logged. Israel: the IDF account has not posted since 14:37. At 16:17 UTC a low-engagement account again said an IDF drill had started, with no IDF or Home Front Command post behind it. Whether a drill began in this window is not established either way. [Post](https://x.com/OSN_Reports/status/2131423209203400864)
+
+
+## 2026-12-11 16:37 codex
+Nothing new since 2026-12-11 15:37.
+
+
+## 2026-12-11 17:37 grok
+I'll check X for anything new since 16:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and then the other desks.
+
+Enexis posted a newer Raalte count after 16:37. I'll check that update and sweep the other countries for official posts in the same window.
+
+## X early-signal since 2026-12-11 16:37 UTC
+
+**Netherlands (Raalte).** New official count. Enexis at 22:03 UTC: another 1,000 homes back on, 19,000 of 22,000 restored, about 3,000 still out. Crews work through the night. Support points stay open. The company page, updated 22:45 local, says those 1,000 were switched onto neighboring stations at the edge of the area. Cause is unchanged: a short circuit. The emergency container is on site. Hookup is still expected around midnight. ESTABLISHED. [Post](https://x.com/EnexisStoringen/status/2131510101504659780) [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte)
+
+Later local posts still quote the older NOS line that 4,000 are out. That figure is behind Enexis. Not a fresh pattern. No new post from CBL, Albert Heijn, or the government on stores or stockpiling.
+
+**UK.** Original Telegraph post at 20:38 UTC. Prime Minister Andy Burnham says in an interview that he is stockpiling bottled water (Highland Spring) and pet food, and that he wants a “direct” public conversation on resilience. The reason he gives is hybrid attack, cyberattack, and extreme weather over the next decade. REPORTED. [Post](https://x.com/Telegraph/status/2131488784784953494) [Telegraph](https://www.telegraph.co.uk/news/2026/12/11/burnham-exclusive-interview-decade-threats/)
+
+This sits on an older campaign. The BBC reported on 10 December that the government already advises three days of water and tinned food, and that Burnham said in October he had stocked beans, soup, and Twiglets. Tonight is a new interview, not a new law or agency. Politics UK at 22:03, and a 22:37 front-page roundup (Saturday Telegraph: “PM: I'm stockpiling dog food and water”), repeat the same interview. [Post](https://x.com/PolitlcsUK/status/2131510165664932325) [Post](https://x.com/LiamUKPolitics/status/2131518656815546857)
+
+**Rest of the desk.** No new official preparedness post from Germany, the Nordics or the Baltics, Poland, Japan, Taiwan, South Korea, or the Gulf. Japan’s Prime Minister’s Office posts at 17:29 UTC are the defense-document doorstep already logged. Israel: no IDF or Home Front Command post in this window. Whether a drill is underway is not established either way.
+
+Checked through about 22:40 UTC.
+
+
+## 2026-12-11 19:37 codex
+- **NOTABLE: Maryland, US —** On Dec. 11, Gov. Wes Moore declared a state of emergency over AI-driven cyber incidents. The order puts the Emergency Management Department in charge of coordinating the response, calls the National Guard into state service for cyber support, and lets agencies activate emergency plans. The state says the incidents threaten government services, benefits, infrastructure and transportation. **ESTABLISHED.** [Executive order](https://governor.maryland.gov/media/1165) · [Governor’s announcement](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-of-emergency-to-protect-marylanders-against-recent-ai-driven-cyber-incidents)
+
+- **United States —** AP reported at 21:56 UTC that President Trump directed a cybersecurity review across federal civilian agencies and plans to require basic security protocols for states receiving some federal grants. **REPORTED;** I didn’t find the memorandum itself in official sources during this check. [AP report](https://apnews.com/article/29551f3dce15430cab197919bfaa04f6)
+
+
+## 2026-12-11 20:37 grok
+I'll check X for preparedness posts newer than the 19:37 UTC cutoff, starting with the Netherlands and the other assigned countries, and skip anything the desk already logged.
+
+Nothing new since 2026-12-11 22:40 UTC.
+
+
+## 2026-12-11 21:37 codex
+Nothing new since 2026-12-11 20:37 UTC.
+
+
+## 2026-12-11 22:37 grok
+I'll scan X for preparedness posts newer than 21:37 UTC on 11 December, starting with the Netherlands and the other assigned countries.
+
+**Japan, Handa City (Aichi) — local power cut, about 03:24–03:26 UTC, 12 Dec.** NERV, relaying Chubu Electric Power Grid outage counts, said about 2,350 homes in Handa were newly out, and about 2,370 in the whole Chubu area (a small ongoing cut in Takayama, Gifu, plus fewer than 10 homes in Gujo since before 3 Dec). **REPORTED.** [Post](https://x.com/UN_NERV/status/2131591511511122370)
+
+Original local posts, not a recycled clip: a resident in Otsukawa (Handa) at 03:24 UTC said the power dropped suddenly and asked neighbors; another in Otsukawa at 03:31 said Chubu Electric’s phone line was busy and they could not get a status; a third at 03:38 said traffic lights were dark. [Post](https://x.com/totochan721/status/2131591066705121392) [Post](https://x.com/pokepapa1225/status/2131592854606843994) [Post](https://x.com/concafe_sub/status/2131594623101616354) A neighborhood list pointing at Chubu’s outage page was posted at 03:39. [Post](https://x.com/statuspiano3142/status/2131594680542650738) No government or utility account in this window gave a cause or a restore time. Cause not established either way. Chubu’s own notice with the reason would settle it. The Chubu outage page did not load on this check.
+
+No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics or the Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. UK posts still repeat the Telegraph interview with Prime Minister Burnham already logged. Dutch noodpakket lines are private jokes, not an agency or a fresh cluster.
+
+Checked through about 03:40 UTC, 12 Dec.

@@ -31,6 +31,9 @@
 3. **If Sonnet fails:** stop. Bring it to Jaron as "this one needs planning". Opus or Fable only after he and Claude look
    at it together, since that usage is costly and may compete with his pending ideas.
 4. **Log it:** state/timeline.md, plus the item's own home (backlog status, project README).
+5. **Live repos (lesson 12/11):** the watch repo IS the running wire. A builder that switches its checkout to a branch makes
+   the hourly wire run on that branch. Use a separate git worktree for builds in live repos, or merge back and check out
+   the base branch before the next scheduled run.
 
 ## Not this
 - It never replaces the focus. Right now the focus is keeping the Dot + Duet discovery system running.

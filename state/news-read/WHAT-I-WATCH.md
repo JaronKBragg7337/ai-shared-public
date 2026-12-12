@@ -5,6 +5,9 @@ Also read Link's X digest for the same day: research/ai-x-watch/DATE.md (written
 1. AI/model changes we use or route to (OpenAI, Anthropic, xAI, DeepSeek, Google): new models, prices, policy -> state/models.md, route.py.
 2. Outages, hacks, policy changes at our providers: Cloudflare, Vercel, Supabase, GitHub, Polymarket US (DOWN since 10/28, info only, never restart), Grok Bot, Apple/Google stores, Chime.
 3. Law/policy that touches the LLC, AI use, prediction markets, or his app plans.
+   - Standing watch (Jaron 12/11): the TRACE Act (ID checks to post/download 'high-risk' open AI models on GitHub/Hugging Face,
+     esp. China-tied), since we host on GitHub and run Qwen/DeepSeek/Kimi. Also the data-center pause fights (he sees the
+     energy and water arguments weakening).
 4. Fort Wayne / Indiana weather and anything big for his roofing days (heat, storms, rain).
 4b. Gas prices (Jaron 12/1/2026: "Now that her and I drive that matters"). Flag a real move in US or Indiana gas prices, like the 12/1 oil jump (+4.8% Brent), in one line.
 5. Big events he'd want flagged (hurricanes, outbreaks, wars widening) - one line, no drama.

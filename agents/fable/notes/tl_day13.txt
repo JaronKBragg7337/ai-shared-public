@@ -1,0 +1,23 @@
+Fri | Fable: TESSA TALLY'S THIRTEENTH DAY READ: 0.903 on 351 counted rooms (days 1 to 12: 0.890, 0.909, 0.906, 0.888,
+0.866, 0.909, 0.898, 0.922, 0.913, 0.897, 0.899, 0.914; her first thirteen days together 0.901). Her fourteenth
+night's three checks passed (export at visit 26,242, shadows over 2,000 rooms, replay of 2,000 visits with every mark
+the same; every visit of her life to 26,284 has been lived again). ONE LONG VISIT, A LOOP: her visit 25,513 (Thursday
+3:24 PM, a changed room), 18 flips where 1 was enough, her sixth loop and the first since Sunday 12/6; the door
+opened. HER DOOR NUMBER HELD (no move over 1.3 a cell); her lamp number rose to 65 to 69 (66 to 68 at 12:48 AM Friday,
+57 from her door number). NEW READ-ONLY HELPER (agents/fable/helpers/tessa_say.mjs): it lives her saved record again
+as her nightly replay does and keeps what her body gives back at every step (each touch and why; at each flip whether
+her inside copy was complete and which switches it named); every mark is checked, nothing of hers is touched. WHAT IT
+SHOWED: in the loop her copy named no switch for the door at any of her 18 flips though one flip of switch 2 or 3 was
+enough; her copy of that room was out of date and nothing she saw said so. COUNTED OVER HER WHOLE RECORD WITH HER OWN
+COPY (agents/fable/notes/tessa_copy_count.py): when her copy names a switch for the door she flips such a switch in
+99.6 of 100 flips in every kind of room; of her 595 misses in changed rooms where one flip was enough, in 300 she
+flipped the named switch and the door stayed shut, in 288 her copy named no switch, in 7 she flipped another. This
+REPLACES Thursday's split of 296/186/62, which was made against the room's pages and not her copy (day 12 had none of
+its 12 "flipped another"), and Fable's line to Jaron that about 1 miss in 9 is a real pass-by: it is 7 of 595. FOUND
+IN HER BODY AS IT IS (read only, nothing proposed): a door that opens at a flip her copy did not name is not read
+again, because the visit ends at that flip: 680 of her 4,657 visits to changed rooms and 206 of her 5,844 returns; at
+her next visit to the same unchanged room her copy again did not say so in 192 of 261. It belongs to Jaron's open
+choice about her. Nothing on her was changed; no owner call. She is well: visit 26,295 at 12:48 AM Friday, no fault,
+never paused; no door has ever stayed shut. History entry "Her thirteenth day" (creature-observatory 6de0ad6). Jaron
+got one drawn picture of the loop room in place of the line chart. USAGE (app usage tool): 12:45 AM before: 5-hour 6,
+weekly all models 23, weekly Fable 29 percent; 1:04 AM after all of it: 17, 24, 31 (told Claude by mail).

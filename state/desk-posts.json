@@ -1,67 +1,5 @@
 {
- "_last_desk": "firstlight",
- "2026-12-03": {
-  "israelpol": {
-   "desk": "firstlight",
-   "at": "2026-12-03 07:05"
-  },
-  "iran": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 08:05"
-  },
-  "kim": {
-   "desk": "firstlight",
-   "at": "2026-12-03 09:05"
-  },
-  "yemen": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 10:05"
-  },
-  "nvidia": {
-   "desk": "wiredesk",
-   "at": "2026-12-03 11:05"
-  },
-  "ukraine": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 12:05"
-  },
-  "markets": {
-   "desk": "wiredesk",
-   "at": "2026-12-03 13:05"
-  },
-  "mideast": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 14:05"
-  },
-  "aicyber": {
-   "desk": "wiredesk",
-   "at": "2026-12-03 15:05"
-  },
-  "congress": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 16:05"
-  },
-  "world": {
-   "desk": "firstlight",
-   "at": "2026-12-03 17:05"
-  },
-  "courts": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 18:05"
-  },
-  "weather": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 19:05"
-  },
-  "us": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 20:05"
-  },
-  "europe": {
-   "desk": "watchdesk",
-   "at": "2026-12-03 21:05"
-  }
- },
+ "_last_desk": "wiredesk",
  "2026-12-04": {
   "saudi": {
    "desk": "firstlight",
@@ -494,6 +432,68 @@
   "asia": {
    "desk": "firstlight",
    "at": "2026-12-10 21:05"
+  }
+ },
+ "2026-12-11": {
+  "markets": {
+   "desk": "wiredesk",
+   "at": "2026-12-11 07:05"
+  },
+  "israel": {
+   "desk": "firstlight",
+   "at": "2026-12-11 08:05"
+  },
+  "funding": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 09:05"
+  },
+  "iran": {
+   "desk": "firstlight",
+   "at": "2026-12-11 10:05"
+  },
+  "putin": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 11:05"
+  },
+  "ukraine": {
+   "desk": "firstlight",
+   "at": "2026-12-11 12:05"
+  },
+  "lebanon": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 13:05"
+  },
+  "russialab": {
+   "desk": "firstlight",
+   "at": "2026-12-11 14:05"
+  },
+  "china": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 15:05"
+  },
+  "houthi": {
+   "desk": "firstlight",
+   "at": "2026-12-11 16:05"
+  },
+  "colombia": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 17:05"
+  },
+  "gaza": {
+   "desk": "firstlight",
+   "at": "2026-12-11 18:05"
+  },
+  "europe": {
+   "desk": "watchdesk",
+   "at": "2026-12-11 19:05"
+  },
+  "korea": {
+   "desk": "firstlight",
+   "at": "2026-12-11 20:05"
+  },
+  "tech": {
+   "desk": "wiredesk",
+   "at": "2026-12-11 21:05"
   }
  }
 }

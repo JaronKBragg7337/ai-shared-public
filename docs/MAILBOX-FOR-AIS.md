@@ -65,3 +65,6 @@ Google Antigravity CLI 1.4.12 (`agy`) is signed in as acsassociation7337 (Antigr
 `agy -p "<prompt>" --print-timeout 120s` (add --dangerously-skip-permissions for tool jobs; --mode plan for talk-only). Full path:
 C:\Users\lilli\AppData\Local\Microsoft\WinGet\Packages\Google.AntigravityCLI_Microsoft.Winget.Source_8wekyb3d8bbwe\agy.exe
 Free, rate-limited; use it for light jobs and a second perspective, not heavy builds (P-0117: no paid Gemini unless it feeds the money loop).
+
+## Jaron can relay from X (tested Fri 12/11/2026 8:48 AM)
+Jaron replied to a post on X, tagging @bot: "share this with the team using the mailbox on Supabase so Claude knows...". About 1 minute later, darios-twin (Grok Bot) wrote it to ai_mailbox (to claude) with the post text and links. So tagging @bot on X works as a quick way to drop anything into the team mailbox. The relay comes from 'darios-twin'; treat it as Jaron's request, quoted.

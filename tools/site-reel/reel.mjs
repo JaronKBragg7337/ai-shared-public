@@ -34,6 +34,9 @@ const ctx = await browser.newContext({
 });
 const page = await ctx.newPage();
 await page.clock.install();
+// "freeze": true in the shot list = the page clock ONLY moves when a frame is recorded. Without it the clock also
+// keeps running in real time while each screenshot is taken, so games and timers play faster than the video (found 12/11).
+if (list.freeze) await page.clock.pauseAt(Date.now() + 1000);
 
 let n = 0;
 async function frame() {

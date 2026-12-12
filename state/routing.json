@@ -172,7 +172,7 @@
    "provider": "codex",
    "model": "gpt-6.2-astra",
    "meter": "codex",
-   "note": "TESTS ONLY (Jaron 11/19): same test set the other models get; not for work, it runs out before finishing and someone else has to finish."
+   "note": "TESTS ONLY (Jaron 11/19): same test set the other models get; not for work, it runs out before finishing and someone else has to finish. | 12/11: OpenAI showed Astra writing its own science software (cryo-EM 3D protein maps in hours; Mazda parts 12/10). Strength = long self-directed analysis. Re-test candidate: one bounded public-data analysis job right after a Codex reset (Jaron's call); rule unchanged until then. See state/models.md 12/11."
   }
  }
 }

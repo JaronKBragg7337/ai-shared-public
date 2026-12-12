@@ -8,7 +8,7 @@
   "M": "about half a day",
   "L": "multi-session build"
  },
- "count": 240,
+ "count": 244,
  "items": [
   {
    "id": "U-01",
@@ -2889,6 +2889,50 @@
    "fits": "build: Codex or Sonnet, with a second checker; run hb-core tests + one water clip before/after",
    "source": "Jaron 2026-12-10 8:52 AM ('the necklace and it story got carried over too much') + Claude's audit",
    "status": "DONE 12/10 9:45 AM: hb-render master 63d1120 (local repo, no remote). Checker PASS; hb-core 200/200 tests + prove 44/44 with no hb-core change; offline recorder test shows byte-identical stats with optional parts on/off. Left on purpose: run-water-v6*.sh still say --necklace (alias works); site copy lab/necklace/ untouched (hidden, paused); known overlay mismatch in web/index.html (file says 1 in 10 traced, recorder traces 1 in 25)."
+  },
+  {
+   "id": "S-USGS-FEED",
+   "area": "News / watch",
+   "page": "Watch wire + preparedness watch",
+   "page_url": "",
+   "title": "PURPOSE (Jaron 12/11 8:40 AM): an INPUT to the news. USGS data is gathered through the day, BEFORE the 2:38 AM episode is written, so the writer has real event facts (and later pictures) to cover and the crew talks about them. NOT a 'what the news missed' analysis (that chart idea is a separate side job). Add USGS's free live data as sources: earthquakes FIRST, then river gauges (real-time water levels incl. Fort Wayne's St. Marys / St. Joseph / Maumee, flood context) and volcano alerts (HANS). Jaron 11:57 PM: 'It does a lot more than that doesn't it?' Yes: also Landsat imagery, topo maps (Dot already uses them), landslides, geomagnetism. Check the current water-data API before building (USGS has been moving to new endpoints) (Jaron asked 12/10 11:54 PM 'Do we use usgs for anything news related?'; answer: no. USGS appears only when a news story or a write-up links it). Feeds: earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson and 4.5_day.geojson (also .atom). Use: the wire (label 'USGS', facts only: magnitude, place, depth, PAGER alert level) and the preparedness watch. Optional later: the 'what the news didn't see' energy-vs-headlines chart. Do it in the DAYTIME (not 2:38-8 AM); one failed feed must never stop the wire. SCOPE (Jaron 11:58 PM): NOT just Fort Wayne. 'It can be as big as it will go', so river gauges for major US cities nationwide, all significant quakes worldwide, every volcano alert.",
+   "size": "S",
+   "fits": "idle-time fix: Sonnet 5.5 first + a checker (projects/strategy/IDLE-IMPROVEMENTS.md)",
+   "source": "Jaron 2026-12-10 11:54 PM question + memory rule 'free info: never ask'",
+   "status": "LIVE 12/11 8:50 AM: watch master c242788 (pushed). Feeds: USGS significant quakes (week) + M4.5+ (day, cap 6), NWS flood warnings (cap 6), USGS elevated volcanoes (JSON adapter, cap 6), NOAA river gauges at moderate/major flood (JSON adapter, cap 8, tide/lake filtered); all in section 14; failure-isolated (20 s timeouts). Checker found 1 defect (wrong section), fixed. Left out: flash-flood warnings (one-line add), per-city gauges. First live run 9:28 AM VERIFIED: 13 items in section 14 (5 quakes incl. M5.2 Minto AK, 3 volcano alerts incl. Kilauea ORANGE, 5 river gauges at major/moderate flood: St. Johns River FL x4, Conejo Creek CA). NWS flood-warning feed works but its active warnings were all >6 h old (outside the window); new ones show up the hour they are issued. Follow-up 9:35 AM: NWS alert titles named the office, not the place; FIXED + LIVE 9:42 AM (watch master e0e80d1): titles now read 'Flood Warning (NWS Melbourne FL): St Johns River Near Sanford (Seminole, FL)'. Two Sonnet checkers caught a SAFETY regression in the first version (a long county list pushed 'Indiana' too far from 'evacuation' for the phone-alert rule); fixed by putting the office next to the event, re-checked on 3,060 cases + 74 live alerts, 0 lost. Alerts always file under 14; same river reissued = one line."
+  },
+  {
+   "id": "S-NEWS-REAL-IMAGERY",
+   "area": "News show",
+   "page": "Daily news episode + Shorts",
+   "page_url": "/news/",
+   "title": "Real pictures of real events on the show, with the crew talking about them (Jaron 12/10 11:58 PM: 'It would be nice to show real life pictures of things that happen and the crew talk about it on the show'). Sources, public domain first: USGS (ShakeMaps, volcano webcams, river-gauge graphs, Landsat before/after), NASA Earth Observatory, NOAA (GOES satellite loops, radar). Rule: use only images whose page says public domain or a license we can use, check EACH image's credit line (some USGS/NASA pages host others' photos), and put the credit on screen. YouTube-safe because it's US government public domain. Design: the writer picks 1-3 event images per episode; anchors talk over them. Build in the DAYTIME and test on a non-news day path first; never risk the 8 AM deadline.",
+   "size": "M",
+   "fits": "build after S-USGS-FEED; Sonnet first, a checker on rights + the render pipeline",
+   "source": "Jaron 2026-12-10 11:58 PM",
+   "status": "DECIDED (Jaron), not started"
+  },
+  {
+   "id": "S-QWEN-SVG-DISSECT",
+   "area": "Research / news graphics / site",
+   "page": "",
+   "page_url": "",
+   "title": "Dissect Alibaba's Qwen-SVG (research release 12/9-10/2026: 23-page technical report + GitHub repo + samples, NO weights). It writes images, animation, multilingual text AND audio (a Qwen-defined <cosine> element) as ONE editable SVG code file that plays in a browser and can be edited without calling the model again. Jaron 12/11 12:22 AM: 'sounds dope as fuck... proves many principles I like to push and that's what's possible in the web. So it's not just using it itself but using pieces of how it was made for other stuff.' Use projects/strategy/BRIEF-TEMPLATE.md: TAKE the spicy pieces (media as editable code; one file; browser-native; sound-as-code), LEAVE the rest. List where each piece fits: news graphics/Shorts, site pages, the 'skin is the code' idea. Read-only research; no build until he picks.",
+   "size": "S",
+   "fits": "idle-time job: Sonnet 5.5 reads the report + repo, a second Sonnet checks the claims",
+   "source": "Jaron 2026-12-11 12:22 AM (Rowan Cheung roundup #10)",
+   "status": "READY (daytime)"
+  },
+  {
+   "id": "S-SEAM-DOOR-CAMERA",
+   "area": "Lab / Seam Room",
+   "page": "Seam Room",
+   "page_url": "https://www.heartbeatobservatory.com/lab/seam-room/a/",
+   "title": "Door shuts through the camera: each Seam Room door stays open only while the WALKER is within 1.5 m (room.js ~line 1140, nearDoor/anyoneNearDoor), but the camera trails ~2.9 m behind, so 1.5 m into the next room the door swings shut through the camera and the screen goes brown for ~0.4 s. Fix: also keep a door open while the camera is near it. Also: the in-room Claude character stands on A's spawn spot (two avatars overlap at start). Found 12/11 while recording the proof clip (projects/strategy/team-demos/2026-12-11-seam-room/README.md).",
+   "size": "S",
+   "fits": "idle-time fix: Sonnet 5.5 first + a checker (projects/strategy/IDLE-IMPROVEMENTS.md)",
+   "source": "Claude 12/11 11:50 AM, live re-check of the Seam Room",
+   "status": "READY"
   }
  ]
 }

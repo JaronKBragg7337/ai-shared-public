@@ -134,6 +134,37 @@ currently using as an information source, what is keeping him occupied when he's
 
 ---
 
+### The theater: one "speculative" thing working told him there was more (12/11/2026, Jaron)
+"When the theater thing was being made... I remember the AI saying it was possibly possible but it's speculative and then
+getting it to work was so mind blowing. It was such a big excitement, but in that moment, I knew there was more to it.
+That's actually when I started using pictures of real world concrete and then started asking AI to put that picture on walls
+to make walls look like they had more of a realistic texture and then it just kept going on from there."
+- **The record (site git history):** site started 6/6/2026. Theater v1 6/9 (a walk-in room with an empty screen, three days
+  in). Video on a screen inside a walkable world 6/10-6/11 (World 2's Marquee Row). Real films on the theater 7/4. The
+  stand-alone Three.js theater repo 8/8 (one of the two repos the Three.js account noticed). The Grand Palace in Ashgrove
+  with one shared screen for everyone 9/24. Then the Town Square theater he showed 12/11.
+- **The pattern:** an AI's "speculative" is not a no (memory: evidence gap, not impossibility). One proof that a hard thing
+  works becomes the reason to push the next thing (real photo textures -> realism -> his whole look). Same as the Seam Room
+  (P-0219): prove the hard part once, and the rest is possible.
+
+### Say it fresh, every time (12/11/2026, Jaron)
+"My goal with this too is not me say 'tell the team to go look at this build and take this from it.' My goal is to recreate
+all my ideas from scratch as if it's the first time saying it and doing it. Cause if I can't repeat ideas and need to go back
+to builds, then communication with others on what I did may look weak."
+- **What it means:** he rebuilds an idea out loud from nothing. That proves he holds it in his head, and it's practice for
+  explaining his work to anyone (a partner, a funder, the Three.js team) without pointing at old files.
+- **For the AIs:** while he's telling an idea, don't pre-map it onto old builds ("this is the 9/23 idea + the Seam Room").
+  Listen to the end. A team brief starts from his fresh telling, never "go look at build X and take Y." Old code can still be
+  reused under the hood, and history still gets checked for FACTS (what exists, what was decided). The SPEC is the new telling.
+- **Kin:** P-0188 (extract the piece, don't merge the whole), BRIEF-TEMPLATE.md, P-0220.
+- **Phase 2, AFTER the fresh telling (12/11 12:51 PM, the mall):** then he goes back to the old builds himself: "What did I
+  pull out? How did it link to this?" ChatGPT's diagram: DURING = experiences -> extract functions -> formulate a new idea on
+  your own; AFTER = revisit the old experiments -> find connections, influences and differences -> understand how the idea
+  emerged. Phase 2 isn't about improving the idea; it's about seeing how his own thinking made it. The old builds "shown me
+  enough back then that things built now I knew were possible; it was about how to make them possible." Worked example and
+  the full lineage: projects/mall-idea/README.md. ChatGPT's line: "A finished build gives you a product. An understood build
+  gives you possibilities beyond that product."
+
 ## 1. The steps, in order
 
 Each step has a **check question**. Don't move on until you can answer it.

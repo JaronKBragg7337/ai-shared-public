@@ -47,6 +47,15 @@ WEBSITE / APPS / MEDIA / OTHER DOMAINS
 
 GitHub is version control and portable documents/code; it does not itself run agents or replace live database state, and empty folders are not stored without placeholder files. The owner-specific kit should start from a **clean template repository**, not a copy of all Heartbeat's private AI-Shared data, credentials or conclusions.
 
+## 12/11/2026: one more computer-free link proven (Jaron spotted the tie, 8:59 AM)
+- **The chain:** a phone reply on X tagging @bot, then Grok Bot (cloud), then Supabase `ai_mailbox` (darios-twin, about 1
+  minute), then the team.
+- **No computer on the sending side:** just a phone and a cloud bot. It's another door into the kit's communication
+  layer, next to the 11/16 ChatGPT <-> cloud-claude mailbox test.
+- **Counts as partial evidence for test 4** (computer-free company). The receiving side was still the MSI (Claude Code).
+- **Record:** projects/strategy/team-demos/2026-12-11-x-bot-relay/.
+- **Cost note:** each @bot tag uses Grok Bot usage.
+
 ## Tests to run (unverified until executed)
 
 1. **MSI-to-GitHub parity:** compare exact commit hashes and relevant untracked/ignored paths on the MSI with GitHub's `main`; decide which important documents/states must synchronize and which remain outside Git.

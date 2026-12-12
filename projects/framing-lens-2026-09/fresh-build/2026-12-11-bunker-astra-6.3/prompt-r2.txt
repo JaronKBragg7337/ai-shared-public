@@ -1,0 +1,5 @@
+Sweet, tested it! I played Deephaven for about 36 minutes on my iPhone: I reached Day 4 and wave 9, got most things to max level, a baby was born, the beacon got lit, and it never crashed.
+
+Now: if you could take it to the next level, what would you add or change? Pick what you think matters most, then build it into ./index.html (the same single file, same rules and the same judging list as before). Your current version is saved as ./v1.html, so leave that file alone. Work only inside this folder, and don't search the web for other games.
+
+When done, reply with what you changed and why.

@@ -780,3 +780,34 @@
 | 2026-12-10 12:37 PM | C:\Users\lilli\Projects\necklace-unreal\NewsAudio\2026-12-09\.chrome | 0.09 GB | R1 Old news-day pieces | throwaway browser profile from the voice maker; no news Chrome is running |
 | 2026-12-10 12:37 PM | C:\Users\lilli\Projects\necklace-unreal\Content\NewsAudio\E20261124<br>C:\Users\lilli\Projects\necklace-unreal\Content\Cinematics\Ep_20261124.uasset | 0.15 GB | R2 Unreal's copy of old news days | show Ep_20261124.mp4 is 99 MB and 23.2 min (plan 23.2 min); it played through with no errors; the show has a full copy off the MSI; Unreal is closed |
 | 2026-12-10 12:53 PM | (run) | | | daily run: cleared 0.70 GB; free 127.7 -> 128.2 GB |
+| 2026-12-11 2:00 AM | (run) | | | news guard: 126.4 GB free, enough for tonight's news (needs 100) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\MSI-20261207-2034.log | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\MSI-20261207-2211.log | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\MSI-20261208-0610.log | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\MSI-20261208-0551.log | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\MSI-20261207-1505.log | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpefKdCS | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpnplbHB | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp0ekdLj | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp4Ok5dK | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp5C3smX | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp7VvTrT | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp7gdzXh | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp9iXGO7 | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp9ineMU | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmp9mhAtm | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpC6Jo7y | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpCe84Pd | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpCrrcHE | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpLexOHp | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpOk363x | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpWMwcwW | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpWNAKHU | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpcKjrpN | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmphnm65q | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmphozIR3 | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmplDUAt9 | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpmfuJC6 | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpoeoUvH | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpxtf4Ip | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
+| 2026-12-11 12:52 PM | (run) | | | daily run: cleared 0.00 GB; free 127.4 -> 126.8 GB |

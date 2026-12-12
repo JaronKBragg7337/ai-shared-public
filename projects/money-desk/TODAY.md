@@ -1,5 +1,5 @@
 # Money desk - today
-Thu 12/10/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Fri 12/11/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,14 +16,13 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-10.md, 6 items, 6 new.
+- Newest: scout/2026-12-11.md, 4 items, 4 new.
 - Soonest that may fit us:
-  - 12/18 Gnome Tavern Hackathon - $40,000 paid in GNOT. Upfront: 1st $2,000, 2nd $1,000, and 14 Builder... - https://dorahacks.io/hackathon/gnome-tavern/detail
-  - 12/19 Cortensor Hackathon #5 - $1,150 proposed, paid in $COR. 1st $500, 2nd $300, 3rd $200, 4th... - https://dorahacks.io/hackathon/2418/detail
-  - 12/24 Terminal 3 Build+Scale Agent Micro Grant - A cash micro-grant pool of $1,800 for the top 2. The split is NOT... - https://dorahacks.io/hackathon/t3-build-scale-grant/detail
-  - 12/31 Cold Case Jam 2026 - No cash and no judging. A valid entry gets a Discord role, a listing... - https://itch.io/jam/cold-case-jam-2026
+  - 12/12 Base44 Accelerator, Cohort 2 - $75,000 in cash prizes. The split is NOT ESTABLISHED. Each accepted... - https://base44.com/accelerator
+  - 12/20 reodesuxz Free Asset Jam #1 - NOT ESTABLISHED. The page has a Prizes heading and no prize text... - https://itch.io/jam/reodesuxz-free-asset-jam-1
+  - 12/31 2026 Annual Jam - NOT ESTABLISHED - https://itch.io/jam/2026-jam
 
-## Skeptic read (DeepSeek, 2026-12-10 9:15 AM)
-- What earned: nothing yet - $0.00 confirmed outside money; Stripe is not live and no outside payments exist.
-- At its kill date: none - the Ideas board has no ideas, so no kill dates apply.
-- Fantasy: Cold Case Jam 2026 - no cash and no judging, only Discord role and listings.
+## Skeptic read (DeepSeek, 2026-12-11 9:15 AM)
+- What earned: nothing yet; confirmed outside money is $0.00, and owner money or test payments are never revenue.
+- At its kill date: none; the Ideas board currently has no ideas listed.
+- Fantasy: Research Software Catalyst Fund, Exploratory Grants; it excludes LLCs, companies, and for-profit organizations, so it cannot pay us.

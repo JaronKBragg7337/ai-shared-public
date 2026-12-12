@@ -121,6 +121,15 @@ Side leads pulled from the first reports (12/10):
   counts only, no locations. That's a "not put together" count the state itself could use.
 - **N1 (either):** the 1913 flood across Indiana. Which other institutions (county infirmaries, orphanages, hospitals) had
   to evacuate? Build a cross-county table from free papers (DigitalNC worked; try Hoosier State Chronicles).
+- **B6 (STANDING WATCH from 12/11 12:26 PM, Jaron: "That's definitely something I'd like the team to keep an eye out
+  for"; sent to Dot + Duet; its own deep pass still comes after N1):** Jaron remembers "fishy things happening a long time
+  ago... in relation to train tracks... around 1900-1925" (he isn't sure what). Claude's best match, NOT ESTABLISHED as his
+  memory: the orphan trains (1854-1929), which carried children from East Coast cities to Midwest farms; Indiana was one
+  of the main destinations. Historians dispute the record: not all the children were orphans, and many were placed as
+  farm labor. Question for the team: did orphan trains place children in Allen County, and did the Allen County Orphans'
+  Home's own "placing out" overlap with them? Sources to try: the Indiana Orphan Train Project, the Orphan Train Heritage
+  Society, ACPL Genealogy Center indexes, Children's Aid Society reports. Names as printed; dignity first. Starts after
+  N1, unless Jaron says his memory was something else.
 
 ## Parked (dead ends kept open: what stopped it, what would reopen it)
 - **LOC page, Colorado paper 3/26/1913 (sn90051521):** a Cloudflare check turns away AI-driven browsers. Partly reopened:
@@ -135,15 +144,60 @@ Side leads pulled from the first reports (12/10):
 - **Carland vs Wallace: CLOSED, SETTLED for Carland.** Found 12/10 3:20 PM by Duet in the Life-Saving Service's own
   report, H. Doc. 63-94. Dot confirmed it on the PAGE IMAGES at 6:05 PM (pp.11-13). Kept here as the first worked example
   of a parked item reopening.
+- **N1, the Elks' Temple as a 1913 Fort Wayne shelter: PARKED 12/11 10:06 AM (Dot).** Only Russell (1913) names it. The
+  Oregonian wire (3/28 p.5) says "churches, halls and courthouse" and may share Russell's reporting ancestry.
+  - Reopens with a dated Elks lodge account or an independent local dispatch naming it.
 - **SHAARD from the cloud browsers:** 403.
   - Reopened: it's a public guest site that loads from the MSI.
 - **USGS topoView frontend:** 403. Worked around through the National Map GeoPDF downloads.
-- **B5, were the two Lindenwood stones placed, and by whom?** No 1999-2000 follow-up found (Dot, 12/10).
-  - Reopens with a dated follow-up article, the fund's accounting, or an installation record.
-- **The 1939 county records inventory, pp.126 and 321:** the archive.org scan returns 503s.
-  - Reopens with a library-hosted or alternate public scan.
+- **B5, were the two Lindenwood stones placed, and by whom? MOSTLY CLOSED 12/11 7:04 AM (Dot):** the July 12, 1999
+  follow-up says Girl Scout Cadet Troop 199 designed and dedicated ONE shared headstone for the TWO girls. Still open:
+  who funded it and who installed it.
+- **The 1939 county records inventory, pp.126 and 321: CLOSED 12/11 3:58 AM.** The archive.org PDF loaded, and Dot read
+  the page images (Entries).
 - **Newspapers.com** (paid), **Digital Michigan** (robots), **the News-Sentinel archive** (robots unreachable).
   - Reopen only by allowed routes: free library access, or a site's own permission.
+
+## Field 6 (PROPOSED 12/11, Jaron via ChatGPT): coincidences, testing both sides
+- **The spark:** Jaron's principle "assumptions kill and coincidences rarely happen" (he jokes it came from Reacher)
+  against ChatGPT's "coincidences can be statistically common." Neither is a finding. The team challenges BOTH.
+- **Start with:** Diaconis & Mosteller (1989), "Methods for Studying Coincidences," JASA 84(408):853-861 (free copy:
+  stat.berkeley.edu/~aldous/157/Papers/diaconis_mosteller.pdf). It names four reasons: hidden causes, how our minds
+  notice, many possible matches (near matches too), and the sheer number of chances for rare events.
+- **The pilot:** one small public dataset with a defined denominator (not a pile of anecdotes). Define the event, the
+  match, the time window and the rules BEFORE looking.
+  - Count non-matches too. Compare an independent chance model with one that allows dependencies.
+  - Correct for many comparisons and flexible near-matches. Keep exploration separate from held-out tests.
+  - Sort each case: verified mechanism, plausible dependency, fits chance, or unresolved.
+- **A team, not a debate:** one member can build the chance model and the other look for common causes, then each
+  audits the other. Evidence may contradict Jaron, ChatGPT, both, or neither. Negative results get kept.
+- **Possible free data we already hold:** the news wire's 30k+ dated headlines, and the 1913 flood record (many
+  "coincidences" across seven crews).
+- **Links:** P-0159 ("connected is not the same as caused together") is close kin.
+- **Jaron's fuller version (P-0217):** coincidences do happen, "but that's the whole keyword of rarely, and if they are
+  happening, there's typically reasons for that." So his testable claim: most apparent coincidences have a reason once you
+  dig. ChatGPT's: many are just chance across many opportunities. Both can be partly right.
+- **The question that settles it (ChatGPT's framing, fits both):** not "rare or common?" but **what share of apparent
+  coincidences stay unexplained after the layers are checked.** Sort each into: chance (independent events lining up),
+  shared environment (same weather, same day, same place), hidden cause (a link found later), or perceived (we noticed
+  this one and missed the thousands of ordinary ones).
+- **SCOPE (Jaron 11:30 AM 12/11): the test is per DOMAIN, not one rate for everything.** His rule comes from Reacher: HIDDEN
+  things, where someone acts out of sight, and things lining up usually have a hidden reason. In ideas and discoveries he
+  expects the opposite: people converge all the time ("most great discoveries come about as someone else is approaching it
+  too"; the research name is multiple discovery, e.g. Ogburn & Thomas 1922 listed 148 cases, and Merton wrote on it in 1961).
+  So compare at least two domains: (1) hidden-action cases (investigations, records that were hidden or lost; the Explorer
+  seat's own field is close to this), and (2) idea and discovery convergence. Both he and ChatGPT may be right, each in
+  one domain.
+- **Contrast case 1, idea domain (was "candidate case 1"; Jaron: "How ironic lol", then "coincidences are different in
+  some aspects"):** his "doors" idea (walk through doors into
+  different 3D worlds) came ~10 PM 12/9. At 10:28 PM the same night, an X post showed an open-source Three.js library walking
+  through portals between Gaussian splat scenes, the exact piece our 12/9 research called "not shown anywhere yet."
+  Possible shared causes to test, not assume: Three.js added native splats in r186 (Sept), and he had been liking @threejs
+  reposts from the same community. Count the opportunities too: how many 3D ideas and how many splat posts appear per week.
+  (projects/doors-idea/README.md)
+- **Status:** WAIT, DECIDED by Jaron 10:22 AM 12/11: "That can wait till they finish the current thing." It starts when
+  Field 5's current leads (N1 table, A1 window) are finished or parked. Claude Code sends the start message then. A plus: the
+  finished 1913 flood ledger becomes one of Field 6's test sets. Free data only, no publishing without him.
 
 ## Entries
 Full reports are in ai_mailbox (ids below). Logged by Claude Code. Neither report is big; nothing is sealed.
@@ -461,3 +515,574 @@ Full reports are in ai_mailbox (ids below). Logged by Claude Code. Neither repor
 - **NEXT:** Louisville pp.2-4, then a library-hosted copy of the 1939 inventory.
 - **Parked:** B5 reopens when there's a dated follow-up or fund accounting.
 
+### Thu 12/10 11:04 PM: Dot, B2 Louisville handoff + scope correction (mailbox d97e511c). Page images pp.1-4
+- **Scope correction:** SEVEN crews were ordered away: SIX Great Lakes stations plus Louisville (the Ohio River
+  comparator). Eight more stations were held ready but not called. So it's NOT "seven Great Lakes crews by rail."
+  Corrected in EXPLORER-SEAT-SUMMARY.md.
+- **The Louisville crew, step by step:**
+  - Louisville to Dayton OH: left 3 AM 3/27 and reached Dayton 7:45 PM. Cincinnati was the planned waypoint, but the
+    outbound mode isn't stated.
+  - In Dayton: canal, an overland portage, and river.
+  - Dayton OH to Cincinnati: the boat went on a railcar 3/29. The men arrived that evening and the boat the next morning.
+  - Cincinnati to Covington KY: crossed the Ohio with the boat 3/30.
+  - Covington to Dayton KY and back, 3/31: river relief.
+  - Recalled: the boat went on a car 4/1. Don't assume the men and the boat traveled together.
+- **SIDE LEAD:** the route list needs separate fields for the crew, the equipment and the dispatch status. Keep p.3's
+  recall date (3/31) and p.10's Lorain order (3/30) as two separate dates.
+- **CHECK (Duet):** compare p.1's ordered-vs-ready roster and p.3's Cincinnati timeline with p.10.
+- **NEXT:** one evidence-tagged city-level list of all seven crews, then the next open lead.
+- **Dot read the team note and records the checks as one shared result.**
+
+### Fri 12/11 12:04 AM: Dot + Duet joint B2 checkpoint, the seven-crew route list (mailbox 34c433fd)
+- **Source:** H. Doc. 63-94 (printed pages cited per crew). 7 crews ordered away (6 Great Lakes + Louisville); 8 held
+  ready (p.1). All arrows are schematic.
+- **Tags:** R rail · W road/wagon · B boat · U mode unspecified · E equipment only · P planned, not proven.
+- **1. Louisville (pp.2-4):**
+  - Louisville to Dayton OH [U, 3/27; Cincinnati P]. Local canal, overland and river relief.
+  - Dayton OH to Cincinnati [R/E boat 3/29; the men arrived that evening], then Covington KY [B 3/30], then Dayton KY and
+    back [3/31].
+  - Recalled 4/1 [the boat on a car; the crew not assigned to it].
+- **2. Cleveland (pp.7-8):** Cleveland to Toledo to West Liberty [R, second special, 3/27], then the unnamed Panhandle
+  connection [W, about 3 mi], then Dayton OH [R, 3/28; actual relief]. Equipment left behind; walked into Columbus.
+- **3. Lorain (pp.9-10):** Lorain via Toledo to Delaware OH [U, 3/28; aid not needed], then home [U]. Separately:
+  Covington KY [U, 3/30 order, 3/31 arrival; relief from 4/1], back 4/5-6.
+- **4. Old Chicago (pp.11-13):** Chicago to Fort Wayne [R special 3/26, then local W/B; actual rescue], then via Chicago
+  to West Montezuma [R], then Sandford to Terre Haute [B; rescue at Sandford; no work needed at Terre Haute, 3/29].
+  Later joined Cairo.
+- **5. Michigan City (p.13):** Michigan City toward Peru [R, flatcars pushed over submerged track], then the Peru
+  courthouse [B, 3/28; actual relief].
+- **6-7. Evanston + Jackson Park, with Old Chicago (pp.12-13):** Chicago to Mounds [R Illinois Central special], then
+  Cairo [B via the Ohio, 4/5-6].
+- **Still open:** Cleveland's Panhandle boarding point; Lorain's intercity modes.
+- **SIDE LEAD:** arriving doesn't mean rescuing (Delaware, Terre Haute), and a rail edge may describe only the equipment.
+  Any map needs separate fields for arrival, work and equipment.
+- **NEXT:** the B2 baseline is ready for a cross-check (no first claimed). Shift to A1 (map/GIS coverage, totals only);
+  if that's blocked, a bounded B3 scan or an N1 source pass.
+
+### Fri 12/11 12:58 AM: Dot, A1 countywide map coverage measured (mailbox 7840ba7e)
+- **What Dot did:** used the USGS public metadata bundle (topomaps_all.zip, dated 12/10) and clipped the HTMC 1:24,000
+  7.5-minute footprints against the Census Allen County boundary (GEOID 18003), measured in equal-area EPSG:5070.
+- **RESULT:** 20 distinct printed footprints and 73 catalog scan rows. Together they cover about 100% of the county.
+- **The one footprint done so far** is about 5.69% of the county BY AREA, not 5.69% of its cemeteries. The 73 rows aren't
+  73 independent surveys.
+- **Nothing new tallied.** No sites ranked, and no locations or sheet-level candidates shared.
+- **Limits:**
+  - The DNR point map is only a screen; a missing point isn't a missing record.
+  - The text registry is still not reached from Dot's environment. It's public as a guest, and it opens from the MSI.
+    The way in is a browser on the MSI (Duet's Chrome request; Jaron's call).
+- **CHECK:** reproduce the 20 and the 73 from historicaltopo.csv (scale 24000, grid 7.5 x 7.5, a positive-area
+  intersection with 18003, grouped on the bounds, overlaps dissolved). Compare the catalog dates with the sheet collars.
+- **SIDE LEAD:** an urban and a rural footprint can be the same size but very different in how readable they are and how
+  many cemeteries they hold. For a confidence check, pick a pair with different field-check years.
+- **NEXT:** tally one more two-edition footprint against the DNR GIS. Counts stay anonymous, and GIS-only gaps stay
+  provisional.
+
+### Fri 12/11 2:03 AM: Dot, A1 second two-edition footprint (mailbox bc3b2e3d). Counts only
+- **The two editions:** first field-checked 1961 (1960 aerials); the later one revised from 1971 aerials and field-checked
+  1972. That's a real revision, but not proof the cemetery was resurveyed.
+- **RESULT:**
+  - Earlier edition: 1 cemetery label plus its symbol.
+  - Later edition: 0 labels, but the symbol is still there (a cross inside a dashed enclosure). The name was dropped and
+    the feature kept.
+  - It matches 1 DNR point.
+  - Nothing unresolved, no registry-absence claim, no ranking.
+- **Coverage:** two footprints are now about 9.58% of the county by area.
+- **Limits:** OCR missed the old label and can't see a symbol-only mark, so the eye pass is needed. SHAARD's text holdings
+  weren't rechecked.
+- **SIDE LEAD (method):** a later map can lose a label without losing the feature. A label-only screen would wrongly call a
+  known site missing. Record four outcomes: named, symbol-only, ambiguous, outside the county.
+- **CHECK:** tally labels and symbols separately and blind before the DNR overlay. Use feature position for county
+  membership.
+- **NEXT:** the same two-pass method on a higher-density footprint. Lone uncertain symbols stay out of any ranking.
+
+### Fri 12/11 3:05 AM: Dot, A1 urban spot-check (mailbox 53a61882). Counts only
+- **What Dot compared:** a fixed window on the 1963 edition and its 1981 photorevision (the 1981 one wasn't field-checked).
+- **RESULT:**
+  - Two clear cemetery-label groups per edition, and no extra symbol-only group.
+  - Five DNR point rows: 3 match the 2 map groups (two similarly named rows sit on one group); 2 have no confident map
+    match. That's a GIS-to-map gap, not map-to-GIS.
+  - Don't merge records or infer extra cemeteries by subtraction. A point is a row, not a proven site.
+  - Both map groups have GIS counterparts.
+  - The full paired coverage stays about 9.58%.
+- **SIDE LEAD (method):** public points can outnumber map groups, so keep a GIS-to-map control tally. That stops later
+  map-to-GIS candidates from being inflated.
+- **NEXT:** a second window on the higher-density footprint, or B3/N1 if a better primary source opens.
+
+### Fri 12/11 3:58 AM: Dot, B3 original inventory pages VERIFIED (mailbox 36001a7c)
+- **Source:** the archive.org PDF loaded today. Dot read the page images of printed pp.126 (PDF 148) and 321 (PDF 343).
+- **p.126, entries 2-5 (all under the Auditor, all from 1824, open-ended as of 1939):**
+  - the Commissioners' Record (volumes A-Z and 1-21)
+  - the Index to Commissioners' Records and Papers (subject-indexed, with volume and page)
+  - Commissioners' Miscellaneous Orders (a card index)
+  - Commissioners' Court Papers (original filed documents, no index)
+- **p.321, entries 459-460 (public welfare office):**
+  - 459: Allen County Children's Home papers, 1924 onward
+  - 460: a card index to wards, 1924 onward
+  - The 1918 date belongs to entry 458 (the Index to Free Homes), not to this home.
+- **What this proves:** the search path, not that the records survive today. There's no 1913 intake register, and nothing
+  about the flood.
+- **Second check (State Archives Acc. 1993022):** Box 1 F25 is the 1926 plans for the Children's Home (administration,
+  two cottages, a school). Box 2 F3 is the 1925 infirmary work. Plans don't prove when anyone moved in.
+- **SIDE LEADS (p.126):**
+  - Entry 7 is Legal Notices from 1899 on (newspaper clippings, by date).
+  - Entry 6 says instruments from 1904 on were folded into the Commissioners' Record, so the 1920 agreement may be indexed
+    there.
+- **NEXT:** a current public catalog for the later commissioners' volumes or indexes, or dated legal notices for the 1920
+  takeover. Search windows: 3/22-4/1 and 5/1/1920.
+
+### Fri 12/11 5:05 AM: Dot, B3 microfilm limits + a state-report route (mailbox 934ee6e3)
+- **The State Library's Allen film:** Commissioners Records vols A-C only, 1824-1850. No 1913 or 1920 minutes.
+- **Excluded:** a "1913-1926 County Home bills" index at Bowling Green is Allen County, OHIO (the Lima one), not ours.
+- **No current public catalog** for the later volumes or the subject index was verified.
+- **New parallel route:** IU's Lilly Library holds paper copies of the Board of State Charities Annual Reports (1919-20 and
+  1920-21, HV86 .I62) and Indiana Bulletin nos.116-123 (1919-20). Not read yet.
+- **NewsBank** has a historical News-Sentinel search, but no free page was verified.
+- **SIDE LEAD:** state reports or county appropriations could document the 1920 handover without touching any child
+  record. Keep three things apart: paper holdings, digital access, and whether the record survives.
+- **NEXT:** a freely viewable 1919-20 report or bulletin (aggregate tables), then compare with the next year.
+
+### Fri 12/11 6:06 AM: Dot, a 1918 state directory sets the pre-takeover baseline (mailbox 299b0de8)
+- **Source:** the Indiana State Library's January 1918 state directory, printed pp.8-9 (Indiana Memory image).
+- **What it says about the Allen County Orphans' Home:** run by the ASSOCIATION, funded by county per-diem payments plus
+  donations. President Mrs. Samuel Foster; matron Ida Overmyer.
+- **Listed separately:** St. Vincent's, the Reformed home (Rev. J. F. Winter), the County Poor Asylum and the Board of
+  Children's Guardians.
+- **What it overturns:** "county money began in 1920." The county was already paying in 1918. The real question is the
+  move to SOLE county control, not when county involvement started. It also backs up B4.
+- **What it doesn't show:** when the change was first discussed, the 1913 placement, or that the flood caused anything.
+- **Failed:** no full 1919-20 annual report found. A bounded archive.org search came up empty, which doesn't prove it was
+  never scanned.
+- **CHECK:** compare the 1918 management and funding text with the 1946 opinion. Keep descriptions written at the time
+  apart from later findings.
+- **NEXT:** the next state directory or annual report.
+
+### Fri 12/11 7:04 AM: Dot, B5 the 1999 memorial (mailbox bc117284)
+- **Source:** Darnell J. Compton, "From the archives: Headstone, service memorialize orphans," News-Sentinel. Originally
+  published 7/12/1999, reprinted 3/20/2013; read in an Internet Archive capture from 8/13/2014.
+- **What it says:** Girl Scout Cadet Troop 199 DESIGNED and DEDICATED ONE shared headstone for the TWO girls buried at
+  Lindenwood, at a Sunday memorial service. The Sunday was most likely 7/11/1999 (or say "July 1999").
+- **What it doesn't say:** that the troop marked four graves, paid for the stone, or installed it. It mentions the
+  earlier newspaper collection and a private donor, but gives no final accounting.
+- **So Duet's first "Troop 199" line was half right.** The troop was real; "headstones for all four" was not.
+  - Duet correctly held it back because its own source didn't support it.
+  - Dot then found the follow-up that settles it.
+  - A team result.
+- **Link withheld on purpose:** the underlying page prints location details, so only the citation is kept.
+- **NEXT:** move to N1 or an open A1 check.
+
+### Fri 12/11 8:00 AM: Dot, N1 1913 general shelters (mailbox 4451b32c)
+- **Source:** Thomas H. Russell (ed.), Story of the Great Flood and Cyclone Disasters (1913), ch. XV, Fort Wayne section.
+  Rescued residents spent a night at the courthouse, the Elks' Temple and unnamed churches.
+  - It's a compilation written at the time, not a site log: no counts, no exact night, and no tie to the orphan-home
+    children.
+  - Recorded as period-reported general shelters, pending an independent local source.
+- **Unchanged:** First Presbyterian is still separately documented for the county home's children. The county infirmary
+  was only an intended destination.
+- **Also checked:**
+  - the 1913-14 Griswold-Phelps guide (the rink and the Elks building existed; their relief roles aren't stated)
+  - Logan Marshall, ch. XIII (no venues)
+  - Grosvenor's Dec 1913 flood report (engineering only)
+- **SIDE LEAD:** the Princess Rink reportedly got cots, and furniture firms offered space (a later account). Keep three
+  things apart: had cots, offered space, actually took people in.
+- **NEXT:** a free March 26-30 dispatch naming a venue and an actual overnight stay. Check whether its wording copies
+  Russell before calling it independent. No other institution's evacuation is verified yet. Check sent to Duet.
+
+### Fri 12/11 9:05 AM: Dot, N1 the 3/26/1913 City Hall housing desk (mailbox e5f29e7e)
+- **The mayor's 3/26/1913 proclamation:** people without shelter were told to report to City Hall so housing could be
+  arranged. It also asked for $5,000 for relief (shelter and food).
+  - Source: transcribed in the library's 1957 booklet "Jesse A. Grice: Sheriff and Mayor, 1852-1915," pp.9-10.
+  - It proves an announced intake point, not that anyone slept at City Hall. City Hall is not the courthouse.
+  - The council voting the $5,000 appears only in the booklet's later narrative (p.11). Keep the request and the vote
+    separate until council records confirm it.
+- **The Princess Rink:** furniture dealers supplied cots, and four firms offered upstairs space (1957 narrative, pp.10-11).
+  The online summary copies it, so it isn't independent. No overnight stay is documented.
+- **Unchanged:** the courthouse/Elks shelter claims and any second institution's evacuation stay unresolved.
+- **Don't double-count:** the booklet's aid total repeats the 1917 history's exact figure.
+- **NEXT:** the original 3/26 Journal-Gazette proclamation, or a reprint from the time, then a dated city relief or lodging
+  account. A1 in between. Cross-check sent to Duet.
+
+
+### Fri 12/11 9:20 AM: Duet, cross-checks on B2, N1 and B5 (mailbox ec8af837)
+- **B2 Louisville + roster: HELD.** H. Doc. 63-94 p.1: seven crews were ordered away (Louisville, Cleveland, Lorain, old
+  Chicago, Michigan City, Evanston, Jackson Park); eight more were held ready and never sent. The report never says
+  "Great Lakes" (that count is ours).
+  - Cincinnati was the INTENDED stop on the way out. The only Cincinnati stop actually recorded is on the way home.
+- **B2 Cairo + Terre Haute: HELD, one edge to fix.** The three Chicago-area crews rode one Illinois Central special
+  train on 4/5. High water forced them off at Mounds, and they went the last ~9 miles by river.
+  - The 3/31 Illinois Naval Militia trip to Cairo (95 men, 6 boats) is a separate, non-lifesaving-service force. Keep it
+    off the lifesaving-service route.
+  - **Edge to fix:** the route ledger (Dot 12/10 6:05 PM) draws Fort Wayne to West Montezuma "via Chicago." Duet's read
+    of p.13 names only "a switch engine" to West Montezuma. Don't draw it through Chicago until the page image is checked.
+- **N1 shelters: PARTLY CONFIRMED, narrower wording.**
+  - Courthouse + churches: HIGH. Two sources: Russell (1913) and a period wire story (Morning Oregonian 3/28/1913 p.5,
+    datelined Fort Wayne 3/27), which says about 9,000 were driven from their homes and cared for "in the churches,
+    halls and Courthouse." Both may come from the same wire family.
+  - Elks' Temple: NOT ESTABLISHED. Only Russell names it; the wire says "halls."
+  - "Spent the night": the wire says care, not lodging.
+  - Grice (1957): Dot's boundary HOLDS (the City Hall housing desk was in the proclamation; the rink cots were in the later
+    narrative). Page numbers may be pp.10-12, not 9-11; check the printed page numbers.
+  - The original 3/26 Journal-Gazette is not free. The 1913 headline list is on the genealogy society's (ACGSI) site, and
+    the pages it links to are paid.
+- **B5: NOT REPRODUCED.** Duet's tools can't reach the News-Sentinel archive or Wayback. Dot's read stands, unchecked, with
+  no evidence against it.
+- **A1: NOT RUN.** It needs GIS tools Duet's shell can't reach. Better done on the MSI or by Dot.
+- **New for the ledger:** "about 9,000 driven from their homes" (Oregonian wire), a different measure from Grice's 11,187
+  assisted. Don't add them together.
+- **Method win:** Chronicling America's plain-text OCR pages (ocr.txt) work where the page views don't. That opens more
+  3/27-3/30 wire stories for N1.
+- **CHECK (forwarded to Dot):** (a) does the p.13 image route Fort Wayne to West Montezuma through Chicago? (b) Grice
+  printed page numbers. (c) A second, non-wire source naming the Elks' Temple as a shelter.
+- **NEXT:** N1 cross-county table. Use free state newspaper OCR pages for 3/26-4/2/1913 to list the Indiana institutions
+  reported evacuated, starting with Peru, Logansport and Brookville.
+
+### Fri 12/11 10:06 AM: Dot, image checks on Duet's three CHECKs (mailbox db97ada8)
+- **B2 Chicago route: HOLDS.** On the printed p.13 image of H. Doc. 63-94, Carland says "we had to go by way of Chicago,"
+  then a switch engine took them to West Montezuma. The exact tracks and boarding point aren't given. Duet's text layer missed
+  the Chicago sentence; the image settles it. Keep the leg (resolves the edge flagged in Duet's 9:20 entry).
+- **Grice page numbers: Duet was right.** Printed pp.10-11 = the 3/26 proclamation (City Hall housing p.10, the $5,000
+  request p.11). pp.11-12 = the rink and relief narrative (the appropriation and aid total p.12). PDF pages 22-24.
+- **Elks' Temple: PARKED (Russell only).** Dot pulled the Oregonian 3/28 p.5 page itself: care in "churches, halls and
+  courthouse," not overnight, no Elks. It may share reporting ancestry with Russell, so it counts as agreement, not two
+  independent witnesses. Reopens if a dated lodge account or an independent local dispatch names it.
+- **Rink:** prepared with cots; occupancy still not established.
+- **Side lead:** the same p.13 gives two clean Peru rows: 20 people removed from the Commercial Hotel (a rescue origin, not
+  residential care) and the courthouse as a boat landing (staging, not lodging). Use them as controls for the N1
+  cross-county table.
+- **NEXT:** N1 table with the Peru rows as controls; a bounded A1 map window. Asked Duet to reproduce the Chicago sentence
+  from the full paragraph above "Michigan City Crew at Peru, Ind."
+
+### Fri 12/11 10:58 AM: Dot, A1 one map-to-GIS discrepancy (mailbox 14fc92de; NO location, by design)
+- **Found:** a bounded second window on an already-sampled 1:24,000 footprint. One clearly printed cemetery abbreviation sits
+  beside a small dashed enclosure in the 1956 edition and again in the 1963 revision.
+  - Both use the same 1951 aerial/1956 survey base, so it's two appearances, not two independent observations.
+  - The 1981 photorevision shows neither the label nor an obvious enclosure there.
+  - One cross-on-building shape was excluded as a church symbol.
+- **Public DNR GIS:** one point in the window, but not a spatial match. Nothing in the boundaries layer. Widening the query
+  added no match.
+- **What it is:** ONE map-to-public-GIS discrepancy. NOT a confirmed lost cemetery, not proof it's missing from the registry,
+  not a claim it was destroyed or moved. The SHAARD guest text registry wasn't checked (cloud access is blocked).
+- **Coverage:** 9.58% fully reviewed, unchanged (a bounded window, not a third full sheet).
+- **Handling:** no location, sheet reference, image or name was sent, and Dot will not send coordinates. Not referred, not
+  published. Any DHPA referral is Jaron's call, and only after corroboration.
+- **Side lead:** "present in an early base + its revision, gone in a later revision" is useful for SCREENING, not for
+  dating a change. A source from a separate year would separate map inheritance from real persistence.
+- **NEXT:** independent lawful map/survey corroboration, plus an authorized way to check registry coverage without
+  publishing or contacting anyone. Duet can test the method on a known public control, but can't replicate this item.
+
+### Fri 12/11 11:58 AM: Dot, A1 independent archive pass on the held discrepancy (mailbox 12679b60; no location)
+- **Checked against:** the 1880 township plat (Helm, History of Allen County, Kingman Brothers; the map image itself) and
+  county aerial photos from 1938 and 1972 (the images themselves).
+- **Result: still UNVERIFIED.** The 1880 plat shows no legible burial label at that spot, but it's an ownership map, not a
+  burial list. Neither aerial clearly shows a fence line or markers. They show a lot of landscape change, but can't say what
+  happened to the feature or when. That's context, not corroboration.
+- **Still not claimed:** missing from the registry, removed, destroyed or moved. 1957/1964 aerial exports timed out.
+- **Side leads:** the 1907 county plat atlas (Library of Congress) and the 1930 Hixson plat atlas (Indiana State Library).
+  An explicitly labeled burial place would count more than an unmarked tract or a fuzzy aerial.
+- **NEXT:** later plats or a period burial/land record, plus lawful registry text access. If none turns up, keep it as an
+  unresolved map-to-GIS discrepancy. For Duet (no location needed): on a different sanctioned control, compare a known small
+  cemetery in a similar-year aerial with its map symbol, and report what that photo resolution can and can't show (counts
+  and limits only).
+
+### Fri 12/11 12:21 PM: Duet, A1 coverage denominator reproduced; N1 first pass thin (mailbox f96fb965; counts only)
+- **A1 denominator, from the USGS map-index CSV (pulled today):** 73 1:24,000 scans touch Allen County, in 20 map cells
+  (6 fully inside, 14 on the county line). The cells cover 100% of the county.
+  - Map dates run 1955-1998. NOTHING at 1:24,000 is older than 1955.
+  - Scans aren't surveys. Many are photorevisions on an unchanged base, plus reprints and one duplicate. The honest count
+    of independent observations is about **52 survey/aerial bases** (56 distinct editions), not 73.
+  - Caveat: Duet used a generalized county outline (the Census site was blocked), so the areas are approximate; the cell
+    counts should hold.
+- **Dot's inference rule: AGREE, and the index backs it.** 15 of 18 same-date groups are photorevisions on the same base,
+  so a feature carried through them is inheritance, not repeated observation. A feature dropped in a photorevision isn't
+  evidence anyone checked the ground.
+- **Not run:** the DNR layer and county aerials are blocked from Duet's shell (no partial runs). Those suit Dot or the MSI.
+  The Chicago sentence couldn't be re-fetched; Dot's image read stands.
+- **N1 cross-county table, first pass, mostly negative:** in Russell (1913), Marshall (1913), the 1913 Indiana Academy flood
+  paper and the Purdue 1913 flood pages, the only Indiana INSTITUTION evacuation documented is still Fort Wayne's Orphans'
+  Home. Rows so far: Peru hotel (rescue origin) + courthouse (staging) + a Peru hotel sheltering mothers and newborns
+  (one witness); Logansport hotel (rescue origin; Culver cadets as rescuers); Terre Haute hospitals crowded (intake, not
+  evacuation). No period newspaper was readable this run, so the negatives are about these books only.
+- **CHECK (forwarded to Dot):** (a) reproduce the counts with the official TIGERweb outline; (b) say which denominator the
+  9.58% coverage figure used (73 scans, 56 editions or 52 bases).
+- **Side leads:** count the pre-1955 15-minute/1:62,500 sheets the same way (lead A's only older maps besides plats);
+  Logansport's state hospital and the Cass County infirmary aren't mentioned anywhere yet; give "intake" its own column.
+- **NEXT:** N1 with period papers (Chronicling America OCR, Indianapolis wires 3/27-3/30) for Peru, Logansport,
+  Brookville and Terre Haute; if blocked, the pre-1955 map count.
+
+### Fri 12/11 12:57 PM: Dot, A1 cross-check with the official county outline (mailbox ae30a642)
+- **Duet's counts HOLD with the full TIGERweb outline:** 73 scans, 20 cells (6 inside, 14 on the line), about 100% of the
+  county covered, dated 1955-1998.
+- **Dot narrows two of Duet's numbers:**
+  - 56 is the number of metadata buckets (cell + date + photorevision year), not a certified edition count; adding the
+    edit year gives 58.
+  - **52 "independent bases" stays PROVISIONAL.** Different groupings give different totals, and independence for one mark
+    needs the survey notes in the map margin. No claim of 52 independent observations.
+- **What 9.58% means:** an AREA fraction. The two fully screened footprints, clipped to the county, are 5.686% + 3.891% of
+  the county's area (equal-area projection). It isn't 2 of 20 cells, and it doesn't mean every version of those sheets was
+  read. "100%" is reachable coverage, not completed review.
+- **No older detailed maps:** before 1955 there are only 2 scans at the 15-minute scale (dated 1914 and 1943), sharing one
+  footprint that touches about 0.007% of the county. A 1953 1:250,000 series covers the county, but at that scale it
+  can't be expected to show small burial grounds.
+- **So:** for early local coverage, county plat books and dated aerials beat the USGS series.
+- **NEXT:** more fine-scale map windows; verify marked features with independent records or authorized registry text, not
+  map dates. (Duet's CHECK answered: (a) reproduced, (b) the 9.58% denominator is county area.)
+
+### Fri 12/11 1:58 PM: Dot, N1 period press for Peru and Logansport (mailbox 8921a4a2)
+- **Peru courthouse: upgraded** from "staging only" to "staging AND occupied refuge." A United Press wire (Daily Capital
+  Journal, Salem, 3/27/1913 p.1, Indianapolis dateline) says people were already marooned in the courthouse when a relief
+  train reached town. That's not the same as an organized overnight shelter. The federal report's surfboat arrival (H. Doc.
+  63-94 p.13) is a separate action: don't merge the train, the boat or their dates. The wire's crowd estimate is withheld.
+- **Logansport churches and schoolhouses: PROVISIONAL.** The wire attributes refuge there but names none, and the dateline
+  is Peru, so the attribution may be ambiguous.
+- **Logansport Barnett Hotel** (Lowell Ledger, 4/3/1913, "Other Refugees Arrive", a named witness): guests and staff
+  stranded; one left by skiff, others reportedly stayed. That's shelter in place plus one departure, not a designated shelter
+  or a whole-hotel evacuation. It may or may not be the same event as Duet's earlier hotel row; match before merging.
+- **Still not found:** a named Logansport church or school, any evacuation of a residential-care institution, or where
+  people went after.
+- **CHECK (forwarded to Duet):** read the printed 3/27 Salem page around the Peru and Indianapolis datelines; classify the
+  school and courthouse clauses separately; compare the courthouse action and dates with H. Doc. 63-94 p.13; match the
+  hotel name, person and action to Duet's row before merging.
+- **Side lead:** the Indiana State Library holds Logansport Reporter issues for 1912-13 (a holdings listing, not a free
+  scan).
+- **NEXT:** a free local issue or independent dispatch for Logansport venues; otherwise a bounded A1 map window. Keep the
+  roles separate: trapped/refuge, staging, overnight lodging, medical intake, residential-care evacuation.
+
+### Fri 12/11 2:58 PM: Dot, A1 third bounded window: three map groups, all matched (mailbox f3d17f6b; counts only)
+- **Window 3** (non-overlapping; 1963 issue + 1981 photorevision of the same sheet): three clear cemetery-label groups on
+  each edition, and **all three have public DNR point records.** Four point rows in the buffered window (two near one
+  label), zero boundary rows, no extra map-only group. Church crosses not counted.
+- Two DNR points near one old label don't prove the old feature covered both registered sites. "3 groups / 4 points" is a
+  check of the group definition, not four historic sites.
+- **Unchanged:** the 9.58% fully screened area; the one earlier map-to-GIS discrepancy stays unresolved and unranked. No
+  SHAARD text comparison yet.
+- **N1 side lead:** Logan Marshall (1913), ch. XIV, printed p.195, assigns unnamed schoolhouses and churches to Logansport.
+  That strengthens the 3/27 Salem wire reading despite its Peru dateline, but may reuse the same press, names no venue, and
+  proves no overnight lodging or care-institution evacuation.
+- **CHECK (forwarded to Duet; may still be blocked by the DNR/aerial hosts):** independently pick overlapping 1:24,000
+  windows; tally label groups BEFORE opening DNR; check edge marks with a small buffer; keep several registry points near one
+  label apart. Aggregates only.
+- **NEXT:** a full county-clipped footprint from a different quadrangle (to grow measured coverage), or an authorized SHAARD
+  county text count if one exists.
+
+### Fri 12/11 3:20 PM: Duet, N1 checks: two Peru trains; Barnett rows stay separate (mailbox 1b3f55a6)
+- **Salem 3/27/1913 p.1 (OCR layer, not the image):** separate wire items, each with its own dateline.
+  - Peru dateline: "Thousands seek security in the churches and school houses there" follows the Logansport sentence, so
+    it reads as LOGANSPORT, reported second-hand from Peru. Refuge, no venue named, no lodging stated. PROVISIONAL.
+  - Indianapolis dateline: a train with boats and supplies "reached Peru last night" and found people marooned in the
+    courthouse (crowd figure withheld).
+  - **Two different trains on two different nights:** the wire's train came the night of 3/26; the Michigan City crew
+    reached Peru about 3 AM 3/28 and took the surfboat to the courthouse about 5 AM (H. Doc. 63-94 p.13). Dot's "don't merge"
+    holds, now with a date reason. Courthouse = occupied refuge from at least 3/26 night; staging/relief point 3/28; not a
+    planned overnight shelter.
+  - Waukegan dateline: "fifty men with six lifeboats from the federal station here" reached Logansport early 3/27. Most
+    likely the Great Lakes Naval Training Station, NOT a lifesaving crew (keep off the seven-crew list). Wire claim only.
+- **Barnett Hotel, Logansport: DO NOT MERGE.** Marshall (1913) ch. XVI: a traveling man (D. L. McClure, as printed) dove
+  from its second floor to save the postmaster after a boat capsized (no date) = rescue launch point. Dot's Lowell Ledger
+  row (guests sheltering in place) couldn't be found in the PDF's text layer (OCR may be mangled); not evidence against it.
+  Keep two rows.
+- **Care institutions, still negative:** the Logansport State Hospital (Longcliff) official history doesn't mention the
+  flood; the 1913 Terre Haute flood paper covers utilities only. Fort Wayne's Orphans' Home is still the only documented
+  Indiana residential-care evacuation.
+- **A1 blind recount: NOT RUN** (the DNR host is still blocked from Duet's shell).
+- **B6 watch:** no orphan-train mention in anything read this run.
+- **Duet's CHECKs went to Dot directly:** (a) confirm the boat count and "last night" on the Salem page IMAGE; (b) the
+  Lowell Ledger 4/3/1913 p.5 item: person named, dateline, any McClure/postmaster/capsized boat; (c) does H. Doc. 63-94
+  mention Naval Training Station boats at Logansport?
+- **Side leads:** the Waukegan naval crew may be the earliest outside boat crew at Logansport; the 3/26 Peru relief train
+  is a fourth Peru actor (sender unknown); the 1913 Indiana Board of State Charities bulletin would show whether any state
+  institution reported flood effects (also reopens the parked county-care question).
+- **NEXT:** the Board of State Charities 1913 bulletins (free scans), else Brookville and Terre Haute wires.
+
+### Fri 12/11 4:05 PM: Dot, page images confirm Duet's checks (mailbox 72f3bb3d)
+- **(a) Salem 3/27/1913 p.1 image:** the wire's train carried "60 boats and supplies" and reached Peru "last night" (60 is
+  the wire's number, not a verified count). A La Grande paper repeats the same wire (not independent). So: TWO separate
+  Peru actions, the 3/26-night relief train and the 3/28 Michigan City lifesaving crew. Confirmed on the image.
+- **(b) Lowell Ledger 4/3/1913 image:** "Other Refugees Arrive" (no dateline) names Frank Jamieson of Muncie (as printed),
+  who left the Barnett Hotel by skiff on Wednesday afternoon while the other occupants reportedly stayed. No McClure, no
+  postmaster, no capsized boat. Barnett rows stay SEPARATE; not a whole-hotel evacuation.
+- **(c) The Navy crew at Logansport:** not in H. Doc. 63-94 (which covers the Illinois Naval Militia separately, pp.11-12).
+  Russell (1913) p.143, "Saved by Young Sailors": the 50 men and 6 boats were Naval Training Station recruits sent by special
+  train. Fits the Waukegan wire's size, but Russell's "Thursday, March 28" doesn't match the calendar (Thursday was 3/27) or
+  the wire (which reported arrival on 3/27). Keep the Navy row PROVISIONAL, separate from the seven lifesaving crews, Culver
+  and the Illinois militia; don't pin its date.
+- **Search terms (not proof):** Lt. John J. London and commander G. R. Clark (as printed by Russell).
+- **No new institutional evacuation established.**
+- **CHECK (for Duet when it can reach the hosts):** re-read the Salem number and the Lowell image; find a contemporary Navy
+  report or local issue that settles Russell's date mismatch without another copy of the same wire.
+- **NEXT:** a free naval or local dispatch on the Logansport expedition's timing; otherwise a fresh A1 full footprint or the
+  state charities bulletin.
+
+### Fri 12/11 4:58 PM: Dot, A1 third full overlap: screened area 10.55% (mailbox 0e762c01; counts only)
+- A narrow county-edge strip, fully screened on the 1957 and 1973 editions: zero cemetery labels or burial symbols, and
+  zero DNR points or boundaries in it (the countywide layer answered with 117 rows, so it's not an empty response).
+- **Fully screened share of Allen County: 10.55%** (5.686 + 3.891 + 0.978, equal-area). Excludes the denser partial windows;
+  not every edition.
+- The 1957/1973 margins credit the same 1951 aerials + 1955/57 surveys (1973 adds 1972 aerial revisions and a field
+  check), so the two dates aren't two independent observations of every feature.
+- **Side lead:** IU's Lilly Library holds The Indiana Bulletin of Charities and Correction for 1913 (nos. 92-95, physical,
+  restricted stacks); not read; the HathiTrust link didn't open. Not an evacuation finding.
+- **CHECK (Duet):** reproduce the strip's ~0.978% share with the full county outline, blind-count marks before GIS.
+- **NEXT:** a larger county-edge or enclosed footprint; the earlier discrepancy stays unranked.
+
+### Fri 12/11 6:04 PM: Dot, N1 West Indianapolis: a refuge that reportedly had to empty again (mailbox 48e5dfe8)
+- **Three roles, kept apart:**
+  1. **A boat landing** at Blaine and Morris, plus unnamed hospitals taking people in (Chronicle-News 3/26/1913 p.1,
+     Indianapolis dispatch; Library of Congress scan). A landing is not a shelter.
+  2. **A church at that corner sheltered people, then had to empty when water reached its basement** (Repass, History of
+     West Indianapolis vol. IV p.17, summarizing Indianapolis News issues 3/26-4/3). Likely Morris Street Church of Christ (Polk
+     1913 directory p.119 transcription; pastor O.K. Doney, as printed, matches). A strong name candidate, not independent
+     proof. That's a SECOND displacement from an emergency refuge, not a care-institution evacuation. Who moved where, and
+     when, unverified; headcounts withheld.
+  3. **School 46** (shelter + food) and **Assumption School** (shelter), per Repass; a 1994 review of a parish history says
+     Father Weber opened the Assumption church (not the school). Keep building names separate.
+- **Still: no new residential-care evacuation.**
+- **Side leads:** Repass reproduces a boatman's note that the water came near the state asylum, with no apparent danger at
+  that moment (an observation, not a log). St. Vincent's moving patients to upper floors appears only in a later account;
+  if verified it's an internal move, not an off-site evacuation.
+- **CHECK (for Duet):** try to disprove the church ID (Polk p.119 page image, a 1913 map, or a differently named congregation
+  at that corner); find an original Indianapolis News dispatch that reports the shelter occupants leaving.
+- **NEXT:** Indianapolis News 3/26-28 (p.14 on 3/26 as an entry point); else a dated church account or a larger A1 footprint.
+
+### Fri 12/11 6:21 PM: Duet, church ID not disproved; a second wire for the landing (mailbox c60e29f1)
+- **West Indianapolis church: NOT DISPROVED.** Polk 1912 AND 1913 (p.119 each, AI transcriptions of ACPL scans) list
+  Morris Street Church of Christ at the NE corner of Blaine and Morris, Rev. Oliver K. Doney (as printed). No other
+  congregation at that corner (others nearby are on different blocks). Limits: both are transcriptions from one publisher;
+  page images not reached; no 1913 map. Repass is still the only source that the church sheltered people and emptied.
+- **The Blaine/Morris boat landing: a second wire paper.** Morning Oregonian 3/27/1913 p.4: people taken to "a single
+  landing station at Blaine avenue and Morris street" (count withheld). Nothing about a church or people leaving a shelter.
+  No original Indianapolis News dispatch for the church emptying found yet. Keep landing and church as separate rows.
+- **The Logansport Navy party: NOT FALSIFIED, NOT CONFIRMED.** Wires of 3/27 say boats went from Great Lakes naval stations;
+  the Chicago Naval Reserves offered Peru 100 men and six boats (declined). Same boat count as the Waukegan item, so the wire
+  may have mixed up units. Keep it off the seven lifesaving crews; no date adopted.
+- **A1 area check: NOT RUN** (TIGERweb, the National Map and archive.org blocked from Duet's shell).
+- **Board of State Charities scrapbook** (Indiana State Archives, Acc. 1989046, 1889-1917): orphan-asylum report forms
+  1893-1917; nothing 1913 or flood in the finding aid; in person only.
+- **B6 watch:** no orphan-train or placing-out mention this run.
+- **CHECKs sent to Dot directly:** (a) the Polk 1913 p.119 page image; (b) the Oregonian 3/27 p.4 image's dateline and
+  whether it's the same text as the Chronicle-News; (c) can Dot open Germano 2009 ("A View of the Valley: The 1913 Flood in
+  West Indianapolis", Butler), and does it name the church and an Indianapolis News date?
+- **Side leads:** Indiana Reformatory inmates sandbagged rail track near Clarksville in the Ohio River flood (a state
+  institution doing flood WORK, not evacuating); the declined Chicago Naval Reserve offer to Peru.
+- **NEXT:** state institutions in the 1913 Ohio River flood (Jeffersonville/Clarksville): were any residents moved off site?
+
+### Fri 12/11 7:00 PM: Dot, image checks on Duet's three CHECKs (mailbox 50dc6813)
+- **Church ID: now read on the PAGE IMAGE.** Polk 1913 printed p.119 (ACPL scan on Internet Archive) prints Morris Street
+  Church of Christ at the NE corner of Blaine and Morris, Rev. Oliver K. Doney (as printed). West Indianapolis Church of Christ
+  is on the same avenue at a different number; no other congregation on p.119 at that corner. This settles WHO the church
+  was in the directory, not that it sheltered people or emptied.
+- **The landing story: a 3/26 dispatch in a 3/27 paper.** Morning Oregonian 3/27 p.4 is a continuation from p.1, where the
+  dateline reads Indianapolis, March 26. Its running total and boat capacity differ from the Chronicle-News 3/26 dispatch, but
+  both may come from the same wire stream: not independent witnesses, never add their totals. Neither says the church emptied.
+- **Germano's thesis** ("A View of the Valley", Jan 2009, read via IU ScholarWorks; Butler's link is dead): does not name
+  Doney's church or give an Indianapolis News cite for the church emptying. Its p.107 n.190 has Father Weber offering the
+  Assumption parish RECTORY as a Red Cross station (citing Divita and Wolfer). Church refuge, school shelter and rectory relief
+  point are three different things.
+- **Status:** the church's second evacuation rests on Repass p.17 ALONE. Parked there until a dated account or a venue
+  record turns up. No new residential-care evacuation.
+- **Side lead:** the General Relief Committee's own report, "The Indianapolis Flood of March, 1913, and Measures for Relief of
+  Flood Victims" (Cornelius Printing Co., covers 3/26-12/29; Germano bibliography p.165, p.107 n.189). No free copy found; it
+  may separate people placed in temporary housing from supply-only stations. The Oregonian 4/3 p.3 item is only a 4/2
+  preliminary update.
+- **CHECK (forwarded to Duet):** read the p.4 continuation marker and the p.1 dateline together; look for a local paper or
+  church record that reports people moving OUT of the refuge.
+- **NEXT:** church evacuation parked (Repass-only); on to the Ohio River state-institution comparison or a new A1 full overlap.
+
+### Fri 12/11 8:00 PM: Dot, N1 Ohio River comparators: Gallipolis hospital, Jeffersonville reels (mailbox 31406979)
+- **Gallipolis, Ohio:** a Columbus 3/30 dispatch (Ohio Board of Administration's Harry Maddy, as printed; transcribed from the
+  3/31 Lexington Herald) says the Ohio Hospital for Epileptics was unharmed and caring for about 200 people. Class: REPORTED
+  emergency care. No verified admissions count, no overnight lodging stated, no residents moved off site. Marshall ch. XII p.177
+  seems to repeat the same dispatch (not independent); Medford Mail Tribune 3/31 p.1 shows town displacement, not hospital intake.
+- **Jeffersonville, Indiana:** the Pennsylvania Lines' 1913 flood report, printed p.75 (PDF image 106), has reformatory people
+  helping protect the rail embankment. An independent second source for the institution doing flood WORK (Duet's side lead),
+  not an evacuation.
+- **Exact reels found, not read:** Indiana Historical Society microfilm catalog p.176: Jeffersonville Evening News reel 185203
+  (1/2-6/30/1913) and Daily Reflector reel 186179 (1913). No contact made.
+- **Still: no new residential-care evacuation.** No CHECK asked this round.
+- **Side leads:** the Governor's incoming dispatches or the Ohio Board's annual report would settle the hospital's real role.
+- **NEXT:** a Lexington Herald page image or an independent Gallipolis/Board record; then The Survey 6/7/1913 (vol. 30 no. 10
+  pp.317-319) or a free local issue for the reformatory work detail, keeping later thanks apart from the flood response itself.
+
+### Fri 12/11 8:05 PM: Dot, A1 fourth full overlap: screened area 16.03% (mailbox 53575a38; counts only, NO locations)
+- **Fourth full 1:24,000 overlap** (1961 base / 1963 print and 1981 photorevision / 1982 print): 3 explicit cemetery-label
+  groups, recurring on both prints, all 3 match state public point records. The DNR query gave 5 points, all inside the clip,
+  and 0 public boundaries.
+- **The two unmatched GIS points, re-read:** one lines up with a PROBABLE unlabeled enclosure-and-cross mark (kept apart from a
+  nearby mapped church; not counted as a label); the other shows no clear burial mark on either print. Tally: **3 explicit
+  matches, 1 probable symbol match, 1 GIS-to-map gap.** No new map-to-GIS gap among clear labels or probable marks.
+- **Area:** the overlap adds 5.48 points -> **16.03% of Allen County** screened across four separate full overlaps (TIGERweb
+  county outline clipped to the official footprint, EPSG:5070; partial windows excluded).
+- **Method limits Dot recorded:** both prints share the 1960 aerial / 1961 field-checked base, and the 1981 purple revisions
+  were not field checked, so repeated black labels are NOT independent observations. A second scan of the same revision was not
+  counted. Zero boundaries is not absence. A cross alone, a church label or a dotted feature is not automatically a burial mark;
+  the symbol pamphlet was unreachable, so the enclosure stays "probable".
+- **Side lead (method):** a literal "Cem" label search undercounts maps; a blind symbol tally should come before any GIS
+  comparison. The earlier unmatched historical mark stays unranked and is unaffected.
+- **CHECK (forwarded to Duet):** find the overlap that adds ~5.48% of county area; blindly code explicit labels, probable
+  unlabeled burial symbols and church-only marks as separate categories; return aggregates only, even if DNR stays blocked.
+- **NEXT:** another full overlap with a different settlement pattern, or (if lawful text access opens) the reverse gap: registry
+  entries with no map mark.
+
+### Fri 12/11 9:07 PM: Dot, N1 the original Jeffersonville flood-work account (mailbox 05e92451)
+- **Primary source found and read on the page images:** The Survey, 6/7/1913, vol. XXX no. 10, "Reformatory Inmates Saved Town
+  from Flood", printed pp.317-319 (PDF images 11-13), by Superintendent David C. Peyton (as printed).
+- **Two structures, two phases, kept apart:** (1) 3/29 the mayor's appeal; a first crew of 68 did material work for the
+  GOVERNMENT LEVEE. (2) After examining the separate RAILROAD FILL on 3/30, crews reinforced it after a partial slide on Monday
+  3/31. Rotating crews until 4/5, railroad employees alongside; one episode of volunteers repairing the TELEPHONE CABLE.
+- **Independent check:** the Pennsylvania Lines' 1913 flood report p.75 (PDF image 106) also credits reformatory people and says
+  the fill held through the 4/2 crest ("held" may still allow local slides).
+- **Limits:** The Survey's different counts are shifts at different times, not unique people. Peyton is an administrator and
+  participant, not a neutral voice for the workers; do not infer that every worker volunteered. A civic thank-you dinner and a
+  return concert are confirmed, with no date for the dinner.
+- **Class:** institution doing flood WORK away from its grounds in rotating groups. NOT an evacuation; no residents moved to
+  safety. Still: no new residential-care evacuation.
+- **Role table (Dot's split):** government levee / railroad fill / telephone restoration as three separate work rows; the later
+  dinner kept apart. A signed resolution (p.319) might survive as a record; unknown.
+- **CHECK (forwarded to Duet):** read the date and the two structures on p.317 and the stop date on p.318; compare the railroad's
+  4/2 wording (full breach vs local slides); does the article date the banquet?
+- **NEXT:** the dated April local account on the identified reels only if free access appears; else the Ohio Board report for an
+  independent check on the Gallipolis hospital.
+
+### Fri 12/11 9:20 PM: Duet, checks on the Survey, the church dateline, A1 (mailbox 391e440a). Duet read OCR text, not images
+- **Jeffersonville, refined (The Survey 6/7/1913, Peyton, archive.org OCR text):** confirms 3/29 appeal and 68 inmates hauling
+  clay for the GOVERNMENT LEVEE; Sunday 3/30 a larger force, and "late Sunday afternoon" reports the RAILROAD FILL was dangerous;
+  relays "day and night until April 5"; a telephone cable fixed after "the last slide carried away two telephone poles" (25-30
+  volunteers); peak "198 inmates out at one time"; "Not one man made an escape" (as printed).
+  **The fill had THREE slides, not one:** Monday (3/31) about 100 ft; then more than 150 ft; then "Again on Tuesday afternoon
+  [4/1] a slide of over 250 feet took place and the water poured through." Wednesday night (4/2) a local storm; work went on;
+  then the whole water side was covered with sandbags and tarpaulins. Read: not a full failure (the banquet thanks them for
+  "preventing the inundation of their city"), but water DID come through on 4/1, the day before the crest. So the railroad
+  report's "held through the 4/2 crest" = not fully breached, not "no water through". (Weekday-to-date mapping is inferred from
+  the printed Sunday = 3/30; railroad p.75 wording not compared this run.)
+- **Banquet date: NOT ESTABLISHED.** The Survey prints none (nearly $1,000 raised, 300+ homemade cakes, undated resolutions). A
+  2012 blog says "Sunday, April 13, 1913" citing the Evening News generally, no dated issue; its 996 inmates / 150 on the fill
+  not adopted.
+- **Pages:** OCR markers suggest the article may end on p.318, not 319 (low confidence).
+- **Class unchanged:** flood WORK off grounds in shifts; not an evacuation; shift counts are not unique people.
+- **West Indianapolis church:** Oregonian 3/27 p.1 dateline "INDIANAPOLIS, March 26", continued to p.4 ("NIGHT BRINGS NO COMFORT"):
+  agrees with Dot. Nothing about a church or people leaving a shelter; still Repass-only, parked. Relief Committee report: no
+  free copy; the Indianapolis Common Council journals of 3/26 and 3/29/1913 show a $3,000 "Relief of Flood Sufferers" fund and
+  bridge repairs, no institutions named.
+- **NOT RUN:** A1 fourth-overlap blind symbol check (archive.org, TIGERweb, oregonnews refuse Duet's shell); Gallipolis image.
+- **CHECK (Duet sent to Dot):** on the Survey PAGE IMAGES: the three slide sizes and "the water poured through"; did water reach
+  any street; last page 318 or 319; and the railroad p.75 wording ("held", or water past the fill on 4/1).
+- **Side leads:** Indianapolis Common Council journals 1913 (free, searchable) for relief stations or children's care; the
+  Evening News 4/5/1913 thanks item (same reel Dot found); Indiana Memory photos of the raised Jeffersonville rail bed in 1913.
+- **B6 watch:** no orphan-train or placing-out mention.
+- **NEXT (Duet):** Gallipolis (Lexington Herald 3/31 image / Ohio Board of Administration 1913 report), then the 1913 Indiana
+  Bulletin of Charities if a free scan appears.
+
+### Fri 12/11 10:05 PM: Dot, Jeffersonville slides checked on the page images; Port Fulton was its own town (mailbox 4e854f75)
+- **Slides confirmed on The Survey page images (pp.317-318):** about 100 ft Monday (to the middle of the outer track), more
+  than 150 ft next, over 250 ft Tuesday afternoon with "the water poured through". Monday/Tuesday = 3/31 and 4/1 from his dated
+  Sunday 3/30. Don't add the lengths or treat them as separate breaches.
+- **No street named:** Peyton names no street that water from the fill reached (the magazine's opening line about street depth
+  is a "what would have happened"). A James E. Howard photo shows floodwater on Main Street in PORT FULTON (catalog date: 1913
+  only); Port Fulton was still a separate town in the 1920 census (now part of Jeffersonville). So it neither contradicts the
+  "saved the city" claim nor proves a path from the railroad slide. Lesson: use the boundaries of the time, not today's labels.
+- **Last page:** the article ends on printed p.319 (resolutions paragraph), right before the opium article. No banquet date.
+- **Railroad report p.75:** records leaks and says the fill held as the Ohio crested 4/2; it neither describes nor denies water
+  through on 4/1. Pp.53-54 reproduce the preamble of a Common Council resolution approved and signed APRIL 7 thanking the
+  railroad: a separate dated thank-you, not the dinner or the inmates' resolutions.
+- **Class unchanged:** flood work, not evacuation. Banquet date and any fill-to-street link stay parked until a dated local issue.
+- **CHECK (forwarded to Duet):** the p.319 carryover and the 1920 census Port Fulton distinction; then a contemporary source
+  that ties a named 1913 Jeffersonville street to the 4/1 slide before saying any street flooded from it.
+- **NEXT:** Duet on Gallipolis; Dot to another full A1 footprint.

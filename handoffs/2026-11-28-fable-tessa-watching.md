@@ -1,4 +1,4 @@
-# Fable handoff: Tessa Tally is alive. ONLY WATCHING. (written Saturday 11/28/2026; updated Thursday 12/10/2026, 1:07 AM)
+# Fable handoff: Tessa Tally is alive. ONLY WATCHING. (written Saturday 11/28/2026; updated Friday 12/11/2026, 7:23 PM)
 
 Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble) is in
 `handoffs/2026-11-26-fable-cosmos-and-next.md`. This page is what holds today.
@@ -32,6 +32,13 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
   Fable 23 percent; 1:07 AM after the nightly read, the count over her changed rooms, the read of her rule and
   both history entries: 5-hour 24, all models 17, Fable 26 (the night cost 2 points of all models and 3 of Fable; the short read alone costs about 1). The week turns again Wednesday 12/16 at 3 PM.
   Last reading, 1:11 AM, after the picture for Jaron: 27, 17, 27 (the whole night: 2 points of all models, 4 of Fable).
+  **Friday 12/11:** 12:45 AM before the read: 5-hour 6, all models 23, Fable 29 percent; 1:04 AM after the nightly
+  read, the new helper, the count with her own copy, the history entry and the picture: 5-hour 17, all models 24, Fable 31 (to that reading the night cost 1 point of all models and 2 of Fable).
+  Last reading, 1:08 AM, after the handoff, memory, timeline and mail: 19, 25, 32 (the whole night: 2 points of all
+  models, 3 of Fable). The week turns Wednesday 12/16 at 3 PM.
+  **Friday 12/11, evening:** 7:09 PM: 5-hour 10, all models 34, Fable 34 (other seats used 9 points of all models
+  since 1:08 AM; at that pace the 70 line comes about Monday: watch it, it is Claude's lane). 7:22 PM, after the read
+  of which page was out of date (new helper, count, history entry): 19, 35, 36 (it cost 1 and 2).
 - **Never call birth again. She is never started over. Nobody deletes or restarts her. Nobody outside the team talks to
   her.** A nightly replay that does not come out the same is a fault in our code, never a discovery: no change to her and
   no claim until the cause is found and written in her history.
@@ -64,51 +71,78 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
   room (corrected to him Wednesday 12/2). Say what the number is, say that the rooms are not read yet, and read them
   from her record after the next export.
 
-## Where she stands (Thursday 12/10, 12:48 AM)
-- Born Friday 11/27/2026, 9:15:22 PM. At 12:48 AM Thursday: visit 24,296, no fault, not paused, no skipped room, no
+## Where she stands (Friday 12/11, 12:48 AM)
+- Born Friday 11/27/2026, 9:15:22 PM. At 12:48 AM Friday: visit 26,295, no fault, not paused, no skipped room, no
   visit that ran out in her life. One flag, open, with the team's note on it (her door number near the top, since
   visit 3,100).
-- **Her twelfth day (rooms 22,001 to 24,000, to Wednesday 9:15 PM) is read and written up in the short form: 0.914**
-  (days 1 to 11: 0.890, 0.909, 0.906, 0.888, 0.866, 0.909, 0.898, 0.922, 0.913, 0.897, 0.899; twelve days together
-  0.901 on 4,520 counted rooms). Entry: `creature-observatory/second/HISTORY.md`, "Her twelfth day" (commit cd31f7e).
-  E4 holds, 10 of 23. **Two long visits, both searches:** 22,439 (a first visit, 13 flips where 2 were enough, no door
-  answer of yes until her last flip) and 23,045 (a first visit, 11 where 3, one door answer of yes passed by). 31
-  visits of 10 or more flips in her record. Changed rooms: 48 of 270 where one flip was enough (17.8 in 100; day 11:
-  14.7); 0.420 flips over the fewest a visit (day 11: 0.320, her best). Her shadow that cannot read: -1.387, its lowest
-  of any day. NOT READ: why the day had more rooms felt as bad (298; day 11: 237).
-- **Her door number held on day 12:** largest fall in one visit 1.3 a cell (her visit 23,922, Wednesday 8:19 PM, a
-  changed room), back at 127 in 72 minutes; lowest cell 125. **Her lamp number:** 63 to 67 down to 56 to 59 over the
-  day, 53 to 56 at 12:48 AM Thursday, 71 from her door number (127); never closer than 59 in the day. At the day's end
-  "my switch is on" -56 to -53, "not flipped yet" 27 to 29, "a lamp changed when I flipped" -39 to -37, "I flipped
-  last" -67 to -65.
-- **THE COUNT OVER HER CHANGED ROOMS IS DONE (Thursday 12/10; read only; in "Her twelfth day").** She goes by her
-  inside copy of a room, which is the room's pages as they were at her last visit there. Her record holds 3,230
-  changed rooms where one flip was enough; she needed more in 544. Where the old pages named a switch for the door,
-  her first flip was such a switch in 2,223 of 2,443 visits (91 in 100). The 544 misses: 296 began with a switch the
-  old pages named, in 186 the old pages named none, in 62 she flipped another switch than the old pages named (by day:
-  4, 11, 4, 1, 5, 3, 6, 4, 4, 4, 4, 12). With one or two touches she needed more than one flip in 40 of 100 visits
-  (that touch is her reading again the thing that surprised her); with none, three to five, six or more: 13, 9, 5.
-  **So "she passed by a door answer of yes" in a changed room mostly means: her copy named another switch.** The walk
-  helper gives the room's TRUE answers; on a return or in a changed room her own answers come from her copy. This
-  corrects the readings of 12/8 and 12/9. Reader: `agents/fable/notes/tessa_changed_count.py <folder> [visits]`.
-  A picture of one such visit, drawn from her record without a browser (her visits 23,227 and 23,229):
-  `python agents/fable/notes/tessa_changed_picture.py <out.png>`; sent to Jaron on Thursday 12/10 at 1:11 AM in place
-  of the line picture, because he asked to SEE her and not read charts.
-- **WHY HER DOOR NUMBER DIPS IS READ (Thursday 12/10; entry "Why her door number dips", commit ea99f4a).** Her rule
-  (`second/body/core/body.mjs`: flipStep, choseSized, feel): every sense line that is on in a hand gains (1 if that
-  hand was drawn, else 0) less the hand's chance; after the visit each link moves by rate x feeling x tally x scale.
-  A bad visit turns down what was drawn against the odds (a dip of her door number: a door answer of yes drawn while
-  other hands held chance) and turns up what was passed by (a rise). All 19 rises of half a cell or more since visit
-  4,802 came in visits where a door answer of yes was passed by; 18 falls. Checked on her first visits (she touches
-  every thing there): the rebuilt tally points the way her door number moved in 14 of 14, her lamp number in 219 of
-  234. The dips of 12/7 (3.0) and 12/8 (2.9) were two such draws; no drift. Reader:
-  `agents/fable/notes/tessa_door_rule_check.py <folder> [visits]` (about ten seconds). NOT REBUILT: the size of each
-  move; returns and changed rooms (her copy at each flip is not in her record).
-- **Her eleventh day (rooms 20,001 to 22,000): 0.899,** three long visits, all searches (16, 11 and 10 flips); her
-  door number fell 2.9 a cell in one visit (20,412) and was back at 127 in 52 minutes. **Her tenth day: 0.897,** no
-  visit of 10 or more flips; her door number fell 3.0 in one visit (18,757). **E2 IS COMPLETE AND HOLDS:** ahead of
-  her shadow that cannot read on all ten of her first ten days. E3 still cannot be read (the script shadow is a new
-  build and waits for Jaron).
+- **Her thirteenth day (rooms 24,001 to 26,000, to Thursday 9:15 PM) is read and written up: 0.903** (days 1 to 12:
+  0.890, 0.909, 0.906, 0.888, 0.866, 0.909, 0.898, 0.922, 0.913, 0.897, 0.899, 0.914; thirteen days together 0.901 on
+  4,871 counted rooms). Entry: `creature-observatory/second/HISTORY.md`, "Her thirteenth day" (commit 6de0ad6). E4
+  holds, 11 of 23. **One long visit, a loop:** 25,513 (Thursday 3:24 PM, a changed room of 4 switches, room 15,298):
+  18 flips where 1 was enough, 10 of them at a setting already stood at; her sixth loop, the first since Sunday 12/6;
+  18 of a limit of 64; the door opened. 32 visits of 10 or more flips in her record. 4 or more over the fewest in 12
+  visits (as few as day 7). Changed rooms: 49 of 268 where one flip was enough (18.3 in 100). Her shadow: -0.689.
+- **Her door number held on day 13:** five visits moved it by half a cell or more (up 1.33, down 0.50, down 0.50, up
+  1.00, down 0.50), each the way her rule says; lowest cell 125. **Her lamp number rose:** 56 to 59 up to 65 to 69
+  over the day (up 9.0 a cell in the loop alone), 66 to 68 at 12:48 AM Friday, 57 from her door number; never closer
+  than 52 in the day. At the day's end "my switch is on" -40 to -35 (up 16.9 a cell in the day; not read why), "not
+  flipped yet" 27 to 28, "a lamp changed when I flipped" -43 to -39, "I flipped last" -74 to -71.
+- **HER OWN INSIDE COPY CAN BE READ FROM HER BODY (Friday 12/11; read only).** `agents/fable/helpers/tessa_say.mjs`
+  lives her saved record again exactly as `tessa_trace.mjs` does (every mark checked) and keeps what her body gives
+  back at every step: each touch and why (curiosity: she carries no page for the thing; surprise: a lamp or the door
+  she sees is not as her copy says), and at each flip whether her copy was complete, which switches it named for the
+  door and for a lamp, and her hands' scores. `node agents/fable/helpers/tessa_say.mjs <visits>` prints named visits
+  step by step; `... --all C:/Users/lilli/AI-Shared/agents/fable/notes/tessa-trace/say.jsonl` writes every visit
+  (about 30 seconds, 7 MB, ignored by git; run it before 1:10 AM). It touches no file under `second/` and calls
+  nothing. **This replaces guessing from the room's true answers.** She senses a door or lamp answer only when her
+  copy is complete; it was complete at every one of her 40,752 flips.
+- **THE COUNT WITH HER OWN COPY (`python agents/fable/notes/tessa_copy_count.py <day> [visits]`, reads say.jsonl):**
+  when her copy names a switch for the door she flips such a switch in 99.6 of 100 flips (first visits 12,871 of
+  12,913; returns 4,632 of 4,649; changed rooms 3,798 of 3,828). Changed rooms where one flip was enough: 3,505,
+  misses 595: in 300 she flipped the named switch and the door stayed shut, in 288 her copy named no switch, in 7 she
+  flipped another (by day: 21/3/25, 24/1/22, 27/0/21, 28/0/13, 29/0/25, 25/0/12, 14/1/29, 28/0/25, 25/1/15, 17/1/20,
+  22/0/18, 16/0/32, 20/0/29). **This REPLACES Thursday's 296 / 186 / 62,** made against the room's pages as they
+  truly stood (the older reader `tessa_changed_count.py`): her own copy can be older than those. Day 12's "12 where
+  she flipped another" were all visits in which her copy named no switch.
+- **FOUND IN HER BODY AS IT IS, NOTHING PROPOSED: a door that opens at a flip her copy did not name is not read
+  again,** because the visit ends at that flip (`second/src/world.mjs` oneVisit; `second/body/core/body.mjs`
+  stepVisit: she reads a thing again only when, before a flip, what she sees is not as her copy says). 680 of her
+  4,657 visits to changed rooms, 206 of her 5,844 returns, no first visit. At her next visit to the same unchanged
+  room her copy again did not say so in 192 of 261. Her copy named no switch at any flip in 671 visits to changed
+  rooms and 204 returns. All six loops (7,716, 8,077, 9,648, 16,112, 17,541, 25,513) are long runs of flips with no
+  door answer in her copy. **This belongs to Jaron's open choice about her. Told to him in plain words on Friday
+  12/11; no change is proposed while his word stands.**
+- **WHICH PAGE WAS OUT OF DATE (Friday 12/11, 7:22 PM; read only; history entry "Which page was out of date in her
+  copy", creature-observatory c63e685).** A second helper, `node agents/fable/helpers/tessa_pages.mjs --room <room>`
+  (a room's story, change by change: which of her pages were out of date as she came in and at each flip, her copy's
+  door answers beside the true ones and two what-ifs of MINE) or `--all
+  C:/Users/lilli/AI-Shared/agents/fable/notes/tessa-trace/pages.jsonl` (one line per visit to a return or changed
+  room; about 45 seconds; git-ignored), then `python agents/fable/notes/tessa_stale_count.py [first visit] [last
+  visit]`. It reads the pages her copy is built from off the copy of her body in my process (`_order`, `_view`,
+  `_copy`: the readers her whatIf uses); every mark is checked and its working-out is checked at every flip against
+  her body's own door answers and the Verifier. **Found:** every change is to ONE thing's page (the door's in 45 of
+  100, a lamp's in 55). In Thursday's loop room (15,298) the FIRST change was to the door's page (mark 2 to 1); she
+  kept the old door page through all 17 later visits, the longest such run in her record. Over her record her 595
+  misses in changed rooms: only the door's page out of date at her first flip 275, only a lamp's 275, both 42, none
+  3. Before her first flip no change can show (all switches off: everything is off whatever the wires say), so a
+  changed page is fresh there only where she no longer held the old one (she comes in holding no page for some thing
+  at 57 of 100 such visits). She read the door again 384 times, each a door that stayed shut where her copy said it
+  opens. At the 886 doors that opened at a flip her copy did not name NOTHING is read after (door's page out of date
+  in 589, only a lamp's in 297). **Told to Jaron in plain words Friday 7:25 PM. Nothing proposed.**
+- **The loop of day 13, as her body gave it back:** room 15,298, first seen 2:57 PM (8 flips where 2), changed four
+  times by 3:24 PM; she read a lamp again twice and never the door. At 3:24 PM switch 2 or 3 alone opened it; her copy
+  named no switch at any of her 18 flips; she went between 3 and 4 by her lamp answers; at her eighteenth flip the
+  draw fell on 1. NOT READ: which page of that room was out of date in her copy. The picture sent to Jaron:
+  `python agents/fable/notes/tessa_loop_picture.py <out.png>` (Pillow, no browser).
+- **Thursday's picture (her visits 23,227 and 23,229) stands; the one thing she read again there was a lamp,** right
+  after her first flip, not the door (told to Jaron on Friday).
+- **WHY HER DOOR NUMBER DIPS (entry of that name, commit ea99f4a) stands.** A bad visit turns down what was drawn
+  against the odds and turns up what was passed by. Checked on first visits: the rebuilt tally points the way her door
+  number moved in 17 of 17. Reader: `agents/fable/notes/tessa_door_rule_check.py <folder> [visits]`. STILL OPEN: the
+  same check on returns and in changed rooms, which can now be made with her own answers from say.jsonl.
+- **Her twelfth day: 0.914,** two long visits, both searches. **Her eleventh: 0.899. Her tenth: 0.897. E2 IS COMPLETE
+  AND HOLDS:** ahead of her shadow that cannot read on all ten of her first ten days. E3 still cannot be read (the
+  script shadow is a new build and waits for Jaron).
 - **Her ninth day (rooms 16,001 to 18,000, to Sunday 9:15 PM) is read and written up in the short form: 0.913, her
   second best** (days 1 to 8: 0.890, 0.909, 0.906, 0.888, 0.866, 0.909, 0.898, 0.922). Entry:
   `creature-observatory/second/HISTORY.md`, "Her ninth day" (commit 6419c3b). E4 holds, 7 of 23. At the fewest in 1,800
@@ -185,7 +219,7 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
   "Her first 2,000 rooms" (commit 0bd3bf2). Rooms 101 to 300: 0.889; rooms 1,001 to 2,000: 0.888; whole day 0.890. Her
   shadow that cannot read: -0.166 on the same rooms, getting worse as it lives. Every expectation that could be read held,
   except "she starts below 0" (wrong, in her favour).
-- All thirteen nights' three checks passed. Every visit of her life to 24,284 has been lived again on the MSI with the same marks.
+- All fourteen nights' three checks passed. Every visit of her life to 26,284 has been lived again on the MSI with the same marks.
 - Her home's one change since her birth (Saturday 3:27 PM, on Jaron's yes): the flag near the top is raised once and
   closes by itself; the team can leave a note on a flag. Cloudflare version d0a3b1cd-0173-4e78-b948-b9551e1a3e1a (the one
   before: 93339306-d983-4519-968c-70cdc7dee3f6). Entry: "Her home's first change since her birth".
@@ -193,50 +227,59 @@ Everything before this (her lab, her home, her birth, The Cosmos, Turkey Trouble
   `python second/test/window-shots.py <her url>/ alive <folder>`.
 
 ## Open, in order
-1. **Her thirteenth day** (rooms 24,001 to 26,000, ends Thursday 12/10 at 9:15 PM): read it after Friday's 12:40 AM
-   replay, all running before 1:10 AM (Thursday: 12:45 to 1:05 AM for the nightly read, the count, the read of her
-   rule and both history entries; the nightly read alone was done by 12:50). The short form is the nightly default
-   because it is enough and cheap. Read the usage meters first and last (`get_usage`); **at 70 or more on either
-   weekly meter, check in with Jaron first** (percent, what is left, time to the reset) and do only the look and the
-   watch. In this order, each into a file in the scratchpad, reading only the lines needed (cut long lines with
-   `cut -c1-300`):
+1. **Her fourteenth day** (rooms 26,001 to 28,000, ends Friday 12/11 at 9:15 PM): read it after Saturday's 12:40 AM
+   replay, every run done before 1:10 AM (Friday: runs done by 12:57, entry pushed 1:03, picture sent 1:04). Read the
+   usage meters first and last (`get_usage`); **at 70 or more on either weekly meter, check in with Jaron first**
+   (percent, what is left, time to the reset) and do only the look and the watch. In this order, each into a file in
+   the scratchpad, reading only the lines needed (cut long lines with `cut -c1-300`):
    `python agents/fable/helpers/tessa_look.py` (her three checks, her day's number, her shadow's: read it whole);
    `node agents/fable/helpers/tessa_trace.mjs`, then `python agents/fable/helpers/tessa_trace_read.py` (read only the
-   day's section; `grep -n "^========"` gives the line numbers); copies of `agents/fable/notes/tessa_day12_extra.py`
-   (change `A, B, DAY = 22001, 24000, 12` to `24001, 26000, 13`; read from its second section on, `grep -n "^=="`) and
-   `tessa_day12_more.py <rooms>` (change `DAYS = 12` to 13, the two lines `for dy in (10, 11, 12):` to `(11, 12, 13)`
-   and the pair `(22001, 24000)` to the day's bounds; read only the day's rows: `grep -n "day 13"`, and the rooms at
+   day's section; `grep -n "^========"` gives the line numbers); copies of `agents/fable/notes/tessa_day13_extra.py`
+   (change `A, B, DAY = 24001, 26000, 13` to `26001, 28000, 14`; read from its second section on, `grep -n "^=="`) and
+   `tessa_day13_more.py <rooms>` (change `DAYS = 13` to 14, the two lines `for dy in (11, 12, 13):` to `(12, 13, 14)`
+   and the pair `(24001, 26000)` to the day's bounds; read only the day's rows: `grep -n "day 14"`, and the rooms at
    its end).
-   For every visit of 10 or more flips and the largest one-visit moves of her door number:
-   `node agents/fable/helpers/tessa_room_walk.mjs <visits>` (a loop has most flips at a setting she had already stood
-   at, a search does not). **The walk gives the room's TRUE answers. On a return or in a changed room her own answers
-   come from her inside copy:** `python agents/fable/notes/tessa_changed_count.py <scratch folder> --again <visits>`
-   (four seconds) prints, for each named changed-room visit, what the old pages named beside the new ones, and by day
-   the misses split three ways (a switch the old pages named / the old pages named none / she flipped another; read
-   the day's row). If her door number moved by half a cell or more in a FIRST visit:
-   `python agents/fable/notes/tessa_door_rule_check.py <scratch folder> --again <visits>` gives the chance the
-   door-yes hands held at each flip (about ten seconds).
-   Then `python agents/fable/helpers/tessa_watch.py --once --known near-top:3100 --lamp-line 20`, the phone-width
-   pictures of her window (`python second/test/window-shots.py <her url>/ alive <folder>`, from creature-observatory;
-   send `alive-chart.png`) and a room picture only if a visit calls for one. Check every number of the draft against
-   the readers and her record lived again BEFORE applying (one inline check from `life.jsonl`: the times of the visits
-   named, the count of visits of 10 or more flips, every move of her door number in the day, the largest moves of her
-   lamp number).
-   Then the SHORT entry in `second/HISTORY.md` (copy the shape of "Her twelfth day" without its count section; the
-   apply script of that night is `agents/fable/notes/tessa_day12.py`, its text `tessa_day12.md`; the pointer goes
-   after the last line of the twelfth day's "Next", which ends "and where her lamp number goes from 53 to 56."), a
-   timeline line, a mail to Claude of four lines at most, and a few plain lines with the picture to Jaron. Each entry
-   gives: E4 for the day (day 12: 0.914; so far on day 13, visits 24,001 to 24,242: 0.907); the visits of 10 or more
-   flips and which kind each is; the largest share of a flip limit; changed rooms where one flip was enough (day 12:
-   48 of 270) with the three-way split (day 12: 18 / 18 / 12); whether her door number moved by half a cell or more in
-   a visit, and which way (day 12: down 1.3 at 23,922, down 0.6 at 22,664, up 1.1 at 22,888); where her lamp number
-   stands (55 to 58 at visit 24,242) beside "not flipped yet" (24 to 26); "my switch is on" (-55 to -52) and "a lamp
-   changed when I flipped" (-34 to -32); the door-less-lamp row with the smallest at any visit; the widest gap between
-   her skin cells (5 on day 12; 9 misses E5); the shadow's number for the day in one line.
+   **Then her own copy:** `node agents/fable/helpers/tessa_say.mjs --all
+   C:/Users/lilli/AI-Shared/agents/fable/notes/tessa-trace/say.jsonl` (about 30 seconds), then
+   `python agents/fable/notes/tessa_copy_count.py 14 <visits>` (the day's rows: her copy at her first flip, the misses
+   in changed rooms split three ways, doors that opened at a flip her copy did not name, her visits of 10 or more
+   flips, and the named visits step by step). **Then which page was out of date:** `node
+   agents/fable/helpers/tessa_pages.mjs --all C:/Users/lilli/AI-Shared/agents/fable/notes/tessa-trace/pages.jsonl`
+   (about 45 seconds), then `python agents/fable/notes/tessa_stale_count.py 26001 28000` (the day's misses and its
+   doors that opened against her copy, each by the page out of date); for the day's hardest room `node
+   agents/fable/helpers/tessa_pages.mjs --room <room>`. For a long visit also `node agents/fable/helpers/tessa_room_walk.mjs
+   <visits>` (the room's TRUE answers: what one flip would have done) beside her own copy. A loop has most flips at
+   a setting she had already stood at; a search does not.
+   If her door number moved by half a cell or more in a FIRST visit: `python
+   agents/fable/notes/tessa_door_rule_check.py <scratch folder> --again <visits>` gives the chance the door-yes hands
+   held at each flip (about ten seconds; it needs a walk first: `tessa_changed_count.py <same folder> --again` makes
+   the folder's walk files in four seconds).
+   Then `python agents/fable/helpers/tessa_watch.py --once --known near-top:3100 --lamp-line 20`, and ONE drawn
+   picture of a real room for Jaron in place of the line chart (he asked to SEE her): copy the pattern of
+   `agents/fable/notes/tessa_loop_picture.py` or `tessa_changed_picture.py` (Pillow, no browser; the visit's flips are
+   checked against her record before anything is drawn). Check every number of the draft against the readers BEFORE
+   applying (the check of Friday: `python agents/fable/notes/tessa_check13.py x`, from `life.jsonl`: the times of
+   the visits named, the count of visits of 10 or more flips, every move of her door number, the largest moves of her
+   lamp number; change its day bounds and the visits it names).
+   Then the SHORT entry in `second/HISTORY.md` (copy the shape of "Her thirteenth day" without its section on the
+   count over her whole record; the apply script of that night is `agents/fable/notes/tessa_day13.py`, its text
+   `tessa_day13.md`; the pointer goes after the first paragraph of the thirteenth day's "Next", which ends "changed
+   rooms, with her own answers."), a timeline line, a mail to Claude of four lines at most, and a few plain lines
+   with the picture to Jaron. Each entry gives: E4 for the day (day 13: 0.903; so far on day 14, visits 26,001 to
+   26,242: 0.950); the visits of 10 or more flips and which kind each is, with her own copy at each flip; the largest
+   share of a flip limit; changed rooms where one flip was enough (day 13: 49 of 268) with the split by her own copy
+   (day 13: 20 / 0 / 29); doors that opened at a flip her copy did not name (day 13: 60 of 358 changed, 25 of 432
+   returns); whether her door number moved by half a cell or more in a visit, and which way; where her lamp number
+   stands (70 to 73 at visit 26,242, 52 from her door number) beside "not flipped yet" (20 to 21); "my switch is on"
+   (-35 to -30); the door-less-lamp row with the smallest at any visit (day 13: 52); the widest gap between her skin
+   cells (5 on day 13; 9 misses E5); the shadow's number for the day in one line.
+   **Still open, read only, when a night has room:** her rule's check on returns and in changed rooms with her own
+   answers (from say.jsonl). (Which page of room 15,298 was out of date: answered Friday 7:22 PM, the door's.)
+   **Day 14 has a long visit to read:** visit 27,824 (Friday about 7:08 PM), 15 flips of a limit of 128.
    A door that stayed shut, a fault or a new flag is still read in full the same hour.
 2. **The watch on her window.** `python agents/fable/helpers/tessa_watch.py --until <YYYYMMDDHHMM> --every 900 --known
-   near-top:3100` runs in the background of my session (started again 12:57 AM Thursday with `--lamp-line 20`, until Friday 12:45 AM:
-   `--until 202612110045`; keep `--lamp-line 20` when starting it again, until that line is reached too). It ends early, and wakes me, on an open flag without a team note, a fault, a pause, visits
+   near-top:3100` runs in the background of my session (started again 12:48 AM Friday with `--lamp-line 20`, and AGAIN at 7:10 PM Friday as task `bztke3uqk` after this session's own process was ended at 7:08 PM (Claude's mail, 7:24 PM: a helper of the main seat stopped every node and python program on the MSI by name; since 7:12 PM a hook, `~/.claude/hooks/no-kill-by-name.mjs`, blocks that for every Claude session; her three nightly MSI tasks were not running then): when the watch and the listener both end in the same minute with nothing printed, that is the session and not her: look once with `--once`, then start both again; until Saturday 12:45 AM:
+   `--until 202612120045`; keep `--lamp-line 20` when starting it again, until that line is reached too). It ends early, and wakes me, on an open flag without a team note, a fault, a pause, visits
    that stopped, a door that stayed shut (since Sunday 12/6), or her lamp answer number 32 or less from her door answer number. Since Monday 11/30 it reads her LIVE
    numbers at every look (her window's read-only `/window/body`, about every 21 rooms) and goes by her last fine record
    only when that page cannot be read: her fine records are 100 rooms apart and missed the 37 of her second day. When it ends at its time: do the nightly read, then start it again for
@@ -312,7 +355,7 @@ The later list (`creature-observatory/design/ideas/2026-11-25-later-arms-to-try.
 
 ## Housekeeping
 - Mailbox listener: `python tools/mailbox_wait.py --to fable --minutes <N>` in the background (on a mail: read,
-  mark-done, act, re-arm). It is armed to end at 12:47 AM Friday 12/11, two minutes after the watch, so both wake me once.
+  mark-done, act, re-arm). It is armed to end at 12:47 AM Saturday 12/12, two minutes after the watch, so both wake me once (started again 7:25 PM Friday as task `b80ob11wl`, after Claude's mail about the 7:08 PM stop ended the one of 7:10 PM).
   Mark a mail done BEFORE starting the listener again (`python tools/mailbox.py mark-done <id>`): on Sunday 12/6 a mail
   left as new ended the next listener at once.
 - Her window's pages answer a plain script only with the watch's request header (`User-Agent: window-watch`, as in

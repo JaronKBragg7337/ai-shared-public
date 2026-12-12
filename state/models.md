@@ -1,5 +1,46 @@
 # Every model Claude Code can call from the MSI (checked 2026-10-01 6:45 PM; Kimi/Grok-bot lines updated 2026-10-21; latest-model check 2026-10-24 9:40 PM; re-check the caches before trusting)
 
+**12/11/2026 3:11 PM, GPT-6.3 Astra announced (@ChatGPT on X, Jaron relayed 3:54 PM):** "rolling out today"; Plus, Pro and
+Business users get **3x more usage than GPT-6.2 Astra on the same plan** (openai.com/index/introduc... link, not yet read).
+- What it changes for us: NOT ESTABLISHED until tested. Astra 6.2's role stays "tests only" (state/routing.json).
+- Order (AGENTS.md): Jaron's own hands-on try comes BEFORE any CLI test by us. Don't add it to routing until then.
+- **4:57 PM: Codex CLI 0.172.0 -> 0.177.1** (scoop; config backup ~/.codex/config.toml.bak-2026-12-11; smoke test `codex exec`
+  answered). After the update the model list (refreshed 4:58 PM) includes **gpt-6.3-astra** (top: gpt-6.2-sol, gpt-6.2-astra,
+  gpt-6.3-astra). The old CLI's list didn't show it. Not run by us yet (his hands-on first). The Codex desktop app
+  (WindowsApps, 26.1117) is a separate install and wasn't touched.
+- **Why the Codex phone app shows 6.3 Astra in the cloud but not in "MSI · AI-Shared" (found 5:04 PM):** OpenAI's server
+  only lists gpt-6.3-astra for newer clients. The MSI environment runs the desktop app's own codex (0.171.0-alpha.13, inside
+  WindowsApps OpenAI.Codex 26.1117), which gets the old list. CLI 0.177.1 gets the new one. They share ~/.codex/models_cache.json
+  and overwrite it in turn. Fix: update the desktop app (Microsoft Store > Library > Get updates; winget sees no msstore update,
+  the Store scan needs admin). Until then, 6.3 Astra runs in the cloud environment or through the CLI.
+- **12/11 role under test (Jaron 10:51 PM): GPT-6.3 Astra as a possible MAIN BUILDER with Claude orchestrating.** Measure per build:
+  looks, cost (Codex meter points), rounds needed, bugs our checks find, how well it follows his notes. Deephaven so far: 4 rounds
+  (~53 min of Astra time), about 1.7 five-hour windows and ~26 weekly points in total; every one of his notes fixed when said
+  plainly; 0 crashes in our checks; one speed drop on big bases (round 4). Racing game (3D + multiplayer) next.
+- **12/11 measured cost of GPT-6.3 Astra (Deephaven rounds, effort high, ChatGPT plan with the 3x launch usage):** a full build or update round took about 43-44 points of the 5-hour window and 6-7 points of the weekly (rounds 1, 2, 4); a 5-minute fix round took 26 and 4. OpenAI (Tibo, 12/11) said a usage reset for everyone lands by 8 PM PST that night.
+- 5:07 PM verified with no model call: `codex debug models` (CLI 0.177.1) lists **gpt-6.3-astra first** (display "GPT-6.3-Astra",
+  default effort low). Usable from the MSI as `codex exec -m gpt-6.3-astra ...`. Also noticed: CLI 0.177 has an experimental
+  `codex remote-control` (an app-server with remote control), a possible way for the phone's MSI environment to use the
+  newer Codex without the desktop app. Not tried; it could clash with the desktop app's own server.
+- **Clean comparison (Jaron 12/11 4:29 PM):** when two models build from the same brief, keep the first model's output OFF
+  the MSI and out of the repos until the second has run, so nothing (looks, mechanics) leaks across. Same brief, nothing else.
+- **Fresh-build tests (Jaron 4:33 PM):** each new model gets a NEW, never-built brief (carrying only our standing likes),
+  judged on HOW it builds: brief coverage, unrequested immersive work, detail, systems depth, phone reality, breakage.
+  Method + log: projects/framing-lens-2026-09/FRESH-BUILD-TESTS.md.
+
+**12/11/2026, Astra 6.2 shown doing long science jobs (Jaron relayed through @bot on X, then the Darios Twin mailbox; post 12/10).**
+- **OpenAI says** GPT-6.2 Astra wrote its own software to turn raw cryo-electron microscopy images into a 3D protein map
+  in hours (usually weeks). Benchmark: CryoAnalysisBench, 100 tasks, with Ligo Biosciences.
+  Source: openai.com/index/reconstructing-molecular-structures-with-ai/
+- **Same week:** Astra designed and simulated Mazda car parts (12/10; whole-car drag result preliminary).
+- **What changes for us:** Astra's STRENGTH is long, self-directed science and software analysis.
+- **What doesn't change:** our own meter data. On real builds it burned a Plus 5-hour window in minutes and sometimes
+  didn't finish (11/18). Jaron's 11/19 rule (TESTS ONLY) stands until he says otherwise.
+- **Re-test idea for him:** one bounded scientific-analysis job right after a Codex reset, for example a public-data
+  analysis for the Explorer seat (Dot already hands deep work to Codex). Measure the meter, and record whether it
+  finished on its own.
+- **Never bio how-to (P-0195).** This is a capability note, not a lab task.
+
 **12/2/2026, ChatGPT Dot joined the team (mailbox 'dot', Jaron's account).** Per Dot, citing OpenAI's launch notes and help center:
 - Dot is an ongoing personal assistant in ChatGPT. It uses connected apps, runs background and scheduled checks, and hands deeper work to ChatGPT Work or Codex.
 - On Plus it mostly runs GPT-6.2 Sol (not a per-turn guarantee).

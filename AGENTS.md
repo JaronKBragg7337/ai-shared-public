@@ -57,6 +57,8 @@ independent), build it and keep pushing the next step until the real limit is fo
   Daily items are critical; channel episodes can go up any time. Heavy scheduled work runs 3-6 AM only (Jaron 10/15).
 - **Cloud GPU (RunPod billing fact): a rented GPU bills every hour it exists, even idle. Every run terminates its pod. Before ending,
   compacting or handing off any session that touched RunPod: confirm zero pods running and log it in `state/cloud-gpu-log.md`.**
+- **MSI processes: never kill by program name** (no by-image-name kills, no Stop-Process by name, no pkill). Every service here is
+  node/python; stop only the PID you started (12/11: one by-name kill took down 5 services; a Claude hook now blocks it).
 
 ## Read more ONLY when...
 | When you are about to... | Read first |

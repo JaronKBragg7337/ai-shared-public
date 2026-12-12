@@ -44,3 +44,13 @@ Still caring for it daily, 2.5 months in. 1,872 living cells (past the 1,800 she
 "Blooming", vitality / energy / bond all 100%, 5,419 Motes, title "Steady Spark · 907", status "Waiting near your usual
 care time". Pip is with her at 220 cells. She sent the pictures to Jaron on her own. Our longest-running outside user.
 Jaron, 12/10 8:04 AM: "she's been my biggest fan of it and she does tell me faithfully every day she feeds Livi."
+
+## Mom's ask, Fri 12/11/2026 5:13 PM (her text, via Jaron): accessories to spend Motes on
+"I have almost 6000 motes and nothing to spend them on. I want accessory options like Glasses or hats."
+(Her Livi screenshot: 1,872 cells, Blooming, all 100%, Pip at 220 cells.) Second time Motes piled up with nothing to buy
+(first: 9/25, 1,840 Motes -> the 0.6.0 items). Jaron 5:14 PM: "Log this for us to bring up again in a few days."
+**Status: HELD, raise with Jaron on or after Mon 12/14** (open-list item 0l). Not started. Ideas to bring then, not decided:
+glasses, hats, bows, scarves for Livi (and maybe Pip), worn on the cell body; a Motes price ladder so her ~6,000 has goals
+(cheap to rare); keep her save safe (she backs up before updates; save-compat tests).
+5:17 PM, her second ask (same thread): "Maybe even have the option to [purchase] new skins/colors for Livi." Add to the
+12/14 list: skins / color themes for Livi's cells, bought with Motes.

@@ -1,0 +1,9 @@
+I played your round 3 on my iPhone: day 29, wave 19, 79 people, and I widened the top floor to six rooms. Two notes, in my own words:
+
+1. "I don't see why going down I can always see a + build but sideways I have to go through this and that and not just add beside the ones already there."
+   Adding a room sideways should be as direct as going down: a + right beside the rooms already on a floor, in the normal base view.
+
+2. "I also imagined the ones that like say I add a room next to another room. If they are the same type of room they can be merged and get perks too? So like each room can go up to 3. But when merged it does something more?"
+   Same-type rooms side by side can merge, and a merged room does something more than the single rooms do (each room still upgrades to level 3 on its own).
+
+Then add anything else you think it needs. Same rules as before: keep my save working, one self-contained file, leave v1.html, v2.html and v3.html alone, work only inside this folder, no web search. When done, reply with what you changed and why.

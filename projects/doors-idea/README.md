@@ -77,3 +77,22 @@ people moving through, and all of it smooth on a phone.
 
 ## Vex's layering idea (12/9 10:33 PM, a proposal, not decided)
 Four layers for a reconstructed world: Gaussian splats (how it looks), HB Render meshes (physics and touch), Necklace-style history (where each piece came from, kept only for things that move, per the 10/28 correction), and sound. Keep the honesty labels SEEN / PATCHED / MADE, and Vex proposes a fourth, UNKNOWN: space deliberately left incomplete, an extension of the faded locked doors.
+
+## 12/11 11:21 AM: the missing piece now exists, open source (Jaron: "How ironic lol")
+- **The post:** @oliviscusAI on X, 10:28 PM Wed 12/9, the SAME night as his doors idea (~10 PM). "Gaussian Splat Lite": walk
+  through portals between 3D Gaussian splat scenes, live, in one browser tab, on Three.js. Our 12/9 research said splats drawn
+  through a portal were "not shown anywhere yet. Prototype that first."
+- **Checked by Claude 11:25 AM (GitHub + npm registry, nothing installed):**
+  - REAL: github.com/WilliamLiu-1997/Gaussian-Splat-Lite, Apache-2.0, 771 stars, one maintainer, started 8/3/2026.
+    npm `gaussian-splat-lite` 1.11.1 (11/28), no runtime dependencies, needs three >= 0.187.
+  - The portals are an EXAMPLE on the `dev` branch (examples/bubble-portals, with walk and bubble sounds), not in the npm
+    release. "v2.0" is NOT ESTABLISHED: dev still says 1.11.1.
+  - Active: a commit today (12/11) fixes a shader to fit WebKit's limits, which means they test on Safari/iPhone. WebGPU
+    with an automatic WebGL2 fallback, streaming LOD (big scenes load as the camera moves), and a browser converter.
+- **What it means for the doors idea (CORRECTED 11:30 AM, Jaron: "seam room did this already"):** the doors themselves are
+  OURS and built: the Seam Room (11/1) already has see-through doors, walking through, and a hallway with ten numbered doors.
+  Claude called splat portals "the hardest part"; that overstated it. The only new piece is photo-real Gaussian splat worlds
+  INSIDE the doors, and this library is a free way to borrow that. Before using it: check our self-hosted Three.js version (it needs r187+) and test the portal example on
+  an iPhone. The doors idea is still an idea, not a build (his 12/9 words); the build order is unchanged.
+- **Field 6 note (Jaron 11:30 AM):** not his kind of coincidence. Ideas converging is EXPECTED ("most great discoveries come
+  about as someone else is approaching it too"); his rule is about hidden things. Kept in the NOTEBOOK as a contrast case.

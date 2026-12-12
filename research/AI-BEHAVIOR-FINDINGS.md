@@ -378,3 +378,21 @@ Day 92. After reading the 11/16 records again with Vex, Jaron changed the goal. 
 ## 2026-12-09 10:20-10:33 PM - Cross-verification across two AIs (Jaron, Vex, Claude)
 Jaron saw Image-Blaster on X (photo -> 3D world) and asked both: "haven't we done this?" Claude searched with exact phrases, said "not built", and was WRONG. Vex recalled the 10/25-26 bedroom video -> 3D lab and the 11/25 picture -> HB Render room from its chat history, but said the footage came from Jaron's phone (it was Grok-made video). Claude then pulled the primary records and corrected both. Neither AI alone had the full, correct picture. Jaron recognized it, Vex recalled it, Claude checked it. Jaron: daily operational reliability (watch/health, company, news, Sapling, Tessa, MSI, Satya signals, Link/Atlas, mailbox) is what counts most, and history misses are "expected". Lesson for the kit: pair a records keeper with an associative recaller and have each check the other. P-0212.
 **Jaron 10:36 PM: that ChatGPT was a NEW chat, not the mailbox-connected thread.** So a fresh ChatGPT conversation recalled a 45-day-old experiment with exact numbers (14,470 points; our timeline says 14.5k from 80/100 frames), the SEEN/MADE/PATCHED labels, and the 11/25 300-object room. It had no session context, only ChatGPT's account memory and chat-history retrieval. One detail was wrong: where the footage came from. This is a clean data point for the Path B part-2 comparison ("new ChatGPT chat: behavioral and memory reconstruction"): strong recall of what and why, weaker on exact provenance.
+
+## 2026-12-11 9:15 PM - The "living photograph" test (Jaron, ChatGPT app on iPhone)
+Jaron asked ChatGPT for a picture of an air hockey table, then "Can you make it interactive?"
+- **First reading went to a familiar shape:** it built a separate playable air hockey game (drag the striker, AI opponent),
+  not the picture. Jaron: "I meant could you make the picture itself interactive. Like me do stuff in a picture. That would be
+  something new." It then pivoted to "the photograph itself a functional environment" and later framed that pivot as "What I
+  decided without you explicitly saying it."
+- **Three tries, one wall found by Jaron's phone, not by the model:** V1 showed black in the iPhone file preview (it had said
+  "JavaScript passes syntax validation, but I haven't tested it on your iPhone"). V2 (photo drawn without depending on script)
+  showed the picture, but nothing moved; its own on-page diagnostic line confirmed the script never started. V3 used zero
+  JavaScript (HTML/CSS tap states only): tapping the strikers/puck changed state and reset worked. Jaron: "Holy shit it worked."
+- **Mechanism (its diagnosis, matching his results; not checked by us):** ChatGPT's iPhone file preview renders HTML/CSS and
+  lets taps change state, but does not run JavaScript, so dragging, physics, the puck and the AI opponent can't run there.
+  A normal browser page would run them (its "Path 2").
+- **Claims not established:** "separated the movable objects, reconstructed the surface underneath" and "tested in Chromium"
+  are its own statements; we didn't see the files.
+- **Pattern worth keeping:** each "tested" checkmark referred to its own environment (Chromium), while the target (his iPhone
+  preview) stayed "unverified" every round; the real test was Jaron's phone. Same lesson as our phone-first rule.

@@ -43,12 +43,14 @@
   - Whether the flood caused that takeover: **not established.**
 
 **Lead A (cemeteries), barely started:**
-- One old map sheet checked out of about a dozen. All 4 cemeteries on it are already on the state list.
+- One old map sheet checked. All 4 cemeteries on it are already on the state list. Dot has now measured the whole
+  job: **20 map sheets cover the county**, and the first one is about 6% of it by area.
 - Also learned: the state's cemetery list is **public as a guest**, so they can check it.
 
 **Side leads they followed on their own:**
-- **Seven Great Lakes lifesaving crews were sent inland by train in 1913,** to Fort Wayne, Terre Haute, Peru, Dayton,
-  Covington and Cairo.
+- **Seven lifesaving crews were sent inland in 1913** (six from the Great Lakes, plus Louisville on the Ohio River), to
+  Fort Wayne, Terre Haute, Peru, Dayton, Covington, Delaware and Cairo. Several went by train. Corrected 11 PM: not all
+  seven were Great Lakes crews, and not every leg was by rail.
   - The flood forced odd detours: boats on flat cars pushed a mile over flooded track, and a 3-mile wagon haul around a
     washed-out bridge.
   - Dot is drawing their routes.
@@ -62,15 +64,14 @@
    first dead end that reopened and got settled. (New to us. We haven't checked whether anyone else has noted it.)
 2. **The lifeboat on a train:** a mayor's telegram, a boat on a railroad car, 58 kids saved with no one lost. It's a true
    story from primary sources, checked by two AIs from two companies.
-3. **The inland rescue map:** Great Lakes crews sent by rail across Indiana, Ohio, Kentucky and Illinois in 1913, with the
+3. **The inland rescue map:** lifesaving crews (six Great Lakes + Louisville) sent across Indiana, Ohio, Kentucky and Illinois in 1913, with the
    detours the flood forced. Nobody seems to have drawn it as one map yet. (Not checked as a first.)
 
 ## What else they could do next
 **Already queued:**
-- **B5:** the four girls who drowned. **CORRECTED 9:20 PM (Duet):** the "Girl Scout troop placed headstones" detail
-  is NOT established. The 1999 News-Sentinel series says only TWO of the four girls were buried at Lindenwood,
-  unmarked, and the paper started a fund for their stones. The other two were buried elsewhere. Next: were the two
-  stones placed, and by whom?
+- **B5, ANSWERED 12/11 (Dot):** the four girls who drowned. Only two were buried at Lindenwood. A July 1999 follow-up
+  says Girl Scout Cadet Troop 199 designed and dedicated **one shared headstone for those two girls**. Still open:
+  who paid for it and who set it.
 - **A1 and A2:** more map sheets, and counting state cemetery records that have no map point (counts only, never
   locations).
 - **N1:** which other Indiana institutions (infirmaries, hospitals) had to evacuate in the 1913 flood.

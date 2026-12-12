@@ -1,0 +1,92 @@
+{
+ "base": "http://127.0.0.1:8847/",
+ "fps": 30,
+ "freeze": true,
+ "hide": [
+  ".hbp-launch",
+  ".hbp-scrim",
+  ".hbp-stage"
+ ],
+ "shots": [
+  {
+   "goto": "index.html",
+   "settle": 300
+  },
+  {
+   "eval": "(() => {\n  const T = window.T = {};\n  T.K = { h: 'home', b: 'beds', w: 'water', f: 'farm', p: 'power', m: 'mine', l: 'lab', d: 'depot', r: 'bot', a: 'arm', g: 'guard', c: 'med' };\n  // Build a save from a small description and switch the running game to it (no reload).\n  // floors: rows written as seen on screen, \"west|east\", e.g. \"bbh|fff\"; \"_\" = dug but empty.\n  T.seed = o => {\n    counter = 0; const g = fresh(); g.layout = []; g.slots = [];\n    const lvOf = (f, c) => typeof o.lv === 'function' ? o.lv(f, c) : (o.lv || 1);\n    const add = (f, c, ch) => { g.layout.push([f, c]); g.slots.push(!ch || ch === '_' ? null : { k: T.K[ch], lv: lvOf(f, c) }); };\n    o.floors.forEach((row, f) => { const [w, e] = row.split('|');\n      add(f, -1, w[w.length - 1]); add(f, 1, e[0]);\n      for (let i = w.length - 2, c = -2; i >= 0; i--, c--) add(f, c, w[i]);\n      for (let i = 1; i < e.length; i++) add(f, i + 1, e[i]); });\n    const perkList = ['Builder', 'Strong', 'Sharpshooter', 'Genius', 'Engineer', 'Grower', 'Medic', 'Scout'];\n    g.people = []; const n = o.people || 3;\n    for (let i = 0; i < n; i++) { const p = human(i, perkList[i % 8]); p.lv = 1 + (o.plv ? i % o.plv : 0); g.people.push(p); }\n    for (let i = 0; i < (o.kids || 0); i++) g.people[n - 1 - i].kid = 900 + i * 9;\n    (o.rifles || []).forEach(i => g.people[i] && g.people[i].items.push('rifle'));\n    // jobs: prefer a room whose perk matches, at most `per` workers per room\n    const per = o.per || 2, load = g.slots.map(() => 0); let idle = o.idle || 0;\n    g.people.forEach((p, i) => { if (p.kid) return; if (i >= n - (o.kids || 0) - idle) return;\n      let best = -1;\n      g.slots.forEach((s, j) => { if (!s || load[j] >= per) return; const m = rooms[s.k].perk === p.perk ? 0 : 1, sc = m * 100 + load[j] * 10 + (j * 7 + i * 3) % 9; if (best < 0 || sc < best[0]) best = [sc, j]; });\n      if (best !== -1) { p.job = best[1]; load[best[1]]++; } });\n    g.bots = []; for (let i = 0; i < (o.bots || 0); i++) { const tg = (i * 5 + 1) % g.slots.length; g.bots.push({ id: 'b' + i, idx: i, target: g.slots[tg] ? tg : 0, prev: 0, progress: (i * .37 + .3) % 1, lv: 1 + (o.botlv || 0) }); }\n    Object.assign(g.tech, o.tech || {}); g.towers = o.towers || 0; g.plans = o.plans || []; g.bag = o.bag || [];\n    g.t = ((o.day || 1) - 1) * 345 + (o.frac ?? .12) * 345;\n    g.wave = o.wave || 1; g.next = o.next ?? 236; g.door = 1e9; g.birth = o.birth ?? 1e9;\n    g.quest = o.quest ?? 9; g.fights = o.fights || 0; g.wins = o.wins || 0; g.journeys = o.journeys || 0;\n    if (o.rank) g.val.rank = o.rank; g.mute = true; g.serial = counter;\n    G = g;\n    if (o.merge !== false) for (let i = 0; i < G.slots.length; i++) if (G.slots[i] && !G.slots[i].joined && canJoin(i)) { const ids = [i, ...neighbors(i)].sort((a, b) => rx(a) - rx(b)); for (const j of ids) G.slots[j].joined = ids; }\n    const lim = cap(); for (const k of keys) G.r[k] = Math.round(lim * (o.fill ?? .62)); Object.assign(G.r, o.r || {});\n    G.raid = null; G.road = null; speed = 1; shots = []; debris = [];\n    panel = null; $('modal').hidden = true; $('fx').replaceChildren(); $('toast').hidden = true;\n    eco = economy(); centerView(); dirty = true; hud(); labels(); save();\n    return G.slots.length + ' rooms, ' + G.people.length + '/' + beds() + ' people, day ' + day();\n  };\n  // camera: move cam/pan/zoom smoothly on the page clock (which the recorder steps frame by frame)\n  T.cam = (to, dur) => { const t0 = T.now, from = { cam, pan, zoom }; const e = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;\n    T._cam = () => { const k = Math.min(1, (T.now - t0) / (dur * 1000)), q = e(k);\n      const z = from.zoom * Math.pow((to.zoom ?? from.zoom) / from.zoom, q);\n      if (z !== zoom) { zoom = z; size(true); skyDue = 0; makeSky(); }\n      cam = from.cam + ((to.cam ?? from.cam) - from.cam) * q; pan = from.pan + ((to.pan ?? from.pan) - from.pan) * q; dirty = true;\n      if (k >= 1) T._cam = null; }; };\n  // text over the picture (big, readable with the sound off)\n  T.cap = (html, o = {}) => { let el = document.getElementById('reel-cap');\n    if (!el) { el = document.createElement('div'); el.id = 'reel-cap'; document.body.appendChild(el); }\n    el.innerHTML = html ? '<span>' + html + '</span>' : ''; el.style.top = (o.y ?? 76) + '%'; el.dataset.t0 = T.now; el.className = o.cls || ''; if (o.over) el.dataset.over = 1; else delete el.dataset.over; };\n  T.day = s => { let el = document.getElementById('reel-day');\n    if (!el) { el = document.createElement('div'); el.id = 'reel-day'; document.body.appendChild(el); }\n    el.textContent = s || ''; el.style.display = s ? '' : 'none'; el.dataset.t0 = T.now; };\n\n  // --- v2 additions ---\n  // cues on the video's own clock: T.zero is set at the first shot; T.at(seconds, fn) runs fn once at that video time\n  T.cues = []; T.zero = null; T.at = (t, fn) => T.cues.push([t, fn]);\n  // crop-in for the raid screen (the game locks its own zoom there): scales the game canvas only, HUD stays put\n  T.crop = (s, x, y, dur) => { const t0 = T.now, cv = document.getElementById('world'), from = T._cs || 1; cv.style.transformOrigin = x + '% ' + y + '%';\n    if (!dur) { T._cs = s; cv.style.transform = s === 1 ? '' : 'scale(' + s + ')'; T._crop = null; return; }\n    T._crop = () => { const k = Math.min(1, (T.now - t0) / (dur * 1000)), q = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; T._cs = from + (s - from) * q; cv.style.transform = 'scale(' + T._cs + ')'; if (k >= 1) T._crop = null; }; };\n  // staged opening (the game's own alien art, drawn on the surface): a bright beam under the patrol ship, aliens walking to the hatch\n  const surf = surface; surface = function () { surf();\n    if (!T.hook) return; const t = (T.now - T.hook) / 1000;\n    const ux = Math.min(189, SW * .255) + Math.sin(tm * .13) * 13, uy = -cy * .325 + Math.sin(tm * .79) * 2;\n    c.save(); c.globalAlpha = .34 + .16 * Math.sin(t * 22); poly('#ff9bf0', ux - 6, uy + 4, ux + 6, uy + 4, ux + 24, 0, ux - 24, 0); c.restore();\n    glow(ux, -2, 30, '#ff7fe0aa');\n    const walk = (x0, d) => { const x = Math.max(34 + d, x0 - t * 46); monster(x, -1 + (x > 34 + d ? Math.abs(Math.sin(t * 9 + x0)) * -1.5 : 0)); };\n    walk(96, 0); walk(140, 17); walk(188, 34);\n    const k = Math.min(1, t / 1.3); if (k < 1) monster(ux, uy + 16 + (-uy - 17) * k); else walk(ux - 0.0001 + 1.3 * 46, 52);\n  };\n  const st = document.createElement('style');\n  st.textContent = `#mission,#view{display:none!important}\n  #reel-cap{position:fixed;left:0;right:0;transform:translateY(-50%);z-index:50;text-align:center;pointer-events:none;padding:0 14px}\n  #reel-cap span{display:inline-block;background:#12131fee;border:2px solid #ffbd4e;border-radius:14px;padding:9px 16px;color:#fff3bd;font:800 25px/1.15 system-ui,-apple-system,\"Segoe UI\",sans-serif;letter-spacing:.2px;box-shadow:0 6px 0 #0009;max-width:372px}\n  #reel-cap.red span{border-color:#fc6854;color:#ffd9d2;background:#2a0f14f2}\n  #reel-cap b{color:#ffbd4e}\n  #reel-day{position:fixed;left:14px;top:27.5%;z-index:50;pointer-events:none;background:#ffbd4e;color:#191827;font:900 24px/1 \"SFMono-Regular\",Consolas,monospace;padding:7px 11px;border-radius:9px;box-shadow:0 4px 0 #0009}\n  #reel-end{position:fixed;inset:0;z-index:60;display:grid;place-content:center;gap:14px;text-align:center;background:#0d0e18ec;color:#fff3bd;pointer-events:none;padding:0 20px}\n  #reel-end h1{margin:0;font:900 50px/1 \"SFMono-Regular\",Consolas,monospace;letter-spacing:3px;color:#ffbd4e;text-shadow:0 5px 0 #000}\n  #reel-end p{margin:0;font:800 25px/1.2 system-ui,sans-serif}\n  #reel-end .u{font:700 16.5px/1.2 system-ui,sans-serif;color:#64efeb}\n  #reel-end .v{font:900 27px/1.2 system-ui,sans-serif;color:#fff3bd;letter-spacing:.3px}\n  #reel-cap.big span{font-size:31px;padding:11px 18px}\n  #reel-end .m{font:600 14px/1.2 system-ui,sans-serif;color:#a9a6b8;margin-top:10px}`;\n  document.head.appendChild(st);\n  // Everything below runs on the game's own frame clock (the recorder steps it), just before the game draws.\n  T.now = last;   // the game's own last frame time\n  T.tick = () => {\n    if (T._cam) T._cam(); if (T._crop) T._crop();\n    if (T.zero != null) { const v = (T.now - T.zero) / 1000; for (let i = 0; i < T.cues.length; i++) if (T.cues[i][0] <= v) { const f = T.cues[i][1]; T.cues.splice(i--, 1); f(); } }\n    { const r = G.raid; if (r && r.stage === 'fight' && T.onGateHit && r.gate < r.full) { const f = T.onGateHit; T.onGateHit = null; f(); } }\n    const a = G.raid;\n    if (a && a.stage === 'fight' && T.gateHold && a.gate < a.full * .6) a.gate = a.full * .6;   // keeps the breach on its cue\n    if (a && a.stage === 'inside') { if (T.onInside) { const f = T.onInside; T.onInside = null; f(); }\n      if (a.level >= depth() - 2) speed = Math.min(speed, .5); }                                   // never reach the result screen on camera\n    for (const id of ['reel-cap', 'reel-day', 'reel-end']) { const el = document.getElementById(id); if (!el) continue; const k = Math.min(1, (T.now - (+el.dataset.t0 || 0)) / 220);\n      el.style.opacity = (id !== 'reel-end' && panel && !el.dataset.over) ? 0 : k; if (id !== 'reel-end') el.style.scale = String(.86 + .14 * k); }\n    for (const an of document.getAnimations()) { if (an.__t0 == null) { an.__t0 = T.now; an.pause(); } try { an.currentTime = T.now - an.__t0; } catch (e) { } }\n  };\n  const game = frame; frame = function (now) { T.now = now; T.tick(); game(now); };\n  return 'ok';\n})()\n"
+  },
+  {
+   "eval": "(() => {\r\n  T.mid = { floors: [\"bbh|fff\", \"ww|ppg\", \"mm|ll\", \"dr|ff\", \"ab|cw\", \"pm|ff\"], people: 22, plv: 2, day: 19, wave: 13, bots: 3, lv: 2, towers: 2, rifles: [2, 10, 18], fill: .5, tech: { haul: 2 }, journeys: 5, fights: 12, wins: 10 };\r\n  T.big = { floors: [\"bbbh|ffff\", \"wwww|pppp\", \"mmmm|llll\", \"ffff|wwww\", \"dddd|mmmm\", \"ggbb|rraa\", \"pppp|ffff\", \"ffcc|wwww\", \"mmmm|dddd\", \"bbbb|pppp\", \"llll|ffff\", \"wwww|mmmm\", \"ffff|pppp\", \"ddgg|wwww\", \"mmmm|ffff\", \"pppp|llll\"],\r\n    people: 80, plv: 4, kids: 4, day: 38, frac: .1, wave: 21, bots: 6, lv: (f, c) => f === 0 && c === -1 ? 4 : f === 5 && c < 0 ? 2 : f === 9 && c < 0 ? (c === -4 ? 1 : 2) : 3, towers: 4, rank: [2, 1, 1], rifles: [2, 10, 18, 26, 34], per: 1, fill: .7, tech: { haul: 2, gate: 2, aim: 2 }, journeys: 20, fights: 20, wins: 17 };\r\n})()"
+  },
+  {
+   "eval": "(() => { let a = 2038; Math.random = () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; })()"
+  },
+  {
+   "eval": "(() => { T.seed({ floors: [\"h|_\"], people: 3, day: 1, quest: 0, r: { food: 36, water: 38, power: 40, mat: 86, sci: 0 } });\r\n  T.zero = T.now; T.hook = T.now; zoom = 1.5; size(); pan = -34; cam = 14; T.cam({ zoom: 1.22, pan: -6, cam: 0 }, 2.3);\r\n  T.cap('<b>Aliens</b> came.', { y: 69, cls: 'big red' }); T.day('DAY 1');\r\n  T.at(1.25, () => T.cap('So we built <b>down</b>.', { y: 69, cls: 'big' })); })()",
+   "hold": 2.3333333333333335
+  },
+  {
+   "eval": "(() => { T.hook = 0; zoom = 1; size(); pan = cam = 0; dirty = true; T.cap('Tap <b>+</b> to build.<br>Dig deeper.'); })()"
+  },
+  {
+   "tap": ".buildslot",
+   "settle": 0,
+   "hold": 0
+  },
+  {
+   "eval": "(() => { closePanel(); construct(1, 'water'); })()",
+   "hold": 0.6
+  },
+  {
+   "tap": ".dig",
+   "settle": 0,
+   "hold": 0.8333333333333334
+  },
+  {
+   "eval": "(() => { T.seed({ floors: [\"bh|ff\", \"wp|m_\", \"_|_\"], people: 8, day: 6, bots: 1, merge: false, fill: .5 });\r\n  zoom = 1.45; size(); pan = -168; cam = 6; bound(); dirty = true; T.cap('Merge rooms into<br><b>long halls</b>', { y: 70 }); T.day('DAY 6'); })()",
+   "hold": 0.26666666666666666
+  },
+  {
+   "tap": ".wallMerge",
+   "settle": 0,
+   "hold": 0
+  },
+  {
+   "eval": "(() => T.cap('Long halls make <b>+25%</b>', { y: 70, cls: 'big' }))()",
+   "hold": 0.6666666666666666
+  },
+  {
+   "eval": "(() => { T.seed({ floors: [\"bbh|fff\", \"wwp|mm\", \"rl|pd\", \"_|_\"], people: 15, plv: 2, day: 12, frac: .43, bots: 3, fill: .45, plans: ['rifle', 'suit', 'tool', 'long'], journeys: 3, wave: 6, tech: { haul: 1 } }); speed = 4;\r\n  const p = G.people[7]; p.job = null; p.lv = 4; p.items.push('suit'); G.trip = { id: p.id, d: 1, left: .3, total: 42, called: true, responded: true, extra: 0 };\r\n  cam = 0; T.cam({ cam: -60 }, 1.5); T.cap('Robots haul.<br>Scouts find <b>blueprints</b>.'); T.day('DAY 12'); })()",
+   "hold": 1.6
+  },
+  {
+   "eval": "(() => { T.seed(T.mid); speed = 4; G.birth = .8; cam = 0; T.cam({ cam: -34 }, 1.3); T.cap('Babies are born.<br>The shelter <b>grows</b>.'); T.day('DAY 19'); })()",
+   "hold": 1.4
+  },
+  {
+   "eval": "(() => { T.day(''); G.wave = 16; prepare(); const a = G.raid, of = k => a.units.filter(u => u.kind === k), tw = of('tower'), bt = of('bot'), cr = of('crew').sort((p, q) => q.hit - p.hit);\r\n  [[tw[0], 6], [tw[1], 8], [cr[0], 7], [cr[1], 3], [cr[2], 5], [cr[3], 4], [bt[0], 0], [bt[1], 2], [cr[4], 1]].forEach(([u, s]) => { if (u) u.slot = s; }); commit();\r\n  T.cap('Then they come <b>back</b>.', { y: 73, cls: 'red' }); })()",
+   "hold": 0.4
+  },
+  {
+   "tap": "#battle .primary",
+   "settle": 0,
+   "hold": 0
+  },
+  {
+   "eval": "(() => { speed = 3; T.cap('Three lanes. <b>Hold the line.</b>', { y: 13.5 }); T.crop(1.24, 50, 47, .7); })()",
+   "hold": 2.7666666666666666
+  },
+  {
+   "eval": "(() => { speed = 4; T.gateHold = 1;\r\n  T.onGateHit = () => T.cap('The line <b>breaks</b>.', { y: 13.5, cls: 'red big' });\r\n  T.at(14.0, () => { const a = G.raid; if (a && a.stage === 'fight' && a.gate >= a.full) a.gate -= 22; });\r\n  T.at(15.27, () => { const a = G.raid; T.gateHold = 0; if (a && a.stage === 'fight') { a.gate = 0; raidStep(.05); } if (G.raid && G.raid.stage === 'inside' && T.onInside) { const f = T.onInside; T.onInside = null; f(); } });\r\n  T.onInside = () => { T.crop(1, 50, 50, 0); zoom = 1.3; size(); pan = 0; speed = 1; T.cap('GATE BREACHED', { y: 63, cls: 'red big' }); };\r\n  T.at(16.25, () => { speed = 2.5; T.cap('They are <b>inside</b>.', { y: 63, cls: 'red' }); });\r\n  T.at(17.6, () => T.cap('Fight <b>floor by floor</b>.', { y: 63, cls: 'red' })); })()",
+   "hold": 6.033333333333333
+  },
+  {
+   "eval": "(() => { T.seed(T.big); speed = 1; cam = pan = 0; T.day('DAY 38'); T.cap('We rebuilt. <b>Bigger.</b>', { cls: 'big' }); T.cam({ cam: -300 }, 2.8);\r\n  T.at(21.55, () => { const S2 = .335; T.cam({ zoom: S2 / baseScale, cam: 176 / S2 - H * .373 / S2, pan: 0 }, 2.0); });\r\n  T.at(22.5, () => T.cap(G.people.length + ' survivors. ' + depth() + ' floors.<br><b>Every room yours.</b>', { y: 82 })); })()",
+   "hold": 7.5
+  },
+  {
+   "eval": "(() => { T.cap(''); T.day(''); const e = document.createElement('div'); e.id = 'reel-end'; e.dataset.t0 = performance.now();\r\n  e.innerHTML = '<h1>DEEPHAVEN</h1><div class=\"v\">Build. Defend. Survive.</div><p>Free. Plays on your phone.</p><div class=\"u\">heartbeatobservatory.com/games/deephaven</div><div class=\"m\">Made with GPT-6.3 Astra</div>'; document.body.appendChild(e); })()",
+   "hold": 3.1333333333333333
+  }
+ ]
+}

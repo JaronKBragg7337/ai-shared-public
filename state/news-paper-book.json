@@ -1548,11 +1548,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-09",
-          "mark_close": 81.06999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": -1.23,
-          "spy_pnl": -2.45
+          "mark_date": "2026-12-10",
+          "mark_close": 81.55000305175781,
+          "spy_mark_close": 703.5,
+          "pnl": 1.72,
+          "spy_pnl": -17.04
         }
       ]
     },
@@ -2124,7 +2124,7 @@
           "size_pct": 8,
           "story": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
           "reason": "Contradictions and testimony pressure on Jensen Huang suggest regulatory headwinds for the semiconductor sector.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
           "entry_not_before": "2026-12-03",
@@ -2132,11 +2132,12 @@
           "entry_close": 672.1599731445312,
           "spy_entry_close": 739.1799926757812,
           "due_date": "2026-12-10",
-          "mark_date": "2026-12-09",
-          "mark_close": 653.6900024414062,
-          "spy_mark_close": 724.75,
-          "pnl": 21.98,
-          "spy_pnl": -15.62
+          "mark_date": "2026-12-10",
+          "mark_close": 632.5999755859375,
+          "spy_mark_close": 703.5,
+          "pnl": 47.08,
+          "spy_pnl": -38.62,
+          "result": "win"
         },
         {
           "etf": "XLE",
@@ -2145,7 +2146,7 @@
           "size_pct": 6,
           "story": "Brent crude rose toward $95.70 a barrel as attacks on Gulf shipping increased concerns about Middle Eastern supply disruptions",
           "reason": "Escalating Houthi missile activity and regional instability threaten oil supply chains, supporting higher energy prices.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
           "entry_not_before": "2026-12-03",
@@ -2153,11 +2154,12 @@
           "entry_close": 62.83000183105469,
           "spy_entry_close": 739.1799926757812,
           "due_date": "2026-12-10",
-          "mark_date": "2026-12-09",
-          "mark_close": 62.81999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": -0.1,
-          "spy_pnl": -11.71
+          "mark_date": "2026-12-10",
+          "mark_close": 61.790000915527344,
+          "spy_mark_close": 703.5,
+          "pnl": -9.93,
+          "spy_pnl": -28.96,
+          "result": "loss"
         },
         {
           "etf": "GLD",
@@ -2166,7 +2168,7 @@
           "size_pct": 5,
           "story": "Russia’s war against Ukraine could spread across the globe, US warns",
           "reason": "Geopolitical escalation risks and potential global conflict dynamics typically drive investors toward safe-haven assets like gold.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-03",
           "decision_at": "2026-12-03T09:05:57-05:00",
           "entry_not_before": "2026-12-03",
@@ -2174,11 +2176,12 @@
           "entry_close": 342.82000732421875,
           "spy_entry_close": 739.1799926757812,
           "due_date": "2026-12-10",
-          "mark_date": "2026-12-09",
-          "mark_close": 352.7099914550781,
-          "spy_mark_close": 724.75,
-          "pnl": 14.42,
-          "spy_pnl": -9.76
+          "mark_date": "2026-12-10",
+          "mark_close": 338.1400146484375,
+          "spy_mark_close": 703.5,
+          "pnl": -6.83,
+          "spy_pnl": -24.13,
+          "result": "loss"
         }
       ]
     },
@@ -2244,11 +2247,11 @@
           "entry_close": 62.90999984741211,
           "spy_entry_close": 728.0800170898438,
           "due_date": "2026-12-11",
-          "mark_date": "2026-12-09",
-          "mark_close": 62.81999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": 1.14,
-          "spy_pnl": -3.66
+          "mark_date": "2026-12-10",
+          "mark_close": 61.790000915527344,
+          "spy_mark_close": 703.5,
+          "pnl": 14.24,
+          "spy_pnl": -27.01
         },
         {
           "etf": "TLT",
@@ -2340,11 +2343,11 @@
           "entry_close": 644.1599731445312,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-09",
-          "mark_close": 653.6900024414062,
-          "spy_mark_close": 724.75,
-          "pnl": -7.4,
-          "spy_pnl": 2.5
+          "mark_date": "2026-12-10",
+          "mark_close": 632.5999755859375,
+          "spy_mark_close": 703.5,
+          "pnl": 8.97,
+          "spy_pnl": -12.23
         },
         {
           "etf": "XLE",
@@ -2361,11 +2364,11 @@
           "entry_close": 62.4900016784668,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-09",
-          "mark_close": 62.81999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": -1.58,
-          "spy_pnl": 1.5
+          "mark_date": "2026-12-10",
+          "mark_close": 61.790000915527344,
+          "spy_mark_close": 703.5,
+          "pnl": 3.36,
+          "spy_pnl": -7.34
         },
         {
           "etf": "GLD",
@@ -2382,11 +2385,11 @@
           "entry_close": 346.3800048828125,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-09",
-          "mark_close": 352.7099914550781,
-          "spy_mark_close": 724.75,
-          "pnl": 3.65,
-          "spy_pnl": 1.0
+          "mark_date": "2026-12-10",
+          "mark_close": 338.1400146484375,
+          "spy_mark_close": 703.5,
+          "pnl": -4.76,
+          "spy_pnl": -4.89
         }
       ]
     },
@@ -2628,11 +2631,11 @@
           "entry_close": 62.65999984741211,
           "spy_entry_close": 724.3599853515625,
           "due_date": "2026-12-15",
-          "mark_date": "2026-12-09",
-          "mark_close": 62.81999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": -2.04,
-          "spy_pnl": 0.43
+          "mark_date": "2026-12-10",
+          "mark_close": 61.790000915527344,
+          "spy_mark_close": 703.5,
+          "pnl": 11.11,
+          "spy_pnl": -23.04
         }
       ]
     },
@@ -2698,11 +2701,11 @@
           "entry_close": 653.6900024414062,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-09",
-          "mark_close": 653.6900024414062,
-          "spy_mark_close": 724.75,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-10",
+          "mark_close": 632.5999755859375,
+          "spy_mark_close": 703.5,
+          "pnl": 25.81,
+          "spy_pnl": -23.46
         },
         {
           "etf": "TLT",
@@ -2719,11 +2722,11 @@
           "entry_close": 81.06999969482422,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-09",
-          "mark_close": 81.06999969482422,
-          "spy_mark_close": 724.75,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-10",
+          "mark_close": 81.55000305175781,
+          "spy_mark_close": 703.5,
+          "pnl": 2.96,
+          "spy_pnl": -14.66
         }
       ]
     },
@@ -2781,10 +2784,19 @@
           "size_pct": 5,
           "story": "Vladimir Putin claimed Russia possesses nuclear weapons 40 times the size of those used against Hiroshima",
           "reason": "Escalating rhetoric from Putin regarding nuclear capabilities and the Ukraine war increases geopolitical risk premiums for global equities while offering a safe haven for gold.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-10",
           "decision_at": "2026-12-10T09:08:58-05:00",
-          "entry_not_before": "2026-12-10"
+          "entry_not_before": "2026-12-10",
+          "entry_date": "2026-12-10",
+          "entry_close": 338.1400146484375,
+          "spy_entry_close": 703.5,
+          "due_date": "2026-12-17",
+          "mark_date": "2026-12-10",
+          "mark_close": 338.1400146484375,
+          "spy_mark_close": 703.5,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "USO",
@@ -2793,10 +2805,19 @@
           "size_pct": 5,
           "story": "Two tankers explode during crude oil transfer east of Hormuz Strait",
           "reason": "An explosion near the strategic Strait of Hormuz threatens global supply chains and could spike oil prices due to fears of regional conflict escalation.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-10",
           "decision_at": "2026-12-10T09:08:58-05:00",
-          "entry_not_before": "2026-12-10"
+          "entry_not_before": "2026-12-10",
+          "entry_date": "2026-12-10",
+          "entry_close": 136.3300018310547,
+          "spy_entry_close": 703.5,
+          "due_date": "2026-12-17",
+          "mark_date": "2026-12-10",
+          "mark_close": 136.3300018310547,
+          "spy_mark_close": 703.5,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "TLT",
@@ -2805,10 +2826,104 @@
           "size_pct": 5,
           "story": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "reason": "The Fed's decision to raise rates despite political pressure suggests a tightening monetary environment that will weigh on long-duration bond prices.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-10",
           "decision_at": "2026-12-10T09:08:58-05:00",
-          "entry_not_before": "2026-12-10"
+          "entry_not_before": "2026-12-10",
+          "entry_date": "2026-12-10",
+          "entry_close": 81.55000305175781,
+          "spy_entry_close": 703.5,
+          "due_date": "2026-12-17",
+          "mark_date": "2026-12-10",
+          "mark_close": 81.55000305175781,
+          "spy_mark_close": 703.5,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "at": "2026-12-11T09:05:57-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-11-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-10",
+            "close": 703.5
+          },
+          "QQQ": {
+            "date": "2026-12-10",
+            "close": 632.5999755859375
+          },
+          "XLE": {
+            "date": "2026-12-10",
+            "close": 61.790000915527344
+          },
+          "USO": {
+            "date": "2026-12-10",
+            "close": 136.3300018310547
+          },
+          "GLD": {
+            "date": "2026-12-10",
+            "close": 338.1400146484375
+          },
+          "ITA": {
+            "date": "2026-12-10",
+            "close": 72.41999816894531
+          },
+          "TLT": {
+            "date": "2026-12-10",
+            "close": 81.55000305175781
+          },
+          "UUP": {
+            "date": "2026-12-10",
+            "close": 30.270000457763672
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "XLE",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 7,
+          "story": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+          "reason": "Falling oil prices directly impact energy sector ETFs like XLE, especially with geopolitical tensions easing.",
+          "status": "pending",
+          "decision_date": "2026-12-11",
+          "decision_at": "2026-12-11T09:05:57-05:00",
+          "entry_not_before": "2026-12-11"
+        },
+        {
+          "etf": "QQQ",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "The U.S. Federal Reserve raised interest rates and signaled that further increases may be likely",
+          "reason": "Higher interest rates typically cool tech growth stocks in QQQ by increasing borrowing costs and discounting future earnings.",
+          "status": "pending",
+          "decision_date": "2026-12-11",
+          "decision_at": "2026-12-11T09:05:57-05:00",
+          "entry_not_before": "2026-12-11"
+        },
+        {
+          "etf": "GLD",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 3,
+          "story": "Putin touts nuclear arsenal during marathon year-end press conference",
+          "reason": "Escalating rhetoric about nuclear arsenals often drives investors toward safe-haven assets like gold.",
+          "status": "pending",
+          "decision_date": "2026-12-11",
+          "decision_at": "2026-12-11T09:05:57-05:00",
+          "entry_not_before": "2026-12-11"
         }
       ]
     }
