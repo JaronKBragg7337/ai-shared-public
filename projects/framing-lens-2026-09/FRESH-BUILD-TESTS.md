@@ -160,3 +160,138 @@ see another model's result.)
   `grok -p`, proven 10:40 PM: Grok watched all 2:09, notes in fresh-build/2026-12-11-astra-launch-video-grok-watch.md);
   (2) Astra picks the topic from our pending episodes (we hand it the list); (3) Astra makes it its own way. Read as a fully
   Astra-made episode (script included); a second-AI fact check stays before anything is posted.
+- **Run 1 result: "GRIDSHIFT", 11:05:30 -> 11:31:08 PM (25 min 38 s), one try.** Codex after OpenAI's reset: 5-hour 0% -> 59%,
+  weekly 0% -> 9%; CLI 118,046 tokens (fresh session). Conditions: Codex CLI 0.177.1, effort high, default features (helper
+  agents allowed; NONE used, only gpt-6.3-astra in the log), network on. It downloaded Three.js r160 into its folder (with the
+  MIT license) instead of loading it from the CDN, and npm-installed Playwright plus a test browser in a .check folder to test
+  itself (removed after). Files: index.html + game.js 30 KB, cars.js 17 KB, sim.js 15 KB, track.js 14 KB, render.js 8 KB,
+  style.css, a Node server.js (5 KB, no packages) + DEPLOY.md, check.js (its own sim checks). Its claims: six original cars
+  with different handling, paint reflections, interiors, colors, upgrades; four tracks incl. the oval, elevated figure-8 and a
+  night rain race; fuel, tire wear, pit crews, part damage, debris, cleanup crews; 8-car races with NPCs and drop-in
+  multiplayer (two-client join, NPC handoff, empty-room shutdown, offline fallback tested by it); career, quick race, time
+  trial, ghosts, replays; touch + keyboard, two cameras, engine sound, saves. Its own next steps: better car models, deeper
+  suspension, real-iPhone speed tuning. Server is a Node process (not a Cloudflare Worker): would run on the MSI behind the
+  Cloudflare tunnel; DEPLOY.md itself says rate limits and origin checks must come from the host. Checks started 11:37 PM.
+  Record: fresh-build/2026-12-11-racing-astra-6.3/.
+- **Run 1 checks (four checkers, 11:37 PM - 12:39 AM; looks by Claude Fable 5.2, the rest by Sonnet):**
+  - LOOKS: PARTLY. Everything listed is there (6 car types, garage spin + 8 colors, a true oval, a figure-8 whose bridge
+    really crosses 12.5 m above the lower road, a night rain race, 4 distinct places, two cameras, body lean, see-through
+    glass with interiors). But not "real-looking": clean low-poly arcade style, no cast shadows, weak paint reflections
+    (only the player's car reflects anything in a race), 5 of 6 cars share one body, wet road doesn't reflect, debris and
+    crews are plain blocks.
+  - SYSTEMS: PARTLY. Real and measurable: cars differ (speed, 0-100, braking, grip), fuel runs out, tires wear and lose grip
+    (faster when pushed), a real pit lane with crew and time cost, part damage changes handling (pull, power, overheating),
+    debris stays until cleared, and opponents run through the SAME drive() code as the player. Shallow where it counts for
+    "realistic physics": the sim is a 1D track model (distance + side offset), steering is lane-picking with the wheel
+    following the bend, sliding is a visual yaw, holding only GAS won 3 of 4 races, AI-only races are tidy, a lost wheel
+    stops the car dead, the crew appears 48 m up the track (not from the pits).
+  - MULTIPLAYER: WORKS as he described (join mid-race takes over an NPC with its position, fuel and tires; leaving hands it
+    back; same race for everyone; empty room discarded; 9th player falls back to solo; offline fallback; generated names,
+    no chat). Server NOT ready for public: one machine can hold all 48 sockets idle and lock everyone out; no origin check;
+    no try/catch around the tick loop; serves three.js itself with no caching. Fixes listed (drop peers without a join in
+    5 s, per-IP cap, origin check, try/catch, static files from the site, timeouts + a Cloudflare rate rule).
+  - PHONE: mostly WORKS. Menus, garage, upgrades, career, time trial, pit menu, pause/tow, replay, save/reload, live join
+    all work; multi-touch steer + gas works; 420 random taps x2 = 0 errors; Chromium 57-60 fps for 10 min with flat memory.
+    Problems: most menu tap targets far under 44 px (color dots 20 px); a punctured car stuck on gravel only recovers via
+    Pause > Tow with no hint; no rotate prompt in portrait. Playwright's Windows WebKit blacks out the 3D view after any
+    canvas resize (a plain three.js page did the same), so real-iPhone behavior is unverified.
+- **Published 12:45 AM 12/12** unchanged (single-player; the multiplayer toggle falls back to solo since no server is live):
+  heartbeatobservatory.com/games/gridshift/ (site 5b952c80); live check 0 errors at 844x390.
+- **Jaron's verdict on GRIDSHIFT, 12/12 6:20 AM (played a few seconds):** "how disappointed I am... It looks like how stuff
+  looked if it was an older model that made it. Everything looks fake as hell. Like a soft cream Roblox look... Trees look like
+  cones, buildings look like boxes with lines on it. The ground looks like a fake sandbox ground at its first stage in editor.
+  The bridge and train tracks just look fake. Don't even look like real cement... Please save me the 'it's just lighting and
+  shadow' bs. It's WAY more than that... Astra treated looks as last." He had held off on any racing game until one could
+  have the right looks.
+  **Why it looks that way (from the build itself):** Astra drew every object from basic shapes in code (cones, boxes, flat
+  colors, no real textures, no real models, no photo-based materials), one car generator for five of six cars, and spent its
+  effort on systems and multiplayer; its own "improve next" list put better car models first. Our brief also pushed that way:
+  "everything else (cars, tracks, textures, sounds) is made in code or written as files in this folder" (it could have saved
+  free real-world textures and models into the folder, network was on, but nothing pointed it there). Lesson for 3D briefs:
+  name the realism bar and allow free real-world assets (CC0 textures, models, skies) explicitly.
+- **Jaron 6:27 AM:** "So apart of it is from how it was told to make it? Did you not do the dev talk?" Answer: yes, partly, and
+  NO: the racing brief left out decisions/3D-STANDARDS.md (the fidelity block, CC0 textures, primitives = placeholders),
+  his standing instruction for every 3D brief. Claude's miss. "Looks are the biggest thing for me... You can't have half
+  the game look like this... and try to fix it." No patching. GRIDSHIFT taken off the site 6:30 AM (record kept here).
+  Fix for the method: 3D fresh-build briefs carry the fidelity block and allow real CC0 assets (BRIEF-TEMPLATE.md).
+- **Jaron 7:04 AM, a fairer second look:** "I was a bit moody when I woke up so I was being a little extra. Astra still did more
+  than what I had seen from older models using the same looks. I do see more shapes on things. Like the car doesn't look
+  too bad. It still looks fake but it looks like a car with car detail on it." He wondered if our other worlds influenced
+  it: the run log shows it never read anything outside its empty folder (0 mentions of our site or game folders), so any
+  pull toward that look came from what it learned in training (public Three.js demos often look like that), not from us.
+
+## Idea queued: the Luna word ladder (Jaron 12/12/2026 7:39 AM)
+- His words: "Use Luna to make an asset. Then keep finding words that helps Luna produce it better and better over time to find
+  what words help even the lower models make better work." Context: "the more you say details on something... produces some
+  of the best work. It's about more context... but if it's not worded in a way it could piece together then that effects it.
+  Of course how long a model can keep up and actually remember the plan is also a huge part so I guess really that is the
+  killer over all."
+- Shape: one asset (same target picture each time), GPT-6 Luna (near-free), rounds of wording changes, one change per round,
+  each result screenshotted at phone size and kept, so the record shows which words moved the result and by how much. The
+  wording that wins becomes a reusable "words that work" list for every builder.
+- Status: idea, his to start ("I might test it one time").
+
+## Master prompt test 1: GPT-6 Luna + MASTER-PROMPT v1 + the racing brief (Sat 12/12/2026, started 8:02 AM)
+- Jaron 8:00 AM: "Best way is to test it on a model." Earlier: the Luna draft "truly has to try its best to give the upmost detail".
+- What went in: projects/strategy/master-build-prompt/MASTER-PROMPT.md (v1 final) with `{{THE GAME}}` = the same racing brief
+  GRIDSHIFT got (projects/games/ideas/racing/BRIEF-astra.md), so the result compares straight against GRIDSHIFT.
+- Condition changes vs GRIDSHIFT (recorded, not hidden): (1) model GPT-6 Luna, not GPT-6.3 Astra; (2) the master prompt wraps the
+  brief (dev talk + looks-first + self-check ladder); (3) ONE line added to the brief's RULES: free CC0 textures/models/skies/sounds
+  saved into the folder count as "files in this folder" (the old line was ambiguous and the master prompt's asset section depends
+  on it); (4) machine notes: Playwright (WebKit) path for phone screenshots, Blender path, no-kill-by-name, no deploy.
+- This is one corner of Jaron's 2x2 wording test (Astra+plain = GRIDSHIFT done; Luna+master = this; Luna+plain and Astra+master
+  are the other two corners if he wants them). Two things changed at once here, so a good result credits "Luna + these words",
+  not the words alone.
+- Run: codex exec -m gpt-6-luna, reasoning high, workspace-write + network, folder
+  projects/framing-lens-2026-09/fresh-build/2026-12-12-luna-race-master-stopped/ (prompt.txt, run.log, start.txt/end.txt, build/).
+  Codex meter before: 5h 29%, week 15%.
+- **Stopped 8:07 AM, before any game code** (only BRIEF.md + PLAN.md written). Jaron 8:06 AM: he meant a DIFFERENT build, "so we
+  didn't have another race build that could possibly influence the good looking one" (the Fable + Astra race team). "I can ALWAYS
+  come up with anything on the spot. An episode, game, book, it doesn't matter." Rule taken: side tests never reuse the subject
+  of an important build in progress; ask him for a fresh one. The folder stays as the record; the next run gets a new folder and
+  his new idea in the `{{THE GAME}}` slot (everything else unchanged).
+
+## Master prompt test 1 (take 2): GPT-6 Luna + MASTER-PROMPT v1 + Jaron's CAFE game (started Sat 12/12/2026 8:17 AM)
+- Jaron's fresh idea 8:12 AM (projects/games/ideas/cafe/README.md). Slot = his words (voice-to-text cleaned only) + a role list he
+  asked for ("id want more I was light on that") + standing rules (phone sideways, CDN Three.js, CC0 allowed, localStorage, original).
+- Same master prompt and machine notes as the stopped racing take; folder projects/framing-lens-2026-09/fresh-build/2026-12-12-luna-cafe-master/.
+- No earlier cafe build exists to compare against; judge it against Astra's GRIDSHIFT/Deephaven looks and Jaron's own bar.
+- 8:13 AM first cafe start; 8:16 AM Jaron picked all six of Claude's ideas ("All of your ideas are perfect... starting with it
+  along with everything else would be exactly all we would need for a full game. Only thing is will it be produced."), so the
+  8:13 run (plan only, no code) was stopped and moved to stopped-take1/; restarted 8:17 AM with the six ideas in the slot
+  (rush hours + weather, regulars, surprise inspector + window grade, equipment wear + grease fire, reviews + star rating,
+  drive-thru unlock). His open question is the test itself: can Luna produce all of it in one go?
+- **Result (8:35 AM, 18 min, 178k tokens): "Daybreak", a 25 KB index.html + local Three.js.** Luna's own verdict, unprompted:
+  "This does not meet the prompt's release bar." Scene shots self-scored 2/5 (blocky cutaway, blocky people), menus 4/5.
+  Works (per Luna, Playwright WebKit 844x390): order -> timed cook -> drink -> serve, earnings, reviews, cleaning, shop, hiring,
+  map, help, keyboard, saves. Missing/partial (Luna's list): full role behaviors, VIP service, working lot expansion and
+  drive-thru, dish + supply limits, closest/busy/rain/low-setting shots; no burnt/undercooked, no wages, no tips in the code.
+- Claude's read: a dollhouse cutaway with buttons (Take order / Cook / Clean), on a flat grey void. Not "like the workshop" (you
+  in the room doing it with your hands). Some real surfaces (wood floor, tiled walls, booths, menu board) - more than GRIDSHIFT's
+  bare shapes per square inch, far less than the race team.
+- What the words did: (1) HONESTY worked - the evidence ladder + honest delivery made the lowest model say plainly it failed,
+  with a correct list of gaps (no overclaiming). (2) STAMINA is the wall - Luna stopped after 18 min while knowing it was at
+  2/5, though the prompt says carry it through fix-and-retest; exactly Jaron's "how long a model can keep up... really that is
+  the killer". (3) One fixed rule broken: BRIEF.md condensed instead of copied verbatim (Luna admitted it).
+- Jaron 8:37 AM on the Luna cafe shots: "That's more than what I expected from Luna. I mean looks aren't fully there but I can
+  tell what things are and there are a verity [variety] of things so that's still impressive!" Put live for him to play (unlisted
+  lab page): heartbeatobservatory.com/lab/daybreak-luna/ (checked live in iPhone WebKit 844x390: loads, no errors, no overflow;
+  the site's phone button covered the Map button, turned off for that page).
+- **Jaron played it, 9:06 AM:** "I was confused why the characters don't move, I don't have controls to move a character. Really
+  a lot of it seemed like it was more of a picture than a game. It was just weird and hard to explain." Scrapped the build, kept
+  the idea for another model ("Would scrapping it be wrong? Then keeping the idea for another model?"). Lab page taken down
+  (68330573). Record kept here (folder moved out of the public AI-Tests repo to fresh-build/2026-12-12-luna-cafe-master/).
+- What that adds to the finding: Luna turned "like the workshop: you are in the cafe, doing the jobs" into a still diorama with
+  buttons. The brief SAID be in the room but never said "you control a character who walks"; a stronger model might infer it, a
+  lower one didn't. Wording gap for any next try: say plainly "you walk your own character around the cafe (thumbstick on
+  phone, WASD on computer) and do each job by going to the station"; customers and staff visibly walk, carry, wipe, cook.
+- Luna rung 2 (the word ladder) is ON HOLD by Jaron until Astra + Fable finish the race game. His words: "maybe I was wrong on my
+  theory". Not settled by one run: his own "how long a model can keep up... is the killer" is what this run showed.
+- **Word-ladder candidate for rung 2 (from the 12/12 X digest):** OpenAI's Tibo says Astra follows a time budget written in the
+  prompt ("you can take 20 mins, I prefer it very polished"). Try the same on Luna: one line giving it a long time budget and
+  saying not to stop before it. Cheap, one change, and aimed straight at the stamina wall Luna hit.
+
+## Brief 3 is now Jaron's "Touch" episode (Sat 12/12/2026 4:48 PM)
+- Topic set by Jaron (his superpower scene), not picked by Astra from the list; Astra still makes it its own way and writes it
+  (fiction, no narration needed). Prompt = MASTER-PROMPT v1 + an EPISODE ADAPTER in the swappable part (first non-game use of
+  the master prompt). Runs 5:23 PM tonight; record: projects/heartbeat-tv/astra-touch-episode/README.md.

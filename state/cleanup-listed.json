@@ -4536,9 +4536,9 @@
   "what": "Temp item .tmpPPw69d"
  },
  "R14:c:/users/lilli/appdata/local/temp/x": {
-  "t": 1796664947.3712687,
-  "size": 7758,
-  "seen": 1796751354.345593,
+  "t": 1797096962.841697,
+  "size": 0,
+  "seen": 1797096962.841697,
   "what": "Temp item x"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp16jo5c": {
@@ -4712,7 +4712,7 @@
  "R6:c:/users/lilli/projects/ho-printer": {
   "t": 1796665265.9525383,
   "size": 2393586319,
-  "seen": 1796665265.9525383,
+  "seen": 1797097601.0475333,
   "what": "Worktree ho-printer (extra copy of heartbeat-observatory)"
  },
  "R16:c:/users/lilli/appdata/local/google/drivefs/logs/drive_fs_118.txt": {
@@ -5354,7 +5354,7 @@
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-25/00_00_vex.wav": {
   "t": 1796924222.7465234,
   "size": 367635034,
-  "seen": 1797010621.5565972,
+  "seen": 1797097014.6664805,
   "what": "News 2026-11-25: voices, wall pictures and phone cuts"
  },
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-09/.chrome": {
@@ -5366,253 +5366,553 @@
  "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261125": {
   "t": 1796924224.5762281,
   "size": 124662400,
-  "seen": 1796924224.5762281,
+  "seen": 1797097018.6186678,
   "what": "Unreal's copy of news day 2026-11-25 (E20261125 + its sequence)"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261208-1405.log": {
   "t": 1797010565.4171486,
   "size": 777376,
-  "seen": 1797010565.4171486,
+  "seen": 1797096959.6269963,
   "what": "Temp item MSI-20261208-1405.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmplihar2": {
   "t": 1797010568.9027297,
   "size": 263820,
-  "seen": 1797010568.9027297,
+  "seen": 1797096962.5216436,
   "what": "Temp item .tmpLiHAR2"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261209-0702.log": {
   "t": 1797010568.9659076,
   "size": 86506,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.5503347,
   "what": "Temp item MSI-20261209-0702.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261209-1143.log": {
   "t": 1797010568.9659076,
   "size": 86184,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.5543337,
   "what": "Temp item MSI-20261209-1143.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261209-0234.log": {
   "t": 1797010568.9659076,
   "size": 85566,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.558342,
   "what": "Temp item MSI-20261209-0234.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261208-1513.log": {
   "t": 1797010568.9659076,
   "size": 73144,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.5613427,
   "what": "Temp item MSI-20261208-1513.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261208-1829.log": {
   "t": 1797010568.9659076,
   "size": 73134,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.5643597,
   "what": "Temp item MSI-20261208-1829.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261209-0140.log": {
   "t": 1797010568.9659076,
   "size": 72378,
-  "seen": 1797010568.9659076,
+  "seen": 1797096962.571352,
   "what": "Temp item MSI-20261209-0140.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0j4ujw": {
   "t": 1797010568.973912,
   "size": 0,
-  "seen": 1797010568.973912,
+  "seen": 1797096962.574358,
   "what": "Temp item .tmp0j4UJW"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4ngemj": {
   "t": 1797010568.9834378,
   "size": 0,
-  "seen": 1797010568.9834378,
+  "seen": 1797096962.5820758,
   "what": "Temp item .tmp4nGEmJ"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpbrct9v": {
   "t": 1797010569.0358543,
   "size": 0,
-  "seen": 1797010569.0358543,
+  "seen": 1797096962.587972,
   "what": "Temp item .tmpBrcT9v"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpkhiwnv": {
   "t": 1797010569.060429,
   "size": 0,
-  "seen": 1797010569.060429,
+  "seen": 1797096962.5935936,
   "what": "Temp item .tmpKhIwNv"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpl49y7c": {
   "t": 1797010569.060429,
   "size": 0,
-  "seen": 1797010569.060429,
+  "seen": 1797096962.6006799,
   "what": "Temp item .tmpL49Y7C"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpm1yowu": {
   "t": 1797010569.071476,
   "size": 0,
-  "seen": 1797010569.071476,
+  "seen": 1797096962.605766,
   "what": "Temp item .tmpM1yOwu"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpm24tzw": {
   "t": 1797010569.071476,
   "size": 0,
-  "seen": 1797010569.071476,
+  "seen": 1797096962.6143734,
   "what": "Temp item .tmpM24tZw"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnqkock": {
   "t": 1797010569.071476,
   "size": 0,
-  "seen": 1797010569.071476,
+  "seen": 1797096962.6233819,
   "what": "Temp item .tmpNqkocK"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmponq5id": {
   "t": 1797010569.071476,
   "size": 0,
-  "seen": 1797010569.071476,
+  "seen": 1797096962.6317112,
   "what": "Temp item .tmpONQ5id"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppcduzo": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6409566,
   "what": "Temp item .tmpPCduzO"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprkvick": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6505616,
   "what": "Temp item .tmpRkvICk"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpsu2lx1": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.660646,
   "what": "Temp item .tmpSU2lX1"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpsyegms": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6688755,
   "what": "Temp item .tmpSYegMS"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpupdxls": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6774945,
   "what": "Temp item .tmpUPDxls"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpvtztvo": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6864898,
   "what": "Temp item .tmpVTZtVO"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpvg4a5w": {
   "t": 1797010569.0795166,
   "size": 0,
-  "seen": 1797010569.0795166,
+  "seen": 1797096962.6934085,
   "what": "Temp item .tmpVg4a5w"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpzepwww": {
   "t": 1797010569.0970588,
   "size": 0,
-  "seen": 1797010569.0970588,
+  "seen": 1797096962.7019615,
   "what": "Temp item .tmpZepWWw"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpas3nmv": {
   "t": 1797010569.0970588,
   "size": 0,
-  "seen": 1797010569.0970588,
+  "seen": 1797096962.7120876,
   "what": "Temp item .tmpas3nMv"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpji6mip": {
   "t": 1797010569.1209211,
   "size": 0,
-  "seen": 1797010569.1209211,
+  "seen": 1797096962.72101,
   "what": "Temp item .tmpji6MiP"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpjyhzox": {
   "t": 1797010569.1209211,
   "size": 0,
-  "seen": 1797010569.1209211,
+  "seen": 1797096962.7279398,
   "what": "Temp item .tmpjyHZOx"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpkfd6x4": {
   "t": 1797010569.1209211,
   "size": 0,
-  "seen": 1797010569.1209211,
+  "seen": 1797096962.7352166,
   "what": "Temp item .tmpkfd6X4"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnnbxba": {
   "t": 1797010569.1335082,
   "size": 0,
-  "seen": 1797010569.1335082,
+  "seen": 1797096962.7433136,
   "what": "Temp item .tmpnNbxBA"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppzacox": {
   "t": 1797010569.1418064,
   "size": 0,
-  "seen": 1797010569.1418064,
+  "seen": 1797096962.751929,
   "what": "Temp item .tmppzaCOX"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpragtsu": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.7630203,
   "what": "Temp item .tmpraGTSU"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprdjx20": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.7707956,
   "what": "Temp item .tmprdjX20"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprmahuf": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.778413,
   "what": "Temp item .tmprmAHUf"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpt6ksdv": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.7874146,
   "what": "Temp item .tmpt6KsDV"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpv9ltd2": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.7979312,
   "what": "Temp item .tmpv9ltd2"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpwy7wlh": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.8080544,
   "what": "Temp item .tmpwy7wLh"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpxjmvdj": {
   "t": 1797010569.142809,
   "size": 0,
-  "seen": 1797010569.142809,
+  "seen": 1797096962.8185906,
   "what": "Temp item .tmpxjmVDj"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpyw48pt": {
   "t": 1797010569.1528459,
   "size": 0,
-  "seen": 1797010569.1528459,
+  "seen": 1797096962.8311474,
   "what": "Temp item .tmpyW48Pt"
  },
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-26/00_00_vex.wav": {
   "t": 1797010621.5535553,
   "size": 425210787,
-  "seen": 1797010621.5535553,
+  "seen": 1797097011.1656942,
   "what": "News 2026-11-26: voices, wall pictures and phone cuts"
  },
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-10/.chrome": {
   "t": 1797010627.6993442,
   "size": 91808458,
-  "seen": 1797010627.6993442,
+  "seen": 1797097016.860366,
   "what": "News 2026-12-10: throwaway Chrome profile (.chrome)"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/chk": {
+  "t": 1797096959.6269963,
+  "size": 5000882,
+  "seen": 1797096959.6269963,
+  "what": "Temp item chk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp1ftg5v": {
+  "t": 1797096962.5216436,
+  "size": 263820,
+  "seen": 1797096962.5216436,
+  "what": "Temp item .tmp1ftG5V"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/0830fa36-8b6d-46f1-9e84-39d79ed21a13.tmp": {
+  "t": 1797096962.5503347,
+  "size": 248531,
+  "seen": 1797096962.5503347,
+  "what": "Temp item 0830fa36-8b6d-46f1-9e84-39d79ed21a13.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/6c0ecd05-6aa0-4740-a5db-1402857e2847.tmp": {
+  "t": 1797096962.5503347,
+  "size": 162041,
+  "seen": 1797096962.5503347,
+  "what": "Temp item 6c0ecd05-6aa0-4740-a5db-1402857e2847.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261210-0743.log": {
+  "t": 1797096962.5543337,
+  "size": 86474,
+  "seen": 1797096962.5543337,
+  "what": "Temp item MSI-20261210-0743.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261209-2112.log": {
+  "t": 1797096962.5543337,
+  "size": 86384,
+  "seen": 1797096962.5543337,
+  "what": "Temp item MSI-20261209-2112.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261210-1143.log": {
+  "t": 1797096962.5543337,
+  "size": 86294,
+  "seen": 1797096962.5543337,
+  "what": "Temp item MSI-20261210-1143.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261210-0456.log": {
+  "t": 1797096962.5543337,
+  "size": 86214,
+  "seen": 1797096962.5543337,
+  "what": "Temp item MSI-20261210-0456.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261210-0021.log": {
+  "t": 1797096962.558342,
+  "size": 86142,
+  "seen": 1797096962.558342,
+  "what": "Temp item MSI-20261210-0021.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261209-1733.log": {
+  "t": 1797096962.558342,
+  "size": 85856,
+  "seen": 1797096962.558342,
+  "what": "Temp item MSI-20261209-1733.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/g.js": {
+  "t": 1797096962.574358,
+  "size": 14527,
+  "seen": 1797096962.574358,
+  "what": "Temp item g.js"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/q": {
+  "t": 1797096962.574358,
+  "size": 636,
+  "seen": 1797096962.574358,
+  "what": "Temp item q"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp1qogdo": {
+  "t": 1797096962.5810254,
+  "size": 0,
+  "seen": 1797096962.5810254,
+  "what": "Temp item .tmp1qOgdO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp4v9jmp": {
+  "t": 1797096962.5820758,
+  "size": 0,
+  "seen": 1797096962.5820758,
+  "what": "Temp item .tmp4V9JMp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6kkytn": {
+  "t": 1797096962.587972,
+  "size": 0,
+  "seen": 1797096962.587972,
+  "what": "Temp item .tmp6kkYtN"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9tr6wp": {
+  "t": 1797096962.587972,
+  "size": 0,
+  "seen": 1797096962.587972,
+  "what": "Temp item .tmp9Tr6Wp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpayccju": {
+  "t": 1797096962.587972,
+  "size": 0,
+  "seen": 1797096962.587972,
+  "what": "Temp item .tmpAyCcju"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpazauxk": {
+  "t": 1797096962.587972,
+  "size": 0,
+  "seen": 1797096962.587972,
+  "what": "Temp item .tmpAzAUXk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdat3xs": {
+  "t": 1797096962.5935936,
+  "size": 0,
+  "seen": 1797096962.5935936,
+  "what": "Temp item .tmpDAt3Xs"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfhjxlw": {
+  "t": 1797096962.5935936,
+  "size": 0,
+  "seen": 1797096962.5935936,
+  "what": "Temp item .tmpFHjXLw"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpmrp5vt": {
+  "t": 1797096962.6233819,
+  "size": 0,
+  "seen": 1797096962.6233819,
+  "what": "Temp item .tmpMrP5vt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpprxsu8": {
+  "t": 1797096962.6505616,
+  "size": 0,
+  "seen": 1797096962.6505616,
+  "what": "Temp item .tmpPrXsu8"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpqclph7": {
+  "t": 1797096962.6505616,
+  "size": 0,
+  "seen": 1797096962.6505616,
+  "what": "Temp item .tmpQcLph7"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprpntux": {
+  "t": 1797096962.6505616,
+  "size": 0,
+  "seen": 1797096962.6505616,
+  "what": "Temp item .tmpRPNTUX"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprn4auu": {
+  "t": 1797096962.660646,
+  "size": 0,
+  "seen": 1797096962.660646,
+  "what": "Temp item .tmpRn4auu"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpsipsyd": {
+  "t": 1797096962.660646,
+  "size": 0,
+  "seen": 1797096962.660646,
+  "what": "Temp item .tmpSIpSYd"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpw3yoxy": {
+  "t": 1797096962.7008977,
+  "size": 0,
+  "seen": 1797096962.7008977,
+  "what": "Temp item .tmpW3YOxy"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxniciz": {
+  "t": 1797096962.7019615,
+  "size": 0,
+  "seen": 1797096962.7019615,
+  "what": "Temp item .tmpXNiciz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpyxljs4": {
+  "t": 1797096962.7019615,
+  "size": 0,
+  "seen": 1797096962.7019615,
+  "what": "Temp item .tmpYxlJS4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdwomux": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpdwOmUX"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfzgbf5": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpfZGBf5"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgfdd8j": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpgFDD8J"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpglcr6v": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpgLcr6v"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgsmj5r": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpgSmj5R"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmph0gyna": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmph0gYNA"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpi8ov6e": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpi8oV6E"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpiprorn": {
+  "t": 1797096962.72101,
+  "size": 0,
+  "seen": 1797096962.72101,
+  "what": "Temp item .tmpiprorn"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpkslpjd": {
+  "t": 1797096962.7433136,
+  "size": 0,
+  "seen": 1797096962.7433136,
+  "what": "Temp item .tmpkslpJd"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmppgvut0": {
+  "t": 1797096962.751929,
+  "size": 0,
+  "seen": 1797096962.751929,
+  "what": "Temp item .tmppgvuT0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpss9cau": {
+  "t": 1797096962.7874146,
+  "size": 0,
+  "seen": 1797096962.7874146,
+  "what": "Temp item .tmpsS9cAU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpswito1": {
+  "t": 1797096962.7874146,
+  "size": 0,
+  "seen": 1797096962.7874146,
+  "what": "Temp item .tmpsWitO1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpuwfve4": {
+  "t": 1797096962.7970643,
+  "size": 0,
+  "seen": 1797096962.7970643,
+  "what": "Temp item .tmpuWfve4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzdhsqo": {
+  "t": 1797096962.8406968,
+  "size": 0,
+  "seen": 1797096962.8406968,
+  "what": "Temp item .tmpzDhsqO"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-11-27/00_00_vex.wav": {
+  "t": 1797097014.6358953,
+  "size": 419749053,
+  "seen": 1797097014.6358953,
+  "what": "News 2026-11-27: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-11/.chrome": {
+  "t": 1797097015.2206726,
+  "size": 96011660,
+  "seen": 1797097015.2206726,
+  "what": "News 2026-12-11: throwaway Chrome profile (.chrome)"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261127": {
+  "t": 1797097018.6177115,
+  "size": 152926060,
+  "seen": 1797097018.6177115,
+  "what": "Unreal's copy of news day 2026-11-27 (E20261127 + its sequence)"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261126": {
+  "t": 1797097018.6177115,
+  "size": 139391482,
+  "seen": 1797097018.6177115,
+  "what": "Unreal's copy of news day 2026-11-26 (E20261126 + its sequence)"
+ },
+ "R6:c:/users/lilli/projects/ho-hidden-self": {
+  "t": 1797097601.0464628,
+  "size": 2395972953,
+  "seen": 1797097601.0464628,
+  "what": "Worktree ho-hidden-self (extra copy of heartbeat-observatory)"
+ },
+ "R9:c:/users/lilli/appdata/local/uv/cache": {
+  "t": 1797097741.047827,
+  "size": 7222177651,
+  "seen": 1797097741.047827,
+  "what": "uv download cache"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.171.0-alpha.13.exe": {
+  "t": 1797097779.471214,
+  "size": 8862000,
+  "seen": 1797097779.471214,
+  "what": "Old Codex runner codex-command-runner-0.171.0-alpha.13.exe"
  }
 }

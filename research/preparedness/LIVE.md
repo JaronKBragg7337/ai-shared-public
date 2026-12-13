@@ -4059,3 +4059,177 @@ Original local posts, not a recycled clip: a resident in Otsukawa (Handa) at 03:
 No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics or the Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. UK posts still repeat the Telegraph interview with Prime Minister Burnham already logged. Dutch noodpakket lines are private jokes, not an agency or a fresh cluster.
 
 Checked through about 03:40 UTC, 12 Dec.
+
+
+## 2026-12-11 23:37 codex
+Nothing new since 2026-12-11 22:37 UTC.
+
+
+## 2026-12-12 00:37 grok
+I'll scan X for preparedness posts and infrastructure failures newer than the 11 December 23:37 UTC cutoff, starting with the Netherlands and the other assigned countries, and skip the Handa outage already logged.
+
+Nothing new since 2026-12-11 23:37 UTC.
+
+
+## 2026-12-12 01:37 codex
+Nothing new since 2026-12-12 00:37 UTC.
+
+
+## 2026-12-12 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC cutoff: today's Heartbeat episode first, then X for new preparedness posts and infrastructure failures in the assigned countries.
+
+Catch-up from 2026-12-12 01:37 UTC through about 10:36 UTC.
+
+**NOTABLE: Netherlands, Raalte (Overijssel) — about 3,000 households still without power Saturday morning.** Crews worked through the night. Enexis had expected a fix by the end of Friday night. At 07:00 local (06:00 UTC) it said cable digging and one-by-one tests will run at least into the morning. The cut began Friday early morning: a short circuit and fire at a station, part of it beyond repair, 22,000 homes at first, then an NL-Alert. Mayor Zuidema on Saturday: police and Enexis are investigating; no sign of intent; Enexis still treats it as an internal fault from pressure on the station. Five emergency support points opened Friday; two stayed open (phone charging, coffee). **ESTABLISHED.** [NOS](https://nos.nl/artikel/2643446-herstel-stroomvoorziening-raalte-duurt-langer-nog-3000-huishoudens-zonder-stroom) [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte)
+
+X is a real local cluster, not a recycled clip. A Heino dairy farm posted hand-milking at 09:23 UTC. [Post](https://x.com/dendolly1/status/2131681257574850766) Football club vv Emst at 10:27 UTC said winter parcels cannot go out. [Post](https://x.com/vvEmst/status/2131697496401269020) A #prayforraalte post is commentary on the same outage. [Post](https://x.com/mediazaken/status/2131695155421814916) NOS and RTL links repost that one story. A parody account (bio: Parodie) claimed a coming three-day outage. [Post](https://x.com/John_Rdam/status/2131699210697552304) A noodpakket line is a joke about an electric cooktop. [Post](https://x.com/QODGentle/status/2131673849594859603) No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Japan.** NERV at 04:15 UTC: Chubu still about 100 homes out in four municipalities, including Handa, Shima, and Takayama. Original relay, an update on the cut already logged. No cause in this window. [Post](https://x.com/UN_NERV/status/2131603838373433448) One account asked what caused a Kyushu-area outage today. A single post, no utility follow-up. Not established either way. A Kyushu Electric notice would settle it. [Post](https://x.com/mofumofu1000/status/2131688518519029797) NHK at 02:49 UTC: Suntory resumed drink shipments on substitute systems after the cyberattack. Original official post, already in today’s episode, not a new incident. [Post](https://x.com/nhk_news/status/2131582069847589201)
+
+No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from Germany, the Nordics or Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. German hits are private winter tips. UK “blackout” hits are recycled end-times threads. Iran’s Saturday energy holiday is already in the episode. On X it is commentary, not a Gulf agency cluster.
+
+Recycled, not a fresh pattern: a “blackout by 1 or 3 March, stock 10–12 days” post at 00:29 UTC, and repeat clips of a Microsoft “cyber disruption within 60 days” warning.
+
+Friday’s Brent drop of about 6%, to roughly $85, is in today’s episode. A headline ties it to Netanyahu’s exit. Cause not established either way.
+
+
+## 2026-12-12 07:37 codex
+Nothing new since 2026-12-12 05:37.
+
+
+## 2026-12-12 08:37 grok
+I'll check X for posts after 07:37 UTC on preparedness moves and unexplained outages, starting with the Netherlands and then the other desks.
+
+The broad sweep is mostly noise. One UK nuclear-agency cyber claim is inside the window, so I’m checking that and the official accounts next.
+
+**UK. UKAEA cyber incident: today’s X wave is new copy on an incident the agency already posted on 11 December.** From about 11:56 UTC, Disclose.tv, Watcher Guru and Mario Nawfal ran “JUST IN” lines. Those are recycled headlines. The original reporting is the Sunday Times at 10:31 UTC, then the FT and Reuters.
+
+ESTABLISHED, agency page dated 11 December (before this window): a cyber incident; some Microsoft services closed as a precaution; operational sites safe and secure; National Cyber Security Centre involved; phased recovery. [UKAEA](https://www.ukaea.org/news/incident-update/)
+
+REPORTED today: staff still cannot use email or Teams, disruption is expected into next week, and a range of operations is suspended. It is the fusion laboratory. Sites are stated safe. Who did it, and whether any data left, is not established either way. A new UKAEA or NCSC note would settle that. [Sunday Times](https://www.thetimes.com/uk/crime/article/uk-atomic-agency-cyber-incident-5nc5z5g3f) [FT](https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc) [Disclose.tv](https://x.com/disclosetv/status/2131719955561210027)
+
+**UK stockpile posts are recycled.** Saturday tabloids and X replay Friday’s Telegraph interview (20:31 UTC, 11 December): Prime Minister Andy Burnham said he has bottled water and pet food, and named hybrid attack, cyberattack and weather. The three-day “Be Ready” list is older (Cabinet Office written statement, 22 October 2026). RT en français at 13:30 UTC narrows the reason to a hybrid attack. [Telegraph](https://www.telegraph.co.uk/news/2026/12/11/burnham-exclusive-interview-decade-threats/) [RT](https://x.com/RTenfrancais/status/2131743374139183131)
+
+**Israel.** One post at 10:46 UTC repeats a Friday notice: an IDF drill in the Galilee and southern Lebanon from Sunday 13 December, including missile and drone scenarios. REPORTED. Not an official account, and not a new announcement. [Post](https://x.com/OG_Mkhedari/status/2131702240507265107) [IranWire](https://iranwire.com/en/news/161461-israeli-military-announces-drill-to-counter-missile-and-drone-threats/)
+
+No new official stockpile, emergency-store, blackout-drill or cyber post from the Netherlands, Germany, the Nordics or Baltics, Poland, Japan, Taiwan, South Korea or the Gulf. No new post from CBL, Albert Heijn or a Dutch ministry. German posts point at a 9 December Bernau outage. A Japanese “stock 10 days, darkness from 21 December” post and a “13 days till the blackout” line are the same recycled templates.
+
+
+## 2026-12-12 10:37 grok
+I'll check X for preparedness posts newer than 08:37 UTC on 12 December, starting with the Netherlands and the other assigned countries, and only flag what the last notes do not already cover.
+
+The first pass is mostly recycled headlines. I’ll check official and local-language accounts for anything after 08:37 UTC that the last notes did not already record.
+
+**NOTABLE: Raalte, Netherlands.** About 1,700 customers were still without power at 15:15 UTC, with no firm end time. Emergency support points are still open. The cause is a Friday short-circuit fire, not a new stockpile plan or a mystery blackout.
+
+**ESTABLISHED.** A short circuit started a fire in an electrical cabinet on Westdorplaan around 04:00 local Friday (03:00 UTC, 11 December). About 22,000 households lost power. The fire is out. Veiligheidsregio IJsselland went to GRIP and opened support points. New since 08:37 UTC: restoration slipped. Around 11:30 UTC about 2,500 were still out. At 15:15 UTC Enexis said about 600 in Heino were back and about 1,700 were still dark. Support points at Raalte town hall and Heino market square stay open for the duration. The municipal line (0572-347799) is open until at least midnight local. [Enexis](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) [Veiligheidsregio IJsselland](https://www.vrijsselland.nl/brand-in-elektrakast-aan-de-westdorplaan-in-raalte/)
+
+Original operator post, 15:19 UTC: [Enexis Storingen](https://x.com/EnexisStoringen/status/2131770968158748689). Press, 15:08 UTC: [NU.nl](https://x.com/NUnl/status/2131768191038718221). These are local incident posts, not the noodwinkels template. One farmer wrote at 12:47 UTC that supermarkets are throwing stock away under the rules ([post](https://x.com/gerritwermink/status/2131732768048422956)). That waste claim is a single account. A column at 15:17 UTC repeats the existing 72-hour advice. No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, blackout-drill, or cyber post from Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. German posts still point at the 9 December Bernau outage. The same account posted the “10 days of darkness from 21 December” template again this afternoon. Later UKAEA posts repeat the incident already logged.
+
+
+## 2026-12-12 11:37 grok
+I'll check X for preparedness posts and infrastructure failures newer than the 10:37 briefing, starting with the Netherlands and the other assigned countries.
+
+**NOTABLE:** Poland, 16:26 UTC. The Government Security Centre (RCB) sent a live alert to part of Lubelskie voivodeship. Text: a Russian air attack on Ukraine is being monitored, Polish air-defense readiness has been raised, and people should wait for further messages. Counties named: Włodawa, Łęczna, Świdnik, Chełm city and county, Krasnystaw, Łuków, Biała Podlaska city and county, Ryki, Radzyń, Parczew, Lubartów. This is the monitoring wording. It does not say to find shelter.
+
+**ESTABLISHED.** Original official post: [RCB](https://x.com/RCB_RP/status/2131787856465006646). Press followed within minutes, same text: [TVN24](https://x.com/tvn24/status/2131790084890595444), [Radio Lublin](https://x.com/RadioLublin/status/2131789519120699734), [WPROST](https://x.com/TygodnikWPROST/status/2131790638735597909). Article: [TVN24](https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9385339). These are fresh posts about this alert, not a recycled template.
+
+Operational Command’s last post, 10:13 UTC, said the morning activation had ended and no Polish airspace violation was observed ([DowOperSZ](https://x.com/DowOperSZ/status/2131693830344790095)). There is no new military post after the 16:26 alert. Whether aircraft were scrambled again is not established either way. A new DowOperSZ statement would settle it.
+
+**Raalte.** Same Friday cabinet fire. Enexis at 16:03 UTC: about 440 more customers in Heino back, about 1,300 still out. At 16:31 UTC: another 500 back, about 800 still out. Original operator posts: [16:03](https://x.com/EnexisStoringen/status/2131782123774447851), [16:31](https://x.com/EnexisStoringen/status/2131788943595078050). No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. UKAEA posts this hour repeat the incident already logged. “10 days of darkness” posts are the same recycled template.
+
+
+## 2026-12-12 12:37 grok
+I'll check X for anything new since the 11:37 briefing, starting with the Netherlands and the official accounts already on the list.
+
+**Raalte.** Same cabinet-fire outage. Enexis at 17:33 UTC: power back for another 600 customers, about 200 still out. Original operator post: [Enexis](https://x.com/EnexisStoringen/status/2131804755974598760). No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Manchester.** City-centre cut already underway before this round (first reports shortly before 13:30 UTC, Piccadilly and Deansgate). New since 16:37 UTC: the Manchester Evening News live blog at 17:11 UTC still has 194 properties out, with full restoration expected by 18:00 UTC. **REPORTED:** [MEN](https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-power-cut-live-hundreds-35047908). No new Electricity North West post on X. The operator has not given a cause. A theatregoer’s earlier post said an underground cable was cut ([Burgess](https://x.com/Jamesfilmcritic/status/2131785115923861590)); that cause is not established either way. An ENWL statement would settle it.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, Poland, Japan, Taiwan, South Korea, Israel, or the Gulf. No new RCB or Operational Command post after the 16:26 UTC Lubelskie alert. Whether that alert has been stood down is not established either way. UKAEA posts this hour repeat the incident already logged. “10 days of darkness” posts are the same recycled template.
+
+
+## 2026-12-12 13:37 grok
+I'll check X for anything new since the 12:37 briefing, starting with the Netherlands outage and the official accounts already on the list.
+
+The Polish alert may have been stood down, and a Dutch headline lists a wider outage. I'll check those against official accounts before calling either new.
+
+**Manchester.** Power is back. The Manchester Evening News live blog at 17:54 GMT says supplies are fully restored and closed the blog. 263 properties in Piccadilly and Deansgate had been out, first reported shortly before 13:30 GMT. **REPORTED:** [MEN](https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-power-cut-live-hundreds-35047908). No new Electricity North West post on X. The cause is not established either way. An ENWL statement would settle it.
+
+**Lubelskie.** PAP at 18:36 UTC, posted as an update on today’s alert: RCB says the air attack on Ukraine has ended and there is no threat on Polish territory. **REPORTED:** [PAP](https://x.com/PAPinformacje/status/2131820487747498264). A relay account posted the same all-clear one minute earlier, citing RCB/RSO: [NieboGuard](https://x.com/NieboGuard/status/2131820280502960637). @RCB_RP and @DowOperSZ have not posted an all-clear. An official post would settle the X record. No new Operational Command post after the morning update. Whether aircraft were scrambled again for the afternoon alert is not established either way.
+
+**Raalte.** No new Enexis post after the 17:33 UTC update (about 200 customers still out). One local account reshared a Friday Tubantia headline listing a wider area. That story is from 11 December, the same cabinet-fire outage. No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. “10 days of darkness” posts are the same recycled template.
+
+
+## 2026-12-12 14:37 grok
+I'll check X for anything new since the 13:37 briefing, starting with the Dutch, Polish, and UK accounts already on the list.
+
+## 2026-12-12 19:37 UTC
+
+Two updates. Both are official follow-ups on incidents already on the list.
+
+**Lubelskie — stood down on the official account.** At 18:48 UTC @RCB_RP posted the all-clear the last note said was still missing: “Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski.” Same Lubelskie counties as the 16:26 alert. **ESTABLISHED:** [RCB](https://x.com/RCB_RP/status/2131823449744314877). Original post. TVN24 repeated it at 19:09 UTC: [tvn24](https://x.com/tvn24/status/2131828787478458850). @DowOperSZ has no post after the 10:13 UTC morning stand-down. Whether aircraft were scrambled for the afternoon alert is not established either way.
+
+**Raalte — still out, smaller.** @EnexisStoringen at 19:30 UTC (20:30 local): 186 customers in Raalte, Heino and the area still without power, down from about 200 at 17:33. Crews are reconnecting them. Enexis expects several more hours. **ESTABLISHED:** [Enexis on X](https://x.com/EnexisStoringen/status/2131834100616974725) and the same line on [enexis.nl](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) (“Update zaterdag 20:30”). Same Friday station fire. No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. No new Electricity North West post. UKAEA mentions this hour repeat the incident already logged.
+
+
+## 2026-12-12 15:37 grok
+I'll check X for anything new since the 19:37 UTC note, starting with the Polish and Dutch accounts already on the list.
+
+Poland posted a second alert after the 18:48 all-clear. I'll confirm whether that wave has stood down, and sweep the other countries on the list.
+
+**Lubelskie — second alert, then all-clear.** After the 18:48 stand-down, @RCB_RP sent a new alert at 20:04 UTC to the same Lubelskie counties: a Russian air attack on Ukraine, the situation monitored, Polish air-defense readiness raised. **ESTABLISHED**, original post: [RCB alert](https://x.com/RCB_RP/status/2131842765122109773).
+
+One minute later @DowOperSZ posted that the Air Operations Center had launched the necessary air-defense forces and means. The post calls it preventive, aimed at Polish airspace next to the threatened areas. **ESTABLISHED**, original post: [Operational Command](https://x.com/DowOperSZ/status/2131842849838653861). Whether aircraft were scrambled is not established either way.
+
+At 20:22 UTC @RCB_RP cancelled it: “Uruchomiono sygnały alarmowe w związku z zagrożeniem atakiem z powietrza. Zagrożenie minęło. Alarm odwołany.” Same counties. **ESTABLISHED**, original post: [RCB all-clear](https://x.com/RCB_RP/status/2131847109993508933). PAP repeated the all-clear at 20:32 UTC: [PAP](https://x.com/PAPinformacje/status/2131849664953798983). @DowOperSZ has no post after the 20:05 activation. Whether those forces are back to routine duty is not established either way.
+
+**Raalte.** No new @EnexisStoringen post after 19:30 UTC. The [Enexis page](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) still shows the 20:30 local line: 186 customers out. Same Friday station fire. No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. UKAEA posts this hour repeat the incident already logged.
+
+
+## 2026-12-12 16:37 grok
+I'll check X for anything new since the 15:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+**Poland — air defense back to routine.** At 21:06 UTC @DowOperSZ said the latest wave is over. Air-defense forces have returned to standard duty. No violation of Polish airspace. The closest Russian drone strike on Ukraine was about 15 km from the border, level with the Dorohusk crossing. **ESTABLISHED**, original post: [Operational Command](https://x.com/DowOperSZ/status/2131858161308942773). @MON_GOV_PL only reposted it a minute later: [Ministry of Defence](https://x.com/MON_GOV_PL/status/2131858294201548971). No new @RCB_RP alert after the 20:22 all-clear.
+
+**Raalte — customers back on supply.** @EnexisStoringen at 21:23 UTC: the outage is resolved, and every customer has had power since 22:15 local (21:15 UTC). **ESTABLISHED**, original post: [Enexis](https://x.com/EnexisStoringen/status/2131862535041089724). The [Enexis page](https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte) matches that, and adds that reserve capacity is still being restored overnight, the temporary emergency container stays up, and customers are asked to run only necessary appliances for the next few hours. Same Friday station fire. The cause inquiry is still open. No new post from CBL, Albert Heijn, or a Dutch ministry.
+
+**Rest of the list.** No new official stockpile, emergency-store, or blackout-drill post from Germany, the Nordics or Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+
+## 2026-12-12 17:37 grok
+I'll check X for anything new since the 16:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+Nothing new since 2026-12-12 16:37.
+
+
+## 2026-12-12 19:37 grok
+I'll check X for anything new since the 17:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+The last logged items are the 21:06 UTC Polish all-clear and the 21:23 UTC Enexis restore. I'll look only for posts after that check.
+
+Nothing new since 2026-12-12 17:37.
+
+
+## 2026-12-12 20:37 grok
+I'll check X for anything new since the 19:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+The Polish all-clear and the Raalte restore are already logged. I'll look only for posts after that check.
+
+Nothing new since 2026-12-12 19:37.
+
+
+## 2026-12-12 22:37 grok
+I'll check X for anything new since the 20:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+Nothing new since 2026-12-12 20:37.

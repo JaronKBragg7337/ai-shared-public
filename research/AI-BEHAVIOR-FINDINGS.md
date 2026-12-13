@@ -396,3 +396,30 @@ Jaron asked ChatGPT for a picture of an air hockey table, then "Can you make it 
   are its own statements; we didn't see the files.
 - **Pattern worth keeping:** each "tested" checkmark referred to its own environment (Chromium), while the target (his iPhone
   preview) stayed "unverified" every round; the real test was Jaron's phone. Same lesson as our phone-first rule.
+
+## 2026-12-12 7:00 AM - What a top model does for "real-looking" 3D with no coaching (GPT-6.3 Astra, GRIDSHIFT)
+- **Setup (12/11, launch day):** a new racing-game brief in Jaron's words ("real-looking cars", "realistic from physics to
+  looks"), the judging list shown up front, NO 3D standards / "dev talk" block, and a rule that cars, tracks and textures be
+  "made in code or written as files in this folder". Codex CLI, effort high, network on, one run, 26 minutes.
+- **Result:** every system asked for was built and worked (fuel, tires, pits, part damage, debris, cleaning crew, drop-in
+  multiplayer), but the look was code-drawn basic shapes: cone trees, box buildings with stripes, flat-color ground, five of
+  six cars from one generator, no real textures or models, no cast shadows. Jaron: "a soft cream Roblox look", "how stuff
+  looked if it was an older model that made it", "Astra treated looks as last." Its own "improve next" list put better car
+  models first, so it knew.
+- **Mechanism, not character:** given words like "real-looking" without the coaching block, the model optimized what it
+  could verify itself (systems, tests passing) and took the cheapest path for visuals; the "made in code" wording steered it
+  toward primitives even though downloading free real textures into its folder was allowed and possible.
+- **Jaron's reading (P-0222):** that's the value of a clean test: it shows where an AI does NOT yet do the dev talk on its
+  own. Next research step if he wants it: the same brief again with the dev talk added, to measure how much the coaching
+  changes the result.
+- **Same model, different words (12/12 7:29 AM, Jaron shared @Dimillian's "Afterlight"):** GPT-6.3 Astra made a photoreal,
+  walkable browser scene, also with code-made models and no Blender, when the prompt put the look FIRST ("most photorealistic,
+  global illumination with HDR, light leaking through broken walls, very gritty") and ran 3 hours with steering. Our racing
+  brief put looks as one item among many and ran once for 26 minutes. Supports P-0222: the words decide what the model treats as
+  the job.
+- **Jaron's hypothesis (12/12 7:34 AM), to test, not assume:** "over time I've seen wording being powerful. The dev talk I
+  knew was missing instantly lol. But it's not just the dev talk. It's the other talk we do too. So it's both combined... AI
+  isn't dumb really. It's how things get prompted. I truly think even models lower on charts can achieve the same work. They
+  just will need stronger words." Test shape that fits the Framing Lens tables: one brief in two wordings (plain vs full
+  dev talk + his other talk), given to a top model and a lower-chart model; compare the four results on looks, rounds and
+  cost.

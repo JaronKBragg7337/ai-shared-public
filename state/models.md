@@ -17,7 +17,16 @@ Business users get **3x more usage than GPT-6.2 Astra on the same plan** (openai
   looks, cost (Codex meter points), rounds needed, bugs our checks find, how well it follows his notes. Deephaven so far: 4 rounds
   (~53 min of Astra time), about 1.7 five-hour windows and ~26 weekly points in total; every one of his notes fixed when said
   plainly; 0 crashes in our checks; one speed drop on big bases (round 4). Racing game (3D + multiplayer) next.
+  Racing (GRIDSHIFT, 12/11): one try, 26 min, 59 five-hour points + 9 weekly; every system present and the multiplayer works
+  as specified, but looks are arcade (not realistic) and the physics is a 1D track model with lane-steering. Strong on
+  systems and plumbing, weak on realism and looks: the looks/realism lane is not covered by Astra yet.
 - **12/11 measured cost of GPT-6.3 Astra (Deephaven rounds, effort high, ChatGPT plan with the 3x launch usage):** a full build or update round took about 43-44 points of the 5-hour window and 6-7 points of the weekly (rounds 1, 2, 4); a 5-minute fix round took 26 and 4. OpenAI (Tibo, 12/11) said a usage reset for everyone lands by 8 PM PST that night.
+- **12/12 news read (X digest + episode):** Codex adds a "persistent mode" with 6.3 Astra for hard tasks over days. CORRECTION
+  10:50 PM: it IS in CLI 0.177.1, as a reasoning EFFORT level, not a feature flag: `codex debug models` lists gpt-6.3-astra efforts
+  low/medium/high/xhigh/max/ultra ("maximum reasoning with automatic task delegation")/persistent ("keep working on long-running
+  tasks"; built-in instructions give it a 24-hour time budget and say keep going until better). Try: -c model_reasoning_effort="persistent". Tibo (OpenAI): Astra follows TIME LIMITS written in the prompt
+  ("Quick, I need this in 2 mins" / "you can take 20 mins, I prefer it very polished"): a cheap stamina lever to try on the Luna
+  word ladder (Luna quit its cafe build at 18 min). Grok Build now offers Astra at $8 in / $40 out per million tokens.
 - 5:07 PM verified with no model call: `codex debug models` (CLI 0.177.1) lists **gpt-6.3-astra first** (display "GPT-6.3-Astra",
   default effort low). Usable from the MSI as `codex exec -m gpt-6.3-astra ...`. Also noticed: CLI 0.177 has an experimental
   `codex remote-control` (an app-server with remote control), a possible way for the phone's MSI environment to use the
@@ -144,3 +153,7 @@ Kimi rating after Callisto (10/10, Sonnet review): B+ - complete, honest, well-t
 - Tested 5:30 PM: `grok -p ... --max-turns 1` still answers.
 - **12/3/2026 (Link's X digest, OpenAI's own post + openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex):** OpenAI and SpaceX made a new deal that keeps OpenAI models (incl. Astra) inside Grok Build (formerly Cursor), reversing the August cutoff. Terms not disclosed. **For us:** nothing depends on OpenAI models through Grok Build. Our Codex/OpenAI work goes through the Codex CLI on Jaron's ChatGPT plan, and our `grok` CLI uses Grok models. No change.
 - **Risk:** the next `grok update` may bring the Cursor harness, and flags like `-p`, `--always-approve` or `--max-turns` could change. Don't auto-update. Update in the daytime, re-test `-p` and the relay, and keep the old binary as a backup.
+- **12/12/2026 11:01 PM, GPT-6.3 Astra on the Model Museum city build (exact 6.2 prompt + settings: ultra, workspace-write, no
+  network):** ONE try, about 16 min, 110,801 tokens; Codex 5-hour 13% -> 21% (8 points), week 58% -> 59% (1 point). Compare Astra
+  6.2 on 11/18: two windows (cut off twice), ~1.5 windows + ~25% of the week. Same approach both times: one ImageGen photo-real
+  street + live canvas rain/ripples/neon (2.5D, not a 3D build). Result: projects/model-museum/new-models/astra63.*.

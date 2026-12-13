@@ -1,5 +1,5 @@
 # Money desk - today
-Fri 12/11/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sat 12/12/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,13 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-11.md, 4 items, 4 new.
+- Newest: scout/2026-12-12.md, 12 items, 5 new.
 - Soonest that may fit us:
-  - 12/12 Base44 Accelerator, Cohort 2 - $75,000 in cash prizes. The split is NOT ESTABLISHED. Each accepted... - https://base44.com/accelerator
+  - 12/13 XMas Game Jam 2026 - Category winners get a note on the jam page and Discord tags. The... - https://itch.io/jam/xmas-game-jam-2026
+  - 12/14 GameDev.tv Holiday Jam 2026 - NOT ESTABLISHED. The prize block is in images, and the text does not... - https://itch.io/jam/gamedevtv-holiday-jam-2026
+  - 12/16 DOE FY26 Fall SBIR/STTR Phase I - About 160 awards, up to $50,000,000 in total. A full application may... - https://sbir-sttr.connectwerx.org/portfolio-items/fy26-fall-opportunity/
   - 12/20 reodesuxz Free Asset Jam #1 - NOT ESTABLISHED. The page has a Prizes heading and no prize text... - https://itch.io/jam/reodesuxz-free-asset-jam-1
-  - 12/31 2026 Annual Jam - NOT ESTABLISHED - https://itch.io/jam/2026-jam
 
-## Skeptic read (DeepSeek, 2026-12-11 9:15 AM)
-- What earned: nothing yet; confirmed outside money is $0.00, and owner money or test payments are never revenue.
-- At its kill date: none; the Ideas board currently has no ideas listed.
-- Fantasy: Research Software Catalyst Fund, Exploratory Grants; it excludes LLCs, companies, and for-profit organizations, so it cannot pay us.
+## Skeptic read (DeepSeek, 2026-12-12 9:15 AM)
+- What earned: nothing yet; CONFIRMED outside money is $0.00, Stripe is not live, and no paying idea exists.
+- At its kill date: none; the Ideas board is empty, so nothing is near or at a desk kill date.
+- Fantasy: Arbiter Hacks V1; it is students only and a company cannot enter, so it cannot pay us.

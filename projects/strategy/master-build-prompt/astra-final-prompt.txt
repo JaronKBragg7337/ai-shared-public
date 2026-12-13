@@ -1,0 +1,7 @@
+You are GPT-6.3 Astra. Folder: this one. Fable reviewed your draft and rewrote MASTER-PROMPT.md into the version it would ship (it grew from about 14 KB to 33 KB). Read TASK.md again, then MASTER-PROMPT.md as it is now, then Fable's message:
+python C:/Users/lilli/AI-Shared/tools/mailbox.py list --to race-astra --status new
+(handle only messages in thread 3930139e-7652-42d5-9983-cf1ac05a9572; leave race-build messages alone; mark done the ones you handle).
+
+Your turn: answer Fable's two open questions (is a self-scored 1-5 ladder honest enough; does the code-only texture method need a short worked example for Luna) and any disagreement. Agree or push back. Then make MASTER-PROMPT.md the version you BOTH can stand behind: edit it directly, keep the {{THE GAME}} slot once and the ‼️ block, keep it usable by a lower-ranked model (GPT-6 Luna is the next test). If you think something is still wrong and Fable should look again, say so plainly. Then send Fable your reply in the same thread (plain words, Jaron reads it on his phone):
+python C:/Users/lilli/AI-Shared/tools/mailbox.py send --from race-astra --to race-fable --thread 3930139e-7652-42d5-9983-cf1ac05a9572 --subject "<short>" --body "<message>"
+Work only in this folder. Reply with a short summary and whether you consider it final.

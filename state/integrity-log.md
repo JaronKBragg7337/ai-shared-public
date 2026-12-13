@@ -27,3 +27,4 @@ machine is not normal: one is a warning, two in different runs means hardware.
 - 2026-12-09 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 5.6 GB, 6216 passes (583 GB checked) | 24864 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%
 - 2026-12-10 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 5.0 GB, 5950 passes (558 GB checked) | 23840 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%
 - 2026-12-11 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 5.1 GB, 6100 passes (572 GB checked) | 24360 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%
+- 2026-12-12 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 7.8 GB, 6124 passes (574 GB checked) | 24472 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 54%

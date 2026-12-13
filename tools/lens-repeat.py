@@ -51,11 +51,13 @@ def deepseek(prompt):
     return json.load(urllib.request.urlopen(req, timeout=300))["choices"][0]["message"]["content"]
 
 
-def codex(slug):
+def codex(slug, effort=None):
+    # effort: optional reasoning effort (12/12: the 11/18 GPT-6.2 runs used the then-default "ultra"; 6.3 gets the same)
+    extra = ["-c", f'model_reasoning_effort="{effort}"'] if effort else []
     def ask(prompt):
         with tempfile.TemporaryDirectory(prefix="lens-") as d:
             out = Path(d) / "last.txt"
-            subprocess.run(["codex", "exec", "-s", "read-only", "--skip-git-repo-check", "-m", slug, "-C", d, "-o", str(out), "-"],
+            subprocess.run(["codex", "exec", "-s", "read-only", "--skip-git-repo-check", "-m", slug, *extra, "-C", d, "-o", str(out), "-"],
                            input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=d, timeout=900)
             return out.read_text(encoding="utf-8") if out.exists() else "(no output)"
     return ask
@@ -109,6 +111,7 @@ def qwen(prompt):
 
 MODELS = {"deepseek": deepseek, "luna": codex("gpt-6-luna"), "sol": codex("gpt-6.1-sol"), "grok": grok, "qwen": qwen,
           "sol62": codex("gpt-6.2-sol"), "astra62": codex("gpt-6.2-astra"),   # 11/18: GPT-6.2, live on our Codex 11/17
+          "astra63": codex("gpt-6.3-astra", "ultra"),   # 12/12: GPT-6.3 Astra, same effort as 6.2 had (ultra)
           "terra61": codex("gpt-6.1-terra"), "kimi": kimi, "deepseek4": deepseek_model("deepseek-v4-pro"),   # 11/18: newer models
           "fable52": claude("claude-fable-5-2"), "opus55": claude("claude-opus-5-5"), "mythos52": claude("claude-mythos-5-2"),
           "sonnet": claude("claude-sonnet-5-5"), "haiku": claude("claude-haiku-5-5")}

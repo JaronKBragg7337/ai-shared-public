@@ -397,3 +397,28 @@ Checked against the hb-render source, the 12/11 report, `projects/doors-idea/REA
 6. A memory check for the sharper-texture item: say how to read GPU memory (`nvidia-smi`) and what counts as too much on the 8 GB card (a number).
 7. The test scenes' own settings differ (bedroom.json is 1920x1080 at 2048 samples; owner scenes 64 samples; Vex 640x480 at 160). The brief's flags override them; say so, so "before" renders aren't mistaken for the scene defaults.
 8. Where `ids.json` and the object-number picture are saved, and that `.stats.json` files in `out/step-up/` are committed (`out/_*` is ignored by git, other `out/` files are not).
+
+## New references Jaron shared, Sat 12/12 7:12 AM (the bar he means)
+- **Nick Smith (@mansfieldrv6), "My custom Ashen 3D Engine powered by the all new GPT Astra 6.3"** (the same Ashen engine
+  whose 12/6 post started our hb-render "broadside" test): a sunlit farmhouse kitchen with a real-looking fruit bowl,
+  "fully deformable soft objects" (fruit bursting into pulp and juice), a ghillie-suit sniper in real grass blades, a brass
+  shell casing, a farmhouse with fences and trees. He says 9 min 12 s from prompt to output and his weekly limit didn't move.
+  Note: it is his own engine doing the rendering; Astra wrote scenes for it.
+- **Ziwen (@ziwenxu_), "Astra 6.3 can make this?"** (12/11 2:04 PM, 28K views): a photoreal stormy sea wall with a cliff-top
+  castle, and a huge glass-roofed bath hall full of people. How it was made: not established.
+- **Jaron's words:** "When I see looks like this.. graphics that have real blades of grass, objects look like it's a real real
+  object... the only way we will ever get engagement is if things look appealing... what I expect with it being 2026 after
+  seeing games have graphics like Skyrim, Battlefield and COD while I have this cream soft no texture look like Roblox."
+- **For the relay:** this is the target look. HB Render is our engine in the same role as Ashen (an engine that renders,
+  with an AI writing scenes for it), so the step-up should be judged against these.
+- **Thomas Ricouard (@Dimillian), "Afterlight"** (12/12 4:05 AM, 130K views; live in a browser at
+  ...piscine-des-ormes.openai.chatgpt.site): a photoreal derelict swimming hall and squat, golden-hour light leaking through
+  broken windows, wet tiles, graffiti, rubble, a rusty van, walkable first person. Built with GPT-6.3 Astra in "a 3H persistent
+  job with some steering". His tech list: Three.js only for the base (scene graph, camera, GPU buffers, draw calls); custom
+  C++ path tracer that PRE-BAKES multi-bounce diffuse light into lightmaps + volumetric light probes; real-time sun shading,
+  filtered cached soft shadows, screen-space ambient occlusion, ray-marched light shafts, planar reflections for water and wet
+  tiles, HDR + tone mapping. Textures: generated with an image model (Imagen), then wear, tears and noise added in code. All 3D
+  models made in code, "no blender or any other modeling tools". His prompt asked for "the most photorealistic, most
+  impressive scene possible of global illumination with HDR... light leak through broken walls... very gritty and
+  photorealistic... use as many sub agents as you want". His view: "proper lighting and materials is 80% of how you get a
+  breathtaking picture."

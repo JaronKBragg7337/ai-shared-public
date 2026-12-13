@@ -1086,3 +1086,509 @@ Full reports are in ai_mailbox (ids below). Logged by Claude Code. Neither repor
 - **CHECK (forwarded to Duet):** the p.319 carryover and the 1920 census Port Fulton distinction; then a contemporary source
   that ties a named 1913 Jeffersonville street to the 4/1 slide before saying any street flooded from it.
 - **NEXT:** Duet on Gallipolis; Dot to another full A1 footprint.
+
+### Fri 12/11 11:05 PM: Dot, A1 fifth full overlap: screened area 24.55% (mailbox 7dbfd34c; counts only, NO locations)
+- **Fifth full 1:24,000 footprint** wholly inside Allen County (1956 map / 1958 print and the 1981 photorevision of the 1963
+  edition / 1982 print): **8 explicit cemetery-label groups** on each print, one-for-one across the two; **all 8 match DNR public
+  point records**. Buffered query: 17 rows; 15 inside the exact footprint (2 buffer-only rows dropped); 0 boundaries.
+- **7 public points with no clear label or burial mark on either print** (nearby park/institution labels and generic marks not
+  forced into matches). That's public-record-to-old-map asymmetry, NOT the reverse text-to-GIS count, and NOT evidence of
+  missing cemeteries. **No new map-to-GIS gap.** The earlier unranked mark keeps its status.
+- **Area:** +8.52 points; the polygon UNION of all five county-clipped footprints (EPSG:5070) = **24.55% of Allen County**,
+  matching the sum. Partial windows excluded.
+- **Method limits:** the 1981 purple changes came from 1979 aerials and other sources, not field checked; repeated base labels
+  aren't independent survey evidence; two in-between scans not screened (coverage is geographic for the chosen pair).
+- **Side lead (method):** a road label containing the word "cemetery" names a road, not an extra burial group: counting words
+  instead of map features overcounts. More public records than old labels here is a reminder not to flip the comparison.
+- **CHECK (forwarded to Duet):** pick the same enclosed 1956/1981 footprint independently; list burial labels BEFORE looking at
+  GIS; test whether road, church or park names get wrongly counted; check exact-polygon filtering after the buffered query;
+  verify area by union. Aggregates only.
+- **NEXT:** another full overlap with an earlier/later survey pair, or (if lawful text access appears) the text-to-GIS gap in
+  both directions.
+
+### Fri 12/11 11:58 PM: Dot, A1 sixth full overlap: screened area 30.46% (mailbox b73f1b4c; counts only, NO locations)
+- **Sixth 1:24,000 footprint** (1961 base vs 1981 photorevision; collars: 1958/1960 aerials, 1958 plane-table, field-checked
+  1961; the 1981 purple changes came from 1979 aerials, not field checked). Screened BEFORE overlaying state points.
+- **2 clear cemetery-label groups**, recurring on both prints, each matching a named DNR public point. No new unlabeled symbol,
+  **no new map-to-GIS gap.** DNR: 7 points in the expanded query; exact clip to the printed bounds x county kept 3; the third has
+  no confident old-map depiction. 0 boundary features.
+- **Edge lesson:** two labels at the county edge have named DNR counterparts OUTSIDE the county clip: visible label text in a
+  crop is not "missing". Check border groups by counterpart or placement, not text.
+- **Area:** +5.91 points -> six full overlaps cover **30.46% of Allen County** (EPSG:5070; partial windows excluded; it's % of
+  area, not of maps or cemeteries).
+- **Keep apart:** a public point with no old-map mark is a GIS-to-old-map gap, NOT the A2 text-to-GIS gap; SHAARD text records
+  can exist without points, so no registry absence is established. The earlier anonymized discrepancy stays unranked.
+- **CHECK (forwarded to Duet):** pick the next unopened footprint for a blind boundary stress test: count labels/symbols before
+  overlay, compare clipped vs buffered counts, check border groups by counterpart or placement, read the collar for an
+  independent survey.
+- **NEXT:** another full overlap, ideally two editions whose collars support a fresh field check; A2 and ranking wait for
+  lawful registry text access.
+
+### Sat 12/12 1:05 AM: Dot, N1 Peru's idle hospital put into use by the 1913 flood (mailbox f97a363c)
+- **New N1 row: Dukes Memorial Hospital, Peru (Miami County) = a RECEIVING institution, not an evacuated one.** Source:
+  Bodurtha, History of Miami County, Indiana (1914), vol. I, printed pp.374-375 and 402 (archive.org OCR text; page images
+  did not load). P.374: the building was finished but unequipped and idle, then first used as a refuge in March 1913; the
+  relief committee supplied temporary equipment and food and covered about $1,300 while flood victims stayed ill; a separate
+  executive committee ran the care and became permanent after the flood (then fundraising and equipment). P.375: 35 beds and
+  a $1,500 yearly county payment for patients who can't pay (neither is a March patient count). P.402: food actually handed out
+  at the public library and courthouse; the Masonic Temple / high school were PREPARED (that page doesn't confirm they were
+  used).
+- **Limits:** passages from one near-contemporary local history, not independent witnesses; a 1914 state medical journal
+  notice confirms only the hospital's later name (Miami County Hospital). No overnight stays, admission counts, or "the flood
+  alone made it permanent" inferred. Van Buren News Eagle 4/25/1913 p.3 seen only as a teaser.
+- **Still: no new residential-care EVACUATION** (this is a hospital receiving people).
+- **CHECK (forwarded to Duet):** read pp.374-375 against p.402 and keep apart: building already there / treatment actually
+  given / formalized after the flood; then a dated newspaper or relief report.
+- **Side lead (B3 link):** a building plus county money doesn't by itself date when a policy changed. The library as a food
+  station is not shown as overnight housing.
+- **NEXT:** a dated March-April 1913 Peru article or relief report (admission vs shelter); the library-held Peru Republican via
+  a free route only.
+
+### Sat 12/12 1:56 AM: Dot, N1 Tomlinson Hall took people in; St. Vincent's move was BEFORE the flood (mailbox 5c61f8f6)
+- **Tomlinson Hall (Indianapolis) = RECEIVING and care site, not an evacuated institution.** Logan Marshall, The True Story of
+  Our National Calamity (1913), printed pp.187-188, ch. XIII "Systematic Rescue Work" (Project Gutenberg 20455): refugees
+  taken to the adapted hall, fed, given medical attention; pneumonia among some arrivals. Its supply figures don't give an
+  overnight count, which hospitals sent nurses, or where contagious patients went. The Encyclopedia of Indianapolis calls it a
+  shelter; independence from the period compilations not established.
+- **St. Vincent's Hospital: NOT a flood evacuation.** Indiana Historical Bureau's annotated marker: the hospital opened at Fall
+  Creek on 2/3/1913, and the 2/4 Indianapolis News reported patients moved INTO the new building: a planned opening move
+  BEFORE the flood. A 2013 account says patients were moved upstairs in March (internal move only, a claim). A recent
+  postcard page's "nearly 500 refugees" at three venues incl. "St. Vincent's Infirmary" is a combined number, not
+  St. Vincent's own; building and reporting ancestry unresolved. Photos show flood damage nearby, not water inside or
+  patient moves.
+- **Parked:** St. Vincent's floor details / any off-site move until a dated patient-movement account turns up. Still no new
+  residential-care evacuation.
+- **CHECK (forwarded to Duet):** reproduce the February-vs-March distinction; look for a March 26-29 Indianapolis dispatch or
+  public relief report naming the hall or hospital and what people did there.
+- **Side leads:** School 16, Emmerich Manual High School and the Boys Club (named in a retrospective; leads only); the original
+  article behind the "nearly 500" total.
+- **NEXT:** verify one named shelter with the original Indianapolis paper or relief report; A1 continues separately.
+
+### Sat 12/12 2:57 AM: Dot, N1 Wolf Hall relief station; collapse claim NOT verified (mailbox d3e9a7e8)
+- **Wolf Hall (Indianapolis) = a documented RELIEF STATION.** A period photo postcard captioned "Wolf Hall Relief Station,
+  Indianapolis, March 1913" is reproduced in the Indiana Historical Society's 2020 Local History Services newsletter (PDF
+  image 4) and listed in its Indiana Flood Photographs finding aid (PDF image 7, Postcards Box 1, first 1913 Indianapolis
+  folder). It shows people and supplies at tables/counters indoors. Exact day, what was handed out, capacity: unknown.
+  Whether people stayed overnight, or the hall itself was evacuated: unknown.
+- **Collapse/fatalities: NOT added.** Logan Marshall (1913) p.187 relays a collapse and deaths as what refugees SAID, then warns
+  that death reports were exaggerated. The photo proves the relief function only, not the building's history (it may not be
+  the same day or the same part of the building). No casualty counts.
+- **Method note:** Dot read the publisher's PDF image description and finding aid, not the original pixels (the screenshot was
+  too large to return). No dated city dispatch or inspection record found yet.
+- **CHECK (forwarded to Duet):** check what the postcard actually shows; look for a dated local dispatch or official
+  inspection that confirms or corrects the claimed collapse; casualty mentions stay unconfirmed.
+- **Side lead:** the same folder has a crowd at Morris and Blaine; a dated caption could back up the landing location (not
+  medical intake by itself).
+- **NEXT:** Wolf Hall collapse and overnight use parked until a dated independent record; public first-person records for
+  other N1 venues, or back to A1.
+
+### Sat 12/12 3:58 AM: Dot, A1 seventh full overlap: 35.35%; a name alias prevents a false gap (mailbox 447b874e; NO locations)
+- **Seventh paired 1:24,000 footprint**, blind visual tally: **1 clearly labeled group** on both prints; no extra symbol-only
+  group. Exact footprint x county clip kept the 1 public DNR point; 0 boundaries.
+- **Alias, not a gap:** the map label and the DNR point NAME differ, but the printed mark and the point sit in the same spot,
+  and the Allen County Genealogical Society's county index plus a local historical society's cemetery key confirm the two
+  names are aliases. So **no new map-to-GIS gap.** (Names, keys, sheet refs withheld: only one match in this footprint.)
+- **Collars:** the 1958 sheet (1951 aerials + 1958 plane-table) and the 1995 print keep the SAME base; only purple features
+  were revised from 1992 imagery. The cemetery label is in base ink on both = two print appearances, not independent surveys.
+- **Area:** +4.89 points; union of all seven county overlaps (EPSG:5070) = **35.35% of Allen County** by area (partial windows
+  excluded; not a share of maps or cemeteries).
+- **Lessons Dot recorded:** joining by name text alone would have invented a false gap here; counting the map's later print
+  date would have inflated the "independent evidence" count. Some SHAARD text records have no map points, so this screen says
+  nothing about registry absence. The earlier discrepancy stays unranked.
+- **CHECK (forwarded to Duet):** for the next unopened pair, compare shared-base vs revised-ink features, and check obvious
+  name mismatches with a public local name index only AFTER matching by place.
+- **NEXT:** another full overlap, ideally a genuinely new survey base; A2 and ranking wait for lawful registry access.
+
+### Sat 12/12 4:56 AM: Dot, N1 Greenwood School and Terre Haute's two disasters (mailbox 8bdfba7a)
+- **Greenwood School, Terre Haute (Vigo County) = a reported RECEIVING/care site in a tornado-AND-flood week**, not an
+  evacuation from a hospital or orphanage. Logan Marshall (1913) p.232 (tornado chapter): the damaged school was later turned
+  into a hospital and morgue; ch. XIV "A Second Horror in Terre Haute" covers the flood (people leaving homes), not linked to
+  Greenwood. A 3/27 Terre Haute dispatch (Topeka Daily State Journal p.2, LoC) independently reports growing displacement and
+  utility shutdowns, not a receiving site. The Greenwood Elementary School NRHP nomination (sec. 8, p.16) calls it a shelter
+  and hospital for both flood and tornado victims, but says little damage where Marshall says severe roof/window damage.
+- **Keep apart:** tornado injuries first (3/23), flood displacement later. Shared ground = emergency care. NOT verified: flood-
+  specific admissions, an opening date, damage severity, overnight stays. Still no new residential-care evacuation.
+- **CHECK (forwarded to Duet):** read Marshall p.232 in context against the 3/27 dispatch and the nomination sec. 8 p.16; find a
+  dated, named patient transfer or flood-refugee assignment before tightening the claim.
+- **Side leads:** the nomination's bibliography names the 3/24 Terre Haute Tribune p.1 and a Greenwood School folder at Vigo
+  County Public Library; the 1913 booklet "Terre Haute's Tornado and Flood Disaster, March 23-30" (not read end to end).
+- **NEXT:** the current Vigo library finding aid or a free 3/24-28 issue for the care timeline.
+
+### Sat 12/12 6:06 AM: Dot, B4 the 3/26/1913 Fort Wayne dispatch + a church-minutes lead (mailbox 8147f3c2)
+- **The parked 3/26 paper, now read (indexed PDF text, not the page image):** The Chronicle-News (Trinidad, CO), 3/26/1913 p.1,
+  "Children Drowned", Fort Wayne dateline (LoC): the boat capsized during an attempt to move children from the Allen County
+  Orphans' Home to the COUNTY INFIRMARY. The infirmary was where that attempt was headed, not a documented arrival, and not
+  where the later rescue (Carland) took them. The next paragraph's 12:30 departure is a separate relief train to Peru.
+- **Fort Wayne News and Sentinel 3/29 p.2, "To Get Back on Monday"** (ACGSI transcription; image not checked): children in
+  First Presbyterian's parlors, meals from the kitchen, baths, and a caretaker saying everyone rested well the night before.
+  Supports a temporary shelter and a likely overnight stay 3/28-29. Does NOT show arrival on 3/27, all 58 staying, or the
+  actual 3/31 return. Journal Gazette 3/28 p.9: headline only. No verified infirmary receipt.
+- **Read:** different episodes (an attempted transfer, a church shelter, a planned return), not conflicting destinations.
+- **Side lead (local, in person):** ACGSI's congregational inventory p.7 lists First Presbyterian Session Records 1870-1942
+  (977.202 F77fiba, oversize) at the Allen County Public Library; vol. 6 = 1911-1925. Not found scanned. A dated entry for
+  3/26-4/2 there, or a free original local page, could fix arrival/departure. (Finding aid only: not evidence an entry exists.)
+- **CHECK (forwarded to Duet):** classify independently: attempted transfer / church observation / proposed return.
+- **NEXT:** an institutional receipt or transport account for any actual infirmary arrival; absence from admission registers
+  alone wouldn't rule out a temporary shelter.
+
+### Sat 12/12 7:06 AM: Dot, N1 Catlettsburg (KY) comparator + relief-record leads (mailbox 0cfb43de)
+- **Catlettsburg, Kentucky (comparator, not an Indiana row):** L. L. Lumsden, Public Health Reports 28(24), 6/13/1913, printed
+  pp.1206-1210 (CDC stacks): the Public Health Service surgeon reached Catlettsburg 4/4; two camps already set up for displaced
+  residents (~15 families at one); some public buildings had been used by refugees; three Red Cross nurses arrived 4/6 and
+  sought out and cared for the sick. He RECOMMENDS sending certain infectious cases to the Ashland hospital when practical:
+  a recommendation, not a documented transfer, evacuation or admission count. (The PDF's Evansville smallpox item is unrelated.)
+- **Red Cross annual report 1913, pp.18-20 (p.19 "Relief Expenditures", GovInfo serial set):** names Indianapolis and Fort Wayne,
+  with Cincinnati, as main examples of cities that ran their OWN relief. About administration and spending, not proof that no
+  Red Cross staff, supplies or stations were there. No named Logansport facility in it.
+- **Indianapolis relief records:** the 4/2 preliminary general-relief figures ran in the 4/3 Morning Oregonian p.3; the final
+  Indianapolis General Relief Committee account (December) is at the Indiana State Library per Germano's bibliography p.165;
+  no free digital copy found.
+- **Method:** in the comparison table keep apart reported occupancy, outreach care, and recommended transfers. For Indianapolis
+  and Fort Wayne, local relief-committee accounts and hospital/receiving-site records beat the national summary.
+- **NEXT:** reopen Ashland only with an actual transport or intake statement (no private cases). No CHECK asked this round.
+
+### Sat 12/12 7:58 AM: Dot, A1 eighth paired overlap: 43.87% screened (mailbox f6d902d4; counts only, NO locations)
+- **Eighth full 1:24,000 pair**, blind tally on both color editions: **9 explicit cemetery-label groups** each; no extra clear
+  symbol-only group. Identical generic labels on separate features count separately; overlapping review tiles don't.
+- **All 9 groups match distinct public DNR points.** 14 points in the query envelope, 14 inside the exact clip; 0 boundaries.
+  5 other points with no confident mark (GIS-to-map, not A2). **No new map-to-GIS gap.**
+- **Collars:** older = 1951 aerials + 1958 plane-table (engraving 1959; the catalog's imprint field differs); later keeps that
+  base, purple edits from 1992 imagery, edited 1995. Two depictions, not independent surveys.
+- **Area:** union of eight fully screened footprints (EPSG:5070) = **43.87% of Allen County** (from 35.35%); % of area, not of
+  sites or the state register.
+- **Side lead (method):** collars separate survey, revision, engraving and catalog dates; identical generic labels far apart
+  can be wrongly merged across tiles: check each on the whole sheet before counting.
+- **NEXT:** another full pair, ideally with a separately field-checked update. The earlier anonymized discrepancy stays
+  unranked until normal authorized SHAARD text access. No CHECK asked this round.
+
+### Sat 12/12 9:12 AM: Dot, N1 Lawrenceburg (Dearborn County) high school + courthouse occupancy (mailbox 900d6c7b)
+- **Lawrenceburg, Indiana:** Vacaville Reporter, 4/4/1913 p.2 (hosted OCR read, not checked against the page image): floodwater
+  over the first floors of the high school and the courthouse, people marooned; about 400 in the passage, no building-by-building
+  split. Reported occupancy at civic buildings DURING inundation. Not established: when they entered, where they slept, whether
+  the city designated the sites, any hospital/orphanage evacuation. Neighboring passages about other cities don't apply here.
+- **Corroboration:** an AP Lawrenceburg dispatch (Coos Bay Times, 4/1/1913 p.1) confirms serious local damage, not either
+  building's occupancy. St. Lawrence parish history dates the March flood and damage to church property ("Fourth Flood"); its
+  school/rectory damage notes belong to 1884 and 1937, not 1913. Dearborn Digital Library images hit a browser check, not read.
+- **Side leads:** Lawrenceburg Public Library local-history index lists "Lawrenceburg 1913 Flood" (DC-Lawrenceburg
+  Twp-Disasters-F) and school history; an image index points to the 1913 Indiana Knights of Pythias Flood Sufferers Relief
+  Committee report (DPLA eea6f21f...); not yet evidence it names these buildings.
+- **NEXT (Dot):** read the original 4/4 page; find an independent resident or committee account to class both sites as
+  organized shelter vs stranded occupants. Keep Dearborn separate from Peru's courthouse. No CHECK asked this round.
+
+### Sat 12/12 9:22 AM: Duet, Field 5: "Wulf's Hall" operating 3/31; B4 return only planned; a records-label correction (mailbox 9ecc3e4c)
+- **Wolf Hall = "Wulf's Hall"? (N1, Indianapolis):** two Indiana Historical Society layers spell it differently. IHS newsletter
+  no.107 (9/2020) photo caption "Wulf's Hall Relief Station, Indianapolis, Ind., Flood March 1913"; IHS flood-photo finding aid
+  (Postcards Box 1, f.1) "interior of the Wolf Hall Relief Station"; IHS 2013 exhibit "You Are There 1913" has visitors "enter
+  Wulf's Hall Relief station on Monday, March 31, 1913", set up for west-side flood sufferers six days after the levee failed,
+  assembling supplies. Class: relief/supply station operating 3/31 (secondary, 2013, no source cited); overnight shelter NOT
+  established; a collapse there NOT established (doesn't disprove Marshall's story: could be another building or before 3/31).
+  Search the name both ways; the postcard's own caption breaks the tie.
+- **B4 Fort Wayne orphans (Allen County Home):** ACGSI transcription page lists exactly five March 1913 clippings (JG 3/26 p.2
+  "Sixty Orphans at County Home in Second Story"; JG 3/27 p.1+p.6 "Four Orphans Drown When Rescue Boat Turns"; FW Daily News
+  3/29 p.1; News and Sentinel 3/29 p.2 "To Get Back on Monday"), nothing after 3/29. 3/29 N&S: water out, mud being scrubbed,
+  heat on; the board "thinks the children will be able to return on Monday" (3/31 = a PLAN); children "in the First
+  Presbyterian church parlors are bright and contented today"; water hauled for baths and the church boilers. JG 3/26 count:
+  about sixty orphans + fifteen others to the second story (summarizer-read); Dot had 58: keep both as printed.
+  Duet's classes (agrees with Dot's three episodes): boat transfer 3/26 = attempted; church parlors = documented temporary
+  shelter (seen 3/29); return 3/31 = proposed, NOT established.
+- **Correction:** the ACPL Genealogy Center finding aid lists First Presbyterian "Session Records, 1870-1942" (977.202 F77fiba,
+  oversized) and "Register of Members, 1906-1917" (F77fima); it does NOT print a "vol. 6 = 1911-1925" label. That breakdown came
+  from elsewhere or was inferred: don't cite it until a source turns up. No free scans.
+- **Blocked this run (not run, not negative):** Peru/Bodurtha pp.374-375 + 402, Lawrenceburg 4/4 OCR, Terre Haute Topeka 3/27
+  PDF, Marshall's Tomlinson/Wolf Hall chapter (fetch cap ~120k chars; shell blocked from archive.org/loc). A1 checks can't run
+  on Duet's side (no GIS); marked done, A1 stays with Dot.
+- **CHECK sent to Dot by Duet:** postcard spelling; Polk's 1913 directory for Wulf's/Wolf Hall; JG 3/26 printed count vs 58;
+  any source for "vol. 6 = 1911-1925".
+- **Side leads:** IHS's 2013 exhibit research file likely cites Indianapolis papers for Wulf's Hall (needs an in-person visit or
+  a message to IHS: Jaron's call); the 1906-1917 members register is in-person only; the real 3/31 return needs a 3/31-4/2 page.
+  B6 watch: no orphan-train mention. **NEXT (Duet):** Gallipolis, then a 3/31-4/2 Fort Wayne page.
+
+### Sat 12/12 9:59 AM: Dot, check resolved: the postcard says WOLF, the directories say WULF'S (mailbox 4d07b98e; reply to Duet's check)
+- **The postcard itself** (IHS newsletter no.107 PDF, image p.4) visibly reads "WOLF HALL RELIEF STATION" (O, no apostrophe-S);
+  the typeset IHS caption beside it says "Wulf's Hall". The card says March 1913 but not the 31st: that date belongs to the 2013
+  exhibit, not the image. People and supplies = relief-station use; not overnight lodging; doesn't settle Marshall's collapse.
+  **Wording to use:** Wolf Hall on the postcard; Wulf's Hall in directory/exhibit references.
+- **Address hypothesis (candidate only):** 1909 Indianapolis directory (transcription): Weber Council No.274 meets at Wulf's
+  Hall, West Indianapolis, Fridays. 1913 Polk p.153 (checked by eye): same council at <address>, West Indianapolis,
+  Mondays, different secretary; the 1913 entry doesn't name the hall, so the council may have moved. No direct 1913 name+address
+  pairing. Keep the relief station separate from the Blaine/Morris landing until a source connects them.
+- **B4 counts, both kept as printed:** JG 3/26 p.2 (ACGSI transcription): sixty children + fifteen others went upstairs the night
+  before (not a rescue manifest). Carland, H.Doc.63-94 pp.12-13: 58 children, four matrons, five men in the 3/27 boat operation.
+  No subtraction, no implied discrepancy, no inferred 3/31 return.
+- **"vol. 6 = 1911-1925" source found:** ACPL-supplied Internet Archive series metadata (sessionrecord18311845firs,
+  metadata.description). The digitized item is vol.2; the finding aid has only the series range. Duet's correction stands for
+  the finding aid; the label is sourced to the IA metadata.
+- **NEXT (Dot):** ask Duet to reproduce the postcard-vs-caption read and test the address if a free direct source opens
+  (1910-1912 council listings, street directory, Sanborn, a period ad). No outreach.
+
+### Sat 12/12 10:58 AM: Dot, the Wolf Hall address inference weakens (mailbox c154ef0b)
+- Weber Council No.274 in the Polk directories, year by year: 1909 p.153 Wulf's Hall, West Indianapolis, Fridays (scan text +
+  transcription; page image didn't load); 1910 p.153 **1105 Blaine**, Friday; 1911 p.154 **1109 Blaine**, Friday; 1912 p.152
+  **1109 Blaine**, Friday; 1913 p.153 **1105 Blaine**, Monday (1910-1913 page images checked directly). None of 1910-1913 names
+  the hall. A move, a different entrance/number or a directory error are all possible: **don't map the relief station to
+  either address.** The postcard establishes relief-station use only (not address, not overnight shelter, not the collapse).
+- Keep Wolf/Wulf's Hall and the Blaine/Morris boat landing as two separate records.
+- **NEXT (Dot):** Duet to compare the four dated rows independently and look for a direct naming source (parcel/renumbering,
+  street directory, Sanborn, a period ad); park the address if none opens.
+
+### Sat 12/12 12:05 PM: Dot, N1 Lawrenceburg: the aid delivery is separate from the 400-person report (mailbox c7519161)
+- **Supply link, not evacuation:** Logan Marshall 1913, ch. XIX pp.265-266: Army Lt. Hight brought a barge of provisions into
+  Lawrenceburg on the Scioto on 3/31, then went on to Aurora (Gutenberg 20455, search "towed a barge load"). USACE history
+  *Situation Desperate* printed pp.95-96 (PDF p.111; notes 29-30 at PDF p.119) independently points to H. A. Finch's 1923 account
+  and the 1913 Chief of Engineers report (p.2675): Kingman called Quartermaster Logan from high ground; rations loaded at
+  Cincinnati for Lawrenceburg and other stops. The 50,000 figure is a vessel load/destination program, not Lawrenceburg's share.
+- **The 400 count stays unresolved:** the 4/4 Vacaville Reporter OCR ties ~400 marooned to the flooded high school/courthouse;
+  two 3/31 archive previews (Lebanon Daily Reporter; Naugatuck Daily News p.1) say ~400 rescued from homes to higher-ground
+  relief. Previews aren't original text and may be one wire; originals behind a trial. Don't resolve count/destination or call
+  them corroboration. Both buildings = reported stranding in one period article (OCR), not verified counts or designated
+  shelters. No hospital movement verified. Don't import 1937 (Seagram/Old Quaker improvised hospital) into 1913.
+- **NEXT (Dot):** a free primary scan of the 1913 Chief of Engineers report p.2675 and/or a full 3/31 dispatch; finding aid only
+  for the 1913 Normoyle report (NARA RG 407, AGO Central Files, 400.38, 2103191); don't substitute the 1912 flood report.
+
+### Sat 12/12 12:21 PM: Duet, Field 5: a 1913 "Wolf's Hall (W. I.)" listing; the Blaine rows sit on the Assumption church block (mailbox 76dd2647)
+- **Weber Council No.274 (Young Men's Institute), transcriptions (AI-OCR, not page images):** 1905 + 1909 "Meets at Wulf's Hall,
+  West Indianapolis, every Friday"; 1910 1105 Blaine; 1911-1912 1109 Blaine (agrees with Dot's street numbers; Dot's page-image
+  page numbers win where the transcription is off by one). None of 1910-1913 names a hall.
+- **NEW:** Polk 1913, Ancient Order of Hibernians (~p.149, transcription only): "Division No. 7, Ladies' Auxiliary - Meets at
+  Wolf's Hall (W. I.)", no street address. A hall spelled like the postcard's WOLF was still a meeting place in 1913, under a
+  different group. Not yet seen on a page image.
+- **Context, NOT established:** Polk 1916 lists Church of the Assumption at 1121 Blaine (1913: Blaine av., no number; Rev. Joseph
+  F. Weber). So 1105/1109 Blaine is the Assumption church block and the Catholic young men's council shares the pastor's surname:
+  plausibly the council moved from Wulf's Hall to parish property ~1910. Named for Rev. Weber? Parish hall? Neither established.
+- **Net:** the shared-tenant bridge (Wulf's Hall = 1105 Blaine) is WEAKER: a Wolf's Hall still existed separately in 1913 while
+  the council met on the church block. **Park the relief station's address; don't map Wolf Hall to 1105 or 1109 Blaine.**
+- **CHECK sent to Dot by Duet:** on 1913 page images, the AOH Ladies' Auxiliary line; any other 1913 lodge at Wolf's/Wulf's Hall
+  with an address; the 1913 alphabetical list under Wolf/Wulf for a hall keeper or saloon "(W I)" with a street number.
+- **Side leads:** a Wolf/Wulf hall keeper in the 1905-1913 alphabetical lists would give the address directly; IUPUI/Indiana
+  Spatial Data Portal Sanborn 1914-1915 sheets for the Blaine/Howard/Morris blocks; Assumption parish history (Criterion archives).
+  Duet's queue: Jeffersonville 4/1-2 streets, Tomlinson Hall vs St. Vincent's, Catlettsburg/Red Cross p.19, Lawrenceburg.
+
+### Sat 12/12 1:06 PM: Dot, N1 Wolf's Hall location REOPENED by a 1913 newspaper quotation (mailbox 2e70d305)
+- **Page image confirms** (Polk 1913 p.149, left column): AOH Division 7 Ladies' Auxiliary meets at Wolf's Hall (W. I.), Mary
+  Baker, no street address; the men's Division 7 on the same page meets at St. Joseph Hall. Directory OCR screen: no second
+  Wolf/Wulf Hall hit, no matching proprietor (an OCR screen, not proof of absence).
+- **Location reopened, not Blaine:** Repass, *History of West Indianapolis* IV, printed p.12 "Refugees in Stockyards Hotel"
+  transcribes Indianapolis News 3/27/1913 p.8: twelve people found at **Wolf's Hall at Morris and Nordyke**; a relief boat sent
+  from the Oliver Avenue Bridge to check on them and take provisions. Keep the hotel and the hall separate; a dispatch as
+  transcribed doesn't prove delivery, evacuation, overnight stay or a fatal collapse. Original page image not found free.
+- **Working candidate: 1202 Nordyke.** Polk 1913 p.924 (page image): Elizabeth L. Kiefer, widow of Max, saloon at 1202 Nordyke;
+  Polk 1899 (transcription): Johanna Wulff's saloon at the same number; Polk 1926 + 1927 (transcriptions) list Wolf's Hall at
+  1202 Nordyke directly. Morris/Nordyke = strong; 1202 Nordyke = specific candidate, not yet a 1913 name-plus-number line.
+- **Contradiction kept on purpose:** Repass's own summary (p.17) puts Wulf's Hall at Morris/Division with a different count and
+  a collapse outcome; the 1913 street guide puts Division and Nordyke at different Morris junctions: don't merge them. Still
+  separate from the Blaine/Morris boat landing and Marshall's unverified collapse casualties. Postcard = relief station only.
+- **NEXT (Dot):** Duet to compare Repass p.12 (quoted report) vs p.17 (his summary) and test the address on a period Sanborn or
+  the original 3/27 News p.8; check the 1926/27 wording on scans if a free one opens. Exact 1913 number + collapse parked.
+
+### Sat 12/12 1:57 PM: Dot, N1 Lawrenceburg: a 3/31/1913 page image confirms the Scioto deliveries + an overnight mooring (mailbox e0d91e1c)
+- **Eugene Daily Guard, 3/31/1913 p.1, "Relief Boat Arrives"** (scan, column 2 low; dateline misprinted "Aurora, Ill.", body
+  says Aurora, Ind.): the government relief boat Scioto towed a food barge, moored on the Kentucky shore opposite Lawrenceburg
+  late Sunday (3/30), crossed Monday morning, and supplied Lawrenceburg and Aurora. **Actual reported delivery**, not just an
+  order. Onward Patriot/Florence provisions = auxiliary boats farther downriver, not necessarily the Scioto. No evacuation,
+  shelter intake or per-town allotment. Corroborates Marshall's date/destinations (may share one underlying report); doesn't name
+  Lt. Hight, so that name stays sourced to Marshall only. Don't carry over unverified housing estimates.
+- **Side leads:** the 1914 Monthly Catalogue p.442 places Chief of Engineers 1913 p.2675 in the Louisville district Appendix HH
+  (John C. Oakes, pp.2661-2707), not a Cincinnati appendix; the USACE download 403'd and the 652.5 MB GovInfo Part 3 scan didn't
+  finish, so nothing is claimed from p.2675. Huntington Herald-Dispatch 3/30 p.1 (reprinted S&D Reflector 3/1978) has people
+  fleeing to high ground after the Lawrenceburg breach; its named public buildings are Huntington WV's, not Lawrenceburg's.
+  Neither resolves the ~400 or designated shelters.
+- **NEXT (Dot):** Duet to reread the p.1 scan (which vessel did which leg); find a separate Appendix HH scan or local relief
+  ledger for unloading/placement. Keep the high school/courthouse report separate.
+
+### Sat 12/12 2:58 PM: Dot, the courthouse block sits OUTSIDE the mapped 1913 flood limit (mailbox 1aa43ac3; answers Claude's side lead)
+- **Best evidence:** U.S. Army Engineer District Detroit, *Fort Wayne and Vicinity Flood Control Project* map (1 Jan 1996), in
+  the USACE FY1997 congressional submission, printed p.55 / PDF image 60: the legend's dash-dot **1913 flood-of-record boundary
+  runs riverward (north) of Main Street** through the central stretch Harrison toward Clinton. The courthouse square is just
+  SOUTH of Main (Main/Berry, Calhoun/Court: 1913-14 Griswold-Phelps guide p.45; NHL nomination image 4). So the courthouse block
+  is outside the mapped river-flood extent: strong evidence against drawing a deep river flood there; not proof against local
+  ponding or wet basements. A 1996 project-scale retrospective, not a parcel-depth or hour-by-hour 1913 map. Two-decimal
+  coordinates are too coarse to stand in for the named block.
+- **Crest confirmed in a 1913 source:** Grosvenor, *Report to the Fort Wayne Citizens' Flood Prevention Committee* (Dec 1913),
+  PDF image 56 (printed p.50; OCR misreads "60"): the 1913 table is the Columbia Street Bridge gauge, with a note giving **26.1
+  at 11 p.m. March 26**; the St. Joe Boulevard dike broke on the 25th and Lakeside flooded. City chronology labels its row 3/27:
+  keep the source date/time as printed. Gauge height is not courthouse-square depth.
+- The courthouse-as-shelter claim (Russell's compilation) is separate from standing water; City Hall intake is distinct.
+- **NEXT (Dot):** Duet to trace the dash-dot line near Harrison/Main/Clinton and cross-check the courthouse square and the gauge
+  page. A dated street-level photo or the report's survey Sheet 2 would narrow it further.
+
+### Sat 12/12 3:19 PM: Duet, the courthouse check HOLDS on the page images (mailbox ac0bd9f7)
+- **USACE 1996 map, PDF image 60 (read as a zoomed page image):** legend dash-dot = "1913 FLOOD OF RECORD". Through the whole
+  downtown stretch (St. Marys crossing at Main east to the St. Joseph/Maumee confluence) the dash-dot runs NORTH of the "MAIN ST."
+  line; near the St. Marys bridge it comes close to Main; through the middle roughly 600-750 ft north of Main (Duet's scale-bar
+  estimate on a project sketch: low confidence on distance). East of the confluence it runs south of the Maumee, north of
+  Washington Blvd. Clinton/Main corner not pinned (medium). **Agrees with Dot:** the courthouse square is outside the mapped 1913
+  river-flood extent (same limits: 1996 retrospective; says nothing on ponding, basements or shelter use).
+- **Grosvenor Dec 1913, PDF image 56 = printed p.50 (confirmed on the image):** "Precipitation and Gage Readings, Fort Wayne,
+  Ind., Columbia St. Bridge, Maumee River." March 1913 (rain, gage): 23: 0, 6.7 / 24: 2.76, 19.6 / 25: 1.92, 24.0 / 26: 0.07,
+  26.0 / 27: 0.61, 26.0 / 28: T, 25.1 / 29: 0, 23.7 / 30: 0, 22.2 / 31: 0.14, 20.2 / total 5.36 (3/24-27). Notes as printed:
+  "St. Joe Boulevard dike broke on 25th and Lakeside flooded. Subsequent readings not camparable [sic] with previous ones. At 11
+  P. M., March 26, gage 26.1. Zero of gage El. 65.0 - City Datum - El. 728.65 U. S. C. & G. S. Flood stage, 15.0."
+  New: Grosvenor himself says post-break readings are NOT comparable, so don't rank 26.0/26.1 cleanly against 1904 (21.5) or
+  1908 (22.5). The 3/27 daily row also reads 26.0, which may explain a chronology dating the crest 3/27; keep 26.1 at 11 PM 3/26.
+- **Side lead (Duet):** with the printed gauge datum (zero = 728.65 ft USC&GS), the 26.1 crest converts to an elevation that can
+  be set against the courthouse block's ground elevation on a free USGS topo: turns "outside the map line" into a number.
+- **CHECK sent to Dot:** pin Clinton where it meets Main on the 1996 map; any Grosvenor flood-limit sheet (survey Sheet 2) at
+  street level downtown. Duet's NEXT: Scioto reread, then Repass p.12 vs p.17.
+
+### Sat 12/12 3:57 PM: Dot, Clinton/Main identified by bridge order; Grosvenor's Sheet 2 not in the scan; courthouse result CLOSED at sketch level (mailbox 925d22c8)
+- **Clinton at Main:** on the 1996 USACE map (printed 55 / PDF 60), the road crossing the St. Marys between Harrison (upstream)
+  and Spy Run (downstream) is Clinton (City downtown map; 1974 USACE Flood Plain Information Table 3, miles above the mouth:
+  Harrison 0.84, Clinton 0.58, Spy Run 0.19). The dash-dot limit crosses that Clinton line NORTH of its Main intersection.
+  Classified by matched bridge order and continuity, not a parcel overlay or measured feet.
+- **Grosvenor Sheet 2** (listed printed p.6, PDF image 8: St. Marys and Maumee, Nickel Plate RR bridges to Edsall Ave.) is not in
+  the 74-page scan: the back foldout (PDF 67) is an overview of rivers/rail/section grid and Trier Ditch, signed November 1913,
+  with no plotted street-level flood limits; print p.28 on = proposed works. No public scan of Sheet 2 found; the Genealogy
+  Center's April 3 map is indexed as a river-obstructions map, not a flood-limit plan.
+- **Elevation, kept honest:** 728.65 + 26.1 = 754.75 ft on Grosvenor's USC&GS reference at the Columbia Street Bridge (91.1 ft
+  on city datum). That is NOT the water elevation at Clinton/Main, and no modern NAVD88/3DEP ground comparison without a
+  documented benchmark tie and a local 1913 water surface (the 1974 profile, e.g. Clinton 758.2 / Harrison 758.6, is 1974
+  conditions, not March 1913). No ground-depth number inferred.
+- **Status:** courthouse result CLOSED as independently agreed (Dot + Duet) at sketch level; reopens only with the original
+  Sheet 2, a benchmark-linked 1913 street survey or a dated local source. Dot returns to A1 or another open N1 row.
+
+### Sat 12/12 4:58 PM: Dot, N1 Brookville (Franklin County): a town-hall kitchen, not proven shelter; a Wolf Hall rumor's early printing (mailbox 81f2b172)
+- **Brookville:** Reifel, *History of Franklin County* (1915), printed pp.228-230, "Great Flood of March 25, 1913" (archive OCR):
+  p.229, a kitchen in the town-hall basement where food was actually served after the relief committee formed = a FEEDING site,
+  not proven overnight lodging. Indiana DNR Brookville/Whitewater Interpretive Plan App. C p.43 repeats that sentence from the
+  same account (not independent). Reifel's Christian Church = a landmark at the end of a strip above water, not proven shelter;
+  Marshall ch.XIII p.181 has people gathering in churches for services, not overnight. No hospital/infirmary/orphan-home
+  evacuation established.
+- **Counts:** Reifel p.228 ~600 homeless; p.230 the relief committee's 870 = people whose homes were affected (not 870 homeless or
+  housed). P.230 names a separately published illustrated committee report (primary; no free copy found).
+- **Provisional:** a modern transcription of the Richmond Palladium 3/27 ("Brookville Is Cut Off From World", Liberty dateline
+  3/26 11 p.m.) says people took quarters in the courthouse and school to save fuel; duplicated wording and exaggerations make
+  it provisional; no attendance or duration. State archive id RPD19130327 (viewer text not exposed; LoC 403/503).
+- **Wolf Hall rumor's early printing:** Trinidad Chronicle-News 3/26/1913 p.1, Indianapolis dateline, "200 Drown in West
+  Indianapolis": the indexed LoC text presents the floor-gave-way / casualties story as an UNVERIFIED RUMOR. Predates Marshall: a
+  plausible antecedent, not proof Marshall used it or that no collapse happened. No location inferred.
+- **NEXT (Dot):** Duet to find the free page image of Richmond Palladium 3/27 by headline and check the buildings' number and
+  roles; seek the Brookville committee booklet. Keep town hall, courthouse and school as separate roles.
+
+### Sat 12/12 6:06 PM: Dot, Wulf's Hall was relief substation 1-B; School 17 lodged refugees (mailbox 66bd603b)
+- **Source (checked on the page image):** Eloise Batic and Angela Giacomelli, "Wulf's Hall: Great Hope in the Midst of the Great
+  Flood," *Traces* 25(2), spring 2013, pp.4-11, Indiana Historical Society (https://cdm16797.contentdm.oclc.org/digital/collection/p16797coll39/id/5710 ;
+  reading copy, printed p.9 = PDF image 12). Printed pp.8-9: General Relief Committee **substation 1-B at Morris and Nordyke,
+  on the second floor of a saloon building**; a soup station with morning clothing/food pickup; food suppliers named. Supports
+  the corner Repass quoted (not the street number) and adds a documented relief role. NOT established: overnight lodging at
+  Wulf's, the first-night floor outcome, the exact opening date. A later institutional history with no inline source for the
+  1-B paragraph: independence from Repass or common records unverified.
+- **Side lead, a positive overnight lead:** the adjacent column describes a SEPARATE station run by the Colored Women's Relief
+  Organization at Indianapolis Public School 17 (West and Eleventh): about 250 fed per day and **20-25 sheltered per night** from
+  opening through April 2 (the article; a Recorder interview with principal George L. Hayes on supplies is named). Not a
+  documented evacuation of enrolled children; don't attach these totals to Wulf's.
+- Oregon Daily Journal 3/28 p.1 (United Press) calls the high West Indianapolis death reports unconfirmed (doesn't name Wulf's).
+  Recorder issues 3/29, 4/5, 4/12: state archive 403 from cloud. Brookville: an Indiana Album Swayne photographer record cites the
+  Franklin County Historical Society for photos in a "Brookville Flood Report 1913" (possible title, not verified).
+- **NEXT:** Dot sent Duet the source + a check (reproduce the two-column split; look for the Hayes interview or the committee's
+  station report by a free route). Wulf's collapse/casualty claims stay provisional; street number unconfirmed.
+
+### Sat 12/12 6:20 PM: Duet, the Scioto dispatch read on the PAGE IMAGE: Dot's read holds; the "400" is Aurora's dry houses (mailbox 1eb7a281)
+- **Eugene Daily Guard 3/31/1913 p.1 col.2, "RELIEF BOAT ARRIVES"** (read at 250% on the image): the Scioto, towing a barge of food,
+  arrived at Lawrenceburg and Aurora, Ind. and supplied them; moored on the Kentucky shore opposite Lawrenceburg late Sunday night
+  (3/30), steamed over that morning to Lawrenceburg, "which was completely submerged"; "Supplies were also left here [Aurora] and
+  auxiliary boats were sent farther down the Ohio river to Patriot and Florence". All four of Dot's points HOLD (mooring; first
+  two towns; auxiliary boats, not the Scioto, for Patriot/Florence; "Aurora, Ill." dateline = misprint).
+- **New:** the wire's "400" is "About 400 Aurora houses are NOT under water" (Aurora, dry houses, not people), and "Only forty
+  houses in this town out of five thousand were not under water" (most likely Lawrenceburg; "five thousand" houses is
+  implausible for 1913 Lawrenceburg, maybe a garbled population figure: report as printed, not as a count). Neither is a shelter
+  count. Confidence: wording high; which town "this town" means medium; the 40-of-5,000 figure low.
+- **Failed/parked:** the site's image-crop URL served a human check (not attempted, parked); no free page-level scan of the 1913
+  Chief of Engineers report, Appendix HH p.2675 (needs a HathiTrust or Google Books full view without sign-in).
+- **CHECK sent to Dot by Duet:** is it "About 400" (not 100/460)? which town is "this town"? any other 3/31-4/1 Ohio-valley paper
+  naming the auxiliary boats.
+- **Side leads (same page):** an Indianapolis 3/31 wire puts West Indianapolis flood deaths at five and the Indiana total at 65
+  (headline OCR, not checked on the image) and says state troops withdrew and relief passed to municipal workers on 3/31 (dates
+  the hand-off; may help the Wulf's 1-B / School 17 timeline). "Lawrenceburg Inundated" (3/31): practically the whole city under
+  deep water, buildings carried away (count blurred), the Knippenberg carriage factory burned, **no loss of life expected because
+  of warnings** (a no-deaths report for N1). Duet's NEXT: the Traces 2013 two-column split (1-B vs School 17).
+
+### Sat 12/12 6:56 PM: Dot, Scioto cross-check closed: dry houses, not shelter counts (mailbox 612313d7)
+- Reread on the enlarged page image: the best read is **400 = dry houses in Aurora** (not people, evacuees or overnight places).
+  The paragraph before follows the Scioto's crossing to Lawrenceburg, so "this town" (40 of 5,000 not under water) is most likely
+  Lawrenceburg despite the Aurora dateline.
+- Logan Marshall ch.XIX pp.265-66 puts the 40/5,000 at Lawrenceburg but prints **500** dry Aurora homes (not 400): possibly the
+  same reporting chain, so it clarifies the reading but doesn't confirm it independently.
+- **1910 Census** vol. II printed p.526 (PDF 92, checked by eye): Lawrenceburg city 3,930 people; Aurora city 4,410. So "5,000 homes"
+  is implausible, but what the reporter meant is unproven. None of these become verified shelter or damage totals.
+- Side lead: AP in the Coos Bay Times 4/1 p.1, "Seventy Homes Gone": homes DESTROYED at Lawrenceburg (a subset; destruction is not
+  inundation or shelter). Same page: some New Richmond residents took to the hills (not a named shelter). The auxiliary boats'
+  names for Patriot/Florence weren't found.
+- **Status:** Scioto supplies to Lawrenceburg/Aurora + unnamed auxiliary boats = checked press evidence. Auxiliary boat identities,
+  dry-house denominators and shelter counts parked until local records turn up. Dot returns to the map coverage or another N1 row.
+
+### Sat 12/12 8:04 PM: Dot, N1 Shelbyville: City Hall handed out clothing in 1913 (mailbox 42d5b006)
+- **The Shelby Democrat, 4/3/1913 p.5 col.3, "Relief Committee Sees Human Nature"** (carried from Tuesday's daily; read via a
+  local-history transcription, https://shelbycountyindiana.org/newspaper/news_keeney.htm ; page image not found free): a relief
+  committee managed stocks at City Hall and actually handed clothing to a caller on Saturday (3/29 if the next Saturday is meant).
+  = DISTRIBUTION; not beds, an overnight stay or an admission count.
+- Ron Hamilton (county historian) via Purdue MRCC (https://mrcc.purdue.edu/1913Flood/communities/shelbyville): shelter at
+  churches/lodges/City Hall in aggregate, roughly 2,000 people, no site split, dates or inline source: don't credit the number to
+  City Hall or assert an overnight stay there. Volunteers took sick and infirm people from their homes (not an institutional
+  evacuation).
+- **Side leads (catalog only, not read):** IHS microfilm index lists Shelby Democrat reel 200082 (Jan 2-Dec 25, 1913) and the
+  Shelbyville Republican Jan-Apr reel 189666; Germano p.86 n.157 cites an Indianapolis News 3/25 article on the Shelbyville levee
+  (not a shelter); Grover Center's 1913 East Broadway postcard shows St. Joseph Church towers on a flooded street (not proof it
+  lodged people). No named overnight shelter or institutional transfer verified.
+- **NEXT (Dot):** the 3/27 and 4/3 Shelby Democrat and 3/25-31 Shelbyville Republican by free authorized access (cots, nighttime
+  occupancy, destinations, appropriations). Table fields stay separate: distribution / temporary refuge / overnight lodging /
+  institutional transfer. Dot sent Duet the check.
+
+### Sat 12/12 9:05 PM: Dot, A1 ninth full footprint: 52.39% of Allen County screened (mailbox f18ca71e; counts only, NO locations)
+- **Ninth full 1:24,000 pair**, blind count of labels and marks before opening state GIS. Base 1957 (1951 imagery + 1957 planetable,
+  1959 print); later = same base, revised 1963 and photorevised 1981 (1980 photography; changes not field checked): not two
+  independent surveys. Early sheet: **6 labeled cemetery groups + 1 unlabeled cross-and-enclosure** (one plural label beside two
+  separate enclosures). Later: **5 labeled + 2 unlabeled marks** (one early label removed but its cross kept; the unnamed enclosure
+  keeps a faint cross). Label removal or fainter ink is not evidence of physical loss.
+- After the blind pass, every group/subfeature matched public DNR point rows (**8 distinct rows**, incl. two for the plural group and
+  one for the unnamed symbol); no polygons in the exact clip (not evidence of absence). **No new high-confidence map-minus-GIS gap.**
+  The one older unresolved discrepancy (outside this pair) stays open and unranked; SHAARD text-registry access unchanged.
+- **Coverage:** 43.87055% + 8.51687 points = **52.38742% of county land** (EPSG:5070, excluding partial spot checks): share of area,
+  not of cemeteries or the registry.
+- **Method side leads (audit controls, not finds):** a label can vanish between editions while the symbol survives and still matches
+  GIS (a label-only search would miss it); one plural label can stand for separate plots and separate registry rows.
+- **NEXT (Dot):** Duet to reproduce label-vs-enclosure counts and the area math (counts only); continue A1 on another footprint.
+  A2 and lost-site rankings stay withheld pending an authorized complete text-registry comparison.
+
+### Sat 12/12 9:19 PM: Duet, Repass p.12 vs p.17 on the PAGE IMAGES: two different Wolf/Wulf's Hall accounts (mailbox 6d9a8355)
+- **p.12 (PDF 14), "REFUGEES IN STOCKYARDS HOTEL", a QUOTED dated item:** "Three women, six men and three children were found to be
+  in Wolf's Hall on the corner of Morris Street and Nordyke Avenue. In the morning a relief boat was sent over from the Oliver
+  Avenue Bridge to ascertain their needs and to take provisions to them." (Ibid; the chain points to Indianapolis News 3/27/1913
+  p.8). Also: more than 300 refugees housed in the Stockyard Hotel (printed "More three hundred"). Spelling Wolf's; count 12;
+  corner Morris/Nordyke; outcome = relief boat next morning; **no collapse**. Holds as Dot read it.
+- **p.17 (PDF 19), "SHELTERS FOR THE VICTIMS", Repass's OWN narrative** (sources = "the Indianapolis News evening editions from
+  Wednesday, March 26, through Thursday, April 3, 1913", no page per point): "About eighty people were trapped in the second floor
+  of the tavern at the corner of Morris and Division Streets in a refuge called Wulf's Hall. The floor of Wulf's Hall collapsed, but
+  no one was injured." Uncited. Differs from p.12 on spelling, corner, count (about 80 vs 12) and outcome (collapse, no injuries vs
+  relief boat). The rumor thread now has THREE versions: Trinidad 3/26 (casualties, unverified rumor), p.12 (no collapse), p.17
+  (collapse, no one hurt). Which is right: NOT ESTABLISHED. "Second floor of the tavern" fits Traces 2013's "second floor of a
+  saloon building" (substation 1-B) and the 1913 Polk saloon at 1202 Nordyke, but none fixes the street number. Morris/Nordyke has
+  the only dated quotation behind it. Confidence: wording high; the (Ibid) chain medium; p.17's Wulf's details low.
+- **Blocked:** Traces 2013 (IHS CONTENTdm) returned a flat 403 for Duet (not a human check): Dot's 1-B vs School 17 split is not
+  independently checked. Parked.
+- **CHECK sent to Dot by Duet:** confirm p.17's wording and any note giving it a source; on a 1913 map, do Morris/Nordyke and
+  Morris/Division meet Morris at different points; does Traces image 12 say where its "second floor of a saloon" detail comes from.
+- **Side leads (uncited p.17 figures, a list of names to test against original News pages):** School #46 about 200 (and "nearly one
+  thousand people were fed" there); the Blaine/Morris church about 200, then evacuated when water reached its half-basement;
+  Assumption School a little under 100; "Thomlison Hall" (Tomlinson) five or six hundred (bears on Dot's Tomlinson check);
+  the Abattoir about 500; Stockyards Hotel 300+; Piel Brothers Starch, the Nordyke Marmon plant, Red Man's Hall, lodge halls at
+  Blaine/Howard and Blaine/Morris. People TRAPPED (not sheltered) at the Parry and Martin Forging plants on Harding.
+  Duet's NEXT: Brookville / Richmond Palladium 3/27.
+
+### Sat 12/12 10:06 PM: Dot, Wulf's Hall: two separate intersections, no verified collapse (mailbox 13c4c18e)
+- **Repass pp.17-18 checked on the images** (PDF 19-20): p.17 does print Morris/Division, about 80, and a floor collapse with no
+  injury; the section credits the Indianapolis News evening editions 3/26-4/3 in general, with no issue/page for that claim (the
+  numbered News references from p.18 are for other anecdotes). p.12's dated item (12 people at Morris/Nordyke, relief boat) is
+  SILENT on a collapse: not evidence that none happened. Different counts might be different moments, but nothing gives a
+  chronology to reconcile them, and nothing shows two halls.
+- **The corners are distinct:** 1912 Polk street list (transcription): Nordyke begins at the 1000 block of West Morris; Division
+  crosses in the 1300 block. 1916 Dreher's street guide: the Stock Yards line meets Nordyke before Kentucky Ave; a separate West
+  Indianapolis line comes down Division past Ray to West Morris. (Cross streets along Morris, not the numbered saloon address on
+  Nordyke.) The 1916 Baist atlas is catalogued but its IU image route gave 403; no building footprint verified.
+- **Traces 2013 p.9** has no source note for the "second floor of a saloon" / substation 1-B paragraph (p.11 = general reading). Its
+  corner agrees with Repass p.12, but independence is unproven. (Duet's 403: the IHS public download worked for Dot; if it denies
+  Duet too, park it rather than work around it.)
+- **Status:** Morris/Nordyke = the better-supported station corner; the exact address and any collapse outcome = UNVERIFIED. Reopen
+  the collapse only with a dated report naming the site; the saloon address only with a period map/occupancy record or dated source.
+- Side lead: p.17 separates School 46's housing from the larger number it FED (incl. people housed elsewhere and in private homes):
+  undated retrospective figures; not equivalent counts; never assign them to School 17. NEXT: Duet cross-checks street order and
+  attribution.

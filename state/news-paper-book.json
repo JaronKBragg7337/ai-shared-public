@@ -1548,11 +1548,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-10",
-          "mark_close": 81.55000305175781,
-          "spy_mark_close": 703.5,
-          "pnl": 1.72,
-          "spy_pnl": -17.04
+          "mark_date": "2026-12-11",
+          "mark_close": 81.77999877929688,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 3.14,
+          "spy_pnl": -15.81
         }
       ]
     },
@@ -2239,7 +2239,7 @@
           "size_pct": 8,
           "story": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
           "reason": "Permitting approval for new projects in Mexico could increase regional supply and cap prices.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-04",
           "decision_at": "2026-12-04T09:05:57-05:00",
           "entry_not_before": "2026-12-04",
@@ -2247,11 +2247,12 @@
           "entry_close": 62.90999984741211,
           "spy_entry_close": 728.0800170898438,
           "due_date": "2026-12-11",
-          "mark_date": "2026-12-10",
-          "mark_close": 61.790000915527344,
-          "spy_mark_close": 703.5,
-          "pnl": 14.24,
-          "spy_pnl": -27.01
+          "mark_date": "2026-12-11",
+          "mark_close": 58.81999969482422,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 52.01,
+          "spy_pnl": -25.04,
+          "result": "win"
         },
         {
           "etf": "TLT",
@@ -2343,11 +2344,11 @@
           "entry_close": 644.1599731445312,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-10",
-          "mark_close": 632.5999755859375,
-          "spy_mark_close": 703.5,
-          "pnl": 8.97,
-          "spy_pnl": -12.23
+          "mark_date": "2026-12-11",
+          "mark_close": 640.5700073242188,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 2.79,
+          "spy_pnl": -10.99
         },
         {
           "etf": "XLE",
@@ -2364,11 +2365,11 @@
           "entry_close": 62.4900016784668,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-10",
-          "mark_close": 61.790000915527344,
-          "spy_mark_close": 703.5,
-          "pnl": 3.36,
-          "spy_pnl": -7.34
+          "mark_date": "2026-12-11",
+          "mark_close": 58.81999969482422,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 17.62,
+          "spy_pnl": -6.59
         },
         {
           "etf": "GLD",
@@ -2385,11 +2386,11 @@
           "entry_close": 346.3800048828125,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-10",
-          "mark_close": 338.1400146484375,
-          "spy_mark_close": 703.5,
-          "pnl": -4.76,
-          "spy_pnl": -4.89
+          "mark_date": "2026-12-11",
+          "mark_close": 340.7900085449219,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": -3.23,
+          "spy_pnl": -4.4
         }
       ]
     },
@@ -2631,11 +2632,11 @@
           "entry_close": 62.65999984741211,
           "spy_entry_close": 724.3599853515625,
           "due_date": "2026-12-15",
-          "mark_date": "2026-12-10",
-          "mark_close": 61.790000915527344,
-          "spy_mark_close": 703.5,
-          "pnl": 11.11,
-          "spy_pnl": -23.04
+          "mark_date": "2026-12-11",
+          "mark_close": 58.81999969482422,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 49.03,
+          "spy_pnl": -21.06
         }
       ]
     },
@@ -2701,11 +2702,11 @@
           "entry_close": 653.6900024414062,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-10",
-          "mark_close": 632.5999755859375,
-          "spy_mark_close": 703.5,
-          "pnl": 25.81,
-          "spy_pnl": -23.46
+          "mark_date": "2026-12-11",
+          "mark_close": 640.5700073242188,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 16.06,
+          "spy_pnl": -21.48
         },
         {
           "etf": "TLT",
@@ -2722,11 +2723,11 @@
           "entry_close": 81.06999969482422,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-10",
-          "mark_close": 81.55000305175781,
-          "spy_mark_close": 703.5,
-          "pnl": 2.96,
-          "spy_pnl": -14.66
+          "mark_date": "2026-12-11",
+          "mark_close": 81.77999877929688,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 4.38,
+          "spy_pnl": -13.43
         }
       ]
     },
@@ -2792,11 +2793,11 @@
           "entry_close": 338.1400146484375,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-10",
-          "mark_close": 338.1400146484375,
-          "spy_mark_close": 703.5,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-11",
+          "mark_close": 340.7900085449219,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 3.92,
+          "spy_pnl": 1.27
         },
         {
           "etf": "USO",
@@ -2813,11 +2814,11 @@
           "entry_close": 136.3300018310547,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-10",
-          "mark_close": 136.3300018310547,
-          "spy_mark_close": 703.5,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-11",
+          "mark_close": 128.8699951171875,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": -27.36,
+          "spy_pnl": 1.27
         },
         {
           "etf": "TLT",
@@ -2834,11 +2835,11 @@
           "entry_close": 81.55000305175781,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-10",
-          "mark_close": 81.55000305175781,
-          "spy_mark_close": 703.5,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-11",
+          "mark_close": 81.77999877929688,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": -1.41,
+          "spy_pnl": 1.27
         }
       ]
     },
@@ -2896,10 +2897,19 @@
           "size_pct": 7,
           "story": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
           "reason": "Falling oil prices directly impact energy sector ETFs like XLE, especially with geopolitical tensions easing.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-11",
           "decision_at": "2026-12-11T09:05:57-05:00",
-          "entry_not_before": "2026-12-11"
+          "entry_not_before": "2026-12-11",
+          "entry_date": "2026-12-11",
+          "entry_close": 58.81999969482422,
+          "spy_entry_close": 705.2899780273438,
+          "due_date": "2026-12-18",
+          "mark_date": "2026-12-11",
+          "mark_close": 58.81999969482422,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "QQQ",
@@ -2908,10 +2918,19 @@
           "size_pct": 5,
           "story": "The U.S. Federal Reserve raised interest rates and signaled that further increases may be likely",
           "reason": "Higher interest rates typically cool tech growth stocks in QQQ by increasing borrowing costs and discounting future earnings.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-11",
           "decision_at": "2026-12-11T09:05:57-05:00",
-          "entry_not_before": "2026-12-11"
+          "entry_not_before": "2026-12-11",
+          "entry_date": "2026-12-11",
+          "entry_close": 640.5700073242188,
+          "spy_entry_close": 705.2899780273438,
+          "due_date": "2026-12-18",
+          "mark_date": "2026-12-11",
+          "mark_close": 640.5700073242188,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "GLD",
@@ -2920,10 +2939,104 @@
           "size_pct": 3,
           "story": "Putin touts nuclear arsenal during marathon year-end press conference",
           "reason": "Escalating rhetoric about nuclear arsenals often drives investors toward safe-haven assets like gold.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-11",
           "decision_at": "2026-12-11T09:05:57-05:00",
-          "entry_not_before": "2026-12-11"
+          "entry_not_before": "2026-12-11",
+          "entry_date": "2026-12-11",
+          "entry_close": 340.7900085449219,
+          "spy_entry_close": 705.2899780273438,
+          "due_date": "2026-12-18",
+          "mark_date": "2026-12-11",
+          "mark_close": 340.7900085449219,
+          "spy_mark_close": 705.2899780273438,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "at": "2026-12-12T09:05:55-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-12-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-11",
+            "close": 705.2899780273438
+          },
+          "QQQ": {
+            "date": "2026-12-11",
+            "close": 640.5700073242188
+          },
+          "XLE": {
+            "date": "2026-12-11",
+            "close": 58.81999969482422
+          },
+          "USO": {
+            "date": "2026-12-11",
+            "close": 128.8699951171875
+          },
+          "GLD": {
+            "date": "2026-12-11",
+            "close": 340.7900085449219
+          },
+          "ITA": {
+            "date": "2026-12-11",
+            "close": 73.33999633789062
+          },
+          "TLT": {
+            "date": "2026-12-11",
+            "close": 81.77999877929688
+          },
+          "UUP": {
+            "date": "2026-12-11",
+            "close": 30.170000076293945
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "UUP",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "reason": "A confirmed ceasefire reduces the immediate risk of escalation in Europe, which typically weakens the dollar against safe-haven currencies like the Euro.",
+          "status": "pending",
+          "decision_date": "2026-12-12",
+          "decision_at": "2026-12-12T09:05:55-05:00",
+          "entry_not_before": "2026-12-12"
+        },
+        {
+          "etf": "XLE",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 6,
+          "story": "Powerful explosions struck an industrial area in Belgrade that includes a chemical compound and explosives factory",
+          "reason": "A major blast at a Serbian explosives facility disrupts regional supply chains and creates immediate safety concerns for oil infrastructure nearby.",
+          "status": "pending",
+          "decision_date": "2026-12-12",
+          "decision_at": "2026-12-12T09:05:55-05:00",
+          "entry_not_before": "2026-12-12"
+        },
+        {
+          "etf": "TLT",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "The U.S. Senate passed a stopgap funding bill to avert a weekend government shutdown and sent it to President Donald Trump",
+          "reason": "Avoiding a government shutdown removes the risk of fiscal uncertainty and potential market volatility that often drives investors toward bonds.",
+          "status": "pending",
+          "decision_date": "2026-12-12",
+          "decision_at": "2026-12-12T09:05:55-05:00",
+          "entry_not_before": "2026-12-12"
         }
       ]
     }

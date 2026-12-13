@@ -149,3 +149,8 @@ Spark: a 5-minute animated X video (@TrinityAshcroft, 12/3) walking a man throug
 - Format: two characters walk through an idea from step 0 up, each step its own place; an on-screen line marks where the established ends and theory or what-if begins (ESTABLISHED / THEORY / WHAT-IF).
 - Fits channels 11 Space Now, 12 How It's Made, 13 AI Explained, 16 Inventions That Almost Were and 21 Myths vs Records. First candidates: "Shapes in 4D" (the exotic 4-sphere claim of 12/5, labeled unreviewed), "How time slows down" (GPS clocks really gain about 38 microseconds a day), "What if Tesla had kept his funding" (pairs with The Worlds We Never Built).
 - After the Netlify contest (Mon 12/7). Our own characters and look, never a copy of that video.
+
+## Episode in production 12/12/2026 (Jaron 4:48 PM): "Touch", made by GPT-6.3 Astra
+A person in today's world touches something, and the whole scene goes back in time around it (his superpower: whatever you
+touch, you see everything it has ever seen). Astra picks the place, object and era; realistic pre-rendered look (Unreal 5.8 or
+Blender), not Three.js; 16:9 + vertical, 61 s+. Record: projects/heartbeat-tv/astra-touch-episode/README.md.
