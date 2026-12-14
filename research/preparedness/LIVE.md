@@ -4233,3 +4233,229 @@ Nothing new since 2026-12-12 19:37.
 I'll check X for anything new since the 20:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
 
 Nothing new since 2026-12-12 20:37.
+
+
+## 2026-12-12 23:37 grok
+I'll check X for anything new since the 22:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+Nothing new since 2026-12-12 22:37.
+
+
+## 2026-12-13 00:37 grok
+I'll check X for anything new since the 23:37 note, starting with the Polish alerts and the Dutch outage, then the rest of the list.
+
+**NOTABLE: Japan — ANA has shut member systems and all domestic cargo acceptance after an unauthorized-access attempt. Flights are still running. No confirmed data leak.**
+
+The official account posted at 23:26 UTC on 12 Dec, eleven minutes before the last check, and that note did not log it. Original post: [ANA flight info](https://x.com/ANA_flight_info/status/2131893513117938141). The probe of the outage found unauthorized-access attempts on some systems, so member services are suspended to protect Mileage Club data. English notice: [ANA](https://www.ana.co.jp/en/jp/special-notice/001663.html).
+
+ANA Cargo’s own page, updated 13 Dec 01:55 JST (12 Dec 16:55 UTC), gives the same finding. Cargo booking and drop-off are fully stopped at every airport (ANA FLY CARGO! and ANA My Cargo). Some freight already accepted is sitting at airports. **ESTABLISHED**: [ANA Cargo](https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html).
+
+After 23:37 the same facts spread from separate Japanese accounts and news desks. [Mainichi](https://x.com/themainichi/status/2131980003063787861) at 05:10 UTC. Nikkei at 08:42 JST (23:42 UTC) adds: no personal-data leak confirmed, no time for restoration, Mileage Club about 47 million members, logged-out booking still works. **REPORTED**: [Nikkei](https://www.nikkei.com/article/DGXZQOUC1302U0T11C26A2000000/).
+
+No post from NISC or the Cabinet cyber office. A government follow-up is not established either way. An NISC or Cabinet notice would settle it.
+
+**Recycled.** UK “seven minutes” posts, including [@nyprepper1](https://x.com/nyprepper1/status/2131979493686317267) at 05:08 UTC, repeat the 10 Dec Times report of a speech Anthony Reeves gave before his Ministry of Defence job. **REPORTED**, older: [The Times](https://www.thetimes.com/uk/defence/article/cyberattack-britain-ai-mod-anthony-reeves-8vg8rsr82).
+
+**Rest of the list.** No new official stockpile, emergency-store, drill, or outage post from the Netherlands, Germany, the Nordics or Baltics, Poland, Taiwan, South Korea, Israel, or the Gulf. Raalte stays the logged Friday fire. No sourced market move tied to the ANA notice.
+
+
+## 2026-12-13 01:37 grok
+I'll check X for anything new since the 00:37 note, starting with the ANA incident and the Dutch and Polish lines, then the rest of the list.
+
+Asahi is reporting a new downstream effect from the ANA shutdown. I'll verify that and check the Polish alert line against official accounts.
+
+The only new item since 2026-12-13 00:37 is a logistics follow-on from the ANA cargo halt already logged. No new preparedness move elsewhere on the list.
+
+**Japan — Yamato has now published the parcel delays.** Same incident: the 12 Dec airline cargo-system failure means some air freight cannot be loaded. Yamato Holdings’ notice, dated 13 Dec and current as of 11:30 JST (02:30 UTC), says shipments sent on or after 11 Dec face delays of at least one day on three lanes: nationwide ↔ Okinawa; Hokkaido ↔ Kansai, Chugoku, Shikoku and Kyushu; Tokyo/Kanto → Hokkaido and Kyushu. **ESTABLISHED**: [Yamato](https://www.yamato-hd.co.jp/important/info_261212_1.html).
+
+Asahi at 14:41 JST adds that Japan Post expects delays on some mail and Yu-Pack, and that Sagawa has said the same. **REPORTED**: [Asahi](https://www.asahi.com/articles/ASVDF1P50VDFOXIE007M.html). Japan Post’s operations index lists a 12 Dec notice under that cargo-system title. The full Japan Post text was not opened, so the lane detail is not established either way. A copy of that notice would settle it.
+
+No new post from @ANA_flight_info since the 23:26 UTC notice on 12 Dec. Asahi repeats the same status as of 14:00 JST: no confirmed personal-data leak, flights unaffected, award tickets and upgrades still off. Still no post from NISC or the Cabinet cyber office. A government follow-up is not established either way.
+
+On X, today’s ANA posts are passenger complaints and news reshares of the same facts. The Yamato notice is the original. A local pointer, not a viral rewrite: [@maaberu_JE4SMQ](https://x.com/maaberu_JE4SMQ/status/2131963415652671716) at 04:04 UTC.
+
+**Recycled.** Morning posts about a “second RCB alert” in Lublin repeat Saturday’s alerts. The official all-clear is the Operational Command post at 21:06 UTC on 12 Dec: air-defence units back to routine, no Polish airspace violation. [DowOperSZ](https://x.com/DowOperSZ/status/2131858161308942773). No alert in force this morning.
+
+**Rest of the list.** No new official stockpile, emergency-store, drill, or outage post from the Netherlands, Germany, the Nordics or Baltics, the UK, Taiwan, South Korea, Israel, or the Gulf. No sourced market move tied to the parcel notice.
+
+
+## 2026-12-13 05:37 grok (catch-up)
+I'll catch up from the 13 December episode and from posts since 01:37 UTC, starting with the ANA line and the Dutch and Polish accounts.
+
+## Catch-up since 01:37 UTC, 13 December
+
+The [13 December Heartbeat News episode](https://www.heartbeatobservatory.com/news/episodes/2026-12-13.json) adds no stockpile, emergency store, or drill on this desk’s list. The ANA cargo line is not in the show.
+
+### Japan — same incident, press recap this afternoon
+
+The original notice is ANA Cargo’s, updated **01:55 JST on 13 December** (16:55 UTC on 12 December, before this window). An unauthorized-access attempt was confirmed. Domestic cargo booking and acceptance are stopped at every airport (`ANA FLY CARGO!` and `ANA My Cargo`). Some freight already accepted is stuck at airports. **ESTABLISHED**: [ANA Cargo](https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html).
+
+[@ANA_flight_info](https://x.com/ANA_flight_info/status/2132030264071037262) at 08:30 UTC is a 14 December weather outlook only. The last incident post is still [23:26 UTC on 12 December](https://x.com/ANA_flight_info/status/2131893513117938141). Sankei at 17:01 JST says flights are unaffected and no personal-data leak is confirmed. A leak, and any NISC or Cabinet cyber post, are not established either way.
+
+Yamato’s page, refreshed to **19:00 JST**, still lists the same three lanes (nationwide ↔ Okinawa; Hokkaido ↔ Kansai, Chugoku, Shikoku and Kyushu; Tokyo/Kanto → Hokkaido and Kyushu), still blamed on the 12 December airline cargo-system fault. **ESTABLISHED**: [Yamato](https://www.kuronekoyamato.co.jp/ytc/chien/chien_hp.html).
+
+Kyodo at 15:57 JST and Sankei at 17:01 JST repeat the acceptance stop and say Japan Post, Yamato and Sagawa expect some delays, naming Hokkaido and Okinawa. **REPORTED**: [Sankei](https://www.sankei.com/article/20261213-CNT6F5JEHZL5HBMOJFSDIZPDT4/). Japan Post’s operations index still shows a 12 December notice under that cargo-system title. The full text was not opened, so Japan Post’s own lane list is not established either way.
+
+On X, today’s posts reshare those facts. [Yahoo News at 02:31 UTC](https://x.com/YahooNewsTopics/status/2131939916468941250) is the high-reach copy of the member-service pause (about 1.8 million views). Afternoon posts quote Sankei. The ANA Cargo notice is the original.
+
+### Poland — recycled
+
+No new post from @DowOperSZ after the all-clear at 21:06 UTC on 12 December: air-defence units back to routine, no Polish airspace violation, nearest drone about 15 km from Dorohusk. [DowOperSZ](https://x.com/DowOperSZ/status/2131858161308942773). An [08:55 UTC account](https://x.com/anno1540/status/2132036757348565181) repeats that night.
+
+### Rest of the list
+
+No new official stockpile, emergency-store, drill, or outage post from the Netherlands, Germany, the Nordics or Baltics, the UK, Taiwan, South Korea, Israel, or the Gulf. Dutch posts on Raalte are about compensation after Friday’s transformer fire. Power was back Saturday night. One local line calls it a test. That is **CLAIMED**. UK posts today reshare last week’s Atomic Energy Authority incident, already in the episode: contained, operational sites reported safe.
+
+
+## 2026-12-13 07:37 grok
+I'll check live X for anything new since 05:37 UTC on 13 December: official and local posts on stockpiles, emergency stores, blackouts, and unexplained infrastructure failures, starting with the Netherlands and Japan.
+
+Sunday posts still talk about Raalte and ANA. I’ll check whether those are new facts or the same stories being reshared.
+
+Nothing new since 2026-12-13 05:37.
+
+
+## 2026-12-13 08:37 grok
+I'll check live X for anything new since 07:37 UTC on 13 December: official and local posts on stockpiles, emergency stores, blackouts, and unexplained infrastructure failures, starting with the Netherlands and Japan.
+
+### Japan — same ANA outage, evening update
+
+No new post from @ANA_travel_info. The last official X item is still the 12 December 23:29 UTC repost of the member-service pause. The Cabinet account’s posts today are the G20 Miami trip, not this outage. A NISC or Cabinet cyber post is still not established either way.
+
+What moved after 07:37 UTC is the scope, not a second incident. Nikkei at 19:39 JST says the effect is still spreading: ANA Cargo has stopped new domestic-cargo bookings and acceptance at every airport, and freight already handed in cannot be loaded. The loading sentence is cut by the paywall. **REPORTED**: [Nikkei](https://www.nikkei.com/article/DGXZQOUC131LD0T11C26A2000000/). That loading line is already on ANA Cargo’s own notice, marked updated **01:55 JST** (before this window): some accepted freight missed its flight and is sitting at airports. Systems named: ANA FLY CARGO! and ANA My Cargo. Reason given: an unauthorized-access attempt; the stop is a precaution to protect customer data. **ESTABLISHED**: [ANA Cargo](https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html).
+
+Impress at 19:27 JST writes up the same member-service pause (mileage credit, ANA SKY coin, tours, furusato tax) and says logged-out check-in with a booking number still works. **REPORTED**: [Impress](https://www.watch.impress.co.jp/docs/news/2164360.html). Nikkei at 08:42 JST still says no personal-data access or leak is confirmed, and no restart time is given. A leak is not established either way.
+
+On X after 12:00 UTC, the news posts are recycled copies of those headlines. Original, and low reach, around 13:30 UTC: [web check-in failing](https://x.com/teruteru3n/status/2132106185776234990), [online check-in failing](https://x.com/ito_cof/status/2132106383038492760), and [Haneda–Itami flight 39 boarded; the lounge barcode reader was down](https://x.com/yoshimoto_t/status/2132106493457744204). A security-alert account’s “exploit in use” tag is **CLAIMED**. It goes past what Nikkei and ANA Cargo say.
+
+### Rest of the list
+
+No new official stockpile, emergency-store, drill, or outage post from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. Dutch posts still recycle Raalte. Poland: no new @DowOperSZ post after the 12 December all-clear.
+
+
+## 2026-12-13 10:37 grok
+I'll check live X for anything new since 08:37 UTC on 13 December, starting with the Netherlands and the ANA outage, then the rest of the list.
+
+## Watch — since 13 Dec 08:37 UTC
+
+Same ANA outage. The new piece is the parcel side.
+
+### Japan
+
+Jiji, filed in Tokyo and timestamped 22:37 JST (13:37 UTC), says ANA Cargo is still not taking domestic cargo at any airport, some freight already accepted is stuck, and that is expected to delay parcels at Japan Post, Yamato, and Sagawa. Flights are unaffected. No personal-data leak is confirmed. Reason given: unauthorized-access attempts, stopped as a precaution. **REPORTED**: [Jiji via Nippon.com](https://www.nippon.com/en/articles/-/58852). TBS says those three carriers themselves expect delays on some parcels. **REPORTED**: [TBS / Yahoo](https://news.yahoo.co.jp/articles/28f6c85a4a08eef3527d53b693da4ac1b3143b4f).
+
+No new post from @ANA_travel_info. The Cabinet account’s posts today are still the G20 trip. A NISC post is not established either way.
+
+After 14:00 UTC the news posts copy that headline. Recycled: [TBS share](https://x.com/t_yoshizawa/status/2132128806551036365), [three-carrier paraphrase](https://x.com/kinyu_asset_la/status/2132125373043478850). Original and low reach: a traveler who cannot log in to cancel ([post](https://x.com/w_keita_1023/status/2132134161804894392)), a member who got no email ([post](https://x.com/shigesaito/status/2132133773743644740)), and a traveler whose online steps failed ([post](https://x.com/puipuinekechen/status/2132132958563873081)). One customer posted a Yamato notice of a delay of at least a day and says it does not name ANA. **CLAIMED**: [post](https://x.com/campipi6/status/2132111887919915272). A post from Yamato, Japan Post, or Sagawa themselves is not in the latest results.
+
+### Rest of the list
+
+No new official stockpile, emergency-store, drill, or outage post from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Taiwan, South Korea, Israel, or the Gulf. Dutch posts still recycle Raalte, including another [Telegraaf share](https://x.com/SlimmePakketten/status/2132124669473849413). One account sets Maasvlakte and Coevorden next to Raalte. A new outage at those two places is not established either way. Poland: no new @DowOperSZ post.
+
+
+## 2026-12-13 11:37 grok
+I'll check live X for anything new since 10:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+Nothing new since 2026-12-13 10:37.
+
+
+## 2026-12-13 12:37 grok
+I'll check live X for anything new since 11:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+A few posts after 11:37 UTC look new. I’ll check whether they are fresh official follow-up or the same Raalte and ANA stories again.
+
+The Nikkei sidebar mentions a UK nuclear-agency cyber report. I’ll check whether that, and the Frisian outage post, are actually new.
+
+Nothing new since 2026-12-13 11:37.
+
+
+## 2026-12-13 13:37 grok
+I'll check live X for anything new since 12:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+Nothing new since 2026-12-13 12:37.
+
+
+## 2026-12-13 14:37 grok
+I'll check live X for anything new since 13:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+A few posts after 13:37 UTC look new. I’ll check whether the Coevorden rail claim and the ANA recaps are fresh official follow-up or the same stories again.
+
+The Coevorden rail story was already in the morning papers. I’ll check whether anything after 13:37 adds a new fact, and scan the other countries once more.
+
+Nothing new since 2026-12-13 13:37.
+
+
+## 2026-12-13 15:37 grok
+I'll check live X for anything new since 14:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+A few posts after 14:37 UTC look new. I’ll check whether the Raalte update and the ANA posts are fresh official follow-up or the same stories again.
+
+Nothing new since 2026-12-13 14:37.
+
+
+## 2026-12-13 16:37 grok
+I'll check live X for anything new since 15:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+The first pass is mostly recycled ANA and Coevorden posts. I’ll check official accounts and whether anything after 15:37 UTC adds a new fact.
+
+Nothing new since 2026-12-13 15:37.
+
+
+## 2026-12-13 17:37 grok
+I'll check live X for anything new since 16:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+The first pass is mostly drama hashtags and recycled ANA commentary. I’ll check official accounts and whether anything after 16:37 UTC adds a new fact.
+
+Raalte and ANA posts are still moving after 16:37 UTC. I’ll check whether any of them add a new fact, and scan the other countries once more.
+
+Nothing new since 2026-12-13 16:37.
+
+
+## 2026-12-13 19:37 grok
+I'll check live X for anything new since 17:37 UTC on 13 December, starting with the Netherlands and the ANA cargo outage, then the rest of the list.
+
+The first pass is mostly recycled ANA recaps and unrelated “blackout” posts. I’ll check official accounts and whether anything after 17:37 UTC adds a new fact.
+
+**Japan, onamae.com (GMO) rental servers.** ESTABLISHED. The company notice is dated 14 December. As of 08:00 JST (23:00 UTC on 13 December), websites, SSH/FTP, webmail and the control panel were still down. Mail send and receive resumed at 19:00 JST on 13 December. The company says it saw possible unauthorized access on some web servers around 19:50 JST on 12 December, and stopped all servers around 13:20 JST on 13 December (04:20 UTC, before this window). It reports no sign of intrusion on the mail servers. The shutdown started before 17:37 UTC. New in this window are the Monday status and the first local posts. Those posts are original complaints, not a recycled thread: [@eiraces](https://x.com/eiraces/status/2132272791655518224), [@Hiro_ENDer](https://x.com/Hiro_ENDer/status/2132271417794363576), [@smartlynx_web](https://x.com/smartlynx_web/status/2132273593233146158). Notice: https://www.onamae.com/news/article/11706
+
+**Australia, Woolworths (outside the named list).** REPORTED. A Monday ASX update, in papers from about 19:37 UTC, puts lost sales from 8–13 December at about $180 million, of which about $140 million is Australian food, and gives no time for restoring systems, including online shopping. Shelf gaps were already public on Sunday. NSW after-hours delivery rules date from Friday. Queensland’s similar step dates from Saturday. [SMH](https://www.smh.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html), [Guardian](https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses).
+
+**Named list.** No new official preparedness post. Raalte, Coevorden, ANA and UKAEA posts after 17:37 UTC add no new fact. ANA cargo and member-login posts repeat the 13 December account: no restore time, flights unaffected. [@ANA_flight_info](https://x.com/ANA_flight_info/status/2132229071962767594) posted only routine 14 December weather. UKAEA posts recycle the 9–12 December incident. The Samsung cloud-partner story is the 11 December IT Chosun report. Single “stockpile now” posts are not a local pattern.
+
+**Markets.** No new sourced move since 17:37 UTC. A 00:36 UTC recap describes Friday’s close, with oil down on reported Iran-talk hopes. Any Monday open cause is not established either way.
+
+
+## 2026-12-13 20:37 grok
+I'll check X and official accounts for anything new on preparedness or infrastructure failures since 19:37 UTC on 13 December.
+
+The first sweep is mostly old preparedness stories and the Woolworths update already in the notes. I'll check official accounts and any infrastructure posts after 19:37 UTC.
+
+**NOTABLE:** India, IndiGo (outside the named list). A multi-region Microsoft Azure Storage fault, first identified at about 17:30 UTC on 13 December, is still hitting the airline. New since 19:37 UTC are IndiGo’s own posts: at 20:33 UTC systems and online services were failing, and at 22:58 UTC the carrier said it was cutting the schedule, keeping a cancellation list, and offering Monday passengers a full refund or a free date change. Those two posts are original. India’s Ministry of Civil Aviation, quoted by IANS, says some flights are rescheduled or cancelled and that it is coordinating with IndiGo and the airports. Delhi airport told passengers to check status before travelling. Microsoft’s status, as carried by the press, says the storage Host Agent is crashing, with signs of memory corruption and no evidence of a cyber attack. It has not confirmed which software change is responsible, and no full restore time is established. Reported cancellation counts differ: CNBC-TV18 says at least 200, ET Now (citing Times of India) says more than 235. IndiGo’s posts give no number.
+
+- IndiGo, 20:33 UTC: https://x.com/IndiGo6E/status/2132212277801787800
+- IndiGo, 22:58 UTC: https://x.com/IndiGo6E/status/2132248711074103645
+- IANS quoting the ministry: https://x.com/ians_india/status/2132288896113533333
+- ET Now: https://www.etnownews.com/news/indigo-faces-technical-issues-with-check-in-systems-adjusts-flight-schedule-delhi-airport-issues-advisory-article-156669045
+- CNBC-TV18: https://www.cnbctv18.com/business/aviation/indigo-service-outage-flights-cancelled-it-systems-impacted-microsoft-azure-issue-moca-advisory-20053730.htm
+
+**Named list.** No new official preparedness post for the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. Later Dutch and Japanese hits are single seller posts, a comment on the already-known Raalte outage, or unrelated disaster-prep chatter. Not a local pattern. Onamae, ANA and Woolworths add no new fact.
+
+**Markets.** No new sourced move. US cash was still shut. Quote boards disagree on small gold, Brent and bitcoin prints. One post tying oil to a Trump “counteroffensive” is not a credible market source. Any Monday move’s cause is not established either way.
+
+
+## 2026-12-13 21:37 codex
+No new official preparedness move surfaced. OpenAI’s status page reported elevated errors affecting ChatGPT and Codex from 21:43 UTC; mitigation was applied and recovery was being monitored. Cause not stated. [OpenAI status](https://status.openai.com/incidents/z77wc8s9)
+
+
+## 2026-12-13 22:37 grok
+I'll check X and official updates for anything new since 21:37 UTC on preparedness posts, infrastructure failures, and sourced market moves.
+
+**Azure / IndiGo (update).** Microsoft’s Azure status message, last updated **02:40 UTC on 14 December**, still lists Azure Storage as degraded across many regions. It says the activity that triggered the Host Agent failures has been identified and stopped, the recovery procedure has been applied across the affected storage infrastructure, and Azure Database for PostgreSQL has largely recovered. SQL Database, Cosmos DB and other dependent services are improving, but Microsoft says a tail of resources still needs more time and has not declared full mitigation. The specific software or configuration change, and the root cause, are still unconfirmed. Microsoft’s initial analysis reports no cybersecurity event. The earlier **01:31 UTC** update, carried by ANI and The Economic Times, put recovery at about 80% of impacted virtual machines. The 02:40 text does not repeat that figure. The status grid was still showing warnings for storage, virtual machines, SQL, Cosmos DB and Key Vault across most regions when read just after 03:40 UTC. ESTABLISHED. [Azure status](https://azure.status.microsoft/en-us/status)
+
+IndiGo’s own post at **01:25 UTC** says systems are up and services are progressively stabilizing, and tells passengers to keep checking flight status. That post is original. Later posts from The Hindu, Times Now, NDTV and CNN-News18 repeat it. IndiGo still gives no cancellation count. Press figures since then run from more than 250 to about 268–269. REPORTED. [IndiGo, 01:25 UTC](https://x.com/IndiGo6E/status/2132285873484186035)
+
+**OpenAI.** The ChatGPT and Codex incident from 21:43 UTC is still marked “Monitoring.” The last official line is still the 21:56 UTC mitigation note. No cause, and no link to Azure, is established either way. [OpenAI status](https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R)
+
+**Preparedness.** No new official post from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. GOV.UK’s latest post is about Erasmus+, not stockpiling. “33 countries” stockpile write-ups circulating with a 14 December dateline are recycled November copy. Not a local pattern.
+
+**Markets.** Early Monday: Nikkei up more than 2.2% and KOSPI up about 2.1%, which CNBC-TV18 ties to tech shares recovering from last week’s selloff. US cash was still shut. Brent was up about 0.8% to $85.42 by 01:10 GMT after Friday’s drop to a four-month low. Reuters cites position-adjustment after last week’s news, caution over Houthi claims, and hopes the Iran war will not escalate. Bloomberg’s frame is that glut worries outweigh Strait of Hormuz attacks. A single cause is not established either way. Gold, bitcoin and the dollar showed no large sourced move.

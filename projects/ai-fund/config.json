@@ -98,7 +98,7 @@
     "max_calls_per_day": 24,
     "max_changes_per_hour": 3,
     "fallback": "codex-luna",
-    "skip_unchanged": false
+    "skip_unchanged": true
   },
   "fund_halt_reset": false
 }

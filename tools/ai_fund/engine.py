@@ -207,9 +207,11 @@ def signal(name, view, d, book, cfg):
         t = {"SPY": 1.0} if on else {"IEF": 0.5, "GLD": 0.5}
         return None if (not first and t == book.get("targets")) else t
     if name == "dipbuy":
-        cur = dict(book.get("targets") or {})
+        # 12/13 weekly change 3: idle cash waits in BIL (T-bills) through the paper broker instead of 0% cash
+        had = book.get("targets") or {}
+        cur = {k: v for k, v in had.items() if k != "BIL"}
         held = book.setdefault("held_days", {})
-        changed = first
+        changed = first or "BIL" not in had     # moves the live book (and twin and shadow copies) over once
         for s in ("SPY", "QQQ"):
             a = view.adj(s, d, 200)
             if a is None:
@@ -225,7 +227,10 @@ def signal(name, view, d, book, cfg):
                 cur[s] = 0.5
                 held[s] = 0
                 changed = True
-        return cur if changed else None
+        if not changed:
+            return None
+        cur["BIL"] = 1 - sum(cur.values())      # idle part waits in T-bills
+        return cur
     if name == "crypto":
         cur = book.get("targets")
         t = {}
@@ -311,8 +316,9 @@ def fill_order(b, pf, view, d, broker, eff_scale):
             b["trades"]["costs"] = b["trades"].get("costs", 0.0) + f.fee + f.qty * (f.ref_price - f.price)
             pnl = (f.price - b["cost"].get(s, f.price)) * f.qty - f.fee
             t = b["trades"]
-            t["n"] += 1
-            t["wins"] += 1 if pnl > 0 else 0
+            if not (s == "BIL" and b["name"] == "dipbuy"):   # 12/13 weekly change 3: dipbuy parking cash is not a trade; other sleeves' BIL sales still count
+                t["n"] += 1
+                t["wins"] += 1 if pnl > 0 else 0
             t["fees"] += f.fee
             t["realized"] += pnl
             b["pos"][s] = have - f.qty

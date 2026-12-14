@@ -1,10 +1,10 @@
 {
- "at": "2026-12-12T22:45:01",
+ "at": "2026-12-13T22:45:01",
  "running": false,
- "tick": 124682,
+ "tick": 126541,
  "stop_kind": "stop",
  "stop_who": "self",
  "process_alive": false,
- "asleep": "chose to sleep at 2026-12-12T07:38:50; its own wake starts it after midnight",
+ "asleep": "chose to sleep at 2026-12-13T06:08:26; its own wake starts it after midnight",
  "fired": []
 }

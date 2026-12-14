@@ -157,3 +157,14 @@ Kimi rating after Callisto (10/10, Sonnet review): B+ - complete, honest, well-t
   network):** ONE try, about 16 min, 110,801 tokens; Codex 5-hour 13% -> 21% (8 points), week 58% -> 59% (1 point). Compare Astra
   6.2 on 11/18: two windows (cut off twice), ~1.5 windows + ~25% of the week. Same approach both times: one ImageGen photo-real
   street + live canvas rain/ripples/neon (2.5D, not a 3D build). Result: projects/model-museum/new-models/astra63.*.
+- **12/12/2026 11:06 PM, GPT-6.3 Astra on the AI tests at effort ULTRA ("maximum reasoning with automatic task delegation"):**
+  12 small Q&A runs (lens x4, wood raw x4, wood chain x4) took the 5-hour window 21% -> 67% and the week 59% -> 66% in ~5 min
+  (~4% of a window per run, about double 6.2's ~2.4%): ultra spawns helper agents even for a one-paragraph answer. STOPPED to
+  protect the 12/13 episode. Never use ultra for small tests; the remaining runs (lens/wood x3 each, riddle, picture) wait for the
+  Friday 12/18 reset. Answers so far: lens CBBBEB x3, CFBBEB x1; wood raw astatine x3 + life x1; wood chain = wood 4/4.
+  City build note (Jaron): both Astras answered the environment test with an IMAGE GENERATOR ("that's not what we are testing");
+  a fair environment rerun should rule out generated images (labeled as a variant), when usage allows.
+
+- 12/13 cost note: Claude Sonnet 5.5 full cafe game build (master prompt, one subagent run, 83 min, ~736K tokens, 231 tool uses) = about 3% of the Claude all-models week (63 -> 66%).
+
+- 12/13 Astra 6.3 'Touch' episode (Blender Cycles + generated projection art, 30 min to a 64 s draft, then the 5-hour limit): Jaron: "it seemed like it was pictures but they just were animated and could have parts that move." Third time Astra solved looks with generated pictures (GRIDSHIFT, city build, Touch): strong for still beauty, not for built worlds. Stopped at the draft; no resume.

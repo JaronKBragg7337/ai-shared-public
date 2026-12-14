@@ -340,8 +340,24 @@ def live_value(b, series, live_crypto):
     return v
 
 
+def on_time(eq, late):
+    """12/13 weekly change 1. Scoring/chart copy of a daily series with payouts the book recorded as late moved back to
+    their ex-date (ex-date up to, not including, the paid day). Never saved. The paid day and everything after it are
+    untouched, so the last value always equals the book's."""
+    out = [list(e) for e in eq]
+    for paid_day, _sym, ex_day, amount in late or []:
+        for e in out:
+            if len(e) > 2 and e[1] > 0 and ex_day <= e[0] < paid_day:
+                e[2] *= (e[1] + amount) / e[1]
+                e[1] = round(e[1] + amount, 2)
+    return out
+
+
 def fair_benchmark(sleeve_eq, bench_eq, bil_eq):
-    """Match daily risk over common live dates with a fixed benchmark/T-bill mix."""
+    """12/13 weekly change 2: two-sided fair comparison. Whichever of sleeve and benchmark is wilder (daily volatility over the
+    common live dates) is mixed with T-bills down to the other's risk (share = lower vol / higher vol, never above 1, no leverage).
+    A sleeve graded against T-bills is compared as it is. Returns (sleeve_series, benchmark_series, share, side) where side is
+    "sleeve", "benchmark" or None (no mixing)."""
     bench_index = {d: i for d, _, i in bench_eq}
     bil_index = {d: i for d, _, i in bil_eq}
     dates, sleeve, bench, bil = [], [], [], []
@@ -352,20 +368,25 @@ def fair_benchmark(sleeve_eq, bench_eq, bil_eq):
             bench.append(bench_index[d])
             bil.append(bil_index[d])
     if len(dates) < 2:
-        return bench_eq, None
-    bench_returns = E.rets(bench)
-    bench_vol = E.stdev(bench_returns)
-    share = min(1.0, E.stdev(E.rets(sleeve)) / bench_vol) if bench_vol else 1.0
-    if bench_eq is bil_eq or share == 1.0:
-        return bench_eq, share
-    if share == 0.0:
-        return bil_eq, share
+        return sleeve_eq, bench_eq, None, None
+    sleeve_returns, bench_returns, bil_returns = E.rets(sleeve), E.rets(bench), E.rets(bil)
+    s_vol, b_vol = E.stdev(sleeve_returns), E.stdev(bench_returns)
+    if bench_eq is bil_eq:                       # graded against T-bills: as it is
+        return sleeve_eq, bench_eq, 1.0, None
+    if s_vol > b_vol:                            # sleeve is the wilder one: mix the SLEEVE with T-bills
+        share, side, base = b_vol / s_vol, "sleeve", sleeve_returns
+    else:                                        # benchmark is wilder or equal: mix the BENCHMARK (the 12/6 rule)
+        share, side, base = (min(1.0, s_vol / b_vol) if b_vol else 1.0), "benchmark", bench_returns
+    if share >= 1.0:
+        return sleeve_eq, bench_eq, 1.0, None
     value = 1.0
     mixed = [[dates[0], value]]
-    for d, rb, rf in zip(dates[1:], bench_returns, E.rets(bil)):
-        value *= 1 + share * rb + (1 - share) * rf
+    for d, r, rf in zip(dates[1:], base, bil_returns):
+        value *= 1 + share * r + (1 - share) * rf
         mixed.append([d, value])
-    return mixed, share
+    if side == "sleeve":
+        return mixed, bench_eq, share, "sleeve"
+    return (sleeve_eq, bil_eq, share, side) if share == 0.0 else (sleeve_eq, mixed, share, "benchmark")
 
 
 def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
@@ -374,13 +395,32 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     fund = st["fund"]
     out = {"updated": datetime.fromtimestamp(now_ts, timezone.utc).isoformat(timespec="seconds"), "mode": "paper",
            "capital": cfg["capital"], "forward_start": st["start"], "built": st["created"]}
-    fm = E.metrics(fund["eq"])
+    # 12/13 weekly change 1: scoring/chart copies with late payouts on their ex-date (saved books untouched)
+    all_late = lambda book: [x for b_ in book["sleeves"].values() for x in b_.get("late_divs", [])]
+    bench_s = {n: on_time(b["eq"], b.get("late_divs")) for n, b in bench.items()}
+    fund_s = on_time(fund["eq"], all_late(fund))
+    twin_s = on_time(st["twin"]["eq"], all_late(st["twin"]))
+    sleeve_s = {n: on_time(b["eq"], b.get("late_divs")) for n, b in fund["sleeves"].items()}
+    for nm, got, booked in ([("fund", fund_s, fund["eq"]), ("twin", twin_s, st["twin"]["eq"])]
+                            + [(n, bench_s[n], b["eq"]) for n, b in bench.items()]
+                            + [(n, sleeve_s[n], b["eq"]) for n, b in fund["sleeves"].items()]):
+        if got and booked and got[-1] != booked[-1]:
+            log(f"ON_TIME MISMATCH {nm}")
+            if nm == "fund":
+                fund_s = fund["eq"]
+            elif nm == "twin":
+                twin_s = st["twin"]["eq"]
+            elif nm in bench_s:
+                bench_s[nm] = bench[nm]["eq"]
+            else:
+                sleeve_s[nm] = fund["sleeves"][nm]["eq"]
+    fm = E.metrics(fund_s)
     fl = fund["reserve"] + sum(live_value(b, series, live_crypto) for b in fund["sleeves"].values())
     out["fund"] = {**fm, "live_value": round(fl, 2), "scale": fund["scale"], "halted": fund["halted"],
                    "reserve": round(fund["reserve"], 2), "events": fund["events"][-12:]}
-    out["twin"] = {**E.metrics(st["twin"]["eq"]),
+    out["twin"] = {**E.metrics(twin_s),
                    "live_value": round(st["twin"]["reserve"] + sum(live_value(b, series, live_crypto) for b in st["twin"]["sleeves"].values()), 2)}
-    out["bench"] = {n: {"label": E.BENCHES[n][1], **E.metrics(b["eq"]), "live_value": round(live_value(b, series, live_crypto), 2)}
+    out["bench"] = {n: {"label": E.BENCHES[n][1], **E.metrics(bench_s[n]), "live_value": round(live_value(b, series, live_crypto), 2)}
                     for n, b in bench.items()}
     # verdict clock (weekly review 11/22 #2): DESIGN.md says 126 TRADING days, so count finished SPY sessions since the
     # build - one clock for all six sleeves, crypto included - not calendar days (weekends + pre-build days counted before)
@@ -388,12 +428,13 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
     out["sessions"] = len(sessions)
     sl = []
     for n, b in fund["sleeves"].items():
-        m = E.metrics(b["eq"])
+        m = E.metrics(sleeve_s[n])
         t = b["trades"]
-        bench_eq = bench[SLEEVE_BENCH[n]]["eq"]
-        pb = E.p_beat(b["eq"], bench_eq)
-        fair_eq, fair_share = fair_benchmark(b["eq"], bench_eq, bench["bil"]["eq"])
-        pb_fair = E.p_beat(b["eq"], fair_eq)
+        bench_eq = bench_s[SLEEVE_BENCH[n]]
+        pb = E.p_beat(sleeve_s[n], bench_eq)
+        # 12/13 weekly change 2: fair_benchmark returns both series (either may be T-bill mixed) plus which side was mixed
+        fs_eq, fb_eq, fair_share, fair_side = fair_benchmark(sleeve_s[n], bench_eq, bench_s["bil"])
+        pb_fair = E.p_beat(fs_eq, fb_eq)
         days = sum(1 for e in b["eq"] if e[0] in sessions)    # finished trading days, not calendar days
         v = cfg["verdict"]
         if b["status"] == "retired":
@@ -415,12 +456,13 @@ def build_summary(st, bt, cfg, series, flags, fresh, live_crypto, now_ts):
         sl.append({"name": n, "desc": E.SLEEVES[n][1], "weight": cfg["weights"][n], "status": b["status"], "scale": b["scale"],
                    "bench": SLEEVE_BENCH[n], "metrics": m, "live_value": round(lv, 2), "trades": t["n"],
                    "win_rate": round(t["wins"] / t["n"], 3) if t["n"] else None, "fees": round(t["fees"], 2),
-                   "divs": round(t["divs"], 2), "p_beat": pb, "p_beat_fair": pb_fair, "fair_share": fair_share,
+                   "divs": round(t["divs"], 2), "p_beat": pb, "p_beat_fair": pb_fair, "fair_share": fair_share, "fair_side": fair_side,
                    "verdict": verdict, "positions": pos,
                    "pending": bool(b["pending"]), "targets": {k: round(x, 4) for k, x in (b["targets"] or {}).items()},
                    "backtest": {k: btm.get(k) for k in ("ann", "maxdd", "sharpe", "trades", "win_rate", "p_beat", "total")}})
     out["sleeves"] = sl
-    out["series"] = {"fund": fund["eq"][-400:], "twin": st["twin"]["eq"][-400:], **{n: b["eq"][-400:] for n, b in bench.items()}}
+    out["series"] = {"fund": fund_s[-400:], "twin": twin_s[-400:], **{n: bench_s[n][-400:] for n in bench}}
+    out["late_adjusted"] = True      # 12/13 weekly change 1
     out["backtest"] = {k: bt[k] for k in ("label", "start", "fund", "fund_stress3x", "bench", "series", "p_beat_fund_vs_6040")}
     # could this pay the subs?
     lo, hi = cfg["subs_month_low"], cfg["subs_month_high"]
@@ -457,6 +499,7 @@ def write_md(s):
              "No real money. No orders. Paper books on free data; dashboard: heartbeatobservatory.com/admin/fund/ (admins only).",
              f"Forward paper book started from the {s['forward_start']} close with ${s['capital']:,.0f}; nothing filled before the build.", "",
              "## Now (live marks)",
+             "Late payouts are shown on the day they were earned; saved books are unchanged.", "",
              "| Book | Value now | Return (closes) | Max drawdown |", "|---|---|---|---|",
              f"| AI fund | ${f['live_value']:,.0f} | {f['total']:+.2%} | {f['maxdd']:.1%} |",
              f"| Frozen twin (no tuning) | ${s['twin']['live_value']:,.0f} | {s['twin']['total']:+.2%} | {s['twin']['maxdd']:.1%} |"]

@@ -1,5 +1,5 @@
 # Money desk - today
-Sat 12/12/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sun 12/13/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,14 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-12.md, 12 items, 5 new.
+- Newest: scout/2026-12-13.md, 9 items, 9 new.
 - Soonest that may fit us:
-  - 12/13 XMas Game Jam 2026 - Category winners get a note on the jam page and Discord tags. The... - https://itch.io/jam/xmas-game-jam-2026
-  - 12/14 GameDev.tv Holiday Jam 2026 - NOT ESTABLISHED. The prize block is in images, and the text does not... - https://itch.io/jam/gamedevtv-holiday-jam-2026
-  - 12/16 DOE FY26 Fall SBIR/STTR Phase I - About 160 awards, up to $50,000,000 in total. A full application may... - https://sbir-sttr.connectwerx.org/portfolio-items/fy26-fall-opportunity/
-  - 12/20 reodesuxz Free Asset Jam #1 - NOT ESTABLISHED. The page has a Prizes heading and no prize text... - https://itch.io/jam/reodesuxz-free-asset-jam-1
+  - 12/13 Dragons Christmas Jam 2026 - NOT ESTABLISHED - https://itch.io/jam/dragons-christmas-jam-2026
+  - 12/20 AI WINTER MAGIC 2026 - 1,500,000 yen in all: Newtake award 1,000,000 yen, grand prize... - https://jacio.or.jp/aiwintermagic2026
+  - 12/21 Spot the Fake Jam - NOT ESTABLISHED. The host will play every entry, share favourites... - https://itch.io/jam/spot-the-fake-jam
+  - 12/27 FrontierOR Challenge - $21,000 on the Main track: $10,000 first, $5,000 second, and $1,500... - https://frontieror-challenge.com/
 
-## Skeptic read (DeepSeek, 2026-12-12 9:15 AM)
-- What earned: nothing yet; CONFIRMED outside money is $0.00, Stripe is not live, and no paying idea exists.
-- At its kill date: none; the Ideas board is empty, so nothing is near or at a desk kill date.
-- Fantasy: Arbiter Hacks V1; it is students only and a company cannot enter, so it cannot pay us.
+## Skeptic read (DeepSeek, 2026-12-13 9:15 AM)
+- What earned: nothing yet; the ledger shows $0.00 confirmed outside money and no idea has produced revenue.
+- At its kill date: none; the Ideas board is empty.
+- Fantasy: Spot the Fake Jam, because no prize or cash is stated, only host favorites and possible credit.

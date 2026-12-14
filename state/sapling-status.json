@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T19:00:01-05:00",
+  "updated": "2026-12-13T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
   "generation": 1712,
-  "ticks_today": 2935,
+  "ticks_today": 1859,
   "practice": {
-    "ok": 2820,
-    "total": 2820
+    "ok": 2166,
+    "total": 2166
   },
   "folds_today": 0,
   "new_facts_today": 0,
@@ -61,23 +61,23 @@
     }
   },
   "said": [
-    "the story .",
-    "the book .",
-    "trans pos ."
+    "means hold .",
+    "run .",
+    "trans vis ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
   "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 278,
+  "taken_in_today": 210,
   "stops_today": [
     {
-      "at": "07:38",
+      "at": "06:08",
       "by": "self",
-      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.36}"
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.224, \"rest\": 0.98, \"stop\": 0.32}"
     },
     {
-      "at": "04:05",
+      "at": "04:01",
       "by": "owner",
       "why": "stop file written by the owner"
     }

@@ -35,7 +35,7 @@ ETFs 0 commission + 5 bps slippage a side; crypto 60 bps fee + 10 bps slippage a
 | volcore | 20% (5-35) | SPY/AGG/GLD inverse 60-day vol, scaled to vol target 8% (6-12); weekly | 60/40 |
 | quality | 15% (5-35) | QUAL/USMV/SCHD equal weight (the "KO/AAPL quality" idea done with ETFs to avoid picking today's winners); quarterly | SPY |
 | macro | 15% (5-35) | SPY if HYG/IEF > its 50-day average and SPY > 200-day, else 50% IEF / 50% GLD; weekly | 60/40 |
-| dipbuy | 10% (0-20) | SPY/QQQ when 2-day RSI < 10 and above 200-day; exit RSI > 60 or 5 days | T-bills |
+| dipbuy | 10% (0-20) | SPY/QQQ when 2-day RSI < 10 and above 200-day; exit RSI > 60 or 5 days; idle cash waits in BIL (T-bills) through the paper broker, 12/13 | T-bills |
 | crypto | 10% (0-15) | BTC/ETH above 100-day average, sized to vol target 40% (20-60); else cash | BTC hold |
 | reserve | >= 5% | cash | - |
 | **shadow: Fed odds** | $0 (shadow $10k) | Kimi: Kalshi-implied post-meeting rate moves >= 0.10 pt in an hour while IEF moved <= 0.1% -> shadow IEF trade, 4 h | - |
@@ -54,9 +54,11 @@ never tuned (Fable: the control that tells us if the tuner helps) · raw "shadow
 - Long-only, no leverage, no shorts, any one position <= 25% of the fund (by construction of the sleeves).
 
 ## Scoring / kill rules
-A sleeve is compared with its benchmark mixed with T-bills down to the sleeve's own
-risk. Share in the benchmark = the sleeve's daily volatility divided by the benchmark's,
-over the whole live period, never above 1. The rest sits in T-bills. No other knobs.
+A sleeve and its benchmark are compared at the same risk, the lower of the two. Whichever has the higher daily volatility over the whole live period is mixed with T-bills down to the other's (share = lower volatility / higher volatility, never above 1; no leverage ever). A sleeve graded against T-bills is compared as it is. No other knobs. (Made two-sided 2026-12-13; before that only the benchmark was ever scaled down. Backtest ratios behind the change: trend 1.28x and macro 1.13x for the fund-managed sleeves, 1.68x for the unmanaged trend copy. Live trend P rests on 30 days and a share measured on the same days it grades, so it is no reason to trust trend.)
+
+Scoring and charts count a payout the book recorded as late on its ex-date (display copy only; saved books and engine risk rules use the booked marks, so the two can differ by a few hundredths of a percent in drawdown; the last value always matches the book). 12/13.
+
+dipbuy holds the benchmark (T-bills) while idle, so its P measures the dip trades only. Backtest P 0.40 to 0.66 on 12/13 came from removing cash drag, not from better trades; live dipbuy will track the T-bill row and sit near 0.5.
 
 Every sleeve is "unproven" until 126 trading days of live paper AND a 7-day block-bootstrap P(beats its benchmark) >= 0.80.
 At 12 months, a sleeve with P < 0.50 is retired (engine) - its weight goes to the reserve. Retired sleeves come back only by a

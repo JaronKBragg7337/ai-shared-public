@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-12 09:05 EST)
+# News PAPER book (updated 2026-12-13 09:06 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 31. Passes: 1. Declined for account limit: 12. Settled: 48. Wins: 29. Hit rate: 60.4%.
+Runs: 32. Passes: 1. Declined for account limit: 12. Settled: 48. Wins: 29. Hit rate: 60.4%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -16,6 +16,8 @@ Open paper P&L: $+64.94; matched SPY: $-89.95.
 | 2026-12-12 | UUP | short | 1 week | 8% | Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange: A confirmed ceasefire reduces the immediate risk of escalation in Europe, which typically weakens the dollar against safe-haven currencies like the Euro. |
 | 2026-12-12 | XLE | short | 1 week | 6% | Powerful explosions struck an industrial area in Belgrade that includes a chemical compound and explosives factory: A major blast at a Serbian explosives facility disrupts regional supply chains and creates immediate safety concerns for oil infrastructure nearby. |
 | 2026-12-12 | TLT | long | 1 week | 5% | The U.S. Senate passed a stopgap funding bill to avert a weekend government shutdown and sent it to President Donald Trump: Avoiding a government shutdown removes the risk of fiscal uncertainty and potential market volatility that often drives investors toward bonds. |
+| 2026-12-13 | USO | long | 1 week | 8% | A series of explosions at a Serbian defence-industry facility near Belgrade killed at least 11 people and injured more than 1,600, according to officials.: Escalation in the Balkans involving explosives facilities increases geopolitical risk premiums for oil prices. |
+| 2026-12-13 | GLD | long | 1 week | 7% | Putin says Russia has put Sarmat nuclear missile into operational service - tass https://tass.com/defense/2234267 · bangkokpost https://www.bangkokpost.com/world/3371715/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service SAFETY WORDS: nuclear.: Deployment of advanced nuclear missiles by Russia heightens global security concerns, driving demand for safe-haven assets. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |

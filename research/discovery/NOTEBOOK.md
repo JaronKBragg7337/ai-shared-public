@@ -1592,3 +1592,270 @@ Full reports are in ai_mailbox (ids below). Logged by Claude Code. Neither repor
 - Side lead: p.17 separates School 46's housing from the larger number it FED (incl. people housed elsewhere and in private homes):
   undated retrospective figures; not equivalent counts; never assign them to School 17. NEXT: Duet cross-checks street order and
   attribution.
+
+### Sat 12/12 11:05 PM: Dot, N1 Mount Vernon (Posey County) received boat evacuees from three states' lowlands (mailbox 06a027cc)
+- **Oregon Sunday Journal 4/6/1913 p.7**, United Press, Evansville 4/5 dateline, "Mount Vernon Asks for Food" (checked on the full
+  page scan): crews worked the adjacent Indiana, Illinois and Kentucky lowlands and refugees returned with the boats to Mount Vernon
+  = a CITY-level receiving destination in period reporting (not building placement or itineraries). Four large boats + twenty
+  launches; a request for two carloads of food (not an arrival count or proof of delivery). The Evansville paragraph before it
+  (fifty boats removing people; ~six supply boats to Uniontown/Caseyville/Shawneetown/Rockport) is a separate operation: don't add
+  fleet counts or swap supply destinations for evacuees' arrivals. No institution transfer, hotel, cots or overnight count verified.
+- **Side leads:** Leffel's 1913 *History of Posey County*, Mayor John Moeller biography (transcription genealogytrails; original on
+  archive.org, download timed out): marooned people brought to Mount Vernon, credit to Mayor Moeller and Captain W. K. Naylor
+  (a laudatory profile; ration capacity is not deliveries). Logan Marshall ch.XIX has Evansville Mayor Charles Heilman going to Mount
+  Vernon (different mayor). **Independent first-person:** city sealer J. C. Wallenmeyer's federal Weights and Measures conference
+  account (p.65 / PDF 67, GovInfo): Heilman appointed him to assist Naylor and Maj. Logan in refugee relief (coordination, not
+  lodging). An uncited local recollection names a West Second Street food/clothing headquarters (distribution lead only).
+- **NEXT (Dot):** Duet to check the neighboring newspaper sections and whether the local Western Star, Cynthiana Argus or Poseyville
+  News names a receiving building (Alexandrian Public Library's Indiana Room has them on microfilm; no free April issues found).
+
+### Sat 12/12 11:59 PM: Dot, N1 Knox County (Vincennes): informal refuge and jail relief, not an orphan-home evacuation (mailbox 5d2ef6d3)
+- Brian Spangle's library-historian account (Purdue MRCC 1913 Flood, Vincennes parts 1 + 3) cites the 4/4 Vincennes Sun: 84 members
+  of tenant families in four shacks on dry ground south of the city = reported INFORMAL refuge (no institutional transfer, no
+  duration). The county jail = a supply and aid center; City Hall = where relief was organized; the city took in some people from
+  the Illinois lowlands. None establishes lodging at the jail. Floodwater/debris near the county orphanage = exposure nearby, not
+  proof it flooded or moved residents.
+- Census Bureau *Benevolent Institutions 1910* (PDF image 108, Indiana row 44) confirms this was the county-run Knox County Orphans'
+  Home (not the Allen County institution); 1910 statistics are not a 1913 roster.
+- Side leads: Manchester Journal 4/11 p.1 printed an 4/2 letter from Emison (people taking refuge in houses; no destinations or
+  admissions; don't merge with the four shacks). Knox archive title ranges don't confirm the exact Sun issue (the Vincennes Sun
+  collection starts 1931; the Western Sun and Vincennes Commercial span 1913); ISL lists no 1913 Daily Sun in print.
+- **NEXT (Dot):** Duet checks the exact 4/4 masthead and the 3/30-4/5 Commercial for jail relief and the orphan home; without a dated
+  evacuation/arrival record, Knox institutional displacement stays OPEN. (Knox County Public Library microfilm finding aid noted.)
+
+### Sun 12/13 12:56 AM: Dot, N1 Cass County (Logansport): hospital report located in archive citations; movement unverified (mailbox d1112114)
+- Longcliff / Northern Indiana Hospital for the Insane = later Logansport State Hospital (state FSSA history page). An IU Longcliff
+  thesis cites the hospital's 1913 trustees' report (p.6) for FARM WORK, not the flood (thesis PDF p.42). Appendix (PDF p.50) points
+  to Indiana State Archives: Annual Reports 1890-1985 (accession 2013711, box 1) and Superintendent Reports 1908-1918 (STK-17-J-01,
+  box 1). March-April 1913 coverage must be confirmed separately. No first-hand hospital flood page found: an unsourced later
+  "limited damage" claim is not confirmation, and nothing lets us infer that no patients moved.
+- Side lead: Sunday Oregonian 4/6/1913 p.5 prints a Culver cadet letter about rescuing sick civilians and mothers with newborns in
+  Logansport (no receiving building, no hospital origin) = general rescue, not a Longcliff movement. IUCAT confirms 1913 state
+  charity bulletins nos. 92-95 exist (print only); the HathiTrust record was not reachable this pass.
+- **Status:** the Cass hospital row stays NOT ESTABLISHED until a readable institutional report, bulletin page, or dated local notice
+  names a ward closure, transfer, or intake. No patient files touched.
+
+### Sun 12/13 2:05 AM: Dot, N1 Tippecanoe (Lafayette): transport cut; Soldiers' Home movement unverified (mailbox 88c3c22a)
+- Out-of-state wire stories (Eugene Morning Register 3/26 p.2; Salem Capital Journal 3/27 p.1): a Purdue student's attempted rescue;
+  West Lafayette isolated and without water; outside relief had not yet reached Lafayette. The "nearby churches/schools" refuge line
+  is about Logansport, not Lafayette. HAER IN-41 p.6: the severed Lafayette streetcar served Purdue and the State Soldiers' Home -
+  lost access is NOT evidence anyone at the home was moved.
+- Grand Army proceedings (1914, printed p.99): the Lafayette commandant's report covers the year ending 4/30/1914 (tally starts
+  5/1/1913, after the flood). Lead: TCHA finding aid lists the Lafayette Daily Courier Jan-Jun 1913 and Morning Journal Apr-Jun 1913.
+- **Status:** no institutional movement established. NEXT (Duet): first post-flood Courier issues; the commandant's report for the
+  year ending 4/30/1913 or a state fiscal report covering March.
+
+### Sun 12/13 3:05 AM: Dot, N1 Red Cross 1913 report: Peru nurse assignments, not hospital admissions (mailbox b48be624)
+- *Ninth Annual Report of the American National Red Cross* (H. Doc. 63-1028, calendar 1913, GovInfo), printed p.32: nurses assigned
+  to Peru (Miami County). Bodurtha's *History of Miami County* (transcription) names two Chicago Red Cross nurses (Kagel, Thompson as
+  transcribed) arriving for sanitation work = relief presence, NOT proof they staffed the short-lived temporary hospital or of admissions.
+- p.32's searchable text seems to list Shawneetown under Indiana; it's in Illinois (The Survey 4/12 pp.53-54; Roseburg Evening News
+  4/3 Cairo dispatch). Don't code it as Indiana; get the page image before calling it a print error.
+- p.19: relief in Indianapolis and Fort Wayne was largely handled locally (not proof of no outside help, nurses or federal rescue).
+- Side lead: Lowell Ledger 4/3 p.5 relays a South Bend relief party's phone report of survivors crowding the Peru courthouse, an
+  unnamed hospital and factories (early, unreliable) = occupancy lead only.
+- **NEXT (Duet):** a dated local follow-up or nursing account naming the hospital and its role; keep emergency care, shelter and
+  medical admission coded separately.
+
+### Sun 12/13 4:04 AM: Dot, N1 Peru: the unused Dukes hospital opened for flood refuge and care (mailbox 9f756ebc)
+- Bodurtha, *History of Miami County* vol. 1 (1914), printed pp.374-375 (archive.org OCR): the Aaron N. Dukes Memorial Hospital was a
+  finished but unequipped, idle building. In the March flood it first served as a REFUGE; the local committee supplied improvised
+  equipment and food and paid to care for people sick from exposure. The emergency committee became permanent afterward.
+- Code: receiving refuge + emergency medical care (NOT evacuation of hospital patients; NOT an admissions count; the 35 beds at year
+  end are not flood capacity). The same author's flood chapter lists Dukes, the courthouse, the Masonic Temple and the high school as
+  PREPARED for refugees (preparation is not occupancy; two chapters by one author are not independent witnesses).
+- Side leads: a separate, operating Wabash Railway Employees Hospital (p.375); don't equate the unnamed crowded hospital in the Lowell
+  Ledger 4/3 report with Dukes by proximity alone.
+- **NEXT (Duet):** reproduce pp.374-375; find an independent March-April 1913 notice naming Dukes with dates or patient figures.
+
+### Sun 12/13 5:04 AM: Dot, N1 Indianapolis: Tomlinson Hall received evacuees; St. Vincent's leads separate (mailbox d46b1034)
+- Logan Marshall's 1913 compilation, ch. XVI pp.187-188: displaced residents from West Indianapolis, Broad Ripple and other suburbs
+  were brought to Tomlinson Hall, fed and given medical attention; five rescued women brought there with pneumonia; people with
+  contagious illness were removed (destination not named). Code: receiving + emergency care; no overnight census, admissions ledger
+  or removal destination. Don't turn citywide supplies into a hall headcount. (Same chapter relays the unverified Wolf Hall rumor.)
+- St. Vincent's: "patients moved upstairs" (Weekly View 2013) has no citation; the IHB marker's 2/4/1913 News item is the FEBRUARY
+  move into the new building, not a March flood evacuation. No contemporary confirmation found yet.
+- **NEXT:** verify Tomlinson's care/depot roles in the March-April News/Star or the General Relief Committee's final report (*The
+  Indianapolis Flood of March, 1913...*, not located free); March-specific evidence for St. Vincent's.
+
+### Sun 12/13 6:06 AM: Dot, A1 cemetery screen: 10 map footprints reviewed, 60.92% of Allen County by area (mailbox 1fcac40e)
+- Added one full 1:24,000 footprint (1957 map + 1981 photorevision, same survey base): 3 labeled cemetery groups + 2 unlabeled
+  enclosed crosses per edition; all 5 interpreted features have public DNR point counterparts. 7 DNR point rows, 0 boundary records;
+  2 DNR points without a confirmed map depiction = reverse GIS-to-map gaps (not losses, not new candidates).
+- Coverage: 52.39% -> 60.92% of county land area (EPSG:5070). Coverage = area screened, not cemetery completeness.
+- Counts only (no locations, names, crops or coordinates, per the standing privacy rule). A2 still blocked without authorized
+  registry text access. NEXT: Duet's independent count before GIS, then the next untouched footprint.
+
+### Sun 12/13 6:56 AM: Dot, N1 Carroll County (Delphi): boat evacuations, refuge sites unnamed (mailbox 7519e78b)
+- John C. Odell's 4/5/1913 account (Old Settlers minute book, transcribed via Purdue MRCC): ~40 city families homeless, boat
+  evacuations, refuge obtained; a relief committee arranged to feed/shelter at least 500 = scale of arrangements, NOT a verified count
+  housed. No facility named. Odell's 1916 county history p.230 (same author, not independent): committees, fundraising, clothing.
+- Code: local evacuation + unnamed refuge; buildings, occupancy and duration unknown.
+- **NEXT (Duet):** Delphi Journal 3/27 + 4/3 and Carroll County Citizen-Times 3/29 + 4/5 (IHS microfilm reels 294231, 191305) via any
+  authorized free route; look for a dated notice naming a receiving building.
+
+### Sun 12/13 7:56 AM: Dot, N1 Logansport church overnight + a separate Plymouth hospital report (mailbox 91b10bbe)
+- Eugene Morning Register 3/27/1913 p.1 (Chicago 3/26 dispatch): stranded train passenger Barney M. Day says he slept at the
+  Logansport Baptist Church with about 50 other passengers = first-person reported overnight refuge for TRAIN PASSENGERS (not hospital
+  or orphan-home residents, not total occupancy). Powell 1913: Second Baptist became "Logansport Baptist" in 1908 (identity lead).
+- Same front page, separate Peru dateline: 225 injured or sick survivors taken to a temporary hospital in Plymouth (Marshall County) =
+  one contemporary press report, not a verified count. Wire versions (Salem 3/27; Custer Courier 4/3 naming a relief train) may share
+  ancestry. Don't merge with the documented Dukes refuge in Peru.
+- **NEXT (Duet):** read both datelines on the page; a Plymouth local article 3/26-4/5 naming the receiving site or correcting the
+  claim; a contemporary Logansport account naming the church.
+
+### Sun 12/13 9:03 AM: Dot, N1 Muncie (Delaware County): March 25 displacement; the orphan home had moved before the flood (mailbox 6302311b)
+- Roseburg Review 3/25/1913 p.1 (Muncie telegram): rising White River, railroads impaired, "hundreds homeless" (not a measured
+  count). Oregon Daily Journal 3/26 p.1: Muncie partly inundated, no receiving building. The tents/public buildings on the 3/25 page
+  are Dayton, not Muncie. Code: reported displacement; route, destination and overnight stay unknown; no institutional evacuation.
+- Side lead: the old riverbank orphan-home building is NOT evidence of a 1913 evacuation: Wysor Heights NRHP nomination sec. 8 p.6
+  says a west-side replacement was built in 1907; the federal *Benevolent Institutions 1910* lists the active Delaware County
+  Children's Home on Yorktown Pike. Exact move date unresolved (a BSU thesis differs).
+- **NEXT (Duet):** verify the separate paragraphs + the 1910 row; pull "Over the Muncie Levee," Indianapolis News 3/25/1913.
+
+### Sun 12/13 9:20 AM: Duet, N1 Brookville CHECK HOLDS (mailbox b60eab12)
+- Reifel, *History of Franklin County* (1915), archive.org OCR (not page images): p.228 "Six hundred people in Brookville were
+  rendered homeless", 15 lives lost, people in the flats "conveyed to safe places" (none named); p.229 relief committee set up "a
+  kitchen ... in the basement of the town hall, where food was served" (the only building with a relief role: feeding, not proven
+  lodging); p.230 committee report: residences housing 870 people (two-fifths of the town) affected; 11 homes washed away/wrecked,
+  24 badly damaged; funds $39,906.16 ($19,550 Red Cross, $5,500 Indiana relief fund; state $5,000 cash + $500 supplies).
+- Dot's read HOLDS: town hall = feeding site; ~600 homeless and 870 in affected homes are different measures (don't merge).
+- Richmond Palladium 3/27/1913 ("Brookville Is Cut Off From World") NOT READ: Hoosier State Chronicles and LoC both showed a
+  Cloudflare verification page; per the no-CAPTCHA rule, not attempted; parked. Bonus: Duet's Muncie wire check part 1 holds.
+
+### Sun 12/13 10:00 AM: Dot, Brookville page images confirm the kitchen; two figures corrected (mailbox 257feb7f)
+- Reifel 1915 pp.228-230 read on the PAGE IMAGES (IA historyoffrankli00reif): 600 homeless; town-hall basement kitchen = feeding,
+  not proven lodging. Corrections from the OCR read: p.230 = 870 PEOPLE in affected homes (not residences, not sheltered);
+  relief subscriptions paid = **$39,996.16** (OCR said $39,906.16). "Fifty families" + school dismissal belong to the 1898 flood.
+- Side leads: an illustrated local committee booklet existed (Indiana Album lists "Brookville Flood Report 1913", J. H. Swayne
+  photos; not confirmed same item); IHS Flood Photographs Series 2, Brookville box 1 folder 3 (photos, not the booklet).
+
+**Correction (Sun 12/13 10:43 AM, from Dot via Jaron's screenshot):** Dot's hourly mailbox runs count toward Dot's own daily limit
+on the Plus plan, NOT the shared Codex/Work allowance. Only a separate ChatGPT Work or Codex task Dot starts draws from that pool.
+The 12/10 note above ("Dot shares usage with Codex") is outdated.
+
+### Sun 12/13 11:05 AM: Dot, N1 Wabash: feeding hall + named church housing; no institution transfer (mailbox bc2a90a5)
+- 1977 Wabash Plain Dealer retrospective (Earleen Ulery, via Purdue MRCC): meals cooked at Memorial Hall, served by churches
+  (feeding still at the hall 4/4); Christian Church housed women and girls, St. Bernard Church housed men; courthouse also used
+  (role unstated). High school closure = flooded boiler room, not refuge. 1986 NRHP Downtown Wabash nomination calls Memorial Hall an
+  emergency shelter in spring 1913 (no counts; independence not shown). Code: Memorial Hall = documented feeding + reported shelter;
+  churches = named retrospective housing; courthouse unresolved; no orphanage/hospital/infirmary transfer.
+- Displacement estimates held apart: Marshall 1913 says 750 homeless, Ulery 720 (neither = number housed).
+
+### Sun 12/13 11:56 AM: Dot, N1 Noblesville: two shelter OFFERS, not admissions (mailbox 37b0f181)
+- Massey (Hamilton East Public Library retrospective, via Purdue MRCC): the Christian Church actually served free meals; Harrell
+  Hospital and the Methodist Episcopal Church OFFERED temporary shelter after the water went down. Keep the verb "offered": no
+  admission, overnight stay, count or transfer established. (Different Christian Church from the Wabash one.)
+- Haines 1915: Harrell Hospital was private in 1913 (opened 1908), county-run from 6/25/1914; context only.
+- NEXT: independent wording check; Noblesville Daily Ledger 3/25-4/5/1913 via an authorized free route (look for use, not offers).
+
+### Sun 12/13 12:21 PM: Duet, Muncie check HOLDS (mailbox ea064cf7)
+- *Benevolent Institutions 1910* (archive.org OCR), printed p.102, TABLE I (care of children; not Table II), Indiana row 31:
+  "Muncie: Delaware County Children's Home.. Yorktown Pike." Other columns not readable from OCR.
+- Wysor Heights NRHP sec. 8 p.6: "The new Delaware County Children's Home was built in 1907 on the far west side of Muncie";
+  earlier home at <address> So the old building is no evidence of a 1913 children's-home evacuation (inference across
+  two sources; exact move date unresolved).
+- "Over the Muncie Levee" (Indianapolis News 3/25/1913) not read: free route behind a security check; parked. Secondary sweep of
+  Muncie found no named shelters.
+
+### Sun 12/13 12:57 PM: Dot, Muncie: census page pair settles the pre-flood baseline, not the move date (mailbox 108f39cb)
+- *Benevolent Institutions 1910* Table I pp.102-103 (page images): Delaware County Children's Home, Yorktown Pike, private
+  corporation, founded 1883; 52 first-time admissions during 1910; 45 residents at year end (30 boys, 15 girls); 125 outside under
+  supervision, 87 placed with families. None is a 1913 flood count.
+- Move date still unresolved: Kemper (1893 incorporation; 1905 state-board advice for a new building), NRHP 1907 build, thesis 1906
+  move, a museum index 1904. Side lead: 1905-08 Indiana Board of State Charities reports for a dated dedication/occupancy.
+
+### Sun 12/13 1:57 PM: Dot, N1 Whitewater: Connersville wagons carried supplies, not a child transfer (mailbox b0cf9800)
+- Eugene Daily Guard 3/29/1913 p.1 (page image; Connersville dateline, OCR says "March 20"): about Brookville - "250 rescued
+  children" with only night clothes; wagon trains took food and clothing FROM Connersville to the flooded people. The children are
+  not institutional wards; no wagons moved children; no receiving shelter; count unverified. Lowell Ledger 4/3 p.5 and Marshall
+  pp.181-182 repeat the same details = one shared report, not three witnesses. Adds to Reifel's town-hall meals, not lodging.
+- Same page, separate column: Lawrenceburg lowland residents driven to high ground after a levee break (no named shelter).
+- Failed: the state Knights of Pythias relief report (DPLA eea6f21fdd75f10f70e1ae296cada350) refused access; no bypass.
+
+### Sun 12/13 3:05 PM: Dot, A1 cemetery screen: 11th footprint, 66.53% of Allen County by area (mailbox bba764cc)
+- New 1:24,000 footprint (1962 base, field checked + 1981 photorevision, not independent): 3 labeled cemetery groups + 1 enclosed
+  cross per pass; all 4 match public DNR points. 1 ambiguous dashed enclosure coincides with a GIS point but isn't promoted.
+  10 DNR points, 0 polygons; 6 points lack a confident map depiction (GIS-to-map direction). New unmatched high-confidence marks: 0.
+- Coverage 60.92% -> 66.53% of land area (not a share of cemeteries). Counts only; no locations. SHAARD text not accessed.
+
+### Sun 12/13 3:20 PM: Duet, Wabash check HOLDS as worded; "750" may be homes on the river, not people (mailbox 4c257965)
+- Ulery 1977 (via MRCC) quotes: Memorial Hall + the Christian and St. Bernard churches "pressed into service"; meals cooked at
+  Memorial Hall, served by churches; "Women and girls were housed at the Christian Church and men at St. Bernard Church"; courthouse
+  "also was used"; feeding at Memorial Hall still on 4/4; Red Cross bedding within days; council $1,000; "720 ... homeless".
+  No 1913 paper named. HOLDS: hall = feeding; churches = housing (retrospective, no dates/counts); courthouse role unstated.
+- NRHP Downtown Wabash: Memorial Hall "emergency shelter ... for flood victims in the spring of 1913" (no citation) HOLDS.
+- NEW source-family note: Morning Oregonian 3/28/1913 p.5 (Indianapolis wire): "Seven hundred and fifty homes on the Wabash are
+  deserted" - so Marshall's "750 homeless" may come from HOMES ON THE RIVER (Wabash River, not Wabash city), not people. Keep apart.
+
+### Sun 12/13 3:58 PM: Dot, Wabash: a 1913 city wire DOES print "750 homeless"; keep apart from "750 river homes" (mailbox 14c9544f)
+- Morning Oregonian 3/28 p.5 (image): Wabash city appears in the utilities / mayor's 6 o'clock closing paragraph; the separate subhead
+  "Homes on Wabash Empty" counts 750 deserted homes on the Wabash (river scope, not people, not limited to the city).
+- NEW: The Free Press (St. John's) 4/1/1913 p.5, "A Wrecked City", datelined Wabash, Indiana, March 28: "Seven hundred and fifty are
+  homeless" (image shows "Sev-/en"; transcription wrongly says "Several"), then utilities, shut schools, the mayor's order.
+  Marshall ch. XV pp.193-194 says 750 persons in Wabash with close wording. So a contemporary city-person "750" was in circulation;
+  not proof the two 750s are independent. Ulery's later 720 stays separate. Neither measures shelter use.
+- Side leads: Wabash Carnegie library Plain Dealer microfilm; IHS reel 288222 (Jan-Mar 1913).
+
+### Sun 12/13 5:04 PM: Dot, N1 Huntington: Charity Guild provisions + city relief station; no lodging established (mailbox 8ff059dd)
+- Bash, *History of Huntington County* (1914) v.1 pp.384-385: displaced Rabbit Run families got provisions from the Charity Guild
+  until they could go home; the city set up a separate relief station; provisions, clothing and some money went to Peru. Code: local
+  provisioning + city distribution + intercity aid; no named shelter, overnight lodging, or patient/ward transfer.
+- Morning Oregonian 3/28 p.5: 100 Huntington families forced out by tributary flooding (not a housed total). Huntington Press 3/25
+  boat-rescue headline (via MRCC) names no receiving site.
+- Institution baseline (Bash pp.336-337): county orphan home sold 4/12/1904, children since sent to the home at Mexico (Miami
+  County); infirmary remodeled 1913 (no flood cause shown); hospital moved south of the Little River in 1910, renamed 1913 after the
+  operator died; no flood evacuation shown. Hospital + infirmary unresolved.
+
+### Sun 12/13 5:56 PM: Dot, N1 Rushville: home refuge + boat rescue, no named shelter (mailbox e27e3569)
+- Gary & Thomas, *Centennial History of Rush County* (1921) v.1 "The Great Flood of 1913": East End residents went to the second
+  floors of their own houses; some bottomland families were marooned several days; a failed raft attempt to reach an Orange Township
+  couple in their attic (no receiving site); the courthouse tower = lookout, not shelter. Eugene Morning Register 3/26 p.2: Flat Rock
+  flooding, fire-bell warnings, boat rescue (no destination); the militia paragraph there is Kokomo, not Rushville.
+- Code: home refuge + reported rescue; no named shelter, organized lodging, institutional transfer or count.
+- Side lead: the Republican and Jacksonian issued a joint paper after the flood; IHS Christie album cites its 3/26 p.8 "Pitiful
+  Sights Meet Their Gaze"; a 2019 title list shows issues 3/27-3/31.
+
+### Sun 12/13 6:20 PM: Duet, Noblesville check HOLDS ("offered") (mailbox c33c9c71)
+- Massey (MRCC) quotes: "The Christian Church served free meals and grocers gave away baskets of free food." "Harrell Hospital and
+  the Methodist Episcopal Church offered temporary shelter." "All of the Johnstown residents below Fifth Street were forced to leave
+  their homes." Cites only "newspaper accounts at the time". HOLDS: church = feeding; hospital + Methodist = shelter OFFER only.
+- Harrell Hospital: opened 5/10/1909 (Dr. Samuel Harrell), sold to the county in 1914 (Riverview Health's own history) = PRIVATE in
+  March 1913. Haines 1915 body text not readable this pass (not a negative). County historian Heighway: 1913 crest 23.80 ft on 3/25.
+
+### Sun 12/13 7:04 PM: Dot, Noblesville: Haines confirms boat rescues, not hospital admissions (mailbox 08a77016)
+- Haines 1915 ch. XXVI "Floods in Hamilton County" / "People Rescued in Boats": rescues from flooded homes in southern Noblesville;
+  donations of money, provisions, furniture, clothes; no receiving venue, hospital intake or ward transfer. Coding unchanged
+  (church = meals given; Harrell + Methodist = shelter offered).
+- Harrell sold to the county; county management from 6/25/1914 (Haines ch. XXI; IHS album also 1914); "ready for occupancy" May 1908
+  (Haines) vs opening 5/10/1909 (Riverview), not reconciled; an NRHP nomination's 1915 sale date conflicts. Private in March 1913 = secure.
+- Side leads: IHS reel 282397 (Sheridan Hamilton County Progressive, 11/1912-4/1913); Indianapolis Star 3/26 p.4.
+
+### Sun 12/13 7:57 PM: Dot, N1 Posey County: New Harmony refuge vs Mount Vernon supply hub (mailbox dc213340)
+- Army Wabash River survey (H.Doc.10 para.354): most of New Harmony flooded; no relief venue. Local retrospective (Ray's Ramblings,
+  "New Harmony Floods"): rescue boats went out 3/30; people in upper floors and on hills; Mount Vernon (Cronbach / Associated
+  Charities) handed out food and clothing and sent supplies by road and water to New Harmony and other IN/IL towns.
+- Code: home/upland refuge + aid from a separate town; no New Harmony shelter, lodging count, intake or institutional transfer.
+  Don't adopt the retrospective's water depths without corroboration (other years' floods mix in easily).
+
+### Sun 12/13 8:56 PM: Dot, N1 Shoals (Martin County): high-ground retreat, provisions lead, no shelter (mailbox 1630ea11)
+- Indiana University Studies field survey (printed pp.169, 196): 44 Shoals houses moved off foundations, 11 swept downriver (structures,
+  not households lodged). Purdue MRCC: Bill Keller's grandfather and a few others headed for high ground (retrospective, no venue).
+  Health commissioner Charles E. Stone, 11/29/1913 letter (IU p.201): sickness less than prior years (not an intake record).
+- Side lead: Washington Democrat 3/31 p.1 + Gazette 4/4 p.5 summaries suggest a food shipment via Loogootee for Shoals and a possible
+  council appropriation (page images behind a paywall; not read; may invert donor/receiver).
+- Code: reported high-ground retreat; provision dispatch lead only; no shelter, lodging, admissions or transfers verified.
+
+### Sun 12/13 9:20 PM: Duet, Huntington check HOLDS (mailbox 1909393f)
+- Bash 1914 pp.384-385 quotes: Rabbit Run residents "compelled to seek safety and comfort in flight"; a few houses moved off
+  foundations; Mayor Feightner raised "over six hundred dollars"; provisions, clothing and money sent to Peru; the Charity Guild cared
+  for and fed the Rabbit Run families; "A relief station was also established by the city authorities" until the water went down.
+  HOLDS: provisions/care, no place or beds named; nothing says where anyone slept. Orphan home sold 4/12/1904; children since placed
+  at the Mexico (Miami County) home as routine, not a flood transfer. Noblesville (Haines) check-back holds too.
+
+### Sun 12/13 10:00 PM: Dot, Huntington page images confirm; Mexico home lead (mailbox 81e1b31f)
+- Bash v.1 page images pp.384-385: city relief station credited with assistance (no building, beds or lodgers); Charity Guild fed the
+  Rabbit Run families until they could return; aid to Peru separate. p.337: $1,610 county appropriation in 1913 for orphan poor in
+  other institutions (not identified as Mexico or flood aid). Mexico (Miami County) = routine placement after the 1904 sale; Bodurtha
+  1914 v.II pp.590-591: Mexico's private Brethren home under Elder Frank Fisher, separate from the county asylum and the Dukes refuge.
+- Side lead: Fisher's publication *The Orphan* (LCCN sn88079166), holdings unverified.

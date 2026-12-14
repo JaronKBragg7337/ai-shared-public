@@ -154,3 +154,20 @@ Spark: a 5-minute animated X video (@TrinityAshcroft, 12/3) walking a man throug
 A person in today's world touches something, and the whole scene goes back in time around it (his superpower: whatever you
 touch, you see everything it has ever seen). Astra picks the place, object and era; realistic pre-rendered look (Unreal 5.8 or
 Blender), not Three.js; 16:9 + vertical, 61 s+. Record: projects/heartbeat-tv/astra-touch-episode/README.md.
+
+## Idea 12/12/2026 11:53 PM (Jaron, joke = scout): "We have a higher chance of aliens than finding wood"
+After the viral Gaia "laser" claim and his wood test (rarest material = wood, by its chain of conditions). Episode spark for Open
+Questions / Science: what's rarer in the universe, a technological civilization or a tree? Wood needs one specific lineage (land
+plants that evolved lignin, ~400 million years ago here); intelligence and technology might arise by many paths (oceans, no trees).
+Twist: on Earth, technology itself started with burning wood. Both sides fair, labeled established vs open.
+Channel (Claude's pick, 11:57 PM): **Open Questions** (live: ep1 sing before speak, ep2 no brain, ep3 birthplace, ep4 gravity); runner-up Earth (its seed is the material-rarity tests). Jaron: "That's a good episode lol. Close to one we have but also different. I like it."
+Pair (12/12 11:57 PM, from Phil Metzger's post on the Gaia claim): "What would aliens see if they looked at Earth right now?" Light-travel
+time as a time machine: from 1,120 ly, light leaving in 906 AD; they'd see Earth in 214 BC (Hannibal in Italy, the Qin unifying China);
+no technology, only an atmosphere that says life lives here; a reply sent today lands in 3146. Ties to Jaron's touch-and-see power
+(light = the universe's record of what a place was). Jaron: "That is so true too... good catch!" Open Questions, next to aliens-or-wood.
+
+## Touch episode
+- **12/13 9:18 AM status: STOPPED at the draft (Jaron).** Astra's 64 s draft (work/release/Touch-H.mp4, Touch-V.mp4) is kept; no resume.
+  His words: "I seen what I wanted to see of the episode... Things were off and fixing it would clearly be too costly. It shown me
+  how looks can be. That was enough. It also seemed like it was pictures but they just were animated and could have parts that
+  move." The idea (touch-and-see at the real fort site, Fire Station No. 1) stays parked, not dropped.
