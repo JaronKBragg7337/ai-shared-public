@@ -86,7 +86,12 @@ def load_tasks(names=None):
     flt = "" if not names else " | Where-Object { $_.TaskName -in @(" + ",".join("'" + n.replace("'", "''") + "'" for n in names) + ") }"
     cmd = ("Get-ScheduledTask -TaskPath '\\'" + flt + " | ForEach-Object { $i = $_ | Get-ScheduledTaskInfo; [pscustomobject]@{"
            "n=$_.TaskName; s=[string]$_.State; r=[int64]$i.LastTaskResult; l=$i.LastRunTime.ToString('s'); "
-           "x=$(if ($i.NextRunTime) { $i.NextRunTime.ToString('s') } else { '' })} } | ConvertTo-Json -Compress")
+           "x=$(if ($i.NextRunTime) { $i.NextRunTime.ToString('s') } else { '' }); "
+           "window=$(if ($_.TaskName -eq 'HB News Desks' -and $_.Triggers.Count -eq 1) { "
+           "$tr = $_.Triggers[0]; if ($tr.Enabled -and $tr.DaysInterval -and !$tr.EndBoundary) { "
+           "[pscustomobject]@{start=([datetime]$tr.StartBoundary).ToString('s'); days=$tr.DaysInterval; "
+           "step=[Xml.XmlConvert]::ToTimeSpan($tr.Repetition.Interval).TotalSeconds; "
+           "span=[Xml.XmlConvert]::ToTimeSpan($tr.Repetition.Duration).TotalSeconds} } })} } | ConvertTo-Json -Compress")
     out = ps(cmd, 180)
     try:
         d = json.loads(out or "[]")
@@ -742,9 +747,10 @@ GROUPS = [   # (row name, purpose, every N minutes, [tasks])
     ("Processor yardstick", "daily 2-minute wrong-answer test on every core, 11:30 (ended 1 = wrong answers: lower the cap with msi_speed_cap.py set 4300; ended 2 = cores never reached full speed, not a fair test)", 1560, ["MSI Core Yardstick"]),
     ("Other daily jobs", "login watch, usage ledger, build ledger, render maintainer, firsts, Sapling status, atlas", 1560,
      ["Login Watch", "HB Usage Ledger", "HB Build Ledger", "HB Render Maintainer", "Firsts Roundup", "Sapling Status", "HB Atlas Convergence", "Sapling Quiet Switch"]),
-    ("Weekly jobs", "stale sweep, AI fund review, budget report, edge check, crypto caps", 8 * 1440,
-     ["Stale Sweep", "HB AI Fund Weekly Review", "AI Budget Report", "Edge Check"]),
+    ("Weekly jobs", "stale sweep, budget report, edge check", 8 * 1440,
+     ["Stale Sweep", "AI Budget Report", "Edge Check"]),
 ]
+FUND_REVIEW = "HB AI Fund Weekly Review"
 OFF_POLY = ["Trade Executor", "Trade Proposer", "Polymarket Watchdog", "Crypto Wake", "Scout Scorer",
             # 11/24 12:59 PM Jaron: the crypto lane + the Polymarket leftovers are paused too ("anything running still for it is noise")
             "Polymarket MCP", "Crypto Consensus", "Crypto Notify", "Crypto Weekly Caps", "Twin Crypto Settle", "Desk Schedule Watch", "Live Board"]
@@ -752,7 +758,7 @@ OFF_PAUSED = ["Fly Brain", "Fly Watcher", "Fly School", "Fly School school-2", "
               "AgentWorkbench-Scheduler", "AgentWorkbench-Server", "Qwen Remote Bridge", "OpenClaw Paper Gateway", "OpenClaw Gateway", "Paper Sync",
               "Revenue Desk Daily", "Desk Weekly Review", "HB Fog Book Research", "MachineManager", "Unfinished Island - hourly world worker",
               "Heartbeat Courier", "Postiz Trial Check 10-23", "HB Socials Outage Retry"]
-KNOWN_ELSEWHERE = {"Grok Machine MCP", "Ollama Server", "OpenClaw Gateway", "Sapling Heartbeat", "Sapling Relay", "Desktop Commander Remote",
+KNOWN_ELSEWHERE = {FUND_REVIEW, "Grok Machine MCP", "Ollama Server", "OpenClaw Gateway", "Sapling Heartbeat", "Sapling Relay", "Desktop Commander Remote",
                    "HB Remote Keepalive", "HB Remote Screen", "HB Render Owner Worker", "Polymarket MCP", "Trade Verifier", "All Systems Check", "Integrity Test Nightly"}
 ONE_SHOT = re.compile(r"^(Bday |Court |Remind|HB Reminder|HB Moment|HB BMV|CS Callback|Luna |Sapling Parole|Sapling Conversation)")
 VENDOR = re.compile(r"^(Nv|NVIDIA|OneDrive|OneDC|Nahimic|OmApSvc|iGoAudio|Google|Adobe|Opera|CCleaner|Microsoft|npcap|MicrosoftEdge)", re.I)
@@ -774,6 +780,21 @@ for name, every, mode, purpose in JOBS:
             t_job(name, every), phone=False)
 
 
+def news_desks_due(window, now):
+    """Latest scheduled start, allowing one minute for Windows to launch the task."""
+    first = datetime.fromisoformat(window["start"])
+    period = timedelta(days=window["days"])
+    step = timedelta(seconds=window["step"])
+    span = timedelta(seconds=window["span"])
+    if min(period, step, span) <= timedelta(0):
+        raise ValueError("invalid repetition")
+    cutoff = now - timedelta(minutes=1)
+    if cutoff < first: return None
+    start = first + ((cutoff - first) // period) * period
+    # The final repeat at the end of the window counts, even after midnight.
+    return start + (min(cutoff - start, span) // step) * step
+
+
 def t_group(names, every):
     def t(c):
         bad = []
@@ -782,7 +803,15 @@ def t_group(names, every):
             if not info: bad.append(f"{n} missing"); continue
             if info["s"] == "Disabled": bad.append(f"{n} disabled"); continue
             if info["r"] not in TASK_OK: bad.append(f"{n} ended {info['r']} ({info['l'][5:16].replace('T', ' ')})")
-            elif ago(info["l"]) > every and info["s"] != "Running": bad.append(f"{n} last ran {info['l'][5:16].replace('T', ' ')}")
+            elif info["s"] == "Running": continue
+            elif n == "HB News Desks":
+                try:
+                    due = news_desks_due(info["window"], datetime.now())
+                    if due and datetime.fromisoformat(info["l"]) < due:
+                        bad.append(f"{n} last ran {info['l'][5:16].replace('T', ' ')} (due {due:%m-%d %H:%M})")
+                except (KeyError, TypeError, ValueError, OverflowError):
+                    bad.append(f"{n} could not read its daily schedule or last run")
+            elif ago(info["l"]) > every: bad.append(f"{n} last ran {info['l'][5:16].replace('T', ' ')}")
         return ("OK", f"all {len(names)} ran on time and finished ok") if not bad else ("BROKEN", "; ".join(bad))
     return t
 
@@ -846,12 +875,19 @@ def t_paused(c):
     return "SKIPPED-ON-PURPOSE", f"{len(OFF_PAUSED)} paused tasks (fly brain, old gateways, retired desks)" + ("; NOTE enabled again: " + ", ".join(on) if on else ", all still off")
 
 
+def t_fund_review(c):
+    if (task(FUND_REVIEW) or {}).get("s") == "Disabled":
+        return "SKIPPED-ON-PURPOSE", "Jaron paused the weekly review on 12/13 because the paper fund is unused for at least 4-5 weeks"
+    return t_group([FUND_REVIEW], 8 * 1440)(c)
+
+
 def t_codex_observer(c):
     return "SKIPPED-ON-PURPOSE", "Codex Observer retired 11/24 (Jaron: old = noise): its 2 dead startup entries were removed; values kept in state/removed-startup-entries-2026-11-24.txt"
 
 
 add("Off on purpose", "Polymarket system", "trading on Polymarket is off since 10/28", "task states of " + ", ".join(OFF_POLY) + ", Polymarket MCP, Trade Verifier", t_poly)
 add("Off on purpose", "Paused projects", "fly brain and retired helpers stay off", "task states of the paused list", t_paused)
+add("Off on purpose", FUND_REVIEW, "weekly review of the paper fund", "task state, last run and result if enabled", t_fund_review, phone=False)
 def t_gdrive_off(c):
     on = [n for n in ("Necklace Unreal Backup", "AI-Shared Mirror", "Drive Gentle Fill") if (task(n) or {}).get("s") not in (None, "Disabled")]
     return "SKIPPED-ON-PURPOSE", ("Google Drive is out of the backups (Jaron 11/24: 'Google Drive has always had issues'); the off-MSI "

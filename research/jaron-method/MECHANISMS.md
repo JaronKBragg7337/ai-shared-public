@@ -1,6 +1,6 @@
 # Mechanism library (for Jaron's Layer-Cancel-Merge method)
 
-Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
+Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-14). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
 
 **What it is:** the shelf for METHOD.md Step 5 (hold pieces that have no use yet) and Step 6 (one system's flaw or waste can be another's input). A TOOL for the AI team's reasoning. **It is NOT training data for any model.**
 
@@ -8,9 +8,9 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01).
 
 **Use it:** `python tools/mechanisms.py search <words>` | `brief <words>` (paste-ready for any AI) | `flaws` | `show M-0002` | `list --layer principle`. Old seed ids (JM-02, M-001) still work with `show`.
 
-**50 records.** By layer: principle 21, mechanism 20, implementation 4, environment 4, time 1. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 28.
+**80 records.** By layer: principle 29, mechanism 31, implementation 7, environment 8, time 5. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 58.
 
-## Principle (21)
+## Principle (29)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -35,8 +35,16 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01).
 | M-0048 | Keep it a conjecture until one of four exits | JARON IDEA | Give every held piece and every System C a status with named exits, so nothing gets dropped as 'impossible' or promoted to 'works' without one. Plus its build rule: 'A discovery engine ... |  |  |
 | M-0049 | Defaults are not limits: ship a working default and label it as one | JARON IDEA | Ship a default that works as is, say what it was set for, and leave every piece swappable. That keeps a system open without leaving it undefined. |  |  |
 | M-0050 | The double-check restarts on any find (the fryer rule) | JARON IDEA | A stopping rule for checking: done = one full pass with zero finds, not "looks fine". Plus telling fresh residue from old (time of arrival), which tells you the cause. |  |  |
+| M-0051 | Energy carries more than power (his early hypothesis) | JARON IDEA | Ask what the energy flow itself could carry or keep, not only what the designed circuit computes. | yes |  |
+| M-0052 | Test whether our own rule made the problem | JARON IDEA | Find the promise the rule was meant to keep. In a safe example, vary just the rule and test both the original promise and the new problem. | yes |  |
+| M-0054 | Let the next builder show a use you missed | JARON IDEA | Share a reusable piece and the steps that got it working. Look for what someone with different means changed, then learn from the difference. | yes |  |
+| M-0063 | Keep the cross-check and take out the rivalry | JARON IDEA | Keep a record of each disputed claim, the correction and what remains open. Measure progress by problems resolved or time saved for the team. | yes |  |
+| M-0064 | Separate what you know from what you fear | JARON IDEA | Name the uncertainty and the feeling separately. Write what is known, choose a step on that evidence and name the new observation that would change it. | yes |  |
+| M-0065 | Walk the road between the endpoints | JARON IDEA | Trace a newcomer through every intermediate step before and after the change. Compare delays, requirements and places where they could get stuck. |  |  |
+| M-0073 | Say it fresh, then trace it back | JARON IDEA | Describe the experience so someone without the old work can follow. Save that account. Then reopen the old work to check dates, recover reusable pieces and spot what changed. | yes |  |
+| M-0080 | Let the pieces suggest a puzzle of their own | JARON IDEA | Lay out unrelated pieces before naming a project. Find a relationship that raises a new question, try a small version and keep the unused pieces available. Another builder can choose a ... | yes |  |
 
-## Mechanism (20)
+## Mechanism (31)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -60,8 +68,19 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01).
 | M-0044 | Fix 'can't talk' by removing the need to talk: meet at one shared store | CONFIRMED | When two systems can't talk, find a layer below the software where they already speak the same thing (current, a file, a log, a queue) and meet there. Each keeps its own adapter; the shared ... |  |  |
 | M-0045 | Last-gasp reserve: a separate store that only powers 'I'm failing' | CONFIRMED | Keep a small reserve that nothing else can drain, used only to report the failure. It is the difference between 'dead and silent' and 'dead, and said why'. |  |  |
 | M-0046 | Close every run with 'What changed?' (a before-and-after record) | JARON IDEA | Write the starting view and confidence BEFORE the work, then after, and close with one line on what moved. It makes drift and false certainty visible and builds a calibration record over ... |  |  |
+| M-0059 | Check what a disputed word points to | JARON IDEA | Quote the shortest disputed line. Replace the ambiguous word with its intended subject and ask whether the disagreement survives. | yes |  |
+| M-0060 | Hide a return journey inside a stretch that matches | JARON IDEA | Join two stretches whose local views match. Preserve motion and direction across the join and let the next stretch lead somewhere different. | yes |  |
+| M-0061 | Make a full round fair even when the stops are uneven | JARON IDEA | Require each kind once per round and tie each kind to its corresponding finish. Compare the full trip across players, including any queue. | yes |  |
+| M-0066 | Recover the work while leaving the next person free to change | JARON IDEA | Pick a task the next reader should be able to resume. Save its evidence and where to look, then see what a fresh reader can recover. Leave old preferences open to review. | yes |  |
+| M-0068 | Try a look-alike in the empty spot | JARON IDEA | Name what the slot needs. Try an analogous part from a distant field, even an impractical one. Record which properties turn out to be optional. | yes |  |
+| M-0071 | Count the chances to match before calling it a pattern | JARON IDEA | Define the field, what counts as one event and the time window before looking. Count opportunities for a match and compare with a plausible chance or shared-source explanation. | yes |  |
+| M-0072 | The box between two places can change shape | JARON IDEA | Separate the destination and the state carried across from the visible frame. Change the frame and retest the crossing in both directions. |  |  |
+| M-0075 | Change only the words on one small task | JARON IDEA | Keep one asset, time allowance and judging list fixed. Vary the wording on fresh runs, then try the same versions on another model. Test longer tasks separately. | yes |  |
+| M-0076 | Ask what the object would have seen | JARON IDEA | Use an object as the viewpoint. Establish when and where it existed, then reconstruct only what could have been in view. Mark what has to be imagined. | yes |  |
+| M-0077 | Borrow several fields of view for one question | JARON IDEA | Bring together volunteered leads from different specialist feeds. Trace them to originals, remove repeated sources and check for connections that only appear across lists. | yes |  |
+| M-0079 | Show the work nobody picked up | JARON IDEA | Record expected work, who actually did it and what remained. Compare the uncovered jobs with the extra work each person absorbed across shifts. | yes |  |
 
-## Implementation (4)
+## Implementation (7)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -69,8 +88,11 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01).
 | M-0021 | Check against numbers, not against how it looks | JARON IDEA | Write the measurable facts down next to the thing. Ship a validator that returns the correction. Keep a deterministic test handle. |  | JM-21 |
 | M-0034 | Does Terafab plan FEL lithography? (watch item) | NOT ESTABLISHED | Same as M-0033, at a scale where one shared accelerator might pay for itself. |  | M-004 |
 | M-0042 | Let a part you already have be the heat sink, then check its two jobs don't fight | CONFIRMED | Before adding a part, see whether an existing part can take the job (cuts bulk). Then run the conflict check: does job 2 undo job 1, and in which season? |  |  |
+| M-0062 | Keep showing the idea past the edge of the evidence | JARON IDEA | Mark the transition on the picture itself. Carry the label into later views so someone entering halfway can tell what is imagined. |  |  |
+| M-0067 | Start with a picture when the pieces are unfamiliar | JARON IDEA | Show a concrete piece beside its symbol. Let the reader skip the picture or bring it back when a new part appears. |  |  |
+| M-0070 | Let an ordinary task demonstrate the route it took | JARON IDEA | Use innocuous, authorized material for a real journey. Check arrival at the destination and show enough of the route for someone else to understand the collaboration. | yes |  |
 
-## Environment (4)
+## Environment (8)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -78,12 +100,20 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-01).
 | M-0032 | Light sources began as 'parasites' on particle-physics rings | CONFIRMED | Use another machine's by-product before building your own. It is a cheap way to prove there is demand. Early users got about a million times more brightness than x-ray tubes gave. | yes | M-002 |
 | M-0037 | A clear night sky is a free cold side | CONFIRMED | Anything facing a clear sky is a cold side at night. Pair it with a warm side (soil, a running machine, a building) for a small temperature difference. | yes |  |
 | M-0041 | Snow on the ground is a mirror for a two-sided panel | CONFIRMED | Turn a bad-season condition into an input by facing a collector at the reflector, not only at the sky. | yes |  |
+| M-0053 | Give experiments a separate place to fail | JARON IDEA | Give the experiment a copy of the starting material, a boundary and a return path for checked results. Keep the working original available. |  |  |
+| M-0055 | Give people an outside door to a place they do not know yet | JARON IDEA | Give an existing audience a real piece to try and a clear way home. Look for later direct visits as well as immediate results. |  |  |
+| M-0056 | Replace the missing view as well as the missing worker | JARON IDEA | List the inputs unique to the missing contributor. Test the replacement against those inputs, add a second way to collect them and identify remaining gaps. | yes |  |
+| M-0074 | Show the judging list and hold back the recipe | JARON IDEA | For an independent test, give the goal, constraints and judging list before the run. Reserve coaching for a labeled later pass. For a product, supply the useful guidance from the start. | yes |  |
 
-## Time (1)
+## Time (5)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
 | M-0043 | A source's worst season can be another's best (solar vs a TEG on a warm host) | CONFIRMED | Lay each source's good and bad times side by side (day and night, summer and winter, wear over years) and pair sources whose bad windows land on the other's good ones. A source too weak to ... |  |  |
+| M-0057 | Put the time span beside the claim | JARON IDEA | Name how long the proposed effect takes. Choose a near-term sign and a later check that could show whether it accumulated. |  |  |
+| M-0058 | Carry yesterday’s evidence into today’s story | JARON IDEA | Keep the latest dated finding and its evidence beside each open story. Compare fresh reports with that point. Reopen a quiet story only for a material change. | yes |  |
+| M-0069 | Give a dead end a reason to wake up | JARON IDEA | Write the specific obstacle and what would remove it beside each stopped lead. Match incoming findings to those conditions as they arrive. | yes |  |
+| M-0078 | Compare one long run with the same work in bursts | JARON IDEA | Track elapsed time, active time, recovered context, accepted findings and corrections for each work pattern. For a fair trial, match the input and budget. | yes |  |
 
 ## Links to records that are not in the library yet
 

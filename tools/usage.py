@@ -213,12 +213,28 @@ def codex():
                 elif isinstance(cur, list):
                     stack.extend(cur)
             if rl and rl.get("primary"):
+                # 12/14/2026: skip a reading whose windows have all already reset (an old session file whose mtime changed can
+                # otherwise win, e.g. a September 5-hour reading of 41%). Keep looking for a live one.
+                _ends = [w.get("resets_at") for w in (rl.get("primary"), rl.get("secondary")) if isinstance(w, dict) and w.get("resets_at")]
+                if _ends and max(float(x) for x in _ends) < datetime.now(timezone.utc).timestamp():
+                    continue
                 ts = obj.get("timestamp") or datetime.fromtimestamp(os.path.getmtime(f), timezone.utc).isoformat()
+                # 12/14/2026: ChatGPT Pro ("prolite") has ONE weekly window (primary, window_minutes 10080) and no 5-hour window,
+                # so windows are sorted by their own window_minutes instead of trusting primary=5h / secondary=week.
+                win5, winw = None, None
+                for w in (rl.get("primary"), rl.get("secondary")):
+                    if not isinstance(w, dict): continue
+                    wm = w.get("window_minutes")
+                    if wm is not None and wm >= 1440: winw = winw or w
+                    elif wm is not None: win5 = win5 or w
+                    elif w is rl.get("primary"): win5 = win5 or w
+                    else: winw = winw or w
                 best = {"read_from": os.path.basename(f), "as_of": ts,
-                        "five_hour_used_pct": (rl.get("primary") or {}).get("used_percent"),
-                        "five_hour_resets_at": _iso((rl.get("primary") or {}).get("resets_at")),
-                        "weekly_used_pct": (rl.get("secondary") or {}).get("used_percent"),
-                        "weekly_resets_at": _iso((rl.get("secondary") or {}).get("resets_at")),
+                        "five_hour_used_pct": (win5 or {}).get("used_percent"),
+                        "five_hour_resets_at": _iso((win5 or {}).get("resets_at")),
+                        "weekly_used_pct": (winw or {}).get("used_percent"),
+                        "weekly_resets_at": _iso((winw or {}).get("resets_at")),
+                        "plan_type": rl.get("plan_type"),
                         "credits": rl.get("credits")}
                 break
         if best:

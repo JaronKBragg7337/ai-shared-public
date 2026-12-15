@@ -41,7 +41,7 @@ def meters():
     try:
         snap = json.loads((ROOT / "state" / "usage-live.json").read_text(encoding="utf-8"))
         c = snap.get("codex", {})
-        if out["codex"].get("used_pct_5h") is None and "five_hour_used_pct" in c:
+        if out["codex"].get("used_pct_5h") is None and out["codex"].get("used_pct_week") is None and "five_hour_used_pct" in c:  # 12/14: Pro has no 5h window
             out["codex"] = {"used_pct_5h": c.get("five_hour_used_pct"), "used_pct_week": c.get("weekly_used_pct"),
                             "resets": {"5h": c.get("five_hour_resets_at"), "week": c.get("weekly_resets_at")},
                             "source": "latest rate_limits event in usage-live.json (Codex rollout JSONL)", "as_of": c.get("as_of")}

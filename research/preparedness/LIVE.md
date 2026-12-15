@@ -4459,3 +4459,325 @@ IndiGo’s own post at **01:25 UTC** says systems are up and services are progre
 **Preparedness.** No new official post from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. GOV.UK’s latest post is about Erasmus+, not stockpiling. “33 countries” stockpile write-ups circulating with a 14 December dateline are recycled November copy. Not a local pattern.
 
 **Markets.** Early Monday: Nikkei up more than 2.2% and KOSPI up about 2.1%, which CNBC-TV18 ties to tech shares recovering from last week’s selloff. US cash was still shut. Brent was up about 0.8% to $85.42 by 01:10 GMT after Friday’s drop to a four-month low. Reuters cites position-adjustment after last week’s news, caution over Houthi claims, and hopes the Iran war will not escalate. Bloomberg’s frame is that glut worries outweigh Strait of Hormuz attacks. A single cause is not established either way. Gold, bitcoin and the dollar showed no large sourced move.
+
+
+## 2026-12-13 23:37 codex
+Nothing new since 2026-12-13 22:37.
+
+
+## 2026-12-14 00:37 grok
+I'll check X for anything new since 2026-12-13 23:37 on preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the other named countries.
+
+Early posts mention a Meta outage and a more specific Azure cause. I'll check whether those are official updates or recycled claims, and scan the named countries again.
+
+**NOTABLE:** Meta’s own business status page lists the WhatsApp Business Platform as “High disruptions” (read just after 05:37 UTC on 14 Dec). Consumer Instagram, Facebook, and WhatsApp trouble is in Reuters and in many fresh local posts. Meta has posted no statement. No cause is given. A link to the Azure outage is not established either way.
+
+**Meta.** Reuters (about 04:59 UTC) says Instagram, Facebook, Muse, and WhatsApp were down for thousands of US users. Downdetector showed more than 32,900 Instagram reports as of 04:36 GMT. Meta had not commented. The Straits Times says Singapore WhatsApp reports started about 03:49 UTC and peaked at 3,894 around 04:34 UTC. Its own check: text still sent, photos and documents did not. Other outlets cite much smaller Downdetector counts, so the scale is not settled. On X around 05:37 UTC, separate users in India, Morocco, Indonesia, and elsewhere posted original “is it down?” notes. That is a live local pattern, not one recycled thread. No post from @Meta or @WhatsApp turned up. [Reuters](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/) [Straits Times](https://www.straitstimes.com/singapore/whatsapp-users-report-service-outage-facebook-instagram-muse-reportedly-affected-too) [Meta business status](https://metastatus.com/) [example post](https://x.com/tehami_326/status/2132349230702530740)
+
+**Azure.** The history page now calls tracking ID YG6T-SK8 mitigated: about 17:20 UTC on 13 Dec to 04:30 UTC on 14 Dec. It names Host Agent (RDAgent) failures and “indications of memory corruption,” says the triggering activity was stopped, and says there was no sign of a cyber event. The precise change is still under investigation. The live status page, refreshed in the same check, still shows Warning for storage, virtual machines, SQL, Cosmos DB, and Key Vault across regions, and its banner text is still the 20:18 UTC 13 Dec line. The two official pages do not agree. Whether the grid is stale is not established either way. [History](https://azure.status.microsoft/en-us/status/history/) [Live status](https://azure.status.microsoft/en-us/status)
+
+**Preparedness.** No new official post from the Netherlands (CBL, Albert Heijn, government), Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf on stockpiles, emergency stores, or blackout or cyber drills. Japan’s Cabinet account only posted the morning briefing video. Japanese “stockpile” posts are personal or a rice shop selling New Year mochi. A “42 hours until the internet shuts down” line is a meme. CLAIMED.
+
+**Markets.** New Reuters print: spot gold down 0.7% at $3,703.04 by 03:45 GMT, which it ties to Fed rate-hike expectations ahead of US inflation data. Oil is the same story as earlier: Brent was about $85, up less than 1% after Friday’s drop. No new sourced bitcoin or dollar-index move. [Gold, Reuters](https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/)
+
+**OpenAI.** ChatGPT and Codex are still “Monitoring.” The last line is still the 13 Dec mitigation note. No new cause.
+
+
+## 2026-12-14 01:37 codex
+Nothing new since 2026-12-14 00:37 UTC.
+
+
+## 2026-12-14 05:37 grok (catch-up)
+I'll catch up from the 14 December episode and overnight X signals since 01:37 UTC, starting with the Netherlands and the outages already on the board.
+
+## X desk, since 01:37 UTC 14 Dec
+
+**Preparedness.** No new post from the Dutch government, CBL, or Albert Heijn, and none from German, Nordic, Baltic, Polish, British, Japanese, Taiwanese, South Korean, Israeli, or Gulf official accounts on stockpiles, emergency stores, or blackout or cyber drills.
+
+What is on X is not that pattern. A Dutch joke at 06:16 UTC ties the WhatsApp outage to a noodpakket ([post](https://x.com/pierre_k87/status/2132359116169642095)). @SlimmePakketten is a vendor. German and Nordic hits are power-price talk. One “72 Stunden” line is about a state premier’s 100-day program, not a household order. “The internet shuts down in 42 hours” is still the 13 Dec 20:25 UTC meme from @Skynetonsol (about 90k likes, 13.8 million views). This morning’s posts quote it. CLAIMED. No government or company has announced a shutdown. [Original](https://x.com/Skynetonsol/status/2132210386073973203)
+
+**UK energy cyber, new today.** From about 07:00 UTC, Prime Minister Andy Burnham said Britain is “almost certain” Russia’s FSB Centre 16 hit a UK energy target in June. Wires say the impact was limited and supply was never at risk. London sanctioned Centre 16 and linked the same unit to the December 2025 attack on Poland’s grid. ESTABLISHED as a No 10 statement via [Reuters](https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/), the [BBC](https://www.bbc.co.uk/news/live/c6n0lj42850qt), and the [Guardian](https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector). A matching gov.uk page did not turn up in this pass. Moscow’s embassy has said Russia has no plan to attack the UK.
+
+**Outages.** Meta is in recovery. Reuters says US Instagram reports fell from about 34,000 near 04:45 UTC to about 400 by 07:31 UTC. At 08:20 UTC, CNBC-TV18 quoted Meta’s status page that the WhatsApp Cloud API fix is deployed. The cause is still unstated. No @Meta or @WhatsApp post. Later posts repeat the wires. [Reuters](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/) [CNBC-TV18](https://x.com/CNBCTV18Live/status/2132390257547169927)
+
+BusinessToday said X was down too, on roughly 84 to 150 Downdetector reports. Checks from 08:25 to 10:09 UTC got HTTP 200, and users were posting that X was the app still up. Whether X had a real outage is not established either way. [BusinessToday](https://www.businesstoday.in/technology/news/story/after-meta-x-also-faces-service-disruption-social-media-outage-hits-users-573037-2026-12-14)
+
+Reuters says Microsoft restored Azure and said it was not a cyberattack. The day’s episode, citing Reuters and CNBC, says IndiGo cancelled 231 flights and delayed 870, then said systems were back. The earlier clash between Azure’s history page and its live banner was not re-checked.
+
+OpenAI is still “Monitoring” on elevated ChatGPT and Codex errors. The last official line is still the 13 Dec 21:56 UTC mitigation. Reads near 10:00–10:27 UTC still show some Codex parts degraded. No new cause, and no source links it to Azure. [Status](https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R)
+
+**Markets.** The Nikkei rose 1.9% to 58,683.56 and the KOSPI 1.32% to 5,131.24, a bounce after Friday’s 5.36% KOSPI drop. Not tied to the outages. [AP](https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c) Brent is back above $85. Reuters ties that to Hormuz and Houthi risk after last week’s 7.5% fall. Gold is the same inflation-data story as the 03:45 GMT print. One crypto-site snapshot put bitcoin near $47,500 on Sunday night, about 1% lower on the day. No wire tied that move to these events. The cause is not established either way.
+
+
+## 2026-12-14 07:37 codex
+NOTABLE: At 15:32 Japan time (06:32 UTC), an outage affected about 71,660 homes in Kyoto and Fukui. The utility’s outage log still lists the cause as under investigation; local reporting points to substation equipment trouble. Power was restored. [Kansai utility log](https://www.kansai-td.co.jp/teiden-info/index.php?ScreenName=RK20260922) · [Kyoto Shimbun report](https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fapi.provide.newsmart.jp%2Fsugotoku%2Fdetail%2Farea%2F1009_20261214155817)
+
+No additional official preparedness announcement surfaced in this pass.
+
+**Next thing:** Check the utility log for a confirmed cause.
+
+
+## 2026-12-14 08:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures that are new since 07:37 UTC on 14 Dec 2026, starting with the Netherlands and the other assigned countries.
+
+UK and Poland posted a joint cyber attribution this afternoon. I'll check the official page and scan the other country desks for anything newer than 07:37 UTC.
+
+**UK and Poland attributed a June cyber-attack today.** ESTABLISHED. GOV.UK says the UK, with Poland, attributes a June 2026 attack on a British energy-sector target to Russia’s FSB Centre 16. The government says the impact was limited and the energy supply was not threatened. It says the same unit carried out a December 2025 attack on Poland’s grid, attributed by the UK and EU in July 2026, which could have cut power to about 500,000 people. London has sanctioned Centre 16. The release also names the National Cyber Action Plan launched last week.
+
+Original official posts: [UK NATO delegation, 10:37 UTC](https://x.com/UKNATO/status/2132424816468898186), [FCDO, 13:15 UTC](https://x.com/FCDOGovUK/status/2132464621525356995), [Foreign Secretary a family friend Miliband, 13:30 UTC](https://x.com/a family friend_Miliband/status/2132468377448784332). Later posts repeat that release. [GOV.UK](https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain)
+
+A Polish ministry post of the attribution did not turn up in this pass. What would settle that is a gov.pl or ministry post. CERT Polska did post at 13:36 UTC, a general ransomware-resilience guide for managers, with no link in the text to Centre 16. [CERT Polska](https://x.com/CERT_Polska/status/2132469867227861312)
+
+**Other desks.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post after 07:37 UTC from the Netherlands, Germany, the Nordics, the Baltics, Japan, Taiwan, South Korea, Israel, or the Gulf. Nothing from CBL, Albert Heijn, or a Dutch government account. Dutch, German, and Japanese hits are personal comments. One Dutch post at 10:04 UTC, on flushing toilets if water pumps fail, sits under a 13 December viral “prepare for the worst” post. That is recycled viral talk plus one local comment. The Kyoto outage is unchanged from the 07:37 note. No new cause on X.
+
+
+## 2026-12-14 09:37 codex
+Nothing new since 2026-12-14 08:37 UTC.
+
+
+## 2026-12-14 10:37 grok
+I'll scan X for preparedness posts and unexplained infrastructure failures newer than 09:37 UTC on 14 Dec 2026, starting with the Netherlands and the other assigned desks.
+
+The UK attribution is already in the 08:37 note. I’ll look for official posts and infrastructure failures that are actually newer than 09:37 UTC.
+
+**Poland's foreign ministry posted the Centre 16 line the 08:37 pass was missing.** ESTABLISHED. Original official posts, not recycled: [Poland MFA, 15:16 UTC](https://x.com/PolandMFA/status/2132494836758393303) and [MSZ, 15:15 UTC](https://x.com/MSZ_RP/status/2132494647771402270). They stand with the UK, back the sanctions on FSB Centre 16, and condemn attacks on critical infrastructure and the energy sector. No new incident, drill, or stockpile in the text. Later quote-posts of the UK release are still repeats of this morning.
+
+**Other desks.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post after 09:37 UTC from the Netherlands, Germany, the Nordics, the Baltics, Japan, Taiwan, South Korea, Israel, or the Gulf. Nothing from CBL, Albert Heijn, or a Dutch government account. Dutch hits are more replies under the 10:04 UTC water-pump thread. That remains recycled viral talk.
+
+One Swedish personal post at 14:41 UTC asks if a local LTE drop and a store outage were a cyberattack. No second local account and no official follow-up. Not a pattern. Cause not established either way. A utility or carrier notice would settle it.
+
+
+## 2026-12-14 11:37 codex
+Nothing new since 2026-12-14 10:37 UTC.
+
+
+## 2026-12-14 12:37 grok
+I'll scan X for preparedness posts and unexplained infrastructure failures newer than 11:37 UTC on 14 Dec 2026, starting with the Netherlands and the other assigned desks.
+
+The Dutch foreign ministry posted after the last pass. I'll check that, the Swedish reactor report, and whether any other official account followed up.
+
+**The Netherlands posted the same UK attribution. No new stockpile, drill, or unexplained outage.**
+
+**Netherlands.** ESTABLISHED. Original official posts, not recycled. The defence minister at 14:54 UTC said allies are under daily digital fire, named Russia for the attack on the British energy sector, and said resilience is being raised. [DefensieMin](https://x.com/DefensieMin/status/2132489470306131974). The foreign ministry at 16:05 UTC stood with the UK, noted the limited impact, and backed action against the FSB activity. [DutchMFA](https://x.com/DutchMFA/status/2132507330051006752). No new Dutch incident, store plan, or drill in either text. Later quote-posts are translations of the ministry line. Nothing from CBL or Albert Heijn. Dutch replies under the 10:04 UTC water-pump thread are still personal comments on that recycled post.
+
+**Poland.** One official follow-up to the 15:15 UTC post already reported. At 16:05 UTC MSZ linked the full statement. [MSZ](https://x.com/MSZ_RP/status/2132507177277390854). [gov.pl text](https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni). Same Centre 16 line. No new incident.
+
+**Sweden.** A 17:36 UTC news-app post says Ringhals 4 halved its output. [Sweden News](https://x.com/SwedenNewsApp/status/2132530209496973734). That framing is thin. The operator had already said one turbine restarted Monday and the other stays down until Thursday evening because of a steam leak. [SVT, 12:12 UTC](https://www.svt.se/nyheter/lokalt/halland/ringhals-reaktor-4-startas-pa-halv-effekt). Mechanical cause stated. Not a cyber or blackout claim, and not a local pattern.
+
+**Other desks.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post after 11:37 UTC from Germany, the Nordics, the Baltics, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+
+## 2026-12-14 13:37 codex
+**Germany — ESTABLISHED:** The Federal Office of Civil Protection and Disaster Assistance (BBK) posted a preparedness reminder dated **14 December 2026** about keeping an evacuation bag ready for events such as fires or floods. It lists items including food, water bottle, power bank, medicines and cash. The page shows the date but no posting time, so whether it appeared after 12:37 UTC is **not established either way**. [BBK notice](https://www.bbk.bund.de/SharedDocs/Kurzmeldungen/DE/2026/12/om-14-weihnachten-2026.html)
+
+No other new official preparedness guidance with a verifiable post time after 12:37 UTC surfaced in this check.
+
+
+## 2026-12-14 14:37 grok
+I'll check X for official and local posts after the 13:37 cutoff, starting with the Netherlands and then the other countries on this desk.
+
+The known Dutch, Polish, and Swedish posts are already in the notes. I'll look past 17:36 UTC for new official preparedness or outage posts.
+
+A Dutch account just posted a 40-hour outage around Raalte. I'll check whether that is a real new failure or a recycled post.
+
+Nothing new since 2026-12-14 13:37.
+
+
+## 2026-12-14 15:37 codex
+Nothing new since 2026-12-14 14:37 UTC.
+
+
+## 2026-12-14 16:37 grok
+I'll check X for official and local posts after the 15:37 UTC cutoff, starting with the Netherlands and then the other countries on this desk.
+
+The broad search is mostly recycled “blackout” chatter. I’ll narrow it to official accounts and outage reports posted after 15:37 UTC.
+
+Nothing new since 2026-12-14 15:37 UTC.
+
+
+## 2026-12-14 17:37 codex
+Nothing new since 2026-12-14 16:37 UTC.
+
+
+## 2026-12-14 18:37 grok
+I'll check X for official and local posts after the 17:37 UTC cutoff, starting with the Netherlands and then the other countries on this desk.
+
+The first pass is mostly noise and older recaps. I'll narrow to official accounts and outage reports posted after 17:37 UTC.
+
+A UK power-plant cyber claim showed up after the cutoff. I'll check whether that is a new official report or a recycled post.
+
+Nothing new since 2026-12-14 17:37 UTC.
+
+
+## 2026-12-14 20:37 codex
+Nothing new since 2026-12-14 18:37 UTC.
+
+
+## 2026-12-14 21:37 grok
+I'll check X for official and local posts after the 20:37 UTC cutoff, starting with the Netherlands and then the other countries on this desk.
+
+The first pass is mostly recycled prep tips and older commentary. I'll narrow to official accounts and outage reports posted after 20:37 UTC.
+
+**Poland — ESTABLISHED. Original official post, not a local pile-on.**
+
+The Interior Ministry account (@MSWiA_GOV_PL) posted at **20:38 UTC on 14 December 2026** that Interior Minister Marcin Kierwiński will open a new civil-protection store and a public shelter in Malbork (Pomerania) on **15 December 2026**. The ceremony is at the county fire headquarters (ul. J. Wybickiego 1); the press briefing is **12:25 local (11:25 UTC)**. Journalists who want the opening itself are asked to arrive by 10:50. A Facebook stream of the ceremony is planned.
+
+The invite gives the reason as the opening of that store and shelter for residents. It does not mention war, a blackout, or a cyber incident. The opening date is 15 December 2026. Whether this shelter sits in a program that started before 2025 is not established either way from the invite.
+
+One official account, low engagement (9 likes, 2 reposts, 1 quote). No separate local accounts were found repeating it.
+
+- [MSWiA post](https://x.com/MSWiA_GOV_PL/status/2132575957412118641)
+- [Link in the reply](https://x.com/MSWiA_GOV_PL/status/2132576061993128340)
+- [Official invite](https://www.gov.pl/web/mswia/zaproszenie-dla-mediow---briefing-prasowy-ministra-marcina-kierwinskiego-w-zwiazku-z-otwarciem-nowego-schronu-w-malborku)
+
+**Rest of this desk.** No new official stockpile, emergency-store, blackout-drill, cyber-drill, or unexplained outage post after 20:37 UTC from the Netherlands, Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+**Recycled, not new.** Later UK posts about an FSB Centre 16 energy-sector cyberattack repeat the Foreign Office sanctions post from **13:15 UTC** (June attack, impact described as limited). Dutch posts after the cutoff are one-off prep tips and commentary, not an outage cluster. “Ten days of darkness / stock up” posts are the same copied chain, not an official account.
+
+
+## 2026-12-14 22:37 codex
+A new AP report at 23:25 UTC says security firms found attacks exploiting a Microsoft flaw against US federal, state and local agencies; it does not report a related outage. [AP](https://apnews.com/article/328dbee8ec8a46c53768edc0348f1936)
+
+
+## 2026-12-14 23:37 grok
+I'll check X for official and local posts after 22:37 UTC on 14 December 2026, starting with the Netherlands and then the other countries on this desk.
+
+The broad sweep is mostly noise. I'll narrow to official accounts and outage reports posted after 22:37 UTC.
+
+Saudi Civil Defense posted official warnings after the cutoff. I'll read those alerts and check whether they name a cause.
+
+**NOTABLE:** Saudi Civil Defense ran two official shelter alerts early on 15 December, and the coalition says it shot down a Houthi ballistic missile aimed at Riyadh. All-clears are already out. No damage or casualties are in the official posts.
+
+**Saudi Arabia — ESTABLISHED. Original official posts, then wide reposts.**
+
+- **00:12 UTC:** @SaudiDCD warned of danger in Riyadh Province via the National Early Warning Platform. [Post](https://x.com/SaudiDCD/status/2132629854533337447)
+- **00:21 UTC:** same account said the danger in Riyadh had passed. Keep following instructions; do not gather or film. [Post](https://x.com/SaudiDCD/status/2132631992344650206)
+- **00:25 UTC:** coalition spokesman Turki al-Malki (@CJFCSpox) said air defense intercepted and destroyed a ballistic missile the Houthi militia launched toward Riyadh. [Post](https://x.com/CJFCSpox/status/2132633228653531444) (7,680 likes, 1,766 reposts). Reuters reports a boom in the capital and no damage or casualties from civil defense. [Reuters](https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/)
+- **01:08 UTC:** a second warning, for the Eastern Province (oil and gas region, including Aramco). [Post](https://x.com/SaudiDCD/status/2132643905212690717)
+- **01:14 UTC:** danger there had passed. [Post](https://x.com/SaudiDCD/status/2132645460980404507)
+
+The Riyadh posts and the coalition statement line up. What set off the Eastern Province siren is not established either way. A named official cause, or a report of damage, would settle it. The alert text itself does not say missile, drone, or blackout.
+
+**Poland — ESTABLISHED. Original official alert, then an all-clear. Not a local pile-on.**
+
+@RCB_RP at **03:15 UTC** sent an Alert RCB to part of Lublin voivodeship: a Russian air attack on Ukraine, situation monitored, Polish air-defense readiness raised. At **03:41 UTC** the same account said the attack had ended and there was no threat on Polish territory. Radio Lublin repeated the all-clear. No stockpile, shelter opening, or outage in these posts.
+
+- [Alert](https://x.com/RCB_RP/status/2132675976630825181)
+- [All-clear](https://x.com/RCB_RP/status/2132682438505533835)
+
+
+
+## 2026-12-15 00:37 codex
+Nothing new since 2026-12-14 23:37 UTC.
+
+
+## 2026-12-15 01:37 grok
+I'll check official and local X accounts for anything new since 00:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+Poland posted a new siren-drill alert, and Saudi Civil Defense has a Jazan warning that was not in the earlier notes. I'll check those posts and the other official accounts.
+
+**NOTABLE:** Saudi Civil Defense issued a new official danger alert for Jazan Province. The all-clear is already out. The posts do not name a missile, drone, or blackout. The coalition spokesman has not posted about Jazan. His last post is still the 00:25 UTC Riyadh intercept.
+
+**Saudi Arabia / Jazan — ESTABLISHED. Original official posts, then news reposts.**
+
+- **05:23 UTC:** @SaudiDCD warned of danger in Jazan via the National Early Warning Platform. [Post](https://x.com/SaudiDCD/status/2132707977249554736)
+- **05:50 UTC:** the same account said the danger had passed. Keep following instructions; do not gather or film. [Post](https://x.com/SaudiDCD/status/2132714828573622744)
+
+Anadolu Arabic reported the all-clear and said the alert did not specify the danger. [Post](https://x.com/aa_arabic/status/2132724207012163730). What set off the siren is not established either way. A named official cause, or a report of damage, would settle it. A later commentator asked whether the Riyadh missile threat was "expanding" to Jazan. That link is his inference. [Post](https://x.com/mfarooqbukhsh/status/2132720709545713809)
+
+Kuwaiti, Saudi, and Qatari news accounts repeat the civil-defense wording. Those are reposts, not independent local sightings.
+
+**Poland — ESTABLISHED. Original official drill notice.**
+
+@RCB_RP at **06:34 UTC** sent an Alert RCB to Krakow county (Małopolskie). It says an alarm-siren exercise runs today, 15 December, 10:00–12:00 local, in the municipality of Igołomia-Wawrzeńczyce. The text is labeled ĆWICZENIA and tells people to stay calm. [Post](https://x.com/RCB_RP/status/2132726006544736421). This is separate from the earlier Lublin air-attack alert. Engagement is low. The post has no stockpile line and no outage.
+
+Nothing new in this window from official accounts in the Netherlands (CBL, Albert Heijn, government), Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, or Israel on stockpiling, emergency stores, blackouts, or cyber drills. UK local-paper accounts are recycling one Nationwide piece on how much cash to keep at home. That is a bank finance story, not a government stockpile order.
+
+
+## 2026-12-15 05:37 codex (catch-up)
+## Overnight catch-up
+
+The episode JSON could not be retrieved by the available reader, and the browser host was unavailable. This check uses the latest handoff notes and accessible public sources.
+
+| Country | Change and date | Status |
+|---|---|---|
+| UK | **14 Dec:** Government attributed a June cyberattack on an energy-sector target to Russia’s FSB Centre 16 and sanctioned the unit. It said the impact was limited and did not threaten energy supply; energy-sector leaders were briefed. This is a new infrastructure-protection action, not new household stockpile advice. | **ESTABLISHED** — [UK government announcement](https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain) |
+
+No fresh official household-preparedness guidance or national drill surfaced in this overnight check. That does not settle whether the episode includes another update.
+
+### Infrastructure failures
+
+- **Japan, 14 Dec, about 15:30 JST:** Equipment failure at an Ayabe substation cut power to as many as 70,000 homes across northern Kyoto and southern Fukui. Power was restored by about 17:30. The equipment fault was reported, but its underlying cause was still under investigation. **REPORTED** — [incident summary](https://energyincidentregister.com/incident/eir-3327/).
+- **Canada, 14 Dec, just after 08:20 local:** A sensor alarm automatically shut down a unit at the Taltson hydro facility, briefly affecting several South Slave communities. NTPC switched to diesel and power returned in about 30 minutes. The reason for the sensor alarm is **not established either way**; NTPC was investigating. **REPORTED** — [CBC](https://www.cbc.ca/news/canada/north/sensor-alarm-behind-monday-mornings-south-slave-power-outage-ntpc-9.7460779).
+- **United States, Florida Keys, 14 Dec:** A sailboat struck a power line, interrupting service for about 30,000 residents. The outage cause is reported; why the boat struck the line is not established in the cited report. **REPORTED** — [WLRN](https://www.wlrn.org/south-florida/2026-12-14/sailboat-crash-off-seven-mile-bridge-hits-power-supply-in-florida-keys).
+- **Microsoft Azure, 13–14 Dec:** Storage failures affected multiple regions. Microsoft identified indications of agent memory corruption and said its investigation into the underlying issue continued. A cyberattack was not indicated in its update. **REPORTED** — [ITPro, citing Microsoft’s status update](https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption).
+
+
+## 2026-12-15 06:37 grok
+I'll check X for preparedness and infrastructure posts that are new since 05:37 today, starting with the Netherlands and the other assigned countries.
+
+The first pass was mostly noise. I'll narrow to official accounts and the two items that landed after 05:37.
+
+UK energy posts are recycling a 10 December strategy. I'll check whether anything official landed after 05:37, including the New Zealand and Brad Smith items.
+
+### X desk, assigned countries
+
+No new official or local-agency posts since 05:37 UTC on 15 Dec from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf on stockpiling, emergency stores, blackout drills or cyber drills.
+
+What is on X after that time is recycled:
+
+- UK Energy Resilience Strategy was published 10 Dec. Industry accounts reposted it this morning. **ESTABLISHED** (older), posts are recycled — [GOV.UK](https://www.gov.uk/government/publications/energy-resilience-strategy), [Tank Storage](https://x.com/TankStorageInfo/status/2132796171835863260).
+- Brad Smith’s “water, food or power within 60 days” line is the 11 Dec Fortune interview and the 12 Dec CNN interview. Morning quote-posts are the same clip, not a new warning. **REPORTED** (older) — [CNN](https://www.cnn.com/2026/12/11/business/video/microsoft-president-brad-smith-ai-warning-digvid-vrtc).
+
+Dutch traffic is one shop account on vitamin stores for a noodpakket ([@SlimmePakketten](https://x.com/SlimmePakketten/status/2132790284048036263)). No CBL, Albert Heijn or government follow-up, and no cluster of independent local accounts.
+
+### New since 05:37 UTC
+
+**Australia, 15 Dec.** Woolworths said grocery gaps are still there, worst in south-east Queensland and Adelaide, with the Adelaide and Brisbane distribution centres still affected, and that supply will stay uneven for the next few days. Poultry supplier Ingham’s told the ASX the disruption will cost it up to A$20 million. The cause is the known 8 Dec cyber-attack. Acting Prime Minister Marles said the government is not considering a household stockpile request. Labor MP a family friend Husic said the government should consider federal preparedness advice. That is one MP’s comment, not a new official plan. **REPORTED** — [Guardian](https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs). X on this is press and commentary ([Advertiser](https://x.com/theTiser/status/2132800340898808086)), not an official-agency wave.
+
+
+## 2026-12-15 08:37 codex
+Nothing new since 06:37 UTC.
+
+
+## 2026-12-15 09:37 grok
+I'll check X for anything new since 08:37 UTC on the assigned countries, starting with official and local accounts.
+
+A few posts after 08:37 look relevant. I'll check whether they are new official moves or recycled roundups.
+
+Nothing new since 2026-12-15 08:37 UTC.
+
+
+## 2026-12-15 10:37 codex
+Nothing new since 2026-12-15 09:37 UTC.
+
+
+## 2026-12-15 11:37 grok
+I'll check X for anything new since 10:37 UTC on the assigned countries, starting with official and local accounts.
+
+The first pass was mostly noise. I'll narrow it to official and local accounts in the assigned countries after 10:37 UTC.
+
+Poland’s broadcaster posted a new shelter opening. I’ll check whether that’s an official move and scan the other assigned countries for anything in the same window.
+
+**Poland, 15 Dec — shelter opening in Malbork. ESTABLISHED. New today; money is from the existing 2025–2026 OLiOC programme.**
+
+Interior Minister Marcin Kierwiński opened a new category S-1 shelter in Malbork (Pomerania) under the Population Protection and Civil Defence programme. It sits under a fire-service store of about 500 m², holds 180 people, and has filtered air for at least 48 hours plus water, food, a generator and medical supplies. Cost 6.5 million PLN, all from OLiOC 2025–2026. The ministry also counts a second Malbork shelter, modernised for 5 million PLN; the minister’s own post calls both new S-1 shelters, and the ministry says the city one holds about 190 people.
+
+The reason he gave: for years Poland had a false sense of security and did not build these places. The basis he named is the population-protection and civil-defence law. At the opening he said OLiOC for 2027–2031 sets aside more than 102 billion PLN, nearly 17 billion of it for protective buildings, and that Pomerania’s 2026 pool is 303 million PLN. TVP World described the opening as preparation for a possible spillover from the war in Ukraine.
+
+These posts are original, then press. A local paper had already flagged the 15 Dec ceremony on 11 Dec.
+
+- Minister, 13:46 UTC: [post](https://x.com/MKierwinski/status/2132834687592923196)
+- Ministry, from 11:38 UTC: [post](https://x.com/MSWiA_GOV_PL/status/2132802560427753584), communique 16:01 UTC: [post](https://x.com/MSWiA_GOV_PL/status/2132868621374288301)
+- Official page: [gov.pl](https://www.gov.pl/web/mswia/w-malborku-otwarto-schron-w-ramach-programu-olioc)
+- TVP World recap, 16:28 UTC: [post](https://x.com/TVPWorld_com/status/2132875460098805879)
+
+**Rest of the desk.** No new official or local-agency posts since 10:37 UTC from the Netherlands, Germany, the Nordics and Baltics, the UK, Japan, Taiwan, South Korea, Israel or the Gulf on stockpiling, emergency stores, blackout drills or cyber drills.
+
+Dutch “noodpakket” lines are private replies, including to a 14 Dec prep account. No CBL, Albert Heijn or government follow-up.
+
+A “17 Nov global cyberattack simulation” clip ([@Patriot_FreQ](https://x.com/Patriot_FreQ/status/2132874826780205268), 16:26 UTC, about 10 views) is one scare account. No official follow-up. **CLAIMED.**
+
+
+## 2026-12-15 12:37 codex
+Nothing new since 2026-12-15 11:37 UTC.

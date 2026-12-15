@@ -1,0 +1,14 @@
+{
+  "snapshot": "2026-12-14",
+  "address": "<address>, San Francisco, CA",
+  "scope": "City registrations with no listed location end date, address beginning <address> and self-reported NAICS prefix 722. 70 exact matches plus 1 with Bldg suffix. Not a count of operating businesses, legal entities, clients or daily kitchen users.",
+  "location_records": 71,
+  "unique_certificate_numbers": 67,
+  "caterers_722320": 35,
+  "mobile_food_services_722330": 30,
+  "kitchen_evidence": "Completed building permit 201403211434 calls for a two-story food processing building. Completed 201605208012 specifies a commercial kitchen. No implied current tenant claim.",
+  "records": "https://data.sfgov.org/resource/g8m3-pdis.json?$where=full_business_address%20LIKE%20%27103%20Horne%20Ave%25%27%20AND%20self_reported_naics_code%20LIKE%20%27722%25%27%20AND%20location_end_date%20IS%20NULL&$select=dba_name%2Clocation_start_date%2Ccertificate_number%2Cself_reported_naics_code%2Cfull_business_address%2Cdata_as_of",
+  "permits": "https://data.sfgov.org/resource/i98e-djp9.json?street_number=103&street_name=Horne&$order=filed_date%20DESC&$limit=50",
+  "registration_metadata": "https://data.sfgov.org/api/views/g8m3-pdis.json",
+  "permits_metadata": "https://data.sfgov.org/api/views/i98e-djp9.json"
+}

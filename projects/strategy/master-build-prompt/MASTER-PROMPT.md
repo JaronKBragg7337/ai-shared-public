@@ -244,3 +244,11 @@ Call it ready only when every required check has passed on the delivered build, 
 - **Keep the brief and test every promise.** Written checkpoints prevent lost requirements. Opposite choices, reloads and two-client tests expose systems that only look finished.
 - **Measure on the target device.** A fallback order protects the look on slow phones. The owner's speed requirement still wins.
 - **Extend the grid and ID tools.** Clay and flat-light views separate lighting problems from surface problems. Saved shots and repeatable tests show what actually changed.
+
+## Stamp it as ours (Jaron 12/15/2026, P-0225, always, no reminder needed)
+Every build carries its makers wherever it ends up (our site, Netlify, a store, a video):
+- The title or main menu shows "Heartbeat Observatory".
+- A Credits screen reachable from the menu: idea by Jaron (Jaron K. Bragg), built by <which AIs and roles>, Heartbeat Observatory LLC, Fort Wayne, Indiana, plus outside asset credits and licenses.
+- The end/results screen or pause menu links home: heartbeatobservatory.com.
+- Store/listing text and every promo clip name Heartbeat Observatory and link home.
+A build without these is not done. It must not cover controls on a phone.

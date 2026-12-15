@@ -1,0 +1,6 @@
+{
+ "name":"tidemark-72","version":"0.1.0","private":true,"type":"module",
+ "scripts":{"build":"node build.mjs","start":"node server.mjs","test":"node qa/rules.mjs"},
+ "dependencies":{"ws":"^8.18.3"},
+ "devDependencies":{"three":"0.180.0","esbuild":"^0.25.12","@fontsource/barlow-condensed":"^5.2.8","@fontsource/barlow":"^5.2.8"}
+}

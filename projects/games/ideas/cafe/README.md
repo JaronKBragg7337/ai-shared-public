@@ -134,3 +134,24 @@ No heavy GPU 2:38-8 AM. Prompt copy: prompt-sonnet-2026-12-12.txt. Claude usage 
 - CEO calls: midday "no clear problem to fix", close "ordering meat and beans". No second busser, no mention of rain or mopping.
 - Read: its attention went to the computed stock check (the one hard number it's told to trust). Fair test, no hint given. The Reports
   build (Week + Roles tables, "what didn't work" lines) reaches the CEO on Jaron's next reload; see whether that changes its eye.
+- Jaron's play note (12/13 11:05 PM): hired Omar for cashier; he keeps host + dishwashing because "host and dishwashing isn't needed
+  every customer and I like that when I'm dealing with the baby" - light roles free him to look around and step away. Design note:
+  roles have different rhythms (cash/cook/clean = constant, host/dishes = bursts); a parent-friendly game should keep that difference.
+  Cleaning feels "super busy"; he's thinking of a second busser for inspector days.
+- Jaron 12/13 11:10 PM: "everything was pricy... would take a real 3 days to get" -> (1) DAILY DEALS: each day 2-3 shop items per
+  category at 35/25/15% off, random but fixed for the day (his idea); (2) wages ~25% lower (he: "what we pay people might be what's
+  too high"; wages were ~44% of revenue, real cafes ~30-35%), applied once to existing hires. Sonnet building.
+- 12/13 11:50 PM: Jaron "Do I only get 28-30 guests?" -> yes at lot 0: crowdMult = stars (4.9 already near the 1.5 cap) x grade (A 1.1, B 1.0)
+  x weather (rain 0.85) x (1 + 0.18 x lot) x (1 + 0.5 x ambience; decor adds 0.02-0.04 each). Levers: expansions (+18%/lot), grade A (+10%),
+  decor (small). Demand doesn't grow with staff or time, so a 10-person crew is oversized for ~30 guests (avg -$76/day over days 6-8).
+  Next-pass idea to offer: word-of-mouth/reputation growth over days so the lot-0 ceiling rises slowly.
+- CEO Claude day 9 start (first decision after the outage): fired Talia (host, hired by Jaron day 8) - "only did 4 jobs all week". She'd
+  worked 1 day, so "all week" is wrong; a real gap: the CEO doesn't know how long someone has worked. Next pass: give tenure (days on staff).
+- Reports Week table bug: when swiped sideways, the sticky Day column lets the scrolled cells show through (text overlaps). Next pass.
+- Jaron 12/14 12:09 AM (day 9 +$273, upright fix confirmed readable; bought a new fryer after repeat fires): clean anytime (start of each
+  shift, should matter); an arrange/move mode for placed things; more tables + chairs should affect business; can't buy another of an
+  owned chair/table ("acts weird"). Also seen: upright tutorial hint covered by the Open button. -> Sonnet fix pass 4.
+- Jaron 12/14 12:15 AM: workers huddle mid-shift in the back-left corner (pantry/back door) while food burns, then go back to work. Counters show stuck 0. Added to fix pass 4 as item 6 (find the cause).
+- Jaron 12/14 12:26 AM (from his food-service days): stock was estimated by day of the week and time of day, 'never accurate. Everyday is a different day.' Idea for later: give the game weekday patterns (weekend rushes etc.) and let the CEO forecast from same-weekday history + weather instead of fixed targets.
+- 12/14 1:05 AM fix pass 4 live. Huddle cause: every break sent workers to one corner (-5.3,-3.2) by the pantry/back door, and cooks could go on break with food cooking. Pre-existing: a two-top at table spot 3 has an unreachable seat (validator flags it).
+- 12/14 7:19 AM: Jaron asked about CEO Claude's usage (not Sonnet's builds - my misread, corrected). CEO stays on (small cost). Sonnet can still build on the cafe; job 2 went to the Codex desk.

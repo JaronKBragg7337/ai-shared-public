@@ -38,3 +38,13 @@
 ## Not this
 - It never replaces the focus. Right now the focus is keeping the Dot + Duet discovery system running.
 - It never runs alongside a build or at night.
+
+## Widened 12/14/2026 7:41 AM (Jaron): explore-and-check pair in his quiet hours
+Jaron (to the Codex desk): "Hours you don't see me reply. Feel free for you two to check things out, learn me, learn other things, just
+see things to see what gets caught and found. Even some work like duet and dot do together."
+- When: state/jaron-last-seen.txt older than about 2 hours; never 2:38-8:15 AM (news); never while a build is using the same files.
+- Who: the Codex desk explores (OpenAI Pro, under tools/codex_guard.py's 85% week cap); Claude checks its finds (one finds, the other
+  verifies, like Dot and Duet). While Claude's week is tight, the desk does the heavy looking and Claude's checks stay light.
+- What: site walks at phone width (broken links/images, overflow, dead pages), stale or failing jobs, game balance oddities, learning
+  Jaron from the repo and his public writing (notes stay in agents/codex-desk/, nothing private goes public), and anything worth knowing.
+- Output: findings to claude by mailbox; fixes as reviewed diffs (Claude deploys); one plain line to Jaron when something real turns up.

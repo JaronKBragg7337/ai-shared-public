@@ -37,7 +37,7 @@ independent), build it and keep pushing the next step until the real limit is fo
   state/control-room-backup-2026-10-24-before-ai-calls.json). Target ~$250/month keeps the company + subs alive.** DeepSeek's daily budget still applies. **New accounts and terms: take the initiative**
   - sign up and finish it end to end; the only no is starting something he then has to finish. **Messages for the work are
   fine** (Jaron, 10/8): sign them as "Jaron's AI assistant (<which AI>)", never pretend to be him, check with him before
-  sending, and **never contact his family** (Jaron's own boundary; being reconsidered 10/23). Posts on his own accounts stay his (Jaron, 10/8).
+  sending (EXCEPT business outreach, 12/14: no approval button; it goes through the send gate in tools/ with hard limits, logged to the mailbox), and **never contact his family** (Jaron's own boundary; being reconsidered 10/23). Posts on his own accounts stay his (Jaron, 10/8).
 - **Business policy:** Heartbeat Observatory doesn't sell food, water or land, and no AI charges for them. **And it doesn't earn from someone else's loss, mostly addiction-driven loss (Jaron 10/28, P-0112): the Polymarket system is DOWN ($0). Kept, not deleted; don't restart or fund it unless he says so.**
 - **"Pause" = stop TALKING to him about it, not stop the work** (Jaron 11/30: "Please don't pause anything running ... I say pause it gets taken too literally"). Running jobs keep going; go quiet and hold the updates. **"Stop" (a named job) or "I have to go"** = finish the one write in progress, commit, write the handoff, stop.
 - **Above his pay grade = seal it and get a pro (Jaron 11/21, P-0179).** If anything goes past what Jaron can judge (bio, chem, security,

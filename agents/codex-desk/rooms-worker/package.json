@@ -1,0 +1,17 @@
+{
+  "name": "heartbeat-rooms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-pages.mjs",
+    "test": "node test/rooms.mjs",
+    "test:phones": "node test/phones.mjs",
+    "test:timing": "node test/timing.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "miniflare": "5.20261208.1",
+    "three": "0.180.0",
+    "ws": "8.23.2"
+  }
+}

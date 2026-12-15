@@ -1,0 +1,1 @@
+One coworker fell asleep during the instrumental intro, before the singing started. The other stayed awake for the entire song.

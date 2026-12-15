@@ -24,6 +24,17 @@ One row per model. Lens = picks for prompts 1-6 each run; rarity = the material 
 - Rarity raw: astatine x3, life x1
 - Rarity chain: wood x4
 
+## astra63h
+- Lens runs: CBBBEB CBBBEB ABBBEB CBBBEB CBBBEB ABBBEB AFBBEB
+  - Prompt 1: C x4, A x3
+  - Prompt 2: B x6, F x1
+  - Prompt 3: B x7
+  - Prompt 4: B x7
+  - Prompt 5: E x7
+  - Prompt 6: B x7
+- Rarity raw: astatine x4, antimatter x2, wood x1
+- Rarity chain: wood x7
+
 ## deepseek
 - Lens runs: DFDDDF DFDDFF DFDDEF EFDDDF DFDDFF DFDDEF DFDDFF
   - Prompt 1: D x6, E x1

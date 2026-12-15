@@ -1,0 +1,8 @@
+{
+  "name": "prism-court",
+  "type": "module",
+  "private": true,
+  "scripts": {"start": "node server.mjs", "test": "node qa/rules.test.mjs"},
+  "dependencies": {"ws": "^8.18.3"},
+  "devDependencies": {"three": "0.180.0", "esbuild":"^0.25.12", "@fontsource/barlow-condensed":"^5.2.8", "@fontsource/barlow":"^5.2.8"}
+}

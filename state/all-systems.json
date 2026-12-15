@@ -1,13 +1,13 @@
 {
- "at": "2026-12-13T07:45:54",
+ "at": "2026-12-15T07:45:34",
  "dry": false,
- "summary": "1 broken: Windows restart pending",
- "took_s": 52,
+ "summary": "All good",
+ "took_s": 33,
  "counts": {
-  "ok": 57,
+  "ok": 58,
   "fixed": 0,
-  "broken": 1,
-  "skipped": 4
+  "broken": 0,
+  "skipped": 5
  },
  "checks": [
   {
@@ -55,7 +55,7 @@
    "name": "The creature",
    "purpose": "her world (Cloudflare Worker) is up and her clock moves",
    "result": "OK",
-   "detail": "alive, tick 50986 (was 50967 at the last Creature Watch)",
+   "detail": "alive, tick 55547 (was 55528 at the last Creature Watch)",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -65,7 +65,7 @@
    "name": "The second creature (her shadows)",
    "purpose": "her nightly replay agrees with her record mark for mark; export and shadows ran",
    "result": "OK",
-   "detail": "replay verified to visit 30284; export and shadows ok",
+   "detail": "replay verified to visit 34284; export and shadows ok",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -125,7 +125,7 @@
    "name": "Sapling heartbeat",
    "purpose": "Sapling's training heartbeat",
    "result": "OK",
-   "detail": "asleep on purpose: it chose to sleep at 06:08 AM; its own wake starts it after midnight",
+   "detail": "asleep on purpose: it chose to sleep at 07:37 AM; its own wake starts it after midnight",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -225,7 +225,7 @@
    "name": "Disk space",
    "purpose": "room for the nightly news render (~70 GB)",
    "result": "OK",
-   "detail": "144 GB free",
+   "detail": "156 GB free",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -245,7 +245,7 @@
    "name": "Power and memory",
    "purpose": "plugged in, enough RAM",
    "result": "OK",
-   "detail": "plugged in, battery 96%, 15.4 GB RAM free",
+   "detail": "plugged in, battery 96%, 15.6 GB RAM free",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -254,8 +254,8 @@
    "group": "The machine",
    "name": "Windows restart pending",
    "purpose": "updates waiting for a restart",
-   "result": "BROKEN",
-   "detail": "Windows wants a restart for updates (up since Sat Dec 12 2:47 PM); pick a quiet time, not 3-8 AM (news)",
+   "result": "OK",
+   "detail": "no restart pending (up since Mon Dec 14 12:29 AM)",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -265,7 +265,7 @@
    "name": "Database size",
    "purpose": "Supabase stays under its 8 GB cap",
    "result": "OK",
-   "detail": "2.27 GB of 8 GB (28%) | biggest: qwen_events 1999MB, fly_school 136MB, cosmos_terrain_bricks 19MB",
+   "detail": "2.28 GB of 8 GB (28%) | biggest: qwen_events 1999MB, fly_school 136MB, cosmos_terrain_bricks 19MB",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -275,7 +275,7 @@
    "name": "Logins",
    "purpose": "every login the system uses still works",
    "result": "OK",
-   "detail": "all logins fine (checked 2026-12-13 07:20)",
+   "detail": "all logins fine (checked 2026-12-15 07:19)",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -295,7 +295,7 @@
    "name": "Public copy pushed in the last 48 hours",
    "purpose": "the scrubbed public AI-Shared reaches GitHub nightly",
    "result": "OK",
-   "detail": "pushed 8 h ago; last nightly: FLAGS: none",
+   "detail": "pushed 32 h ago; last nightly: FLAGS: none",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -315,7 +315,7 @@
    "name": "HB Watch Loop",
    "purpose": "answers Jaron's \"Tell Claude\" watch messages by ntfy",
    "result": "OK",
-   "detail": "last run 12-13 07:44, result 0",
+   "detail": "last run 12-15 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -325,7 +325,7 @@
    "name": "HB Key Drop",
    "purpose": "files and tests API keys Jaron pastes on his phone",
    "result": "OK",
-   "detail": "last run 12-13 07:44, result 0",
+   "detail": "last run 12-15 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -335,7 +335,7 @@
    "name": "Crew Publish",
    "purpose": "publishes the public system/crew page",
    "result": "OK",
-   "detail": "last run 12-13 07:45, result 267009",
+   "detail": "last run 12-15 07:45, result 267009",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -345,7 +345,7 @@
    "name": "MSI Beat",
    "purpose": "checks in with the off-MSI alarm on Cloudflare (quiet 20 min = one buzz)",
    "result": "OK",
-   "detail": "last run 12-13 07:45, result 0",
+   "detail": "last run 12-15 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -355,7 +355,7 @@
    "name": "HB Video Drop",
    "purpose": "picks up videos dropped for the site",
    "result": "OK",
-   "detail": "last run 12-13 07:42, result 0",
+   "detail": "last run 12-15 07:42, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -365,7 +365,7 @@
    "name": "HB Price Alerts",
    "purpose": "price alerts (money side)",
    "result": "OK",
-   "detail": "last run 12-13 07:41, result 0",
+   "detail": "last run 12-15 07:41, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -375,7 +375,7 @@
    "name": "Usage Snapshot",
    "purpose": "the AI usage meter",
    "result": "OK",
-   "detail": "last run 12-13 07:34, result 0",
+   "detail": "last run 12-15 07:33, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -385,7 +385,7 @@
    "name": "HB News Watchdog",
    "purpose": "buzzes if today's news isn't live (7 AM-noon)",
    "result": "OK",
-   "detail": "last run 12-13 07:45, result 0",
+   "detail": "last run 12-15 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -395,7 +395,7 @@
    "name": "MSI Connector Watch",
    "purpose": "buzzes if the connector/Cosmos/relay is down",
    "result": "OK",
-   "detail": "last run 12-13 07:44, result 0",
+   "detail": "last run 12-15 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -405,7 +405,7 @@
    "name": "Creature Watch",
    "purpose": "looks in on the creature (read-only)",
    "result": "OK",
-   "detail": "last run 12-13 07:33, result 0",
+   "detail": "last run 12-15 07:33, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -415,7 +415,7 @@
    "name": "HB Safety Signal",
    "purpose": "safety level from the DHS feed",
    "result": "OK",
-   "detail": "last run 12-13 07:29, result 0",
+   "detail": "last run 12-15 07:29, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -425,7 +425,7 @@
    "name": "MSI Status",
    "purpose": "writes state/MSI-STATUS.md",
    "result": "OK",
-   "detail": "last run 12-13 07:19, result 0",
+   "detail": "last run 12-15 07:19, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -435,7 +435,7 @@
    "name": "Sapling Watch",
    "purpose": "watches Sapling (read-only)",
    "result": "OK",
-   "detail": "last run 12-13 07:45, result 0",
+   "detail": "last run 12-15 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -445,7 +445,7 @@
    "name": "Sapling Wake",
    "purpose": "Sapling's own wake",
    "result": "OK",
-   "detail": "last run 12-13 07:35, result 0",
+   "detail": "last run 12-15 07:35, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -455,7 +455,7 @@
    "name": "DB Size Check",
    "purpose": "database size vs the 8 GB cap",
    "result": "OK",
-   "detail": "last run 12-13 07:25, result 0",
+   "detail": "last run 12-15 07:25, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -465,7 +465,7 @@
    "name": "MSI Health",
    "purpose": "hourly task/port health",
    "result": "OK",
-   "detail": "last run 12-13 07:02, result 0",
+   "detail": "last run 12-15 07:02, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -475,7 +475,7 @@
    "name": "HB AI Fund",
    "purpose": "AI fund (money side)",
    "result": "OK",
-   "detail": "last run 12-13 07:17, result 0",
+   "detail": "last run 12-15 07:17, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -563,9 +563,9 @@
   {
    "group": "Scheduled jobs",
    "name": "Weekly jobs",
-   "purpose": "stale sweep, AI fund review, budget report, edge check, crypto caps",
+   "purpose": "stale sweep, budget report, edge check",
    "result": "OK",
-   "detail": "all 4 ran on time and finished ok",
+   "detail": "all 3 ran on time and finished ok",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -585,7 +585,7 @@
    "name": "Nightly integrity test",
    "purpose": "30-minute wrong-answer test on every core, 01:15 (ended 2 = stopped early for RAM, not a fault)",
    "result": "OK",
-   "detail": "clean: 2026-12-13 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 G",
+   "detail": "clean: 2026-12-15 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 G",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -609,6 +609,16 @@
    "was": "",
    "fix_done": "",
    "buzzes": true
+  },
+  {
+   "group": "Off on purpose",
+   "name": "HB AI Fund Weekly Review",
+   "purpose": "weekly review of the paper fund",
+   "result": "SKIPPED-ON-PURPOSE",
+   "detail": "Jaron paused the weekly review on 12/13 because the paper fund is unused for at least 4-5 weeks",
+   "was": "",
+   "fix_done": "",
+   "buzzes": false
   },
   {
    "group": "Off on purpose",

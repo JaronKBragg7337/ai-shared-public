@@ -1,0 +1,55 @@
+from serve import base
+from playwright.sync_api import sync_playwright
+import sys
+tag=sys.argv[1]
+with sync_playwright() as w:
+ b=w.chromium.launch(channel='chrome',args=['--enable-gpu','--use-angle=d3d11'])
+ a=b.new_page(viewport={'width':844,'height':390},is_mobile=True,has_touch=True,device_scale_factor=2)
+ a.set_default_timeout(12000)
+ errors=[]
+ a.on('pageerror',lambda e:errors.append(str(e)[:230]))
+ a.goto(base)
+ def choose(action):
+  a.locator('[data-do="'+action+'"]').tap()
+ def snap(k):a.screenshot(path='shots/'+tag+'-'+k+'.png')
+ a.locator('#selectMode').tap();choose('move1');choose('skill1');choose('perk1');choose('close')
+ a.locator('#play').tap();a.locator('[data-nav="solo-0"]').tap()
+ a.wait_for_selector('#hud:visible')
+ c=a.context.new_cdp_session(a)
+ def tap(phase,points):
+  c.send('Input.dispatchTouchEvent',{'type':'touch'+phase,'touchPoints':[dict(id=i,x=x,y=y,radiusX=5,radiusY=5) for i,x,y in points]})
+ left=(1,124,232);up=(1,118,164);right=(2,768,264)
+ tap('Start',[left]);tap('Start',[left,right]);tap('Move',[up,right])
+ a.wait_for_timeout(417)
+ assert a.locator('#joy').is_visible()
+ assert a.locator('#fire').evaluate("el=>el.classList.contains('held')")
+ snap('two')
+ tap('End',[right]);a.wait_for_timeout(108)
+ assert a.locator('#joy').is_visible() and not a.locator('#fire').evaluate("el=>el.classList.contains('held')")
+ tap('End',[]);a.wait_for_timeout(85);assert a.locator('#joy').is_hidden()
+ tap('Start',[right]);tap('Start',[left,right]);tap('Move',[up,right]);tap('End',[up]);a.wait_for_timeout(86)
+ assert a.locator('#joy').is_hidden()
+ tap('Cancel',[]);a.wait_for_timeout(87);assert not a.locator('#fire').evaluate("el=>el.classList.contains('held')")
+ tap('Start',[left]);tap('Move',[up]);a.evaluate("window.dispatchEvent(new Event('blur'))")
+ assert a.locator('#joy').is_hidden();tap('Cancel',[])
+ a.locator('#skill').tap();a.wait_for_timeout(117);snap('print')
+ a.locator('#dash').tap();a.wait_for_timeout(118);snap('skim')
+ a.locator('#pause').tap();choose('settings');choose('left');choose('sound');choose('quiet');choose('grid');choose('style');choose('pause');choose('close')
+ a.wait_for_timeout(217);snap('clay')
+ a.locator('#pause').tap();choose('settings');choose('style');choose('grid');choose('pause');choose('close')
+ a.wait_for_timeout(207);snap('flat')
+ a.locator('#pause').tap();choose('settings');choose('style');choose('pause');choose('close')
+ assert a.locator('#fire').bounding_box()['x']<200
+ a.set_viewport_size({'width':390,'height':844});a.wait_for_timeout(225);snap('tallgame')
+ a.set_viewport_size({'width':844,'height':390});a.wait_for_timeout(172);snap('left')
+ a.reload();a.wait_for_selector('#lobby:visible')
+ choose('nav-root')
+ assert 'SKIM' in a.locator('#mapName').inner_text().upper()
+ a.locator('#settings').tap();assert 'Left fire' in a.locator('#panel').inner_text()
+ choose('close')
+ a.evaluate("localStorage.setItem('tidemark.prefs.v1','oops')")
+ a.reload();a.wait_for_selector('#lobby:visible')
+ assert 'SPOOL' in a.locator('#mapName').inner_text().upper()
+ assert errors==[],errors
+ print('PASS two fingers both release orders, cancel, blur, changed kit, rotation, inspection, persistence and broken save')
+ b.close()

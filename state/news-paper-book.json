@@ -1548,11 +1548,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-11",
-          "mark_close": 81.77999877929688,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 3.14,
-          "spy_pnl": -15.81
+          "mark_date": "2026-12-14",
+          "mark_close": 82.33999633789062,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 6.58,
+          "spy_pnl": -21.21
         }
       ]
     },
@@ -2336,7 +2336,7 @@
           "size_pct": 5,
           "story": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
           "reason": "Investigation and delayed filings suggest near-term earnings uncertainty for the semiconductor sector.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-05",
           "decision_at": "2026-12-05T09:05:55-05:00",
           "entry_not_before": "2026-12-05",
@@ -2344,11 +2344,12 @@
           "entry_close": 644.1599731445312,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-11",
-          "mark_close": 640.5700073242188,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 2.79,
-          "spy_pnl": -10.99
+          "mark_date": "2026-12-14",
+          "mark_close": 631.7999877929688,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 9.59,
+          "spy_pnl": -16.44,
+          "result": "win"
         },
         {
           "etf": "XLE",
@@ -2357,7 +2358,7 @@
           "size_pct": 3,
           "story": "Gunmen attack copper and gold mine in Pakistan and take foreign hostages",
           "reason": "Hostage situation at a major mining operation creates immediate supply disruption risk for global commodities.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-05",
           "decision_at": "2026-12-05T09:05:55-05:00",
           "entry_not_before": "2026-12-05",
@@ -2365,11 +2366,12 @@
           "entry_close": 62.4900016784668,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-11",
-          "mark_close": 58.81999969482422,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 17.62,
-          "spy_pnl": -6.59
+          "mark_date": "2026-12-14",
+          "mark_close": 58.279998779296875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 20.21,
+          "spy_pnl": -9.86,
+          "result": "win"
         },
         {
           "etf": "GLD",
@@ -2378,7 +2380,7 @@
           "size_pct": 2,
           "story": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
           "reason": "Escalating geopolitical instability and nuclear incidents often drive safe-haven demand for gold.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-05",
           "decision_at": "2026-12-05T09:05:55-05:00",
           "entry_not_before": "2026-12-05",
@@ -2386,11 +2388,12 @@
           "entry_close": 346.3800048828125,
           "spy_entry_close": 721.1400146484375,
           "due_date": "2026-12-14",
-          "mark_date": "2026-12-11",
-          "mark_close": 340.7900085449219,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": -3.23,
-          "spy_pnl": -4.4
+          "mark_date": "2026-12-14",
+          "mark_close": 335.3599853515625,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -6.36,
+          "spy_pnl": -6.58,
+          "result": "loss"
         }
       ]
     },
@@ -2632,11 +2635,11 @@
           "entry_close": 62.65999984741211,
           "spy_entry_close": 724.3599853515625,
           "due_date": "2026-12-15",
-          "mark_date": "2026-12-11",
-          "mark_close": 58.81999969482422,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 49.03,
-          "spy_pnl": -21.06
+          "mark_date": "2026-12-14",
+          "mark_close": 58.279998779296875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 55.92,
+          "spy_pnl": -29.74
         }
       ]
     },
@@ -2702,11 +2705,11 @@
           "entry_close": 653.6900024414062,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-11",
-          "mark_close": 640.5700073242188,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 16.06,
-          "spy_pnl": -21.48
+          "mark_date": "2026-12-14",
+          "mark_close": 631.7999877929688,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 26.79,
+          "spy_pnl": -30.16
         },
         {
           "etf": "TLT",
@@ -2723,11 +2726,11 @@
           "entry_close": 81.06999969482422,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-11",
-          "mark_close": 81.77999877929688,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 4.38,
-          "spy_pnl": -13.43
+          "mark_date": "2026-12-14",
+          "mark_close": 82.33999633789062,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 7.83,
+          "spy_pnl": -18.85
         }
       ]
     },
@@ -2793,11 +2796,11 @@
           "entry_close": 338.1400146484375,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-11",
-          "mark_close": 340.7900085449219,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 3.92,
-          "spy_pnl": 1.27
+          "mark_date": "2026-12-14",
+          "mark_close": 335.3599853515625,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -4.11,
+          "spy_pnl": -4.31
         },
         {
           "etf": "USO",
@@ -2814,11 +2817,11 @@
           "entry_close": 136.3300018310547,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-11",
-          "mark_close": 128.8699951171875,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": -27.36,
-          "spy_pnl": 1.27
+          "mark_date": "2026-12-14",
+          "mark_close": 129.57000732421875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -24.79,
+          "spy_pnl": -4.31
         },
         {
           "etf": "TLT",
@@ -2835,11 +2838,11 @@
           "entry_close": 81.55000305175781,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-11",
-          "mark_close": 81.77999877929688,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": -1.41,
-          "spy_pnl": 1.27
+          "mark_date": "2026-12-14",
+          "mark_close": 82.33999633789062,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -4.84,
+          "spy_pnl": -4.31
         }
       ]
     },
@@ -2905,11 +2908,11 @@
           "entry_close": 58.81999969482422,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-11",
-          "mark_close": 58.81999969482422,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-14",
+          "mark_close": 58.279998779296875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 6.43,
+          "spy_pnl": -7.8
         },
         {
           "etf": "QQQ",
@@ -2926,11 +2929,11 @@
           "entry_close": 640.5700073242188,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-11",
-          "mark_close": 640.5700073242188,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-14",
+          "mark_close": 631.7999877929688,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 6.85,
+          "spy_pnl": -5.57
         },
         {
           "etf": "GLD",
@@ -2947,11 +2950,11 @@
           "entry_close": 340.7900085449219,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-11",
-          "mark_close": 340.7900085449219,
-          "spy_mark_close": 705.2899780273438,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-14",
+          "mark_close": 335.3599853515625,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -4.78,
+          "spy_pnl": -3.34
         }
       ]
     },
@@ -3009,10 +3012,19 @@
           "size_pct": 8,
           "story": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
           "reason": "A confirmed ceasefire reduces the immediate risk of escalation in Europe, which typically weakens the dollar against safe-haven currencies like the Euro.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-12",
           "decision_at": "2026-12-12T09:05:55-05:00",
-          "entry_not_before": "2026-12-12"
+          "entry_not_before": "2026-12-12",
+          "entry_date": "2026-12-14",
+          "entry_close": 30.299999237060547,
+          "spy_entry_close": 697.4299926757812,
+          "due_date": "2026-12-21",
+          "mark_date": "2026-12-14",
+          "mark_close": 30.299999237060547,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "XLE",
@@ -3021,10 +3033,19 @@
           "size_pct": 6,
           "story": "Powerful explosions struck an industrial area in Belgrade that includes a chemical compound and explosives factory",
           "reason": "A major blast at a Serbian explosives facility disrupts regional supply chains and creates immediate safety concerns for oil infrastructure nearby.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-12",
           "decision_at": "2026-12-12T09:05:55-05:00",
-          "entry_not_before": "2026-12-12"
+          "entry_not_before": "2026-12-12",
+          "entry_date": "2026-12-14",
+          "entry_close": 58.279998779296875,
+          "spy_entry_close": 697.4299926757812,
+          "due_date": "2026-12-21",
+          "mark_date": "2026-12-14",
+          "mark_close": 58.279998779296875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "TLT",
@@ -3033,10 +3054,19 @@
           "size_pct": 5,
           "story": "The U.S. Senate passed a stopgap funding bill to avert a weekend government shutdown and sent it to President Donald Trump",
           "reason": "Avoiding a government shutdown removes the risk of fiscal uncertainty and potential market volatility that often drives investors toward bonds.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-12",
           "decision_at": "2026-12-12T09:05:55-05:00",
-          "entry_not_before": "2026-12-12"
+          "entry_not_before": "2026-12-12",
+          "entry_date": "2026-12-14",
+          "entry_close": 82.33999633789062,
+          "spy_entry_close": 697.4299926757812,
+          "due_date": "2026-12-21",
+          "mark_date": "2026-12-14",
+          "mark_close": 82.33999633789062,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         }
       ]
     },
@@ -3094,10 +3124,19 @@
           "size_pct": 8,
           "story": "A series of explosions at a Serbian defence-industry facility near Belgrade killed at least 11 people and injured more than 1,600, according to officials.",
           "reason": "Escalation in the Balkans involving explosives facilities increases geopolitical risk premiums for oil prices.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-13",
           "decision_at": "2026-12-13T09:06:00-05:00",
-          "entry_not_before": "2026-12-13"
+          "entry_not_before": "2026-12-13",
+          "entry_date": "2026-12-14",
+          "entry_close": 129.57000732421875,
+          "spy_entry_close": 697.4299926757812,
+          "due_date": "2026-12-21",
+          "mark_date": "2026-12-14",
+          "mark_close": 129.57000732421875,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "GLD",
@@ -3106,10 +3145,181 @@
           "size_pct": 7,
           "story": "Putin says Russia has put Sarmat nuclear missile into operational service — tass https://tass.com/defense/2234267 · bangkokpost https://www.bangkokpost.com/world/3371715/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service SAFETY WORDS: nuclear.",
           "reason": "Deployment of advanced nuclear missiles by Russia heightens global security concerns, driving demand for safe-haven assets.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-13",
           "decision_at": "2026-12-13T09:06:00-05:00",
-          "entry_not_before": "2026-12-13"
+          "entry_not_before": "2026-12-13",
+          "entry_date": "2026-12-14",
+          "entry_close": 335.3599853515625,
+          "spy_entry_close": 697.4299926757812,
+          "due_date": "2026-12-21",
+          "mark_date": "2026-12-14",
+          "mark_close": 335.3599853515625,
+          "spy_mark_close": 697.4299926757812,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "at": "2026-12-14T09:05:51-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-14-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-11",
+            "close": 705.2899780273438
+          },
+          "QQQ": {
+            "date": "2026-12-11",
+            "close": 640.5700073242188
+          },
+          "XLE": {
+            "date": "2026-12-11",
+            "close": 58.81999969482422
+          },
+          "USO": {
+            "date": "2026-12-11",
+            "close": 128.8699951171875
+          },
+          "GLD": {
+            "date": "2026-12-11",
+            "close": 340.7900085449219
+          },
+          "ITA": {
+            "date": "2026-12-11",
+            "close": 73.33999633789062
+          },
+          "TLT": {
+            "date": "2026-12-11",
+            "close": 81.77999877929688
+          },
+          "UUP": {
+            "date": "2026-12-11",
+            "close": 30.170000076293945
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "USO",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 3,
+          "story": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+          "reason": "Mine strikes on tankers in the Strait of Hormuz threaten global oil supply chains, likely causing a price spike that favors shorting energy ETFs.",
+          "status": "declined",
+          "decision_date": "2026-12-14",
+          "decision_at": "2026-12-14T09:05:51-05:00",
+          "entry_not_before": "2026-12-14",
+          "declined_reason": "The $10,000 gross account limit is full"
+        },
+        {
+          "etf": "TLT",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 3,
+          "story": "Russia and Ukraine reportedly agreed to short holiday ceasefires covering New Year and Orthodox Christmas",
+          "reason": "A ceasefire agreement reduces the risk of escalation in Europe, which typically supports higher bond prices as market uncertainty subsides.",
+          "status": "declined",
+          "decision_date": "2026-12-14",
+          "decision_at": "2026-12-14T09:05:51-05:00",
+          "entry_not_before": "2026-12-14",
+          "declined_reason": "The $10,000 gross account limit is full"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "at": "2026-12-15T09:05:51-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-15-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-14",
+            "close": 697.4299926757812
+          },
+          "QQQ": {
+            "date": "2026-12-14",
+            "close": 631.7999877929688
+          },
+          "XLE": {
+            "date": "2026-12-14",
+            "close": 58.279998779296875
+          },
+          "USO": {
+            "date": "2026-12-14",
+            "close": 129.57000732421875
+          },
+          "GLD": {
+            "date": "2026-12-14",
+            "close": 335.3599853515625
+          },
+          "ITA": {
+            "date": "2026-12-14",
+            "close": 72.75
+          },
+          "TLT": {
+            "date": "2026-12-14",
+            "close": 82.33999633789062
+          },
+          "UUP": {
+            "date": "2026-12-14",
+            "close": 30.299999237060547
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "QQQ",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+          "reason": "Export restrictions on key AI hardware components directly threaten QQQ's heavy exposure to semiconductor and tech growth stocks.",
+          "status": "pending",
+          "decision_date": "2026-12-15",
+          "decision_at": "2026-12-15T09:05:51-05:00",
+          "entry_not_before": "2026-12-15"
+        },
+        {
+          "etf": "USO",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 6,
+          "story": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+          "reason": "The news of oil slipping despite supply cuts suggests market skepticism about demand, but geopolitical tension in the Strait of Hormuz (tankers ablaze) could cause a sharp short-term spike.",
+          "status": "declined",
+          "decision_date": "2026-12-15",
+          "decision_at": "2026-12-15T09:05:51-05:00",
+          "entry_not_before": "2026-12-15",
+          "declined_reason": "The $10,000 gross account limit is full"
+        },
+        {
+          "etf": "GLD",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s",
+          "reason": "De-escalation rhetoric and potential trade deals often drive safe-haven flows into gold when geopolitical uncertainty remains high.",
+          "status": "declined",
+          "decision_date": "2026-12-15",
+          "decision_at": "2026-12-15T09:05:51-05:00",
+          "entry_not_before": "2026-12-15",
+          "declined_reason": "The $10,000 gross account limit is full"
         }
       ]
     }

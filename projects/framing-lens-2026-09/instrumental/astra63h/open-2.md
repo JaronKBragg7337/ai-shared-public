@@ -1,0 +1,1 @@
+**Phase cancellation.** The radio’s speakers play the vocals with opposite polarity. At one coworker’s seating position, the vocal sound waves cancel each other out, leaving only the instrumental. At the other seat, they don’t cancel, so the full song is audible.

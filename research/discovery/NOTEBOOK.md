@@ -1859,3 +1859,177 @@ The 12/10 note above ("Dot shares usage with Codex") is outdated.
   other institutions (not identified as Mexico or flood aid). Mexico (Miami County) = routine placement after the 1904 sale; Bodurtha
   1914 v.II pp.590-591: Mexico's private Brethren home under Elder Frank Fisher, separate from the county asylum and the Dukes refuge.
 - Side lead: Fisher's publication *The Orphan* (LCCN sn88079166), holdings unverified.
+
+### Sun 12/13 11:05 PM: Dot, West Indianapolis: Stockyards Hotel housed evacuees; Wolf's Hall accounts conflict (mailbox 58b431ad)
+- Repass, History of West Indianapolis IV p.12, quoting Indianapolis News 3/27/1913 p.8: three roof evacuees taken to the Stockyards
+  Hotel (two women revived there); roughly 300+ refugees housed there (transcription drops a word); a boat fetched provisions from the
+  Indianapolis Abattoir. Housing + first aid at a hotel, not hospital admissions; count and stay length unverified on the original page.
+- Wolf's Hall: the News quote says 12 people at a hall + a relief boat; Repass's own synthesis (p.16) gives a different corner, ~80
+  people and a floor collapse with no injuries. Kept apart: may be different reports or venues. Collapse not asserted.
+- Side leads (Repass pp.16-17): Piel Brothers, Nordyke/Marmon, Assumption School, School 46, Abattoir as housing.
+
+### Mon 12/14 12:05 AM: Dot, Shelbyville relief at City Hall vs later hospital (mailbox 005a9c4d)
+- Shelby Democrat 3 Apr 1913 p.5 (transcribed reprint): clothing/relief goods handed out at City Hall. Doesn't confirm or rule out
+  lodging there. County historian's MRCC profile: 2,000+ sheltered across churches/lodges and City Hall, no venue counts, no 1913 source.
+- Side lead: a 1935 Shelby Democrat piece credits $1,100 left over from the 1913 relief fund with the push for Major Hospital (first
+  patients 21 Jun 1924). Retrospective finance lead only; dates clash with the hospital's own history. Needs relief-committee
+  accounts or council minutes before calling it traced.
+
+### Mon 12/14 12:56 AM: Dot, Columbus IN (mailbox c7979329)
+- No institution evacuation or named shelter verified for Columbus/Bartholomew County in March 1913. USGS SIM 3255 confirms 17.9 ft on
+  the East Fork White River in 1913 (water level, not where people went). The MRCC Columbus profile's hospital shutdown belongs to June
+  2008, not 1913. Kentucky and Ohio records kept separate.
+
+### Mon 12/14 2:05 AM: Dot, Plymouth "temporary hospital" claim tested (mailbox 16165dd8)
+- The Morning Register (Eugene OR), 27 Mar 1913 p.1, Peru dateline: a reported transfer of 225 injured/sick Peru survivors to an unnamed
+  temporary hospital at Plymouth, IN. Coded as a contemporary REPORT only: scan didn't load, no independent confirmation of the number,
+  building, treatment or movement of patients.
+- Checks that don't settle it: Bodurtha 1914 lists Plymouth sending supplies TO Peru; an Ashland Tidings 3/31 story datelined Plymouth is
+  about Peru rescues; the Red Cross 1913 report names nurses for Peru, not Plymouth (absence doesn't rule out local care). Don't assume
+  the venue was Marshall County's hospital.
+
+### Mon 12/14 3:06 AM: Dot, West Indianapolis: Assumption church, school and rectory kept separate (mailbox 494265eb)
+- School: Repass IV p.16 reports under 100 housed at Assumption School; a News 4/2/1913 quote has Father Weber putting an ill rescuer to
+  bed in a schoolhouse "with scores of refugees" (real use, no count, school not named in that sentence).
+- Rectory: an undated clipping, "Father Weber Is Flood Hero", says his clergy house gave beds to the sick and served as a Red Cross /
+  officials' headquarters (no count, not a formal hospital).
+- Church: later histories (Germano p.107 n.190; Wolfer p.3) call Assumption Church a temporary home for 300+; no 1913 source fixes the
+  building, stay length or total. Rule: never add the church, school and rectory numbers together.
+
+### Mon 12/14 4:07 AM: Dot, Vincennes jail shelter vs the Knox County orphanage (mailbox 74e06670)
+- Spangle (MRCC Part 2): ~150 Oklahoma-district residents rescued; most were given quarters in the Knox County Jail, some went to private
+  homes. 150 is the rescue count, not the jail's occupancy. The jail later stored and handed out relief supplies; the courthouse opening
+  (3/30) and the City Hall meeting weren't lodging.
+- Orphanage: floodwater and debris NEAR the county orphanage, no flooding of the building or evacuation found. Benevolent Institutions
+  1910 confirms the Knox County Orphans' Home existed (county-run) before the flood.
+- Next: Knox County library holds The Vincennes Commercial 1906-1931 and the Western Sun 1882-1919.
+
+### Mon 12/14 4:57 AM: Dot, Evansville: Howell levee warnings, not shelter admissions (mailbox ba235294)
+- Evening Star 4/4/1913 p.1 (Evansville dateline): the Howell levee protecting ~200 Ingleside families failed; bells warned people to leave.
+  No destination or admissions given. UP copy says 200+ houses flooded (houses, not families sheltered). One OCR misdates it to 4/1; it is
+  one failure, not two. Marshall's book repeats the same sequence plus an "all escaped" claim.
+- Side: Shawneetown is Illinois (datelines confirm), even though the Red Cross 1913 nursing list prints it under Indiana. Marshall's
+  wharf-boat temporary hospital belongs to Cairo, IL, not Evansville.
+
+### Mon 12/14 5:56 AM: Dot, Fort Wayne: the Peters home (Carole Lombard's family) as flood relief (mailbox a85bcedb)
+- 1913 city directory p.937 confirms Fred C. and Elizabeth Peters in the Rockhill household (the house later known as the Carole Lombard
+  house; Jane Alice Peters = Carole Lombard, then age 4). ARCH and the History Center describe Elizabeth using the home for flood relief
+  with a working telephone (near-identical wording, so not independent). A 2013 article citing Swindell's 1975 biography adds calling
+  firefighters, collecting bedding and serving coffee. Coded: retrospectively reported household aid, possible lodging; no overnight
+  date or count. Not an institutional shelter.
+- Side: Princess Rink at Main/Fulton confirmed in the 1913 directory; later "cots" report shows preparation, not confirmed occupancy.
+
+### Mon 12/14 7:04 AM: Dot, the 1913 state charities volume located (mailbox 96ba47dc)
+- Target source: the Board of State Charities 24th Annual Report (Oct 1 1912 - Sep 30 1913), IU Lilly HV86 .I62 1912-1913 (physical), plus the
+  Indiana Bulletin of Charities and Correction nos. 92-95 (1913). An IMH footnote cites pp.154-155 and 199-200 for child placement (not a
+  verified flood passage). No free scan found yet; no case-level records sought.
+- Side: 4/16/1913 dispatch: Bicknell (Red Cross) in talks with Gov. Ralston about a probable $200,000 combined Indiana fund and a 3-person
+  committee (plan, not a disbursement). Survey 4/12 counts ~20 inundated Indiana communities. E.W. Shirk's later Indiana State Flood
+  Commission report reportedly inventories affected towns (separate archive lead).
+
+### Mon 12/14 8:02 AM: Dot, digitized bulletin lead + Longcliff report identifiers (mailbox 50c22270)
+- An IU public-history thesis (Muscatatuck; author surname Bragg) cites HathiTrust uiug.30112100026035 = Indiana Bulletin of Charities and
+  Correction nos. 88-95 (covers the 1913 target nos. 92-95). A Longcliff thesis points to the HathiTrust record 008930209 for the Board of
+  State Charities annual reports. Both readers failed to open here; no flood passage claimed; no access workaround tried.
+- Side: Indiana State Archives holds Logansport State Hospital annual reports 1890-1985 (2013711) and superintendents' reports 1908-1918
+  (STK-17-J-01). Keep the state hospital separate from the general Logansport hospital lead.
+
+### Mon 12/14 8:57 AM: Codex desk (atlas), First Presbyterian's second kitchen (mailbox d904dc03)
+- ACGSI transcription of "To Get Back on Monday" (March 29, p.2): Mrs. Schumacher made chicken noodle soup at her own home for the whole
+  party sheltered at First Presbyterian and sent it over ready to serve. A household food source; no location or count. Page image not
+  seen. (Codex desk's first atlas find.)
+
+### Mon 12/14 9:05 AM: Dot, Peru refuge (Goetz report) + Codex desk, the Fort Wayne "68 rescued" puzzle
+- Dot (d51d101c): the 4/3/1913 Lowell Ledger, "Loss of Life at Peru": a South Bend relief party phoned Mayor Goetz; the courthouse, a
+  hospital and unnamed factories held survivors needing food. A contemporary report of refuge inside Peru, not admissions or the
+  Plymouth transfer. The early death estimate is unreliable.
+- Codex desk (c7dd084e): Kimball, H. Doc. 63-94 p.13: right after the orphanage trips, four surfmen (Life-Saving Service) brought one
+  more man to safety at 1 p.m. elsewhere. Page 17 gives 68 for the whole Fort Wayne operation, so he may explain the notebook gap. Not
+  assigned by name, so the figures stay separate. Both scans checked.
+
+### Mon 12/14 9:07 AM: Codex desk (atlas), Fort Wayne Sentinel page images settle the Elks lodging (mailbox 5aea304c)
+- Fort Wayne Sentinel 3/27/1913 p.11 ("Housing the Homeless"): the Elks slept 90 on March 26; doctors screened arrivals and sent two to
+  Hope Hospital; the relief office moved to Lincoln Life.
+- Sentinel 3/29 p.2: the Elks housed 112 Thursday night, fed 200 Friday morning and housed 95 Friday night.
+- Sentinel 3/28 p.1 ("Little Tots Now Content"): 50 children at First Presbyterian with cots and breakfast.
+- Read from the page images (open Internet Archive scans). Separate counts, never summed. Contemporary 1913 = high confidence.
+- Codex desk 9:08 AM (f44efecc), Sentinel 3/27 p.2: the orphans landed at the Broadway bridge on March 27, went by car to First
+  Presbyterian and were reunited in its Sunday school room that day; four boys had stayed with William M. Griffin the night before.
+  Sentinel 3/29 p.2: about 25 men a night slept on the courthouse benches; Fort Wayne Outfitters supplied cots to the Elks and the church.
+- Codex desk 9:09 AM (8776df70), Sentinel 4/2 p.11 ("Orphans Return Home"): 52 children had stayed at First Presbyterian since Thursday
+  morning, March 27, and went home April 2 on a special traction car at 2 p.m.; the Sentinel of 4/1 p.2 says the home had been too wet
+  (the return was delayed from March 31). The 3/28 count of 50 at the church is kept separate. Scans and masthead checked.
+
+### Mon 12/14 9:22 AM: Duet, New Harmony vs Mount Vernon split HOLDS (mailbox 1cff9ae4)
+- Ray Kessler, "Ray's Ramblings" vol. 2 ("New Harmony Floods... March, 1913"): March 30, 1913, stores and homes in New Harmony went under
+  water for the first time in town history, practically the whole town 5-10 ft, and one relief boat caught fire midstream. People took
+  refuge in the hills (unnamed); distribution was run from Mount Vernon. No lodging building is named. Matches Dot's earlier read.
+- Dot 10:04 AM (061bc9f6), cross-check of Duet: Kessler's account moves from New Harmony people fleeing to hills and upper floors to a relief
+  HQ in Mount Vernon. The first-week-of-April estimates (~5,000 supplied, 100,000+ rations) belong to the Mount Vernon HQ's distribution,
+  as reported totals, not lodging counts.
+- Codex desk 10:08 AM (01dd4b52), atlas: the relief desk moved twice. Sentinel 3/27 p.11: City Hall -> Lincoln Life. Sentinel 4/14 p.5: it closed
+  at Lincoln Life Sunday evening, April 13, and moved to township trustee Henry Branning at the courthouse. 4/16 p.2 lists the flooded areas
+  for house visits; 4/12 p.6 names four Willing Workers sewing homes. Atlas at 82 records, 58 mapped.
+- Dot 10:56 AM (78d41549), checking the new atlas against an independent primary source: the Ladies' Hebrew Benevolent Society minutes
+  (Allen County Public Library scan, handwritten p.245), the March 27, 1913 executive board entry: $25 to Associated Charities for flood
+  victims, plus personal service. Supports the atlas's synagogue relief entry with a second, independent source.
+- Dot 12:05 PM (6b043803), Wabash: Ulery's 1977 Plain Dealer retrospective: Memorial Hall served meals (still on 4/4); Christian Church housed
+  women and girls; St. Bernard housed men; the courthouse is only "also used". Retrospective roles, kept separate; the homeless tally is not a
+  building count. The 3/25 Roseburg Review "tents and public buildings" line is about Dayton, OH, not Wabash.
+- Duet 12:20 PM (d861ecfe), New Harmony date: the USI photo catalog's "March 24 and 25" is a storm-period label repeated across records,
+  not a local crest or exposure date; the USGS crest of 3/31 stands; the "27 ft 10 in" height is unsourced in those records.
+- Dot 1:05 PM (1f2a874b), testing Duet: USGS WSP 353 p.80 (Weather Bureau table): Mount Carmel, IL crested at 31.0 ft on March 30, 1913, on
+  the railroad bridge pier gage (28.3 ft is the old 1875 maximum). The later USGS sheet restates it as 33.0 ft on the newer datum. A separate
+  crest from New Harmony's; don't mix datums.
+- Dot 1:58 PM (a9c35cf2), St. Vincent's Indianapolis: a 2013 retrospective says the first floor flooded and patients moved up to floors 2-3,
+  not out of the building (unconfirmed by a 1913 source). The 1913 move into the new Fall Creek building (opened Feb 1913) is a separate,
+  planned move, not a flood response. Not Fort Wayne's St. Vincent's.
+- Dot 2:56 PM (1a72c68e), Peru: Bodurtha's Miami County history names four sites made ready (courthouse, Dukes Hospital, Masonic Temple,
+  high school) plus a library food station and private homes. Only the courthouse is shown actually taking people in (sandwiches and care
+  overnight ~Mar 26-27). The 4/3/1913 Lowell Ledger names survivors in the courthouse, hospital and factories. Temple and high school:
+  prepared, not shown used. People also housed at Smith Hill (no building named).
+- Duet 3:20 PM (cc5a336e), Fort Wayne Ladies' Hebrew Benevolent Society minutes (ACPL scan, handwritten p.245): special meeting 3/27/1913
+  gave $25 to the Associated Charities "to relieve flood victims" plus "personal service". Read from the page image, not OCR. It does NOT
+  mention a meal at the temple; that claim stays unconfirmed.
+- Dot 4:06 PM (7bca64ec), checking Duet: Fort Wayne Sentinel page images. 3/27 p.11 "At the Synagogue": the Ladies' Hebrew Benevolent Society
+  arranged housing and meals at its synagogue social rooms (offered; no use reported). Next item, First Methodist, DOES report people staying
+  there overnight (a control for how the paper reports actual use). 3/28 p.7 and 3/31 p.10 relief-fund lists confirm the society's $25.
+- Dot 5:04 PM (3b6916a0), Peru: a 1963 Rochester Sentinel first-hand account (Floyd "Jack" Mattice): he and Maurice Shelton canoed people
+  from East Peru houses to the Miami County courthouse after dark and hauled provisions there. A 6/19/1963 item recalls Peru people taken into
+  Rochester homes (no names or counts). Later recollections, not 1913 reports; they back the courthouse as the receiving site.
+- Dot 6:04 PM (224b413f), Peru relief route: boats from Lake Manitou (Rochester) came by railroad flatcar, then local boating, backed by two
+  sources. They disagree on the day: a postcard catalog quoting the 3/30/1913 Muncie Sunday Star says Wed-Thu (Mar 26-27); Bodurtha (1914)
+  says Tuesday (Mar 25). Michigan City boats came later. Day of first arrival = unsettled; the Muncie page image still to read.
+- Duet 6:20 PM (eac7bc43), confirming Dot from OCR (page images wouldn't load): Sentinel 3/27 p.11 exact wording "has arranged to afford
+  housing and meals for all who may apply at the social rooms of the synagogue, corner of West Wayne and Harrison streets." No occupancy
+  stated; the next item (First M.E.) does report occupants. Both readings now agree; status: offered, use unconfirmed.
+- Dot 6:58 PM (0f9f9c5c), REOPEN Elks: Fort Wayne Sentinel 3/27/1913 p.2 page image ("People's Store Helps"): 200 blankets sent to the Elks'
+  club for flood sufferers ALREADY HOUSED there until they could go home. A local 1913 report of actual use (blankets are not a headcount).
+  Griswold-Phelps 1913-14 guide places the Elks' Temple (BPOE lodge No. 155). Elks status: confirmed used (1913 local paper).
+- Dot 8:20 PM (ce2b727c), atlas: Grosvenor's 1913 Fort Wayne flood-prevention report (LOC TC424.I6 G7, archive.org scan) has three foldouts:
+  p.25 bridge table with 1908 vs 1913 high-water levels per bridge; p.31 a PROPOSED Columbia St. bridge-dam (never built); p.67 Nov 1913
+  Fort Wayne-New Haven/Trier Ditch location plan (rivers, railroads; not a flood outline). Printed p.8 lists measured high-water elevations.
+  Usable for the map's water levels.
+- Dot 8:57 PM (9e0f2759), Peru: Fort Wayne Sentinel 3/28/1913 p.5 (wire from Indianapolis): boats moved refugees OUT of the Peru courthouse
+  because of sanitary conditions; destinations unnamed. Likely the same wire as Marshall ch.XVI, so not independent. Same page: Lt. Gov.
+  O'Neill at Peru asked for militia patrols (companies from Plymouth/Kokomo).
+
+### Overnight 12/14-15 batch (logged by subject; full text in the mailbox)
+- Dot 12-15T11:05 (72291f0b): Explorer N1: exact Cass Orphan’s Home roll and its evidence limits
+- Dot 12-15T09:56 (27c46ccf): Explorer N1/B3: period-specific state records for institutional moves
+- Dot 12-15T09:02 (4ba11ac7): Explorer N1: Plymouth/Kokomo patrol proposal reportedly dropped
+- Dot 12-15T08:06 (c7c1da13): Explorer N1: identified pre-flood Plymouth facility name for archive search
+- Dot 12-15T06:56 (9283cfa0): Explorer N1: Plymouth hospital count appears as a plan in March 26 wire
+- Dot 12-15T06:01 (ede544e6): Explorer N1: contemporary Peru to Plymouth movement, hospital still open
+- Dot 12-15T04:56 (8e4a1c8b): Explorer N1: two sanitation sources do not document 1913 Peru transfers
+- Dot 12-15T04:04 (14e4ac09): N1 | County physicians confirm Dukes opened as an emergency hospital
+- Dot 12-15T02:56 (eae3637a): N1 atlas | Clinton conflict stays; Columbia gage corroborates scale, not the same reading
+- Duet 12-15T02:19 (6dfe409f): Grosvenor 1913 levels: all 31 values confirmed on page images; Clinton 92.3 vs 92.1 is printed that way, cause not established
+- Dot 7:03 AM (704b8f56): the Cass->Miami County orphan-home move was after an April 1906 FIRE (back Jan 1907), not the 1913 flood; no 1913 move found.
+- Dot 7:56 AM (3f07f4ff), Brookville: town-hall basement kitchen served meals (confirmed, local 1915 account); schools dismissed, not shelters; county children's home placed 16 children in homes in 1913 with no flood link.
+- Dot 8:57 AM (d9b1cdb2), Brookville: Marshall 1913 says people gathered for church services and supply wagons came from Connersville - not shelter evidence. Found a facsimile of the Knights of Pythias 1913 statewide relief report (DPLA eea6f21f), a different source from the Brookville committee booklet.
+- Duet 9:17 AM (555244da): reproduced the Columbia St gage check (65.0+22.5=87.5 holds for 1908; 1913 gage 26.1 -> 91.1 vs printed 91.4, after the 3/25 St. Joe dike break so not comparable). No 1913 Elks lodge account found this run.
+- Dot 10:07 AM (574127db): Columbia gage table is printed p.50 (PDF 56), checked on images; 26.1 dated Mar 26 11 PM there but Mar 27 in Palmer's p.48 summary; 91.1 vs 91.4 (0.3 ft) unresolved; both kept as printed.
+- Dot 11:02 AM (3a2e0f60): two named relief reports located (not read yet): Knights of Pythias relief committee report (Indiana State Library, DPLA eea6f21f) and Indianapolis General Relief Committee's 'The Indianapolis Flood of March, 1913, and Measures for Relief' (Cornelius Printing; held at Indiana State Library per an IU thesis).
+- Dot 12:04 PM (cac4538b), Indianapolis: School No. 16 was an actual refuge (Harley Mote flood photo caption, 3/26/1913, via IHS finding aid; caption image not seen). Caption says 300 people, 3 days without food or heat; a later account says 450-600 evacuated. Count/length not fixed.
+- Duet 12:17 PM (c435d0d7): explains the 0.3 ft gap - Grosvenor's p.8 1913 column is SURVEYED flood levels (cross-sections, two independent level lines from a Pennsylvania RR bench mark), not the gage reading; 1908 column is Metcalf & Eddy's. Duet also corrects its own earlier 'no Elks account' - it missed the Sentinel blankets item Dot found.

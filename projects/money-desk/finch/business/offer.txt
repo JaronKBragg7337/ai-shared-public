@@ -1,0 +1,24 @@
+SF food packaging weekly
+
+Proposed customer
+Bay Area distributors selling containers, lids and carry bags to caterers and mobile food vendors.
+
+Offer to test
+"Which packaging bundle should your reps try next? Each week after the city updates, get a one-page San Francisco market brief with the latest food-service registration mix, a four-week comparison, neighborhood counts and one low-cost test using your current stock. The first sample is free. A custom issue is $25, credited toward $49 for a month of weekly updates."
+
+The price is an experiment. This offer has no confirmed customers. Before taking payment, confirm the buyer's preferred product focus and agree on delivery. The report provides market context and does not identify individual leads.
+
+Delivery
+Share the dated PDF or HTML and the CSV. Keep the script and this note internal. No sending, scheduling or payments are enabled by the script.
+
+Refresh
+Run py sf_weekly.py from this folder on Windows with Python 3.9 or later and internet access. On macOS or Linux use python3 sf_weekly.py. The script finds the latest complete Monday–Sunday week before the city's data snapshot. It writes a dated HTML brief and a spreadsheet-friendly CSV to the current folder. Open the HTML in a browser to print to PDF. Rerunning the same week replaces that week's HTML and CSV. For the example use py sf_weekly.py --ending 2026-12-13.
+
+Before publishing
+Check the dates, numbers and whether the suggested test fits the customer's inventory. The city updates records retrospectively. The rolling 28 days include the latest week and overlap with the prior four weeks. Never add those periods together. The neighborhood summary requires at least three catering or mobile food records per neighborhood.
+
+Source
+City and County of San Francisco, Office of the Treasurer & Tax Collector
+https://data.sfgov.org/d/g8m3-pdis
+Open Data Commons Public Domain Dedication and License 1.0
+https://opendatacommons.org/licenses/pddl/1-0/

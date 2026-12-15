@@ -1,0 +1,6 @@
+{
+ "file": "astra63-built",
+ "name": "GPT-6.3 Astra (rerun: no generated images)",
+ "maker": "OpenAI",
+ "what": "12/14 rerun, same prompt plus one rule: no AI-generated images. Drew the whole street in code on a 2D canvas (Blue Moon diner, Rialto sign, water tower, wet neon reflections, rain, headlights). Built, not generated, but 2D: you drag to look, not turn around in a 3D world. ~10 min at high effort, under 1% of the Pro week."
+}

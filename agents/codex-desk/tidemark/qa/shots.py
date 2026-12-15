@@ -1,0 +1,37 @@
+import sys,time
+from serve import base
+from playwright.sync_api import sync_playwright
+tag=sys.argv[1]
+with sync_playwright() as p:
+ b=p.webkit.launch()
+ pg=b.new_page(viewport=dict(width=844,height=390),device_scale_factor=1.5,is_mobile=True,has_touch=True)
+ pg.on('pageerror',lambda e: print('PAGE ERROR',str(e)[:320]))
+ pg.on('console',lambda e:print(e.type,e.text[:260]) if e.type=='error' else None)
+ t=time.time()
+ pg.goto(base)
+ pg.wait_for_selector('#lobby:visible',timeout=30000)
+ print('load',round(time.time()-t,2))
+ def snap(name):
+  pg.screenshot(path='shots/'+tag+'-'+name+'.png')
+ snap('menu')
+ pg.locator('#selectMode').tap();snap('kit')
+ pg.locator('[data-do="close"]').tap()
+ pg.locator('#play').tap();pg.locator('[data-nav="solo-0"]').tap()
+ pg.wait_for_timeout(80)
+ snap('opening')
+ pg.keyboard.down('w')
+ pg.wait_for_timeout(960)
+ pg.keyboard.up('w')
+ snap('walk')
+ pg.keyboard.down('Space');pg.keyboard.down('d')
+ pg.wait_for_timeout(650);pg.keyboard.up('d')
+ pg.keyboard.down('w')
+ pg.wait_for_timeout(1040);snap('busy')
+ pg.keyboard.up('w');pg.keyboard.up('Space')
+ print(pg.evaluate('''()=>{let g=testing.match(),m=g.players[0],v=testing.view();return [g.time,m.x,m.z,m.hp,m.shots,v.gl.info.render.calls,v.gl.info.render.triangles]}'''))
+ pg.locator('#pause').tap()
+ snap('pause')
+ pg.locator('[data-do="home"]').tap()
+ pg.set_viewport_size(dict(width=390,height=844));pg.wait_for_timeout(300);snap('tall')
+ pg.set_viewport_size(dict(width=667,height=375));pg.wait_for_timeout(300);snap('small')
+ b.close()

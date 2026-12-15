@@ -87,3 +87,11 @@ is too dark. KEEP the day/night, lit windows, lamps and fireflies. It confirms t
 ## Oct 31 - Nov 1 builds (see handoffs/2026-11-01-games-night.md)
 - **Rocket** (games/rocket/): kid Kerbal for phones, Anthropic/Opus only. **The Hedge** (games/hedge-maze/): Halloween maze; traps are data in traps.json (TRAPS.md) so any AI can add one.
 - **Trailers:** a game with a `?director=1` mode can film itself: `python tools/game_reel.py` (headed browser on the MSI GPU; never 2:40-7:30 AM).
+
+## Stamp it as ours (Jaron 12/15/2026, P-0225, always, no reminder needed)
+Every build carries its makers wherever it ends up (our site, Netlify, a store, a video):
+- The title or main menu shows "Heartbeat Observatory".
+- A Credits screen reachable from the menu: idea by Jaron (Jaron K. Bragg), built by <which AIs and roles>, Heartbeat Observatory LLC, Fort Wayne, Indiana, plus outside asset credits and licenses.
+- The end/results screen or pause menu links home: heartbeatobservatory.com.
+- Store/listing text and every promo clip name Heartbeat Observatory and link home.
+A build without these is not done. It must not cover controls on a phone.

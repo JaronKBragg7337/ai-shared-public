@@ -1,0 +1,40 @@
+from tour import *
+class QuietHandler(Handler):pass
+server,url=serve()
+with sync_playwright() as p:
+ b=chrome(p)
+ a=pagefor(b,url,844,390,3)
+ a.locator('#pvp').tap();button(a,'Create court')
+ wait(a,"#paneltitle:text-is('Court unavailable')")
+ button(a,'Practice offline');wait(a,'#game')
+ session=a.context.new_cdp_session(a)
+ def press(action,points):
+  session.send('Input.dispatchTouchEvent',{'type':'touch'+action,'touchPoints':[{'x':x,'y':y,'id':i,'radiusX':7,'radiusY':7} for i,x,y in points]})
+ a.evaluate("""()=>{window.trace=[];for(let n of ['pointerup','pointercancel','pointerdown','lostpointercapture'])document.addEventListener(n,e=>window.trace.push([n,e.pointerId,Math.round(e.clientX)]))}""")
+ left=(1,120,233);right=(2,730,303);top=(1,60,226)
+ press('Start',[left]);press('Start',[left,right]);press('Move',[top,right])
+ wait(a,"#stick");a.wait_for_timeout(550)
+ assert a.locator('#fire').evaluate("(e)=>parseFloat(e.style.getPropertyValue('--q'))")>20
+ shot(a,'two-thumbs')
+ press('End',[right]);assert a.locator('#stick').is_visible();press('End',[]);a.wait_for_timeout(150)
+ assert a.locator('#stick').is_hidden()
+ press('Start',[right]);press('Start',[top,right]);press('Move',[left,right]);press('End',[left]);a.wait_for_timeout(160); print(a.evaluate('window.trace'))
+ assert a.locator('#stick').is_hidden()
+ press('Cancel',[]);a.wait_for_timeout(140)
+ assert a.locator('#fire').evaluate("(e)=>parseFloat(e.style.getPropertyValue('--q'))")==0
+ press('Start',[left]);press('Move',[top]);a.evaluate("window.dispatchEvent(new Event('blur'))")
+ assert a.locator('#stick').is_hidden() and a.locator('#paneltitle').text_content()=='Paused'
+ press('Cancel',[]);button(a,'Resume')
+ print('PASS host offline fallback, two touches both orders, charge, interrupted move, pause and resume')
+ a.locator('#stop').tap();button(a,'Main menu')
+ a.locator('#settings').tap()
+ for t in ('Practice rival  ·  Regular','Motion  ·  Full','Sound  ·  On'):button(a,t)
+ button(a,'Done');a.reload();wait(a,'#menu');a.locator('#settings').tap()
+ assert 'Expert' in a.locator('#panel').inner_text() and 'Reduced' in a.locator('#panel').inner_text()
+ button(a,'Done')
+ a.evaluate("localStorage.setItem('prism-prefs','broken')")
+ a.reload();wait(a,'#menu');a.locator('#settings').tap()
+ assert 'Regular' in a.locator('#panel').inner_text()
+ print('PASS saved preferences and damaged-save fallback')
+ b.close()
+server.shutdown()

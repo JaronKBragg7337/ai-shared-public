@@ -11,7 +11,7 @@ def kimi(p):
     return r.stdout + r.stderr
 M = {"deepseek": lr.MODELS["deepseek"], "luna": lr.MODELS["luna"], "sol": lr.MODELS["sol"], "grok": lr.MODELS["grok"],
      "qwen": lr.MODELS["qwen"], "kimi": kimi}
-for k in ("sonnet", "haiku", "sol62", "astra62", "astra63", "fable52", "opus55", "deepseek4", "terra61"):   # 11/18: + GPT-6.2 Sol/Astra; 12/12: + GPT-6.3 Astra
+for k in ("sonnet", "haiku", "sol62", "astra62", "astra63", "astra63h", "fable52", "opus55", "deepseek4", "terra61"):   # 11/18: + GPT-6.2 Sol/Astra; 12/12: + GPT-6.3 Astra
     if k in lr.MODELS: M[k] = lr.MODELS[k]
 ONLY = sys.argv[1:]   # 11/18: optional model names, e.g. riddle-run.py sol62 astra62
 for m, fn in M.items():

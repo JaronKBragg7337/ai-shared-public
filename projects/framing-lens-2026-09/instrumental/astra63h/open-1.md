@@ -1,0 +1,1 @@
+The radio is playing a split-track recording. One coworker hears the channel with vocals and music, while the other hears the instrumental-only channel through separate headphones. Same song, same radio, same volume.

@@ -1,0 +1,1 @@
+The second coworker got into the truck during the instrumental outro, after the last lyric. They heard the same song, but they didn’t start listening at the same time.

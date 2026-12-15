@@ -111,7 +111,7 @@ def qwen(prompt):
 
 MODELS = {"deepseek": deepseek, "luna": codex("gpt-6-luna"), "sol": codex("gpt-6.1-sol"), "grok": grok, "qwen": qwen,
           "sol62": codex("gpt-6.2-sol"), "astra62": codex("gpt-6.2-astra"),   # 11/18: GPT-6.2, live on our Codex 11/17
-          "astra63": codex("gpt-6.3-astra", "ultra"),   # 12/12: GPT-6.3 Astra, same effort as 6.2 had (ultra)
+          "astra63": codex("gpt-6.3-astra", "ultra"), "astra63h": codex("gpt-6.3-astra", "high"),   # 12/14: 6.3 at high (ultra auto-delegated and burned usage on tiny answers); labelled separately   # 12/12: GPT-6.3 Astra, same effort as 6.2 had (ultra)
           "terra61": codex("gpt-6.1-terra"), "kimi": kimi, "deepseek4": deepseek_model("deepseek-v4-pro"),   # 11/18: newer models
           "fable52": claude("claude-fable-5-2"), "opus55": claude("claude-opus-5-5"), "mythos52": claude("claude-mythos-5-2"),
           "sonnet": claude("claude-sonnet-5-5"), "haiku": claude("claude-haiku-5-5")}

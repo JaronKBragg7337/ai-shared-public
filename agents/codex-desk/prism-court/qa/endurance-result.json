@@ -1,0 +1,260 @@
+{
+  "chrome": "158.0.8127.109",
+  "session": [
+    {
+      "elapsed": 30,
+      "fps": 79.3,
+      "p95": 17,
+      "worst": 42,
+      "rounds": 1,
+      "pulses": 15,
+      "pixels": [
+        1392,
+        643
+      ]
+    },
+    {
+      "elapsed": 60,
+      "fps": 71.3,
+      "p95": 21,
+      "worst": 42,
+      "rounds": 2,
+      "pulses": 33,
+      "pixels": [
+        1392,
+        643
+      ]
+    },
+    {
+      "elapsed": 91,
+      "fps": 64.3,
+      "p95": 25,
+      "worst": 846,
+      "rounds": 3,
+      "pulses": 50,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 121,
+      "fps": 64.4,
+      "p95": 25,
+      "worst": 38,
+      "rounds": 4,
+      "pulses": 67,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 151,
+      "fps": 88.0,
+      "p95": 17,
+      "worst": 25,
+      "rounds": 6,
+      "pulses": 81,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 181,
+      "fps": 92.7,
+      "p95": 17,
+      "worst": 38,
+      "rounds": 7,
+      "pulses": 97,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 211,
+      "fps": 92.5,
+      "p95": 20,
+      "worst": 41,
+      "rounds": 9,
+      "pulses": 112,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 241,
+      "fps": 103.7,
+      "p95": 17,
+      "worst": 34,
+      "rounds": 10,
+      "pulses": 124,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 271,
+      "fps": 104.1,
+      "p95": 13,
+      "worst": 42,
+      "rounds": 12,
+      "pulses": 138,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 301,
+      "fps": 105.7,
+      "p95": 17,
+      "worst": 42,
+      "rounds": 14,
+      "pulses": 153,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 331,
+      "fps": 101.2,
+      "p95": 17,
+      "worst": 29,
+      "rounds": 15,
+      "pulses": 169,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 361,
+      "fps": 74.4,
+      "p95": 25,
+      "worst": 50,
+      "rounds": 16,
+      "pulses": 185,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 391,
+      "fps": 97.3,
+      "p95": 17,
+      "worst": 46,
+      "rounds": 17,
+      "pulses": 204,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 422,
+      "fps": 100.4,
+      "p95": 17,
+      "worst": 29,
+      "rounds": 19,
+      "pulses": 221,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 452,
+      "fps": 90.0,
+      "p95": 14,
+      "worst": 29,
+      "rounds": 20,
+      "pulses": 235,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 482,
+      "fps": 103.2,
+      "p95": 17,
+      "worst": 29,
+      "rounds": 22,
+      "pulses": 251,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 512,
+      "fps": 105.7,
+      "p95": 13,
+      "worst": 29,
+      "rounds": 24,
+      "pulses": 266,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 542,
+      "fps": 74.1,
+      "p95": 25,
+      "worst": 42,
+      "rounds": 26,
+      "pulses": 280,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 572,
+      "fps": 62.0,
+      "p95": 29,
+      "worst": 38,
+      "rounds": 28,
+      "pulses": 295,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 602,
+      "fps": 71.2,
+      "p95": 25,
+      "worst": 38,
+      "rounds": 29,
+      "pulses": 311,
+      "pixels": [
+        1055,
+        487
+      ]
+    },
+    {
+      "elapsed": 606,
+      "fps": 79.5,
+      "p95": 21,
+      "worst": 33,
+      "rounds": 29,
+      "pulses": 312,
+      "pixels": [
+        1055,
+        487
+      ]
+    }
+  ],
+  "errors": [],
+  "fails": [],
+  "outside": []
+}
