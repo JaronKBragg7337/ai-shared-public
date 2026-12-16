@@ -22,4 +22,6 @@ with runserver() as url,sync_playwright() as p:
  page.wait_for_timeout(670)
  v=page.video;ctx.close();path=v.path();b.close()
  print('captured',path.stat().st_size)
- subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-ss',str(start),'-i',str(path),'-an','-c:v','libx264','-pix_fmt','yuv420p','-crf','19','-preset','veryfast','-movflags','+faststart','Prism-Court.mp4'],check=True)
+
+from promo import export
+export(path,start)

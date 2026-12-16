@@ -4781,3 +4781,147 @@ A “17 Nov global cyberattack simulation” clip ([@Patriot_FreQ](https://x.com
 
 ## 2026-12-15 12:37 codex
 Nothing new since 2026-12-15 11:37 UTC.
+
+
+## 2026-12-15 13:37 grok
+I'll scan X for preparedness posts and unexplained infrastructure failures newer than 12:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+The window is 12:37–18:38 UTC. I'm checking official accounts and the Saudi alert, the UK cash-withdrawal headline, and the DigiD outage so I can separate new moves from recycled posts.
+
+Nothing new since 2026-12-15 12:37 UTC.
+
+
+## 2026-12-15 14:37 codex
+Nothing new since 2026-12-15 13:37 UTC.
+
+
+## 2026-12-15 15:37 grok
+I'll scan X for preparedness posts and unexplained infrastructure failures newer than 14:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly private Dutch “noodpakket” replies and old UK commentary. I’ll check official accounts and outage reports after 14:37 UTC.
+
+Nothing new since 2026-12-15 14:37 UTC.
+
+
+## 2026-12-15 16:37 codex
+- **Germany:** Power failed in Heldenbergen, Kaichen and Burggräfenrode. A local report published at 19:13 UTC said the cause had not been identified. [Wormser Zeitung/dpa](https://www.wormser-zeitung.de/lokales/hessen/stromausfall-in-mittelhessen-7467959)
+- **Micronesia, Nauru and Marshall Islands:** Connectivity monitors detected ISP networks stop responding around 16:30 UTC; cause not established. [GeoCables event feed](https://geocables.com/events?days=30)
+
+
+## 2026-12-15 17:37 grok
+I'll scan X for preparedness posts and unexplained infrastructure failures newer than 16:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+The broad search is mostly trading-blackout noise and private replies. I'll check official accounts and the outages already on the desk for anything after 16:37 UTC.
+
+A Dutch outage post is the first item that looks new. I'll check the local report and whether official accounts or other assigned countries posted after 16:37 UTC.
+
+**Germany (update, same outage):** The Mittelhessen cut was brief. Ovag told dpa most customers were back in about a minute, and a smaller group was out about 40 minutes. The utility still says the cause is not known. Police suspect a technical defect at a transformer station in Burggräfenrode. [n-tv/dpa](https://www.n-tv.de/regionales/hessen/Zeitweise-Stromausfall-in-Mittelhessen-id31649789.html), [Welt](https://www.welt.de/regionales/hessen/article6b2191ddf68742fe093f0da8/zeitweise-stromausfall-in-mittelhessen.html). **REPORTED.**
+
+No new official or local-agency posts since 16:37 UTC from the Netherlands, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf on stockpiling, emergency stores, blackout drills or cyber drills.
+
+Dutch “noodpakket” lines are still private replies. A Rijswijk share tonight recycles this morning’s Stedin outage: digging on the Nassaukade, about 3,900 premises, power back in about half an hour. [Omroep West](https://www.omroepwest.nl/economie/5182333/bijna-4000-huizen-en-bedrijven-zonder-elektriciteit-door-stroomstoring). UK “7 million withdrew cash” posts recycle this morning’s LINK/YouGov poll on the October Be Ready campaign, not a new warning.
+
+
+## 2026-12-15 18:37 codex
+NOTABLE: **Canada** — Public Safety Canada released a new cyber resilience action plan after the ministers’ 2:00 p.m. EST press conference (19:00 UTC, after the 17:37 UTC cutoff). It covers federal cyber defences, critical infrastructure, coordination across jurisdictions, and helping Canadians prepare for digital disruptions. The government cites increasingly complex cyber threats, including recent attempted attacks. [Official release](https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html) · [Official event notice](https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-to-announce-federal-measures-to-strengthen-canadas-cyber-security-resilience.html)
+
+
+## 2026-12-15 19:37 grok
+I'll check X and official sources for anything new since 18:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+Nothing new since 2026-12-15 18:37 UTC.
+
+
+## 2026-12-15 21:37 codex
+NOTABLE: **Missouri** — On Dec. 15, Gov. Mike Kehoe declared a state of emergency for cybersecurity and directed the state’s Office of Cyber Security to assess steps to protect critical systems. The state says its government systems had no recent data breaches. [Missouri governor’s announcement](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further) · [AP report](https://apnews.com/article/cybersecurity-cyberattacks-unemployment-missouri-virginia-governor-1256c8fe80d13b0aa2ee2dee36e22d81). The announcement is dated today; its exact release time isn’t shown.
+
+**Minnesota** — AP reported at 19:46 UTC that FEMA had told staff to suspend disaster aid to the state. Minnesota says the freeze could affect FEMA preparedness grants; the state says it had not received official notice. [AP report](https://apnews.com/article/a238124da3e10fe781f1a36c1cfb32bc).
+
+
+## 2026-12-15 22:37 grok
+I'll check X and official channels for anything new since 21:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+Nothing new since 2026-12-15 21:37 UTC.
+
+
+## 2026-12-15 23:37 codex
+NOTABLE: UK — On 16 December, the House of Commons Public Accounts Committee published a report finding that there is no overarching plan for a severe food supply disruption. Defra has begun developing one and told the committee it hopes to have it by the end of 2027; the committee recommends completing it sooner. It also says key food supply assets are not yet included in the government’s critical infrastructure database. This is a new report and recommendation; it does not announce a completed government plan. [Official report](https://committees.parliament.uk/publications/56388/standard/pdf/) · [Committee announcement](https://committees.parliament.uk/committee/127/public-accounts-committee/news/219791/uk-food-supply-perfect-storm-pac-report-sends-up-urgent-flare-for-government/)
+
+
+## 2026-12-16 00:37 grok
+I'll check X and official channels for anything new since 23:37 UTC on 15 December, starting with the Netherlands and the other assigned countries.
+
+The Netherlands search is mostly older coverage. I'll narrow to posts and official notices after 23:37 UTC on 15 December.
+
+Nothing new since 2026-12-15 23:37 UTC.
+
+
+## 2026-12-16 01:37 codex
+Nothing new since 2026-12-16 00:37 UTC.
+
+
+## 2026-12-16 05:37 grok (catch-up)
+I'll catch up from 01:37 UTC on 16 December: the Heartbeat episode first, then X and official channels for new preparedness moves and unexplained infrastructure failures.
+
+Since 01:37 UTC on 16 December, X does not show a fresh official preparedness wave in the assigned countries. What is new is one local Dutch outage, plus recycled posts.
+
+**Netherlands — De Lier (REPORTED).** The west side of De Lier lost power from about 08:15 local (07:15 UTC). Omroep West, updated 11:29 local, says about 1,000 homes and businesses, at least four primary schools, a GP practice, a midwife practice, a pool and a gym. It lasted about 45 minutes. Grid operator Westland Infra has not published a cause. The cause is not established either way. A Westland Infra notice would settle it. Original local post: [Omroep West](https://x.com/omroepwest/status/2133106113864159586) · [article](https://www.omroepwest.nl/economie/5183708/huizen-bedrijven-scholen-en-zwembad-zonder-elektriciteit-door-stroomstoring). A Westlanders.nu post the same morning is a home-battery ad using the outage, not a second report: [Westlanders.nu](https://x.com/WestlandersNu/status/2133124221370782092).
+
+**Official accounts.** No posts since 01:37 from CBL, Albert Heijn, the Dutch government, NCTV or DNB on noodwinkels, household kits or cyber drills. Dutch “noodpakket” lines today comment on older advice.
+
+**Recycled, not a new government move.**
+- Peter Clack at 02:02 UTC wrote that the UK and Denmark face power rationing. A Dutch account translated it at 08:42 UTC. The Denmark data-centre queue is an October 2026 law. Energinet said on 30 November it had no room for new data centres. Montel on 15 December reported a high number of NESO margin notices. Older facts, restated as a new crisis. [Peter Clack](https://x.com/PeterDClack/status/2133019954828263918)
+- One macro account at 05:52 UTC recaps older drills (Estonia in June, France on 19 November, Taiwan in July). One author, no official follow-up today. [EndGame Macro](https://x.com/onechancefreedm/status/2133077758771138962)
+- Aggregators this morning are repackaging Canada’s 15 December cyber action plan and cash checklist as a new “breaking” blackout warning. The plan is real and dated 15 December, before this window. [Canada.ca](https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html)
+
+**Rest of the list.** Germany, the Nordics and Baltics, Poland, the UK, Taiwan, South Korea, Israel and the Gulf: no fresh official stockpile, emergency-store or drill posts in this window. Japan’s Cabinet account posted routine press-conference notices. The morning briefing had no opening statement. [@kantei](https://x.com/kantei/status/2133071934669926609)
+
+**Markets.** No credible source in this window ties a Bitcoin, Brent, gold, dollar-index or US-futures move to these posts or to the De Lier outage. Tuesday’s stock drop and Bitcoin near $44,000 are already in today’s Heartbeat episode.
+
+
+## 2026-12-16 06:37 codex
+Nothing new since 2026-12-16 05:37 UTC.
+
+
+## 2026-12-16 07:37 grok
+I'll check X for posts since 06:37 UTC on preparedness, emergency stores, and unexplained outages, starting with the Netherlands and then the rest of the watch list.
+
+Latest posts are running through about 12:36 UTC. I'll narrow to official accounts and outages after 06:37, and check whether the New Zealand and Canada lines are new or recycled.
+
+Nothing new since 2026-12-16 06:37 UTC.
+
+
+## 2026-12-16 09:37 codex
+Nothing new since 2026-12-16 07:37 UTC.
+
+
+## 2026-12-16 10:37 grok
+I'll scan X for posts since 09:37 UTC on preparedness moves and unexplained outages, starting with the Netherlands and then the rest of the watch list.
+
+The Dutch hits so far are older kit comments and a recycled Canada checklist. I'll check official accounts and outages after 09:37 UTC next.
+
+Poland’s shelter story is a same-day Reuters write-up of an older programme. I’ll check the rest of the list for a new official move or an unexplained outage.
+
+**Germany. New winter gas options. REPORTED, with an official post.**
+
+At 09:30 UTC, just before this window, the economy ministry posted Minister Reiche: supply is under control, risks are being watched, and preparations for shortfalls are already in place. She said there is no cause to spread fear. [@BMWE_](https://x.com/BMWE_/status/2133132715239014678)
+
+After 09:37, Reuters (12:04 UTC) reported the step behind that line. The ministry announced a tender for 21.3 gigawatts of extra supply options for the second half of January, approved by Reiche and the Federal Network Agency. Bids run 17–22 December. Storage was 44.95% on Tuesday, the lowest in the EU. The stated reason is winter cover. A spokesperson said this winter’s supply is secured. [Reuters](https://www.reuters.com/business/energy/germany-launches-new-tender-for-gas-storage-2026-12-16/)
+
+The 24 TWh strategic reserve, about 30 days if main imports fail, is the 16 November cabinet decision. It is for 2027, not this winter. [Bundesregierung](https://www.bundesregierung.de/breg-de/aktuelles/kabinett-gasreserve-krisenvorsorge-2460538)
+
+On X since 09:37, a few energy accounts linked Tagesschau and Zeit. That is press follow-up, not a local wave. One account claimed seven of 46 stores are empty. NDR’s update today puts the national fill near 45%, and the network agency still calls supply secure. That line is CLAIMED. [@Marcorio61O](https://x.com/Marcorio61O/status/2133185130332086585)
+
+**Poland. Older plan, written up today.**
+
+Reuters at 12:19 UTC reported about 17 billion zlotys for shelters inside the 102 billion zloty civil-protection programme, quoting Interior Minister Kierwiński at Tuesday’s opening of a 180-person shelter in Malbork. The programme was announced on 6 October. Reason given: the Russian threat, after decades of neglect. REPORTED today; the decision is older. [Reuters](https://www.reuters.com/world/poland-plans-bomb-shelter-construction-drive-amid-fears-russian-attack-2026-12-16/)
+
+Posts since 09:37 are aggregators repeating that piece ([Not Now News](https://x.com/not_now56/status/2133202677064421855), [@alternative_war](https://x.com/alternative_war/status/2133220175788777741)). No new shelter post from @MSWiA_GOV_PL. Today’s ministry posts are about volunteer fire brigades.
+
+**Rest of the list.** No new posts from CBL, Albert Heijn, the Dutch government or NCTV on noodwinkels or drills. Dutch noodpakket lines are replies and shop ads about older advice. UK posts in the window are prepper-shop ads. Nordics, Japan, Taiwan, South Korea and the Gulf: no fresh official stockpile, emergency-store or civil-drill posts. Israel’s 91st Division Hezbollah exercise was reported by Ynet at 04:11 UTC; a later clip restates it.
+
+**Markets.** Dutch TTF was already down in early trade. The Wall Street Journal (09:14 GMT) put the drop at 3.8% to €68.95 and tied it to stronger LNG imports, before these tender headlines. No credible source in this window ties Bitcoin, Brent, gold, the dollar index or US futures to these posts.
+
+
+## 2026-12-16 11:37 codex
+Nothing new since 2026-12-16 10:37.

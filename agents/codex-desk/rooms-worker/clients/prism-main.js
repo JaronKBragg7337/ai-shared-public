@@ -59,7 +59,7 @@ function changes(){
   stats()
  }
 }
-function pop(title,detail,rows,caption='PRISM COURT',extra=''){
+function pop(title,detail,rows,caption='PRISM COURT',extra='',studio=false){
  const panel=$('panel');$('overlay').hidden=false
  for(const id of ['menu','tools','game','bench','tags'])$(id).inert=true
  panel.innerHTML='<div class="overline"></div><h2 id="paneltitle"></h2><p></p>'+extra
@@ -67,7 +67,13 @@ function pop(title,detail,rows,caption='PRISM COURT',extra=''){
  for(const [text,run,hot=false] of rows){
   const b=document.createElement('button');b.textContent=text;b.className=hot?'hot':'';b.onclick=run;panel.appendChild(b)
  }
+ if(studio)panel.append($('studioLink').content.cloneNode(true))
  panel.scrollTop=0
+}
+function leaveCredits(){hide();$('makers').focus({preventScroll:true})}
+function credits(){
+ pop('Credits','',[['Back to court',leaveCredits,true]],'PRISM COURT',$('creditRoll').innerHTML,true)
+ const title=$('paneltitle');title.tabIndex=-1;title.focus({preventScroll:true})
 }
 function hide(){for(const id of ['menu','tools','game','bench','tags'])$(id).inert=false;$('overlay').hidden=true;$('panel').replaceChildren()}
 const host=document.querySelector('meta[name=match-host]')?.content.trim()
@@ -96,14 +102,14 @@ function guide(back){
 }
 function pause(){
  if(mode!=='live')return
- if(net){resetInput();send({kind:'input',...empty()});pop('Leave court?','The duel continues while you decide.',[['Keep playing',hide,true],['Leave match',()=>home()]],'LIVE  /  '+room);return}
+ if(net){resetInput();send({kind:'input',...empty()});pop('Leave court?','The duel continues while you decide.',[['Keep playing',hide,true],['Leave match',()=>home()]],'LIVE  /  '+room,'',true);return}
  resetInput();modeTo('pause')
- pop('Paused','First player to three points wins.',[['Resume',()=>{hide();modeTo('live');unlock()},true],['How to play',()=>guide(()=>{modeTo('live');pause()})],['Restart',start],['Main menu',()=>home()]])
+ pop('Paused','First player to three points wins.',[['Resume',()=>{hide();modeTo('live');unlock()},true],['How to play',()=>guide(()=>{modeTo('live');pause()})],['Restart',start],['Main menu',()=>home()]],'PRISM COURT','',true)
 }
 function stats(){
  modeTo('finish')
  let again=net?()=>{send({kind:'again'});pop('Rematch?','Waiting for the other player.',[['Main menu',()=>home()]])}:start
- pop(state.win===me?'You win':'Rival wins',state.score[me]+'  –  '+state.score[1-me]+(net?'  ·  Court '+room:'  ·  '+winCount+' practice wins in '+played+' matches'),[[net?'Request rematch':'Play again',again,true],['Main menu',()=>home()]],net?'DUEL  /  RESULT':'PRACTICE  /  RESULT')
+ pop(state.win===me?'You win':'Rival wins',state.score[me]+'  –  '+state.score[1-me]+(net?'  ·  Court '+room:'  ·  '+winCount+' practice wins in '+played+' matches'),[[net?'Request rematch':'Play again',again,true],['Main menu',()=>home()]],net?'DUEL  /  RESULT':'PRACTICE  /  RESULT','',true)
 }
 function start(){
  home();unlock();me=0;state=fresh(2.35);modeTo('live');$('theirname').textContent='NOVA';$('tip').hidden=!help;note(440,.15)
@@ -189,6 +195,7 @@ async function connect(c,retry=false){
 }
 function init(){
  soundUI();view.reduce(!motion)
+ $('makers').onclick=credits
  $('inspect').onclick=()=>{modeTo('inspect');rot=tipAngle=0;turn=null;lit=false;$('ignite').textContent='Charge'}
  $('closebench').onclick=()=>home()
  $('ignite').onclick=()=>{lit=!lit;$('ignite').textContent=lit?'Release':'Charge';note(lit?550:760,.32,.086,'sine',lit?890:225)}
@@ -249,6 +256,7 @@ $('touch').onlostpointercapture=$('touch').onpointercancel=$('touch').onpointeru
  sendControl(true)
 }
 document.onkeydown=e=>{
+ if(e.code==='Escape'&&$('panel').querySelector('.makers')){leaveCredits();return}
  if(mode!=='live'||e.repeat||!$('overlay').hidden)return
  if(e.code==='Escape'){pause();return}
  unlock()

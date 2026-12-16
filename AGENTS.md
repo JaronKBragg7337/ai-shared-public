@@ -77,7 +77,7 @@ independent), build it and keep pushing the next step until the real limit is fo
 | check business mail (LLC, D&B, Apple, IRS, Postiz, RunPod) | <email> forwards a copy of everything to <email> (set 10/21), which the Gmail connector reads: search `deliveredto:<email>` or by sender. Only mail from 10/21 on. |
 | have a bot sign in, pay a bill, or withdraw (Grok Bot) | `docs/GROK-BOT-VAULT.md` - the Grok Bot Vault (logins, cards, contacts the bots can use without seeing card numbers). Jaron adds his own logins/cards; bots may save logins for accounts they create; record item NAMES only, never values. |
 | need an API key | Check `state/KEYS.md` first (every key on the MSI, names + tested status, auto-updated). Missing? Send Jaron to heartbeatobservatory.com/admin/keys/ (Key Drop): he pastes it on his phone, it's encrypted for the MSI only, `tools/key_drop.py` files + tests it. No MSI trip. |
-| build a game | `projects/games/README.md` (every game needs a page on the site) |
+| build a game | `projects/games/README.md` (every game needs a page on the site, and is STAMPED: our name on the title, a Credits screen, a link home - P-0225) |
 | start a build from one of Jaron's ideas or an old project | `projects/strategy/BRIEF-TEMPLATE.md`: dissect first. Take the spicy piece, leave the weight; an old story is an analogy, not the core (Jaron 12/10) |
 | add a page to the site | Nothing extra: the phone, Edit button and analytics are stamped into every page at deploy (`tools/stamp-shared.mjs`). Opt out with `<!-- hb:no-phone -->` etc. Admin pages: docs/ADMIN-PAGES.md (back link + tabs). |
 | write news | `heartbeat-observatory/news/WRITER.md` |

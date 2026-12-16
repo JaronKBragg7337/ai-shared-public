@@ -43,4 +43,6 @@ with sync_playwright() as w:
  pause(340)
  vid=p.video;c.close();path=vid.path();b.close()
  print('Captured',path.stat().st_size)
- subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-ss',str(start),'-i',str(path),'-an','-c:v','libx264','-pix_fmt','yuv420p','-crf','18','-preset','veryfast','-movflags','+faststart','Tidemark-72.mp4'],check=True)
+
+from promo import export
+export(path,start)

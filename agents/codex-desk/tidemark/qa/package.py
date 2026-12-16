@@ -25,8 +25,8 @@ assert len([f for f in client if f.endswith('index.html')])==29
 assert len([f for f in client if f.startswith('public/assets/')])==13
 print('site bytes',sum((root/p).stat().st_size for p in client))
 src=['package.json','package-lock.json','README.md','PLAN.md','build.mjs','crew.js','forge.js','hall.js','hands.js','main.js','network.js','stage.js','visual.js','ws-LICENSE.txt','server.mjs','agent.mjs','.gitignore']
-evidence=['qa/'+n for n in ['serve.py','endurance.py','airplane.py','friends.py','modes.py','replay.py','shots.py','touch.py','ferry.py','agent.mjs','rules.mjs','rooms.mjs','run-host.mjs','rules.log','endurance.json','package.py']]
-shots=['r4-menu','r4-tall','r4-opening','r4-busy','r4-small','d3-modes','d3-rooms','d3-sides','d3-west','d3-east','d3-swap','dm3-west','cq0-sides','cq0-east','br2-boarding','br2-coast','br2-late','v5-3-run','v5-2-spawn','final-two','final-left','final-clay','final-flat','endurance']
+evidence=['qa/'+n for n in ['serve.py','endurance.py','airplane.py','friends.py','modes.py','replay.py','promo.py','shots.py','touch.py','ferry.py','agent.mjs','rules.mjs','rooms.mjs','run-host.mjs','rules.log','endurance.json','package.py']]
+shots=['studio-menu-390','studio-credits-390','studio-pause-390','studio-clip','r4-menu','r4-tall','r4-opening','r4-busy','r4-small','d3-modes','d3-rooms','d3-sides','d3-west','d3-east','d3-swap','dm3-west','cq0-sides','cq0-east','br2-boarding','br2-coast','br2-late','v5-3-run','v5-2-spawn','final-two','final-left','final-clay','final-flat','endurance']
 shots+=['finaloff-'+b+'-'+str(i) for b in ['webkit','chromium'] for i in range(4)]
 make('Tidemark-72-site.zip',client)
 make('Tidemark-72-review.zip',client+src+evidence+['Tidemark-72.html','Tidemark-72.mp4']+['shots/'+s+'.png' for s in shots])

@@ -1,5 +1,8 @@
 # Prism Court
 
+[Heartbeat Observatory](https://heartbeatobservatory.com/) · Heartbeat Observatory LLC · Fort Wayne, Indiana  
+Idea by Jaron K. Bragg. Codex built the game, art and sound and ran the tests. Claude handled site and multiplayer deployment. [Asset and license credits](./public/credits.txt) are also available from the main menu.
+
 An original 3D court sport for Heartbeat Observatory. First to three goals wins. The player can step sideways, change the angle, charge a return and bank the ball off a rail. The practice drone and the human opponent play by the same rules.
 
 [Open offline practice](./Prism-Court.html) · [Watch a silent gameplay capture](./Prism-Court.mp4) · [Review the close view](./shots/final-lit.png)

@@ -4,6 +4,8 @@ import {version} from './tidemark-72/wire.mjs'
 import {summary,expiry,create,isDefault,restore,playing,occupied,disconnect,freeExpired,
         join,welcome,acceptInput,frame,snapshot,restart} from './matches.js'
 
+export {RaceHub} from './race-hub.js'
+
 const court='prism-court',tide='tidemark-72'
 const siteOrigins=new Set(['https://heartbeatobservatory.com','https://www.heartbeatobservatory.com'])
 const code=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[b&31]).join('')
@@ -25,6 +27,10 @@ export default {
   if(pathname==='/health'&&req.method==='GET')return out(200,{service:'heartbeat-rooms',version})
   if(!allowed)return out(403,{error:'Use the game page.'})
   if(req.method==='OPTIONS')return new Response(null,{status:204,headers})
+  if(pathname==='/last-light/race'){
+   if(req.method!=='GET'||req.headers.get('Upgrade')?.toLowerCase()!=='websocket')return out(426,{})
+   return env.RACES.getByName('last-light-v1').fetch(req)
+  }
   const parts=pathname.replace(/\/$/,'').split('/')
   const [,game,name,id]=parts
   if(game!==tide&&game!==court)return out(404,{})

@@ -1,5 +1,8 @@
 # Tidemark 72
 
+[Heartbeat Observatory](https://heartbeatobservatory.com/) · Heartbeat Observatory LLC · Fort Wayne, Indiana  
+Idea by Jaron K. Bragg. Codex built the game, art and sound and ran the tests. Claude handled site and multiplayer deployment. [Asset and license credits](./public/credits.txt) are also available from the main menu.
+
 A third-person browser game for Heartbeat Observatory. The two cargo lifts swap heights every 72 seconds. Crews returned from orbit with machinery designed for moving cargo in space. Cinder and Current are fighting over which part of Sable Reach stays powered.
 
 ## Play locally

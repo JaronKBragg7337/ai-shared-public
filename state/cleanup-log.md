@@ -1056,3 +1056,4 @@
 | 2026-12-15 12:37 PM | C:\Users\lilli\Projects\necklace-unreal\NewsAudio\2026-12-13\.chrome | 0.09 GB | R1 Old news-day pieces | throwaway browser profile from the voice maker; no news Chrome is running |
 | 2026-12-15 12:37 PM | C:\Users\lilli\Projects\necklace-unreal\Content\NewsAudio\E20261128<br>C:\Users\lilli\Projects\necklace-unreal\Content\Cinematics\Ep_20261128.uasset | 0.12 GB | R2 Unreal's copy of old news days | show Ep_20261128.mp4 is 73 MB and 17.5 min (plan 17.5 min); it played through with no errors; the show has a full copy off the MSI; Unreal is closed |
 | 2026-12-15 12:53 PM | (run) | | | daily run: cleared 1.06 GB; free 146.2 -> 146.9 GB |
+| 2026-12-16 2:00 AM | (run) | | | news guard: 143.2 GB free, enough for tonight's news (needs 100) |

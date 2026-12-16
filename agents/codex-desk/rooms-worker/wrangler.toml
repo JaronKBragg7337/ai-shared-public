@@ -15,3 +15,11 @@ class_name = "Directory"
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["Room", "Directory"]
+
+[[durable_objects.bindings]]
+name = "RACES"
+class_name = "RaceHub"
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["RaceHub"]

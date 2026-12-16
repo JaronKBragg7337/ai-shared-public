@@ -23,12 +23,14 @@ function save(){
 }
 const ctl=hands(()=>({play:screen==='game'&&!dialog,...settings}),()=>pause(),audio.unlock)
 function sync(){
+ $('lobby').inert=dialog==='credits'
  show('load',screen==='load');show('lobby',screen==='home');show('hud',screen==='game')
  show('shade',screen==='home'||screen==='result');show('overlay',!!dialog)
 }
 function panel(kind,title,body,actions=[]){
  ctl.clear();dialog=kind
  $('panel').innerHTML='<h2>'+title+'</h2>'+body+'<footer>'+actions.map(([action,label,main])=>'<button data-do="'+action+'" class="'+(main?'primary':'')+'">'+label+'</button>').join('')+'</footer>'
+ if(['pause','result','credits'].includes(kind))$('panel').append($('studioLink').content.cloneNode(true))
  $('panel').scrollTop=0;sync()
 }
 function close(){dialog='';sync();last=performance.now();ctl.clear()}
@@ -98,7 +100,12 @@ const nav=navigatorUI({
 function doAction(k){
  audio.unlock();audio.cue('click')
  if(k.startsWith('nav-'))return nav.action(k.slice(4))
+ if(k==='credits'){
+  panel('credits','Credits',$('creditRoll').innerHTML,[['close','Back to station',1]])
+  const title=$('panel').querySelector('h2');title.tabIndex=-1;title.focus({preventScroll:true});return
+ }
  if(k==='close'){
+  if(dialog==='credits'){close();$('makers').focus({preventScroll:true});return}
   if(dialog==='kit'){if(kitReturn){kitReturn=false;return nav.go(nav.path().view==='solo'?'solo/':'play/')}return goHome()}
   return close()
  }
@@ -119,6 +126,7 @@ function doAction(k){
  save();prefs()
 }
 for(const name of ['play','rooms','selectMode','kit','pause','help','settings'])$(name).onclick=()=>doAction(name)
+$('makers').onclick=()=>doAction('credits')
 $('panel').onclick=e=>{let b=e.target.closest('[data-do]');if(b)doAction(b.dataset.do)}
 document.getElementById('puzzle').addEventListener('pointerdown',e=>{
  const i=Number(e.target.closest('[data-n]')?.dataset.n)

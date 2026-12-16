@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T07:00:01-05:00",
-  "state": "awake",
-  "last_action": "rest",
+  "updated": "2026-12-16T07:00:01-05:00",
+  "state": "asleep",
+  "last_action": "stop",
   "generation": 1712,
-  "ticks_today": 2541,
+  "ticks_today": 1810,
   "practice": {
-    "ok": 2670,
-    "total": 2670
+    "ok": 1788,
+    "total": 1788
   },
   "folds_today": 0,
   "new_facts_today": 0,
@@ -61,18 +61,23 @@
     }
   },
   "said": [
-    "co rupt .",
-    "the box .",
-    "was very good at finding things . one morning , he found a smooth piece of blue glass . it looked ordinary at first , but a closer inspection revealed a pattern arun did not recognize . ar"
+    "means hold .",
+    "run .",
+    "trans vis ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
   "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 264,
+  "taken_in_today": 173,
   "stops_today": [
     {
-      "at": "04:01",
+      "at": "06:01",
+      "by": "self",
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.222, \"rest\": 0.98, \"stop\": 0.32}"
+    },
+    {
+      "at": "03:57",
       "by": "owner",
       "why": "stop file written by the owner"
     }

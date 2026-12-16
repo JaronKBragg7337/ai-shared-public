@@ -1,5 +1,5 @@
 # Money desk - today
-Tue 12/15/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Wed 12/16/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -16,12 +16,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
 
 ## Scout
-- Newest: scout/2026-12-15.md, 6 items, 6 new.
+- Newest: scout/2026-12-16.md, 12 items, 12 new.
 - Soonest that may fit us:
-  - 12/20 ETHChiangmai & Longevity Hackathon 2026 - 10,000 USDT. PayFi & RWA 3,000, Longevity 3,000, Privacy & Data... - https://chiangmai.devfolio.co/schedule
-  - 12/24 Snapmaker U1 Innovation Fund Phase 2 - $50,000. 3 U1 Pioneer awards of $5,000, 7 Eco-Enhancer awards of... - https://www.snapmaker.com/innovation-fund
-  - 12/25 Some Games (Scratch Jam) - NOT ESTABLISHED. - https://itch.io/jam/some-games-scratch-jam
-  - 12/29 Stellar Hacks: Full Orbit - $10,000 paid in XLM. 1st $3,000, 2nd $2,000, 3rd $1,250, 4th $1,000... - https://dorahacks.io/hackathon/stellar-hacks-full-orbit/rules
+  - 12/16 Christmas Game Jam - One random Steam key, and only if more than 30 games are submitted... - https://itch.io/jam/christmas-game-jam-giovabonifacio
+  - 12/16 Weekly AI Game Jam #5 - No prize money. First place gets a Jam Champion role on Discord. - https://itch.io/jam/miwale-weekly-ai-game-jam-5
+  - 12/17 Creative Exchange Winter Jam 2026 - A winner is selected. What that winner receives is NOT ESTABLISHED. - https://itch.io/jam/ssc-winter-jam-2026
+  - 12/18 Cozy Winter Night Jam - No prizes and no money. - https://itch.io/jam/cozy-winter-night-jam
 
-## Skeptic read
-Not yet today (tools/money_skeptic.py adds three lines at 9:15 AM).
+## Skeptic read (DeepSeek, 2026-12-16 9:15 AM)
+- What earned: nothing yet, $0.00 confirmed outside money; owner money and test payments are not revenue.
+- At its kill date: none, no ideas are on the board yet.
+- Fantasy: Cozy Winter Night Jam, no prizes and no money, so it cannot pay us.
