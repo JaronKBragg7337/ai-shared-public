@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does heat recovery pay off? · Heartbeat Observatory</title>
+<meta name="description" content="A local calculator for a hypothetical energy balance. Simulation result, not proven physically.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162d34;--grey:#4e6570;--sea:#007363;--amber:#ae540c;--paper:#f6f5ef;--line:#d4dcd8}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:24px 28px}
+header,footer,.flex{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--ink);padding-bottom:14px;font-size:.86rem}
+header b{display:flex;gap:8px;align-items:center;letter-spacing:.02em}
+header svg{width:38px}
+small,.hint{font-size:.84rem;color:var(--grey)}
+h1{font:normal clamp(2.1rem,4.2vw,3.6rem)/1.04 Georgia,serif;letter-spacing:-.038em;margin:26px 0 12px}
+h2{font-size:1.12rem;line-height:1.25;margin:0}
+p{margin:7px 0}
+.lede{max-width:810px;font-size:1.04rem;line-height:1.55;color:var(--grey)}
+.grid{display:grid;grid-template-columns:minmax(275px,31%) minmax(0,1fr);gap:18px;margin-top:24px;align-items:start}
+section,aside{border:1px solid var(--line);border-radius:13px;background:#fff;padding:22px;min-width:0}
+aside{background:#edf1eb}
+button{appearance:none;cursor:pointer;color:var(--sea);font:inherit;font-size:.88rem;background:transparent;border:1px solid #9cb8ae;border-radius:20px;min-height:39px;padding:5px 14px}
+button:hover{background:white}
+:focus-visible{outline:3px solid #8a5090;outline-offset:3px}
+label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;line-height:1.3;font-weight:600}
+output{font-weight:700;color:var(--sea)}
+input{width:100%;accent-color:var(--sea);margin:3px 0 0;height:30px;cursor:pointer}
+.control{padding:16px 0 11px;border-bottom:1px solid #cfdbd4}
+.control:last-of-type{border:none}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.meters{display:grid;grid-template-columns:1fr 1fr;gap:18px;border-bottom:1px solid var(--line);margin-bottom:16px;padding-bottom:15px}
+.value{display:block;font-weight:650;letter-spacing:-.046em;font-size:clamp(2rem,3.4vw,2.8rem);line-height:1.18;color:var(--sea)}
+.loss{color:#a43924}
+#graph{width:100%;display:block;font-family:inherit;touch-action:pan-y;cursor:crosshair}
+.key{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.81rem;margin:6px 0}
+.key span{display:flex;align-items:center;gap:6px}
+.key i{width:18px;border-bottom:3px solid var(--ink)}
+#note{border-left:3px solid var(--sea);padding-left:12px;margin:12px 0 0;font-size:.95rem}
+.details{margin-top:18px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:.92rem;margin-top:10px}
+th,td{border-bottom:1px solid var(--line);padding:10px 4px}
+th:first-child,td:first-child{text-align:left}
+td small{display:block}
+thead th{font-size:.8rem;color:var(--grey);font-weight:500}
+tr:last-child td{border:0}
+#switch{margin:14px 0 0;color:var(--ink);font-size:.94rem;background:#f6f5ef;border-radius:6px;padding:14px}
+footer{margin:20px 0 10px;color:var(--grey);font-size:.83rem}
+footer a{color:var(--sea)}
+@media(max-width:740px){
+main{padding:14px}h1{margin-top:20px}.grid{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+section,aside{padding:15px;width:100%}.results{order:-1}.details{margin-top:12px}
+.lede{font-size:.95rem}.meters{gap:7px}small,.hint{font-size:.79rem}
+.meters small{display:block}table{font-size:.82rem}th,td{padding:9px 2px}thead th{font-size:.74rem}
+.key{gap:7px 12px}.value{font-size:1.93rem}.control{padding:12px 0 8px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b><svg aria-hidden="true" viewBox="0 0 44 22"><path stroke="#007363" stroke-width="2.7" fill="none" d="M1 12h10l4-8 6 15 6-13 4 6h12"/></svg> Heartbeat Observatory</b><span>Simulation result, not proven physically</span></header>
+<h1>When does heat recovery pay off?</h1>
+<p class="lede">Compare three ways to run the same process. Each starts with 22 MJ of energy in the feed and delivers 13.2 MJ in liquid fuel. The heat exchanger saves energy only when the returning hot flow meets the cold feed.</p>
+<div class="grid">
+<aside>
+<div class="flex"><h2>Test the assumptions</h2><button type="button" id="reset">Reset</button></div>
+<div class="control"><label for="overlap">Flows coincide <output id="o" for="overlap"></output></label><input type="range" id="overlap" min="0" max="100" value="90"><div class="hint">Share of feed that meets a hot return. Try moving this below 66%.</div></div>
+<div class="control"><label for="transfer">Heat transfer left <output id="g" for="transfer"></output></label><input type="range" id="transfer" min="45" max="100" value="100"><div class="hint">Buildup can reduce the ability to transfer heat.</div></div>
+<div class="control"><label for="drag">Pumping cost <output id="a" for="drag"></output></label><input type="range" id="drag" min="10" max="40" value="20"><div class="hint">MJ per kg per unit of exchanger size at steady flow.</div></div>
+<div class="control"><label for="overhead">Running overhead <output id="b" for="overhead"></output></label><input type="range" id="overhead" min="80" max="320" value="160" step="5"><div class="hint">MJ per kg for auxiliaries running all the time.</div></div>
+<div class="presets"><button id="fouled">Buildup</button><button id="late">No overlap</button></div>
+</aside>
+<section class="results" aria-label="Calculated energy comparison">
+<div class="meters" role="status">
+<div><span class="hint">Purchased energy</span><strong id="meter" class="value"></strong><small id="md"></small></div>
+<div><span class="hint">Including feed</span><strong id="whole" class="value"></strong><small id="wd"></small></div>
+</div>
+<h2>Purchased energy per kg of dry matter</h2>
+<p class="hint">Lower is better. Tap the chart to change overlap.</p>
+<div class="key"><span><i></i>Starting setup</span><span><i style="border-bottom:3px dashed var(--amber)"></i>Separate choices</span><span><i style="border-color:var(--sea)"></i>Tuned together</span></div>
+<svg id="graph" role="img" aria-label="Energy use as overlap changes"></svg>
+<p id="note" aria-live="polite"></p>
+</section>
+</div>
+<section class="details">
+<h2>What the meter counts</h2>
+<p class="hint">All entries are MJ per kg of dry matter. Operating costs include pumping, time-based overhead, collection, separation and treatment. Total input adds the energy in the feed.</p>
+<table><thead><tr><th>Settings</th><th>Heater</th><th>Other</th><th>Bought</th><th>Total</th></tr></thead><tbody id="rows"></tbody></table>
+<div id="switch"></div>
+<p class="hint">The settings stay fixed while the assumptions change. Size is relative heat transfer capacity. The two percentages above compare tuning together with the starting setup. This example assumes constant heat conductance with flow, a 90% efficient heater and 6 MJ of available return heat per kg.</p>
+</section>
+<footer><span>Jaron K. Bragg · Modeled by Kite (Codex) · <a href="https://heartbeatobservatory.com">Heartbeat Observatory LLC</a> · Fort Wayne, Indiana</span><a href="README.md">Read assumptions and limits</a></footer>
+</main>
+<script>
+'use strict';
+const el = id=>document.getElementById(id), inputs=['overlap','transfer','drag','overhead'];
+const designs=[['Starting setup',.4,1.25,'#162d34'],['Separate choices',1,3,'#ae540c'],['Tuned together',1,4.5,'#007363']];
+const f=n=>n.toFixed(2);
+function energy([name,d,n],o,g,a,b,switched=false){
+  const active=switched ? .99*o+.05*(1-o):1;
+  const matched=switched ? .99*o:o;
+  const fraction=Math.min(.90,1-1/(1+g*n*d));
+  const heater=(6.75-6*fraction*matched)/.90;
+  const other=1.8+b*d+(.12+a*n*active)/d+(switched ? .05:0);
+  return {heater,other,bought:heater+other};
+}
+function metric(id,target,x,y){
+  let change=100*(y/x-1);
+  el(id).textContent=Math.abs(change)<.005?'0.00%':(change>0?'+':'−')+f(Math.abs(change))+'%';
+  el(id).classList.toggle('loss',change>.005);
+  el(target).textContent=f(x)+' → '+f(y)+' MJ/kg';
+}
+function draw(){
+  const [o,g,a,b]=inputs.map(k=>Number(el(k).value)/100);
+  ['o','g','a','b'].forEach((key,i)=>el(key).value=i<2?el(inputs[i]).value+'%':f([o,g,a,b][i]));
+  const power=(i,x)=>energy(designs[i],x,g,a,b).bought;
+  const rows=designs.map(k=>energy(k,o,g,a,b));
+  const [old,split,joint]=rows.map(k=>k.bought);
+  metric('meter','md',old,joint);
+  metric('whole','wd',old+22,joint+22);
+  el('rows').innerHTML=rows.map(({heater,other,bought},i)=>'<tr><td><b>'+designs[i][0]+'</b><small>'+Math.round(designs[i][1]*100)+'% run · size '+designs[i][2]+'</small></td><td>'+[heater,other,bought,bought+22].map(f).join('</td><td>')+'</td></tr>').join('');
+  const graph=el('graph'), w=Math.max(220,Math.round(graph.clientWidth)),h=w<470?210:240;
+  const xmin=34,xspan=w-xmin-17;
+  const x=t=>xmin+xspan*t, bottom=h-40;
+  let ends=designs.map((_,i)=>[power(i,0),power(i,1)]);
+  const min=Math.floor(Math.min(...ends.flat())), max=Math.ceil(Math.max(...ends.flat()));
+  const y=p=>bottom-(p-min)*(bottom-22)/(max-min);
+  graph.setAttribute('viewBox','0 0 '+w+' '+h);
+  graph.style.height=h+'px';
+  const line=(x1,y1,x2,y2,c,t,dash='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+t+'" stroke-dasharray="'+dash+'"/>';
+  const txt=(x,y,s,anchor='middle')=>'<text x="'+x+'" y="'+y+'" font-size="12" fill="#4e6570" text-anchor="'+anchor+'">'+s+'</text>';
+  let svg='';
+  for(let p=min;p<=max;p+=Math.max(1,Math.ceil((max-min)/5))){
+    svg+=line(xmin,y(p),x(1),y(p),'#d4dcd8',1)+txt(xmin-6,y(p)+4,p,'end');
+  }
+  for(let i=0;i<=4;i++)svg+=txt(x(i/4),bottom+19,(i*25)+'%');
+  svg+=txt(w/2,h-3,'Hot and cold overlap');
+  svg+=line(x(o),16,x(o),bottom,'#819893',1.5,'3 3')+txt(Math.max(30,Math.min(w-19,x(o))),12,Math.round(o*100)+'%');
+  ends.forEach(([l,r],i)=>{svg+=line(x(0),y(l),x(1),y(r),designs[i][3],i===2?3.5:2.3,i===1?'7 4':'');
+    svg+='<circle cx="'+x(o)+'" cy="'+y(power(i,o))+'" r="4.7" fill="'+designs[i][3]+'" stroke="#fff" stroke-width="1.5"/>';
+  });
+  graph.innerHTML=svg;
+  let best=Math.min(old,split,joint);
+  const wins=rows.map((r,i)=>Math.abs(r.bought-best)<1e-8?designs[i][0]:null).filter(Boolean);
+  const gap=power(2,0)-power(1,0),root=gap/(gap+power(1,1)-power(2,1));
+  const msg=root>=1?'The larger unit never beats the separate choices here.':'The larger unit beats the separate choices above '+(root*100).toFixed(1)+'% overlap.';
+  el('note').textContent=(wins.length>1?'Tie between '+wins.join(' and '):wins[0]+' uses the least')+' at '+best.toFixed(3)+' MJ/kg. '+msg;
+  const saving=joint-energy(designs[2],o,g,a,b,true).bought;
+  el('switch').textContent='What if a sensor bypasses the larger exchanger when the return is cold? It '+(Math.abs(saving)<.0005?'breaks even':(saving>0?'saves ':'costs an extra ')+Math.abs(saving).toFixed(3)+' MJ/kg')+' here. The model charges 0.05 MJ/kg for switching and sensing, misses 1% of hot periods and incorrectly pumps during 5% of cold periods.';
+}
+function choose(o,g,a,b){[o,g,a,b].forEach((v,i)=>el(inputs[i]).value=v);draw()}
+inputs.forEach(k=>el(k).addEventListener('input',draw));
+el('reset').onclick=()=>choose(90,100,20,160);
+el('fouled').onclick=()=>choose(90,45,40,160);
+el('late').onclick=()=>choose(0,100,20,160);
+el('graph').onclick=e=>{
+ const box=el('graph').getBoundingClientRect();
+ el('overlap').value=Math.round(100*(e.clientX-box.left-34)/(box.width-51));
+ draw();
+};
+window.addEventListener('resize',draw);draw();
+</script>
+</body>
+</html>

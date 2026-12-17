@@ -4925,3 +4925,179 @@ Posts since 09:37 are aggregators repeating that piece ([Not Now News](https://x
 
 ## 2026-12-16 11:37 codex
 Nothing new since 2026-12-16 10:37.
+
+
+## 2026-12-16 12:37 grok
+I'll check X for anything new since 11:37 on preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the rest of the watch list.
+
+The clock is 12:37 EST, so the window is the hour after 11:37. I'm checking official accounts and the rest of the list for anything posted in that hour.
+
+**Netherlands. Second outage in De Lier, same day. Local only.**
+
+At 17:27 UTC, Omroep West editor Dennis van Schie posted "Opnieuw grote stroomstoring in De Lier," with photos. A resident replied at 17:33 UTC that the Bleijenburg area was dark again at 18:15 local. Both posts are original. [van Schie](https://x.com/DennisvanSchie/status/2133252698313015649), [Elshof](https://x.com/leonelshof/status/2133254284649066506). REPORTED.
+
+This morning's outage, about 1,000 homes plus schools, a pool and a GP practice, was restored in about 45 minutes. Westland Infra had not given a cause. [Omroep West](https://www.omroepwest.nl/economie/5183708/ruim-1000-huizen-en-bedrijven-getroffen-door-stroomstoring-scholen-en-zwembad-zonder-elektriciteit). No utility or news update yet on the evening outage. Cause not established either way. A Westland Infra notice would settle it. Two local accounts, not a wider wave.
+
+**Rest of the list.** No new posts from CBL, Albert Heijn, the Dutch government, NCTV, or the other official accounts checked. Germany posts in the hour link the same Zeit gas-storage piece already briefed. One more energy account, not a local wave. [Elektronews](https://x.com/Elektronews/status/2133254658252476830). Nordics, Baltics, Poland, Japan, Taiwan, South Korea, Israel and the Gulf: no fresh official stockpile, emergency-store or civil-drill posts. The UK cash post is a reshare of a 15 December GB News piece on Nationwide, restating the October Be Ready advice.
+
+
+## 2026-12-16 13:37 codex
+Nothing new since 2026-12-16 12:37.
+
+
+## 2026-12-16 14:37 grok
+I'll check X for anything new since 13:37 on preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the rest of the watch list.
+
+The first pass is mostly noise. I'll narrow to local-language outages and official accounts in the watch-list countries since 18:37 UTC.
+
+**Netherlands. Naaldwijk added to the evening outages. De Lier sized. Cause still open.**
+
+Omroep West updated its piece at 20:32 local (19:32 UTC). Westland Infra told them about 500 connections on the west side of De Lier (Kerklaan, Sportlaan and nearby streets) lost power just before 18:30, and about 1,000 connections in Naaldwijk around 19:00 (Vlietweg, Tiendweg, Marocstraat, Druivenstraat, Laterastraat, Mellonastraat). [Omroep West](https://www.omroepwest.nl/112/5183985/opnieuw-stroomstoring-in-de-lier). REPORTED. This update is original. The morning De Lier story is a separate, already briefed outage.
+
+Westlanders.nu at 20:22 local said the cause was still unknown from the outage information it could see, and that power was still out around 20:30. [Westlanders.nu](https://westlanders.nu/nieuws/stroomstoringen-in-de-lier-en-naaldwijk/), [post](https://x.com/WestlandersNu/status/2133281908645679195). Same incident, local reporting. No Westland Infra post on X. Cause not established either way. A utility notice would settle it.
+
+Two other original local posts this hour, not a national wave: [HenkNieuws](https://x.com/HenkNieuws2026/status/2133277494681993290) at 19:06 UTC (De Lier dark, daughter called) and [de Leeuw](https://x.com/PWdeleeuw/status/2133271729346670776) at 18:43 UTC (parts of Naaldwijk without power).
+
+**Rest of the list.** No new posts from CBL, Albert Heijn, the Dutch government, NCTV, or the other official accounts checked. Germany: one personal Stromausfall post, no town, no second source. Nordics, Baltics, Poland, the UK, Taiwan, South Korea, Israel and the Gulf: no fresh official stockpile, emergency-store or civil-drill posts. Japan posts in the hour restate a TBS report that TEPCO restored the last roughly 20 homes in Futtsu this morning, the tail of September’s typhoon outage. That is a known weather repair, not a new failure. [TBS via Yahoo](https://news.yahoo.co.jp/articles/844b2c93e0f252b803353c32d7b2e27042473fbb).
+
+
+## 2026-12-16 15:37 codex
+Nothing new since 2026-12-16 14:37.
+
+
+## 2026-12-16 16:37 grok
+I'll check X for anything new since 15:37 on preparedness posts and unexplained infrastructure failures, starting with the Netherlands outages and the rest of the watch list.
+
+A Jizan power-station claim showed up in the last hour. I'll check whether it's a real new incident or a recycled clip, and scan the rest of the list the same way.
+
+Nothing new since 2026-12-16 15:37.
+
+
+## 2026-12-16 17:37 codex
+NOTABLE: Saudi Arabia’s state news agency reported at 20:13 UTC that a projectile launched by Yemen’s Houthis targeted a power generation station in Jazan. A later report citing the Energy Ministry said a limited number of customers lost service; power was restored to most while damage checks continued. The cause is attributed by Saudi officials; the reports do not establish the extent of damage. [Saudi Press Agency](https://www.spa.gov.sa/en/N2756501) · [Sabq, citing the Energy Ministry](https://sabq.org/article/sav5pt9)
+
+
+## 2026-12-16 18:37 grok
+I'll scan X for anything new since 17:37 UTC on preparedness posts and unexplained infrastructure failures, starting with the Jazan report and the Netherlands, then the rest of the watch list.
+
+Jazan is still being reposted. I’ll check whether any of that is a new official update, and scan the other countries for posts after 17:37.
+
+Nothing new since 2026-12-16 17:37.
+
+
+## 2026-12-16 19:37 codex
+New since 18:37 UTC: IODA-based monitors flagged internet connectivity drops in **Timor-Leste (22:40 UTC)** and **Israel (21:28 UTC)**. These are monitoring signals, not confirmed outages; cause is **not established either way**. [72Radar live feed](https://www.72radar.com/status/telecom)
+
+No new official preparedness announcement found.
+
+
+## 2026-12-16 20:37 grok
+I'll scan X for anything new since 19:37 UTC on preparedness posts and unexplained infrastructure failures, starting with the Israel and Timor-Leste signals, then the Netherlands and the rest of the watch list.
+
+Jazan is still being reposted. I'll check whether any of that is a new official update, and scan Israel, Timor-Leste, and the other countries for posts after 19:37.
+
+A US security-alert claim and a DOJ cyberattack claim both appeared after 19:37. I'll check whether either is an official update or just recycled posts.
+
+Nothing new since 2026-12-16 19:37.
+
+
+## 2026-12-16 22:37 codex
+- New since 20:37 UTC: IODA logged internet-connectivity drop signals in **Israel (23:04 UTC)** and **Nigeria (23:30 UTC)**. These are monitoring signals, not confirmed outages; cause is **not established either way**. [72Radar telecom feed](https://www.72radar.com/status/telecom)
+- No new government preparedness move found.
+
+
+## 2026-12-16 23:37 grok
+I'll scan X for anything new since 22:37 UTC on preparedness posts and unexplained infrastructure failures, starting with the Israel and Nigeria signals, then the Netherlands and the rest of the watch list.
+
+Jazan is still being reposted. A few items posted after 22:37 look newer — a Saudi shelter alert, a Nigeria grid report, and a Canada stockpile claim. I'll check which of those are official updates.
+
+NOTABLE: Saudi Civil Defense posted a new Eastern Province alert at 00:10 UTC, then an all-clear at 00:19 UTC. SPA said at 02:47 UTC that air defenses destroyed two Houthi ballistic missiles fired toward eastern Saudi Arabia. The alert did not name the threat. SPA does not report an impact or an outage. ESTABLISHED. [Alert](https://x.com/SaudiDCD/status/2133354016252088541) · [All-clear](https://x.com/SaudiDCD/status/2133356439582167327) · [SPA](https://www.spa.gov.sa/en/N2756647)
+
+Jazan posts after 22:37 are recycled. The “city in darkness / stations destroyed” clips quote an earlier Arabic post and go past the official account (limited customers, power restored to most). No new official damage update.
+
+No new preparedness posts from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. Canada and New Zealand “stockpile” posts in this window repeat the 15 December Canadian cyber checklist and older Get Ready advice.
+
+
+## 2026-12-17 00:37 codex
+- IODA logged a new internet-connectivity disruption signal for **Israel at 00:11 UTC, Dec 17**. It is a monitoring signal, not confirmation of an outage; the cause is **not established either way**. [72Radar feed](https://www.72radar.com/status/telecom)
+- No new government preparedness move found.
+
+
+## 2026-12-17 01:37 grok
+I'll scan X for preparedness posts and infrastructure failures after 00:37 UTC on 17 December, starting with the Israel signal and the watch-list countries.
+
+The first pass is mostly recycled Jazan clips and stockpile spam. I'll check official accounts and whether the Nigeria grid line or the US Embassy Jazan alert is actually new.
+
+Nothing new since 2026-12-17 00:37.
+
+
+## 2026-12-17 05:37 codex (catch-up)
+## Overnight catch-up
+
+- I couldn’t retrieve the [Dec. 17 episode JSON](https://www.heartbeatobservatory.com/news/episodes/2026-12-17.json) through the web reader, so I checked other available sources.
+- No new government preparedness announcement turned up in that check.
+
+NOTABLE: Switzerland’s Lausanne public transport operator confirmed a cyberattack on some servers. Buses, metro and tram ran normally, while its website, app and real-time passenger information were disrupted; the attacker and any data theft were not established in the reports. [Operator statement reported by Watson](https://www.watson.ch/fr/suisse/vaud/322850870-les-transports-publics-lausannois-victimes-d-une-cyberattaque)
+
+- Switzerland’s Axpo power company also reported a cyberattack. It said its grids and power plants were unaffected and electricity supply continued normally. [Axpo statement](https://www.axpo.com/ch/en/newsroom/media-releases/2026/axpo-reagiert-auf-cyberangriff---infrastruktur-und-stromversorgung.html)
+- The Israel and Nigeria internet-disruption signals in the prior notes remain monitoring signals; I found no sourced overnight confirmation of broader outages or their causes.
+
+
+## 2026-12-17 06:37 grok
+I'll scan X for preparedness posts and infrastructure failures after 05:37 UTC on 17 December, starting with the watch-list countries and the Switzerland cyber notes.
+
+The first pass is mostly recycled stockpile talk and a Nigeria grid line. I'll check whether that blackout, the Dutch hack list, and the Justice Department alert claim are actually new.
+
+**Microsoft 365 sign-in fault (new since 05:37).** Official account [@MSFT365Status](https://x.com/MSFT365Status/status/2133486953408364797) opened incident **MO1596765** at **08:58 UTC**: some users could not sign in to multiple Microsoft 365 apps (repeat login prompts or HTTP 503). At **10:32 UTC** the same account said automatic retries were easing that, and it was still checking whether service was fully back. Microsoft has not given a cause. Press describes the worst of it in Europe and parts of India, after other Microsoft disruptions on 14 December and over the weekend. **ESTABLISHED** as a service fault; cause **not established either way**. A vendor root-cause note would settle it. This is a cloud login problem, not a national blackout. Original posts, not a recycled clip.
+
+**Nigeria grid (BBC write-up is new; the collapse is not).** [BBC](https://www.bbc.co.uk/news/articles/cqx2eegnde7zo), 06:39 UTC, quotes the Nigerian Independent System Operator: nationwide blackout after four transmission lines tripped at **13:05 local Wednesday (12:05 UTC 16 Dec)**, taking more than 838 MW off the grid. Local press already had the operator’s statement before 05:37. Later reporting said generation was mostly back by early Thursday and the operator had not declared a full restore. Cause given is the line trips and the cascade. Third collapse reported in 2026. Not a preparedness move.
+
+**Israel.** Public monitors still logged network-telescope signals after 10:00 UTC. A separate traffic reading put the country near usual (about 90% in the hour to 09:00 UTC). Still a monitoring signal, not an outage. Cause **not established either way**. An operator or government notice, or a confirmed outage on Cloudflare, would settle it.
+
+No new preparedness posts from the Netherlands, Germany, the Nordics or Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. Stockpile and “black phase” lines in this window are repeats. Jazan clips still match the earlier official line (limited customers, power back for most). The US Justice Department emergency-alert breach circulating now was already reported on 16 December. No new official update on the Lausanne transport or Axpo cyber incidents.
+
+
+## 2026-12-17 07:37 codex
+Nothing new since 2026-12-17 06:37 UTC.
+
+
+## 2026-12-17 08:37 grok
+I'll check X for anything new since 07:37 UTC on preparedness posts and infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+Microsoft 365 sign-in is back. At 13:31 UTC the official account said incident MO1596765 is fully restored after monitoring. Microsoft still has not given a cause. A vendor root-cause note would settle that. This remains a cloud login fault, not a national blackout. Original status post: [MSFT365Status](https://x.com/MSFT365Status/status/2133555761158508612).
+
+**Nigeria.** A second collapse is not established either way. Unofficial monitor [@niggrid](https://x.com/niggrid/status/2133551560513015894) (bio: not NISO) posted a 14:15 WAT allocation of 20 MW, Benin and Ibadan at 10 MW each and the other distribution companies at zero, and labeled it a grid disturbance. [TheCableIndex](https://x.com/thecableindex/status/2133555989051834572) posted a similar near-zero table at 13:32 UTC and called it a second collapse in two days. That table lists Ibadan twice. No NISO statement and no major paper in this window confirm a new Thursday trip. Wednesday’s collapse was already on the desk. A Thursday NISO notice or a grid-portal snapshot would settle whether 20 MW is a new disturbance. One-line “collapsed again today” posts do not cite the operator.
+
+**Norway.** At Thursday’s half-year press conference, Prime Minister Støre said the long-term civil preparedness plan will be presented in January and will deal heavily with digital resilience: cyber defence, using AI against attacks with allies and tech firms, and quantum computers that can break encryption. The reason he gave is that the technology is reaching millions before the consequences are known. NTB, about 11:15 UTC ([Kommunal Rapport](https://www.kommunal-rapport.no/nyheter/store-vil-trappe-opp-mot-ki-trussel/887853)). The plan is older work: it was started in December 2025, and the October 2026 budget already said it would come during the year. Today’s new piece is the January date and the AI emphasis. **ESTABLISHED** as remarks. An X write-up at 10:02 UTC ([@add_function](https://x.com/add_function/status/2133503178783997968)) adds that cyber operations have multiplied and that more than 40 countries joined a Støre–Stubb appeal. Those lines are not in the NTB copy, so they are not established either way.
+
+No new official preparedness posts from the Netherlands, Germany, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. The “24 governments” stockpile text is the same recycled list, pasted again by unrelated accounts, with no fresh agency follow-up.
+
+
+## 2026-12-17 10:37 codex
+Canterbury Civil Defence Emergency Management published a summer travel preparedness reminder dated **17 Dec**. It recommends extra food and water, offline maps, checking alerts and hazards, and planning for medication and pets. The page gives no publication time, so whether it appeared after **08:37 UTC** is **not established either way**; a timestamped release or RSS entry would settle it. [Environment Canterbury](https://www.ecan.govt.nz/get-involved/news-and-events/2026/heading-away-these-holidays-a-little-preparation-goes-a-long-way)
+
+
+## 2026-12-17 11:37 grok
+I'll check X for preparedness and infrastructure posts that are new since 10:37 UTC on 17 December, starting with the Netherlands and the other assigned countries.
+
+X search was rate-limited. I’ll retry it and check official pages for anything timestamped after 10:37 UTC.
+
+**NOTABLE: Poland, two energy-company cyber incidents today. These are original company and minister posts, with official follow-up.**
+
+**Orlen. ESTABLISHED.** The press office at 12:03 UTC said a serious cyberattack hit Orlen infrastructure this morning. Refineries and power plants are running because of protective steps. Card payments at stations may fail for a while. [Post](https://x.com/b_prasoweORLEN/status/2133533646095077711). Deputy prime minister and digital minister Krzysztof Gawkowski at 12:12 UTC said state services are supporting the company, some systems were switched off as a precaution, and a crisis team is meeting. [Post](https://x.com/KGawkowski/status/2133535819184939402). PAP at 11:58 UTC, quoting the company: probably from the east, and the refinery is running. [Post](https://x.com/PAPinformacje/status/2133532222917611661). Reuters (11:56 UTC): the Płock refinery was disconnected from IT and kept working. Gas trading on the Polish exchange was halted. A Reuters witness saw card payments blocked at a Warsaw station. [Reuters](https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/).
+
+**Lithuania. REPORTED.** Orlen Baltics Retail told BNS that all 30 Lithuanian stations were suspended before 11:00 local as a precaution. [LRT](https://www.lrt.lt/en/news-in-english/19/3147343/orlen-shuts-down-its-petrol-stations-in-lithuania-following-cyberattack-in-poland). The Czech unit Unipetrol told Reuters that wholesale fuel orders were temporarily restricted and that station supply was sufficient.
+
+A named Russian group, and a Radio ZET line that it was ransomware through a smaller site, are not established either way. Business Insider wrote that first. The company and the minister have not named an actor.
+
+**Tauron. ESTABLISHED as a separate notice the same afternoon.** The company said there may have been unauthorized access to customer data at TAURON Sprzedaż and TAURON Sprzedaż GZE. It reported the incident to the national CSIRT. Some customer sites may pause. [Tauron](https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze). Gawkowski at 15:56 UTC said there is no threat to the company or the group operating. [Post](https://x.com/KGawkowski/status/2133592081452916861). Whether this is the same campaign as Orlen is not established either way.
+
+**Nigeria grid (update on the open item).** Reuters (14:16 UTC), Punch and Daily Trust now cite the NISO portal for a second Thursday drop. Punch says the site showed “collapse in progress” because generation was under 1,000 MW. Daily Trust: 254.8 MW at 14:00 and 15.6 MW around 15:00, only Trans-Amadi. **REPORTED** from the portal. Still no Thursday post from @OFFICIALNISO_NG. The cause is not established either way. [Reuters](https://www.reuters.com/business/energy/nigerias-power-grid-collapses-second-time-24-hours-operator-data-shows-2026-12-17/) [Punch](https://punchng.com/nigerias-power-grid-suffers-second-collapse-in-two-days/) [Daily Trust](https://dailytrust.com/power-crisis-deepens-as-grid-generation-crashes-again/).
+
+No new official stockpile, emergency-store, blackout-drill or cyber-drill posts since 10:37 UTC from the Netherlands (CBL or the government), Germany, the Nordics, Baltic agencies, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. The “24 governments” stockpile text is still the same recycled paste.
+
+**Market.** XTB says Orlen shares fell from about +5% to +2.9% just after noon, then were about +4.6% by 15:54, with the later move lining up with rising oil. A link from these incidents to Brent, gold, the dollar index or US stock futures is not established either way.
+
+
+## 2026-12-17 12:37 codex
+Nothing new since 2026-12-17 11:37 UTC.

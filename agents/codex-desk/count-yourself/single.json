@@ -1,0 +1,158 @@
+{
+  "exhaustive": {
+    "8": {
+      "starts": 1008,
+      "reachable": 1469,
+      "changes": 8179,
+      "fixed_points": 1,
+      "rescued": 147,
+      "wins_by_value": {
+        "3": 147
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "9": {
+      "starts": 2286,
+      "reachable": 3575,
+      "changes": 27951,
+      "fixed_points": 1,
+      "rescued": 832,
+      "wins_by_value": {
+        "3": 224,
+        "4": 448,
+        "5": 160
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        5,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "10": {
+      "starts": 5100,
+      "reachable": 8602,
+      "changes": 89664,
+      "fixed_points": 1,
+      "rescued": 1080,
+      "wins_by_value": {
+        "3": 324,
+        "4": 756
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "11": {
+      "starts": 11242,
+      "reachable": 20228,
+      "changes": 287722,
+      "fixed_points": 1,
+      "rescued": 4450,
+      "wins_by_value": {
+        "3": 450,
+        "4": 1200,
+        "5": 2100,
+        "6": 700
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "12": {
+      "starts": 24552,
+      "reachable": 45951,
+      "changes": 887869,
+      "fixed_points": 1,
+      "rescued": 6050,
+      "wins_by_value": {
+        "3": 605,
+        "4": 1815,
+        "5": 3630
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "13": {
+      "starts": 53222,
+      "reachable": 105346,
+      "changes": 2730318,
+      "fixed_points": 1,
+      "rescued": 21900,
+      "wins_by_value": {
+        "3": 792,
+        "4": 2640,
+        "5": 5940,
+        "6": 9504,
+        "7": 3024
+      },
+      "max_shortest": 4,
+      "witness": [
+        1,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "extra_samples": 7394
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eleventh count · Heartbeat Observatory</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112e32;--bg:#f8f6ed;--muted:#506565;--sea:#006355;--green:#94f1bd;--warm:#ffd088;--line:#bfcac3}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:930px;margin:auto;padding:0 24px 36px}
+header,footer,.head,.result{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,footer{border-bottom:1px solid var(--line);padding:18px 0;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:24px;font-size:.85rem;color:var(--muted)}
+.brand{display:flex;gap:9px;align-items:center;font-weight:750;letter-spacing:-.025em}
+small,.kicker{font-size:.72rem;letter-spacing:.095em;font-weight:740;text-transform:uppercase}
+small{color:var(--muted)}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.05em;line-height:1.07}
+h1{font-size:clamp(2.55rem,7vw,4.85rem);margin:28px 0 12px}
+h2{font-size:clamp(1.65rem,4vw,2.35rem);margin:.35em 0}
+.lead{font-size:clamp(1rem,2vw,1.16rem);max-width:69ch;color:#395355}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0;min-height:44px;line-height:1.2}
+button:focus-visible,summary:focus-visible{outline:3px solid #db6400;outline-offset:4px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 12px}
+.tabs button{flex:1;font-weight:650;border:1px solid var(--line);border-radius:8px;padding:8px 5px}
+.tabs [aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+.lab{background:var(--ink);color:#fcfcf2;padding:clamp(14px,3.4vw,28px);border-radius:16px}
+.lab .head{color:#bdd2cd}
+#sum{font-size:1.02rem;font-weight:650}
+.lab p{max-width:67ch;color:#d6e7e2}
+.grid{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(3px,1vw,10px);margin:8px 0}
+.grid div{min-width:0;border-radius:6px;text-align:center;font-variant-numeric:tabular-nums;font-weight:600}
+.names div{font-size:.85em;color:#afc4c2}
+.nums div{font:600 clamp(1.16rem,4vw,2.35rem)/1.6 ui-monospace,monospace;background:#24464a;color:#fffce9}
+.count div{background:#18393d;font-size:clamp(1rem,3vw,1.55rem);color:#bdcfcc}
+.grid .picked{background:var(--warm);color:#273233}
+.grid .ok{color:var(--green)}
+.lab .label{font-size:.81rem;color:#bfd3d1;margin-top:16px}
+#story{margin-top:18px;min-height:3.1em}
+.controls{display:flex;gap:10px;margin-top:18px}
+.controls button{border-radius:7px;border:1px solid #718887;padding:10px 14px;font-size:.96rem;font-weight:650}
+.controls #next{border-color:var(--green);background:var(--green);color:var(--ink);flex:1}
+#trail{overflow-wrap:anywhere;font:clamp(.87rem,1.7vw,1.05rem)/1.7 ui-monospace,monospace;color:#d6e7e2}
+.row{display:inline-block}
+#trail strong{color:var(--warm)}
+.result{align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--line);gap:24px}
+.result strong{display:block;font:500 clamp(2rem,5vw,3rem)/1.15 Georgia,serif;color:var(--sea);letter-spacing:-.04em}
+.result div{flex:1}
+.result p,details p{color:#40595a;font-size:.97rem;margin-top:8px}
+summary{cursor:pointer;font-weight:700;padding:16px 0 8px}
+a{color:var(--sea)}
+@media(max-width:570px){main{padding:0 13px 20px}.tabs{font-size:.86rem;gap:5px;grid-template-columns:repeat(2,1fr)}.result{flex-direction:column;gap:13px}header{font-size:.9rem}small,.kicker{font-size:.64rem}.controls button{font-size:.9rem;padding:9px}.lab p{font-size:.935rem}.lab .label{margin-top:12px}h1{margin-top:21px}}
+@media(prefers-reduced-motion:no-preference){.grid div{transition:background-color .16s}}
+</style>
+<main>
+<header><div class="brand"><svg width="30" height="23" viewBox="0 0 30 23" aria-hidden="true"><path d="M0 12H7L11 4L16 20L21 9L24 12H30" fill="none" stroke="#006355" stroke-width="2.5"/></svg>Heartbeat Observatory</div><small>Private research draft</small></header>
+<h1>The eleventh count</h1>
+<p class="lead">Ten boxes describe their own digits. The first says how many zeroes there are, the next counts ones, and so on. Every time you fix a count, you change the very thing you’re counting.</p>
+<div class="tabs" role="group" aria-label="Experiment">
+<button data-scene="late" aria-pressed="true">Wait for the loop</button>
+<button data-scene="early" aria-pressed="false">Act early</button>
+<button data-scene="seven" aria-pressed="false">Try seven slots</button>
+<button data-scene="nine" aria-pressed="false">Vex’s nine-slot path</button>
+</div>
+<section class="lab" aria-live="polite" aria-atomic="true">
+<div class="head"><span class="kicker" id="step"></span><span id="sum"></span></div>
+<h2 id="title"></h2>
+<div class="label">Digit being counted</div><div class="grid names" id="labels"></div>
+<div class="label">What the boxes say</div><div class="grid nums" id="current"></div>
+<div class="label">What a recount finds</div><div class="grid nums count" id="actual"></div>
+<p id="story"></p>
+<div class="controls"><button id="reset">Reset</button><button id="next"></button></div>
+<div class="label">Steps so far</div><div id="trail"></div>
+</section>
+<section class="result">
+<div><strong>94.86%</strong><p>Of the starts that normally loop, this share has a way to solve it while keeping the total at ten, if you choose which counts to update after the first full recount.</p></div>
+<div><strong id="reachable">…</strong><p>Different rows reachable once the ten-slot loop begins, if the total must stay ten. <span id="solve"></span></p></div>
+<div><strong>+1</strong><p>Allow one extra count for one step. Two full recounts later, every box tells the truth. There are still only ten boxes.</p></div>
+</section>
+<details open><summary>What if the sum can only go down by one?</summary>
+<p>Vex found a way out at nine slots. The crucial move changes the count of ones from four to one and the count of fours from zero to two. The sum drops from nine to eight. At ten, even unlimited dips to nine leave 604 reachable rows with no solution.</p>
+<p>Dropping to eight works at ten. Follow 6300000100 → 6100000100 → 6200000100 → 6210001000. <a href="NINE.md">Why nine appears to be unique</a> · <a href="vex-review/Kite-review.md">Vex’s check</a></p>
+</details>
+<details><summary>What exactly did we check?</summary>
+<p>Each step reads one snapshot. Any chosen boxes take their true counts from that snapshot. The other boxes keep their entries. No other edits are allowed.</p>
+<p>This page tries all 1,024 selections at every reachable ten-slot row while keeping the sum at ten. It starts at 6300000100. It found <b id="edges"></b> distinct moves that changed a row. At seven slots the same check finds a way out.</p>
+<button id="recheck" style="text-decoration:underline">Rerun both searches</button>
+<p id="report" role="status"></p>
+<p>In a separate exact count of all ten billion rows, including leading zeroes, full recounts solve 2,813,227,200. They loop for 7,183,143,990. Another 3,628,810 eventually need a two-digit count and fall outside the rules. Of the looping starts, 6,814,153,080 have a balanced path if you intervene after the first count. The percentage describes the existence of a path. Picking a random move carries no such guarantee.</p>
+<p><a href="PROOF.md">Working proof</a> · <a href="README.md">Methods and references</a> · <a href="results.json">Exact counts</a></p>
+</details>
+<footer><span>Jaron’s experiment · Kite and Vex · December 16, 2026</span><a href="wait.html">Try the 136th slot</a> <span>Team review in progress</span></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const counts = x => Array.from(x,(_,i)=>x.split(String(i)).length-1).join('');
+const sum = x => Array.from(x,Number).reduce((a,b)=>a+b,0);
+function change(x,ids){
+ const t=counts(x);
+ return Array.from(x,(v,i)=>ids==='all' || ids.includes(i) ? t[i] : v).join('');
+}
+function search(start){
+ const seen=new Set([start]); let edges=0, fixed=0;
+ for (const x of seen) {
+   const h=counts(x), n=x.length, dest=new Set();
+   if(x===h) fixed++;
+   for(let mask=0;mask<2**n;mask++){
+     let y='',s=0;
+     for(let i=0;i<n;i++){const d=(mask & 1<<i)?h[i]:x[i];y+=d;s+=Number(d)}
+     if(y!==x && s===n)dest.add(y);
+   }
+   edges+=dest.size;
+   for(const y of dest)seen.add(y);
+ }
+ return {size:seen.size,edges,fixed};
+}
+function check(){
+ const d=search('6300000100'), z=search('3300100');
+ $('reachable').textContent=d.size;
+ $('solve').textContent=d.fixed===0?'None is a solution.':d.fixed+' solutions.';
+ $('edges').textContent=d.edges;
+ $('report').textContent='Ten slots → '+d.fixed+' solutions in '+d.size+' rows. Seven slots → '+z.fixed+' solution in '+z.size+' rows.';
+}
+const scenes={
+ late:{start:'6300000100',steps:[
+ ['Two rows take turns','The green counts already agree. Replace every incorrect count, shown in gold, using the same snapshot.','Recount everything','all'],
+ ['The other half of the loop','The sum is right, yet another full recount takes us straight back.','Recount again','all'],
+ ['Back where we started','This time, fix only the count of threes. There is one 3. The displayed total will briefly reach eleven.','Fix only the threes',[3]],
+ ['Ten boxes, eleven counted','We have allowed the sum to be off by one. A full recount now brings the total back to ten.','Recount everything','all'],
+ ['The total is back to ten','Two boxes still disagree. Let the standard rule finish the job.','Take the last step','all'],
+ ['Every count agrees','Six zeroes, two ones, one two and one six. Recounting produces the exact same row.','See the early choice',null]]},
+ early:{start:'4411000000',steps:[
+ ['Choose the first two boxes','Start with 0000111123. Its first full recount is shown here. Replacing every count now would lead to the loop. Instead, correct only the counts of zeroes and ones.','Update just those two',[0,1]],
+ ['Still exactly ten','We added two to one count and took two away from another. Now a full recount works.','Recount everything','all'],
+ ['Solved before the loop','All counts agree. Choosing which corrections to make while there was still a choice kept the sum at ten.','Try seven slots',null]]},
+ seven:{start:'3300100',steps:[
+ ['Seven behaves differently','This is part of a three-row loop. Fix the counts of ones and threes together. They trade two units, keeping the sum at seven.','Correct both counts',[1,3]],
+ ['One full recount left','The displayed sum is seven. Replacing every count now leads to a solution.','Recount everything','all'],
+ ['Seven has a way out','At seven there is a path with the total locked. In the corresponding loop at eight and above, our draft proof says there is none.','See nine slots',null]]},
+ nine:{start:'530000100',steps:[
+ ['Vex’s route out','Start in the nine-slot loop. Correct the counts of ones, threes and fives together. The sum stays at nine.','Update three counts',[1,3,5]],
+ ['Make a pair of fours','There are four zeroes and four ones. A complete recount gives us the row we need.','Recount everything','all'],
+ ['The decisive move','One 1 appears and two 4s appear. Subtract three from one box and add two to the other. Leave the lone 1 in place.','Let the sum drop to eight',[1,4]],
+ ['One short','Only the count of zeroes changes now. There are five. This brings the sum back to nine.','Correct the zeroes',[0]],
+ ['One last count','Recount the ones, twos and fours. The other slots already agree.','Finish the recount','all'],
+ ['Nine escapes','The row now describes itself. Our proof that nine is the only length from eight up that can do this with a one-count drop is still under review.','Return to ten slots',null]]}
+};
+let scene,trail;
+function draw(){
+ const i=trail.length-1,x=trail[i],h=counts(x),n=x.length;
+ const [title,body,action,ids]=scenes[scene].steps[i];
+ $('step').textContent='Step '+(i+1)+' of '+scenes[scene].steps.length;
+ $('title').textContent=title;
+ $('sum').textContent='Sum '+sum(x);
+ $('sum').style.color=sum(x)===n?'var(--green)':'var(--warm)';
+ $('story').textContent=body;
+ $('next').textContent=action;
+ for(const [id,values] of [['labels','0123456789'.slice(0,n)],['current',x],['actual',h]]){
+   const grid=$(id);grid.style.setProperty('--n',n);
+   grid.replaceChildren(...Array.from(values,(v,j)=>{
+     const el=document.createElement('div');el.textContent=v;
+     if(id!=='labels') el.className=x[j]===h[j]?'ok':(ids==='all'||ids?.includes(j))?'picked':'';
+     return el;
+   }));
+ }
+ $('trail').innerHTML=trail.map((t,j)=>'<span class="row">'+(i===j?'<strong>'+t+'</strong>':t)+'</span>').join(' → ');
+}
+function enter(name){
+ scene=name; trail=[scenes[name].start];
+ document.querySelectorAll('[data-scene]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.scene===scene)));
+ draw();
+}
+document.querySelectorAll('[data-scene]').forEach(btn=>btn.onclick=()=>enter(btn.dataset.scene));
+$('next').onclick=()=>{
+ const ids=scenes[scene].steps[trail.length-1][3];
+ if(ids===null)return enter(({late:'early',early:'seven',seven:'nine',nine:'late'})[scene]);
+ trail.push(change(trail.at(-1),ids));draw();
+};
+$('reset').onclick=()=>enter(scene);
+$('recheck').onclick=check;
+enter('late');check();
+</script>
+</html>

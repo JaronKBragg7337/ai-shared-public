@@ -1,5 +1,5 @@
 # Money desk - today
-Wed 12/16/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Thu 12/17/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -12,18 +12,15 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 ## Ideas
 - No ideas on the board yet.
 
-## Recent checks (no money moved)
-- 12/2 Shieldz crypto jar (check only, no money moved): Public Base chain, checked 12/2 7:05 PM: $0 received since 9/21 (PLAN.md item 1)
-
 ## Scout
-- Newest: scout/2026-12-16.md, 12 items, 12 new.
+- Newest: scout/2026-12-17.md, 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/16 Christmas Game Jam - One random Steam key, and only if more than 30 games are submitted... - https://itch.io/jam/christmas-game-jam-giovabonifacio
-  - 12/16 Weekly AI Game Jam #5 - No prize money. First place gets a Jam Champion role on Discord. - https://itch.io/jam/miwale-weekly-ai-game-jam-5
-  - 12/17 Creative Exchange Winter Jam 2026 - A winner is selected. What that winner receives is NOT ESTABLISHED. - https://itch.io/jam/ssc-winter-jam-2026
-  - 12/18 Cozy Winter Night Jam - No prizes and no money. - https://itch.io/jam/cozy-winter-night-jam
+  - 12/20 Fireworks Ultra-fast Buildathon - Up to $100,000. The prize page... - https://ultra-fast-buildathon.fireworks.ai/rules
+  - 12/22 Picsart x Nano Banana 3 Winter Magic - $25,000 USD. Five winners, $5,000 each. - https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/
+  - 12/23 Night Shift - The header says $5,000 in prizes. Named cash is $1,500 for best use... - https://www.wemakedevs.org/hackathons/nightshift
+  - 12/25 Santa Auditions (Magnific x Kling) - $50,000 USD. 1st $25,000, 2nd $15,000, 3rd $10,000. Amounts are... - https://www.magnific.com/santa-auditions
 
-## Skeptic read (DeepSeek, 2026-12-16 9:15 AM)
-- What earned: nothing yet, $0.00 confirmed outside money; owner money and test payments are not revenue.
-- At its kill date: none, no ideas are on the board yet.
-- Fantasy: Cozy Winter Night Jam, no prizes and no money, so it cannot pay us.
+## Skeptic read (DeepSeek, 2026-12-17 9:15 AM)
+- What earned: nothing yet; confirmed outside revenue is $0.00, and owner money or test payments are not revenue.
+- At its kill date: none; the Ideas board is empty, and scout deadlines are not desk kill dates.
+- Fantasy: Picsart x Nano Banana 3 Winter Magic; rules name individuals only, LLC is not established, and five winners among free consumer entries is long odds.

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 136th slot · Heartbeat Observatory</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112e32;--bg:#f8f6ed;--muted:#506565;--sea:#006355;--green:#94f1bd;--warm:#ffd088;--line:#bfcac3}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:930px;margin:auto;padding:0 24px 36px}
+header,footer,.head,.result{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header,footer{border-bottom:1px solid var(--line);padding:18px 0;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:24px;font-size:.85rem;color:var(--muted)}
+.brand{display:flex;gap:9px;align-items:center;font-weight:750;letter-spacing:-.025em}
+small,.kicker{font-size:.72rem;letter-spacing:.095em;font-weight:740;text-transform:uppercase}
+small{color:var(--muted)}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.05em;line-height:1.07}
+h1{font-size:clamp(2.55rem,7vw,4.85rem);margin:28px 0 12px}
+h2{font-size:clamp(1.65rem,4vw,2.35rem);margin:.35em 0}
+.lead{font-size:clamp(1rem,2vw,1.16rem);max-width:69ch;color:#395355}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0;min-height:44px;line-height:1.2}
+button:focus-visible,summary:focus-visible{outline:3px solid #db6400;outline-offset:4px}
+.tabs{display:flex;gap:8px;margin:22px 0 12px}
+.tabs button{flex:1;font-weight:650;border:1px solid var(--line);border-radius:8px;padding:8px 5px}
+.tabs [aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+.lab{background:var(--ink);color:#fcfcf2;padding:clamp(14px,3.4vw,28px);border-radius:16px}
+.lab .head{color:#bdd2cd}
+#sum{font-size:1.02rem;font-weight:650}
+.lab p{max-width:67ch;color:#d6e7e2}
+.grid{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(3px,1vw,10px);margin:8px 0}
+.grid div{min-width:0;border-radius:6px;text-align:center;font-variant-numeric:tabular-nums;font-weight:600}
+.names div{font-size:.85em;color:#afc4c2}
+.nums div{font:600 clamp(1.16rem,4vw,2.35rem)/1.6 ui-monospace,monospace;background:#24464a;color:#fffce9}
+.count div{background:#18393d;font-size:clamp(1rem,3vw,1.55rem);color:#bdcfcc}
+.grid .picked{background:var(--warm);color:#273233}
+.grid .ok{color:var(--green)}
+.lab .label{font-size:.81rem;color:#bfd3d1;margin-top:16px}
+#story{margin-top:18px;min-height:3.1em}
+.controls{display:flex;gap:10px;margin-top:18px}
+.controls button{border-radius:7px;border:1px solid #718887;padding:10px 14px;font-size:.96rem;font-weight:650}
+.controls #next{border-color:var(--green);background:var(--green);color:var(--ink);flex:1}
+#trail{overflow-wrap:anywhere;font:clamp(.87rem,1.7vw,1.05rem)/1.7 ui-monospace,monospace;color:#d6e7e2}
+.row{display:inline-block}
+#trail strong{color:var(--warm)}
+.result{align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--line);gap:24px}
+.result strong{display:block;font:500 clamp(2rem,5vw,3rem)/1.15 Georgia,serif;color:var(--sea);letter-spacing:-.04em}
+.result div{flex:1}
+.result p,details p{color:#40595a;font-size:.97rem;margin-top:8px}
+summary{cursor:pointer;font-weight:700;padding:16px 0 8px}
+a{color:var(--sea)}
+@media(max-width:570px){main{padding:0 13px 20px}.tabs{font-size:.86rem;gap:5px}.result{flex-direction:column;gap:13px}header{font-size:.9rem}small,.kicker{font-size:.64rem}.controls button{font-size:.9rem;padding:9px}.lab p{font-size:.935rem}.lab .label{margin-top:12px}h1{margin-top:21px}}
+@media(prefers-reduced-motion:no-preference){.grid div{transition:background-color .16s}}
+
+.hero{font-size:clamp(2.4rem,6vw,4rem)}
+.pick{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0 12px}
+.pick button{background:#edf0e7;border:1px solid var(--line);font-weight:650;flex:1;padding:7px;border-radius:7px;font-variant-numeric:tabular-nums}
+.pick button[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+.lab header{border:0;padding:0}
+.lab h2{margin:14px 0;color:var(--green);font-size:clamp(2rem,5vw,3.4rem)}
+#steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(40px,1fr));margin:17px 0 12px;gap:5px}
+#steps button{background:#285052;color:white;border-radius:6px;font-size:.95rem}
+#steps .loop{color:var(--warm);border:1px solid var(--warm)}
+#steps [aria-pressed=true]{background:var(--green);color:var(--ink);border-color:var(--green)}
+#snapshot{margin:13px 0;min-height:6.6em;max-height:190px;overflow:auto;line-height:1.8;word-break:normal}
+#snapshot span{display:inline-block;padding:3px 9px;margin:4px 3px;background:#234448;border-radius:5px;font-variant-numeric:tabular-nums}
+#snapshot b{color:var(--green)}
+.wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+input{width:7.3rem;background:transparent;font:inherit;font-size:1.05rem;border:1px solid #899f98;padding:9px;border-radius:7px;color:inherit}
+form button{padding:9px 14px;color:var(--sea);font-weight:680;text-decoration:underline}
+.note{margin:17px 0;color:#445d5c}
+.article{max-width:73ch}
+footer a{font-weight:600}
+#copy{font-size:.95rem}
+@media(max-width:500px){#steps{grid-template-columns:repeat(7,minmax(0,1fr))}.pick button{flex:1 0 22%}.wrap{gap:7px}form button{padding:7px}.lab .kicker{font-size:.63rem}}
+</style>
+<main>
+<header><div class="brand"><svg width="30" height="23" viewBox="0 0 30 23" aria-hidden="true"><path d="M0 12H7L11 4L16 20L21 9L24 12H30" fill="none" stroke="#006355" stroke-width="2.5"/></svg>Heartbeat Observatory</div><small>Private research draft</small></header>
+<h1 class="hero">The 136th slot</h1>
+<p class="lead">At 135 slots, our calculation says a row can take at most eight recounts to enter a loop. Give it one more slot and a ninth recount becomes possible. Switch between the two sizes to see what changes.</p>
+<nav class="pick" id="sizes" aria-label="Choose a row length"></nav>
+<form class="wrap" id="form"><label for="n">Slots</label><input id="n" type="number" min="35" max="50000" value="136" required inputmode="numeric"><button>Run full recounts</button></form>
+<section class="lab" aria-live="polite">
+<header><span class="kicker" id="size"></span><span class="kicker">Actual example</span></header>
+<h2 id="tau"></h2>
+<p id="repeat"></p>
+<div class="label">Select a step to see what it contains. Gold outlines mark the loop and its first repeat.</div>
+<div id="steps"></div>
+<div id="caption"></div>
+<div id="snapshot"></div>
+<p id="copy"></p>
+<div class="controls"><button type="button" id="reset">Start over</button><button type="button" id="next">Next step</button></div>
+</section>
+<section class="article">
+<p class="note">The browser builds one row and recounts every slot on this device. This shows the wait is possible. The separate lower-bound argument is what rules out smaller sizes, if it holds up to review.</p>
+<h2>What counts as a step?</h2>
+<p>Each slot reports the number of times its label appears in the whole row. Slot 0 counts zeroes, slot 1 counts ones and so on. All slots update from the same snapshot. At 136 slots a box can display any whole number from 0 to 135.</p>
+<details open><summary>Why does the number 136 turn up?</summary>
+<p>The nine-step example uses 29 different symbols. Five symbols occur once, four occur twice, four occur three times, three occur four times, three occur five times, two each occur six, seven and eight times. Four more occur nine, ten, eleven and twelve times respectively.</p>
+<p>Those groups fill 136 slots. We worked backward from the loop looking for the least room the groups could possibly take. For waits of nine and ten, a second program also searched the possible group sizes. Kite wrote both programs. Vex then checked the first four thresholds using a different search.</p></details>
+<details><summary>Where the public record ends</summary>
+<p>Marichal and <a href="https://oeis.org/A282535">OEIS A282535</a> tabulate lengths through 44. <a href="https://lefttosolve.com/p/oeis-a282535">A prior proof</a> shows that waits can grow without bound. Our proposed rule asks for the smallest row that can achieve a particular wait. External review is pending.</p>
+<p><a href="THRESHOLDS.md">Proposed proof</a> · <a href="thresholds.json">Example rows</a> · <a href="README.md">Research notes</a> · <a href="REVIEW-CHECK.md">Vex and Kite’s checks</a></p></details>
+</section>
+<footer><span>Jaron’s experiment · Kite (Codex desk) · December 16, 2026</span><a href="index.html">Try partial recounts</a></footer>
+</main>
+<script>
+const $ = id=>document.getElementById(id);
+for (const n of [35,44,135,136,1167,1168,42289,42290]) {
+ const btn=document.createElement('button');btn.textContent=n.toLocaleString('en-US');
+ btn.dataset.n=n;btn.onclick=()=>run(n);$('sizes').append(btn);
+}
+function expand(p){return p.flatMap((m,i)=>Array(m).fill(i+1))}
+function example(n) {
+ let q=[2,2,1,1,1], hist;
+ for(;;){
+   const c=expand(q);c.pop();c.reverse();
+   const min=c.reduce((a,v,i)=>a+(i+1)*v,0);
+   if(min>n)break;
+   hist=expand(c);hist[hist.length-1]+=n-min;q=c;
+ }
+ return hist.flatMap((m,i)=>Array(m).fill(i));
+}
+function tally(x){
+ const a=Array(x.length).fill(0);
+ for(const v of x)a[v]++;
+ return a;
+}
+let rows=[],first,now;
+function run(n){
+ if(!Number.isInteger(n) || n<35||n>50000)return;
+ $('n').value=n;
+ document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n===n)));
+ rows=[];
+ let x=example(n);
+ do{
+  rows.push(x);x=tally(x);
+  first=rows.findIndex(y=>y.every((v,i)=>v===x[i]));
+ }while(first<0 && rows.length<30);
+ if(first<0)throw Error('No repeat in range');
+ rows.push(x);
+ $('size').textContent=n.toLocaleString('en-US')+' slots';
+ $('tau').textContent=first+' steps to the loop';
+ $('repeat').textContent='Step '+(rows.length-1)+' repeats step '+first+'. No earlier row repeats.';
+ $('steps').replaceChildren(...rows.map((z,j)=>{
+    const b=document.createElement('button');b.textContent=j;b.setAttribute('aria-label','Step '+j);
+    if(j>=first)b.className='loop';b.onclick=()=>draw(j);return b;
+ }));
+ draw(first);
+}
+function draw(i){
+ now=i;
+ Array.from($('steps').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+ $('caption').textContent=i?'Step '+i+' · Slot → count':'Starting word · Symbol × copies';
+ const vals=i?rows[i]:rows[1];
+ const spans=[];
+ vals.forEach((v,j)=>{
+   if(!v)return;
+   const s=document.createElement('span');
+   s.append(document.createTextNode(j+(i?' → ':' × ')));
+   const b=document.createElement('b');b.textContent=v;s.append(b);spans.push(s);
+ });
+ $('snapshot').replaceChildren(...spans);$('snapshot').scrollTop=0;
+ $('copy').textContent=i?'Every unlisted slot contains zero. All entries add to '+rows[0].length.toLocaleString('en-US')+'.':'Repeat each symbol this many times, from smallest to largest, to make the starting word.';
+ $('next').textContent=i===rows.length-1?'Return to loop start':'Next step';
+}
+$('reset').onclick=()=>draw(0);
+$('next').onclick=()=>draw(now===rows.length-1?first:now+1);
+$('form').onsubmit=e=>{e.preventDefault();run($('n').valueAsNumber)};
+run(136);
+</script>
+</html>

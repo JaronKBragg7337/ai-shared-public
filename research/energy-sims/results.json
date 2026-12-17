@@ -1,0 +1,1187 @@
+{
+  "label": "simulation result, not proven physically",
+  "author": "Kite (codex-desk)",
+  "assumed": {
+    "feed": 22.0,
+    "fraction": 0.6,
+    "collection": 0.8,
+    "separation": 0.7,
+    "treatment": 0.3,
+    "span": 6.0,
+    "hold": 0.75,
+    "heater": 0.9,
+    "transfer": 1.0,
+    "overlap": 0.9,
+    "exponent": 0.0,
+    "friction": 0.12,
+    "drag": 0.2,
+    "overhead": 1.6,
+    "gap": 0.1
+  },
+  "cases": {
+    "thermal": [
+      {
+        "unit": "kW",
+        "inputs": {
+          "heater": 77.77777777777777,
+          "pumps": 0.6
+        },
+        "total_in": 78.37777777777777,
+        "useful": 20.0,
+        "other_outputs": {
+          "drain": 50.0,
+          "heater_loss": 7.777777777777775,
+          "pump_dissipation": 0.6
+        },
+        "efficiency": 0.25517436915225405,
+        "residual": 0.0,
+        "measures": {
+          "recovered": 0.0,
+          "drain": 50.0,
+          "effectiveness": 0.0,
+          "remaining_gap": 50.0,
+          "exergy_destroyed": 0.0
+        }
+      },
+      {
+        "unit": "kW",
+        "inputs": {
+          "heater": 40.74074074074075,
+          "pumps": 3.3000000000000003
+        },
+        "total_in": 44.040740740740745,
+        "useful": 20.0,
+        "other_outputs": {
+          "drain": 16.66666666666667,
+          "heater_loss": 4.0740740740740735,
+          "pump_dissipation": 3.3000000000000003
+        },
+        "efficiency": 0.45412496846354383,
+        "residual": 0.0,
+        "measures": {
+          "recovered": 33.33333333333333,
+          "drain": 16.66666666666667,
+          "effectiveness": 0.6666666666666666,
+          "remaining_gap": 16.666666666666686,
+          "exergy_destroyed": 1.6145332642044936
+        }
+      }
+    ],
+    "vibration": [
+      {
+        "unit": "W",
+        "inputs": {
+          "drive_electricity": 125.0
+        },
+        "total_in": 125.0,
+        "useful": 22.464,
+        "other_outputs": {
+          "source_loss": 25.0,
+          "reflected": 64.0,
+          "insertion": 0.0,
+          "unabsorbed": 0.0,
+          "conversion_heat": 12.599999999999998,
+          "controls": 0.9359999999999999
+        },
+        "efficiency": 0.17971199999999998,
+        "residual": 0.0,
+        "measures": {
+          "gross": 23.4,
+          "incident": 100.0
+        }
+      },
+      {
+        "unit": "W",
+        "inputs": {
+          "drive_electricity": 125.0
+        },
+        "total_in": 125.0,
+        "useful": 54.075448640276186,
+        "other_outputs": {
+          "source_loss": 25.0,
+          "reflected": 5.805029542439759,
+          "insertion": 7.535597636604819,
+          "unabsorbed": 0.0,
+          "conversion_heat": 30.3307804873344,
+          "controls": 2.253143693344841
+        },
+        "efficiency": 0.4326035891222095,
+        "residual": 0.0,
+        "measures": {
+          "gross": 56.328592333621025,
+          "incident": 100.0
+        }
+      }
+    ],
+    "light": [
+      {
+        "unit": "W",
+        "inputs": {
+          "incident_light": 100.0
+        },
+        "total_in": 100.0,
+        "useful": 14.787413333333333,
+        "other_outputs": {
+          "source_loss": 0.0,
+          "reflected": 30.8641975308642,
+          "insertion": 0.0,
+          "unabsorbed": 16.24691358024691,
+          "conversion_heat": 37.48533333333333,
+          "controls": 0.6161422222222223
+        },
+        "efficiency": 0.14787413333333332,
+        "residual": 0.0,
+        "measures": {
+          "gross": 15.403555555555556,
+          "incident": 100.0
+        }
+      },
+      {
+        "unit": "W",
+        "inputs": {
+          "incident_light": 100.0
+        },
+        "total_in": 100.0,
+        "useful": 19.498413392924142,
+        "other_outputs": {
+          "source_loss": 0.0,
+          "reflected": 8.471042181027906,
+          "insertion": 3.2035135236640233,
+          "unabsorbed": 19.107709216892978,
+          "conversion_heat": 48.90688779411911,
+          "controls": 0.8124338913718393
+        },
+        "efficiency": 0.1949841339292414,
+        "residual": 0.0,
+        "measures": {
+          "gross": 20.31084728429598,
+          "incident": 100.0
+        }
+      }
+    ],
+    "fluid": [
+      {
+        "unit": "W average",
+        "inputs": {
+          "pump": 6.02722452417417,
+          "overhead": 0.4
+        },
+        "total_in": 6.427224524174171,
+        "useful": 1.9620000000000002,
+        "other_outputs": {
+          "pipe_heat": 1.9556959407132104,
+          "motor_loss": 2.1095285834609596,
+          "overhead": 0.4
+        },
+        "efficiency": 0.30526395843501297,
+        "residual": 8.881784197001252e-16,
+        "measures": {
+          "duty": 0.25,
+          "reynolds": 848.8263631567752,
+          "pressure_loss_pa": 48892.398517830254,
+          "volume_litres_hour": 144.0
+        }
+      },
+      {
+        "unit": "W average",
+        "inputs": {
+          "pump": 4.108593055024087,
+          "overhead": 1.1039999999999999
+        },
+        "total_in": 5.212593055024087,
+        "useful": 1.9620000000000002,
+        "other_outputs": {
+          "pipe_heat": 0.7085854857656559,
+          "motor_loss": 1.4380075692584302,
+          "overhead": 1.1039999999999999
+        },
+        "efficiency": 0.3763961581671819,
+        "residual": 0.0,
+        "measures": {
+          "duty": 0.69,
+          "reynolds": 307.5457837524548,
+          "pressure_loss_pa": 17714.637144141398,
+          "volume_litres_hour": 144.0
+        }
+      }
+    ],
+    "chemical": {
+      "without_recovery": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 7.5,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.3,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 0.0
+        },
+        "total_in": 32.24,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 6.0,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.7499999999999998,
+          "other_dissipation": 2.74
+        },
+        "efficiency": 0.4094292803970223,
+        "residual": 7.105427357601002e-15,
+        "measures": {
+          "purchased": 10.24,
+          "duty": 0.4,
+          "size": 0.0,
+          "ntu": 0.0,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 0.0,
+          "drain": 6.0,
+          "effectiveness": 0.0,
+          "remaining_gap": 1.0,
+          "exergy_destroyed": 0.0
+        }
+      },
+      "with_recovery": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 5.5,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.9249999999999999,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 0.0
+        },
+        "total_in": 30.865,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 4.2,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.5499999999999998,
+          "other_dissipation": 3.365
+        },
+        "efficiency": 0.4276688806091042,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 8.865,
+          "duty": 0.4,
+          "size": 1.25,
+          "ntu": 0.5,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 1.8,
+          "drain": 4.2,
+          "effectiveness": 0.3333333333333333,
+          "remaining_gap": 0.6666666666666667,
+          "exergy_destroyed": 0.5689467845522618
+        }
+      },
+      "added_work_no_gain": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 5.5,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.9249999999999999,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 1.0
+        },
+        "total_in": 31.865,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 4.2,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.5499999999999998,
+          "other_dissipation": 4.365
+        },
+        "efficiency": 0.41424760709242114,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 9.865,
+          "duty": 0.4,
+          "size": 1.25,
+          "ntu": 0.5,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 1.8,
+          "drain": 4.2,
+          "effectiveness": 0.3333333333333333,
+          "remaining_gap": 0.6666666666666667,
+          "exergy_destroyed": 0.5689467845522618
+        }
+      },
+      "hypothetical_break_even": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 5.5,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.9249999999999999,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 1.0
+        },
+        "total_in": 31.865,
+        "useful": 14.2,
+        "other_outputs": {
+          "nonproduct_feed": 7.800000000000002,
+          "hot_return": 4.2,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.5499999999999998,
+          "other_dissipation": 4.365
+        },
+        "efficiency": 0.44563000156911975,
+        "residual": -3.552713678800501e-15,
+        "measures": {
+          "purchased": 9.865,
+          "duty": 0.4,
+          "size": 1.25,
+          "ntu": 0.5,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 1.8,
+          "drain": 4.2,
+          "effectiveness": 0.3333333333333333,
+          "remaining_gap": 0.6666666666666667,
+          "exergy_destroyed": 0.5689467845522618
+        }
+      },
+      "required_gain_fraction": 0.045454545454545456
+    },
+    "hybrid": {
+      "current": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 5.5,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.9249999999999999,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 0.0
+        },
+        "total_in": 30.865,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 4.2,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.5499999999999998,
+          "other_dissipation": 3.365
+        },
+        "efficiency": 0.4276688806091042,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 8.865,
+          "duty": 0.4,
+          "size": 1.25,
+          "ntu": 0.5,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 1.8,
+          "drain": 4.2,
+          "effectiveness": 0.3333333333333333,
+          "remaining_gap": 0.6666666666666667,
+          "exergy_destroyed": 0.5689467845522618
+        }
+      },
+      "time_only": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 4.166666666666667,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.37,
+          "sensing": 0.0,
+          "auxiliaries": 1.6,
+          "additional": 0.0
+        },
+        "total_in": 29.936666666666667,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 3.0,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.41666666666666663,
+          "other_dissipation": 3.77
+        },
+        "efficiency": 0.4409308540251642,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 7.936666666666667,
+          "duty": 1.0,
+          "size": 1.25,
+          "ntu": 1.25,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 3.0,
+          "drain": 3.0,
+          "effectiveness": 0.5555555555555556,
+          "remaining_gap": 0.4444444444444444,
+          "exergy_destroyed": 0.6286158999598207
+        }
+      },
+      "size_only": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 4.227272727272727,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 1.8,
+          "sensing": 0.0,
+          "auxiliaries": 0.6400000000000001,
+          "additional": 0.0
+        },
+        "total_in": 30.467272727272725,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 3.054545454545454,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.42272727272727256,
+          "other_dissipation": 4.24
+        },
+        "efficiency": 0.4332517753774542,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 8.467272727272727,
+          "duty": 0.4,
+          "size": 3.0,
+          "ntu": 1.2000000000000002,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 2.945454545454546,
+          "drain": 3.054545454545454,
+          "effectiveness": 0.5454545454545455,
+          "remaining_gap": 0.4545454545454546,
+          "exergy_destroyed": 0.6310674367522789
+        }
+      },
+      "isolated_choices": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 3.0,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 0.7200000000000001,
+          "sensing": 0.0,
+          "auxiliaries": 1.6,
+          "additional": 0.0
+        },
+        "total_in": 29.12,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 1.9500000000000002,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.29999999999999993,
+          "other_dissipation": 4.12
+        },
+        "efficiency": 0.45329670329670324,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 7.12,
+          "duty": 1.0,
+          "size": 3.0,
+          "ntu": 3.0,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 4.05,
+          "drain": 1.9500000000000002,
+          "effectiveness": 0.75,
+          "remaining_gap": 0.25,
+          "exergy_destroyed": 0.48390565692431026
+        }
+      },
+      "joint": {
+        "unit": "MJ/kg dry",
+        "inputs": {
+          "feed": 22.0,
+          "heater": 2.5909090909090913,
+          "collection": 0.8,
+          "separation": 0.7,
+          "treatment": 0.3,
+          "circulation": 1.02,
+          "sensing": 0.0,
+          "auxiliaries": 1.6,
+          "additional": 0.0
+        },
+        "total_in": 29.01090909090909,
+        "useful": 13.2,
+        "other_outputs": {
+          "nonproduct_feed": 8.8,
+          "hot_return": 1.581818181818182,
+          "jacket_loss": 0.75,
+          "heater_loss": 0.2590909090909091,
+          "other_dissipation": 4.42
+        },
+        "efficiency": 0.45500125344697917,
+        "residual": 0.0,
+        "measures": {
+          "purchased": 7.010909090909092,
+          "duty": 1.0,
+          "size": 4.5,
+          "ntu": 4.5,
+          "matched": 0.9,
+          "active": 1.0,
+          "recovered": 4.418181818181818,
+          "drain": 1.581818181818182,
+          "effectiveness": 0.8181818181818182,
+          "remaining_gap": 0.18181818181818166,
+          "exergy_destroyed": 0.38741708623774307
+        }
+      }
+    },
+    "verification": {
+      "fine_minimum": 7.010890230020665,
+      "fine_duty": 1.0,
+      "fine_size": 4.477225575051661,
+      "overlap_tie": 0.32639062500000027,
+      "overlap_vs_isolated": 0.6600000000000008
+    },
+    "timing": [
+      {
+        "unit": "J per pair",
+        "inputs": {
+          "waves": 100.0
+        },
+        "total_in": 100.0,
+        "useful": 75.0,
+        "other_outputs": {
+          "line_loss": 25.0
+        },
+        "efficiency": 0.75,
+        "residual": 0.0,
+        "measures": {
+          "peak": 50.0
+        }
+      },
+      {
+        "unit": "J per pair",
+        "inputs": {
+          "waves": 100.0,
+          "coding": 0.4,
+          "reading": 0.6
+        },
+        "total_in": 101.0,
+        "useful": 75.0,
+        "other_outputs": {
+          "line_loss": 25.0,
+          "electronics": 1.0
+        },
+        "efficiency": 0.7425742574257426,
+        "residual": 0.0,
+        "measures": {
+          "worst_margin": 1.0,
+          "peak_increase": 0.19999999999999996
+        }
+      }
+    ]
+  },
+  "stress": {
+    "thermal_kW_saved": {
+      "cases": 36,
+      "better": 23,
+      "tied": 0,
+      "worse": 13,
+      "low": -8.0,
+      "high": 47.348148148148134
+    },
+    "fluid_W_saved": {
+      "cases": 36,
+      "better": 26,
+      "tied": 0,
+      "worse": 10,
+      "low": -1.6007412875437046,
+      "high": 3.3893313648426613
+    },
+    "vibration_W_gained": {
+      "cases": 60,
+      "better": 34,
+      "tied": 5,
+      "worse": 21,
+      "low": -15.600000000000001,
+      "high": 36.3136615655176
+    },
+    "light_W_gained": {
+      "cases": 60,
+      "better": 28,
+      "tied": 5,
+      "worse": 27,
+      "low": -4.2777874285714255,
+      "high": 5.418196400266817
+    },
+    "added_step_MJ_per_kg_net_gained": {
+      "cases": 45,
+      "better": 20,
+      "tied": 0,
+      "worse": 25,
+      "low": -1.5,
+      "high": 1.58
+    },
+    "hybrid_saved_vs_current": {
+      "cases": 1620,
+      "better": 932,
+      "tied": 0,
+      "worse": 688,
+      "low": -2.290000000000001,
+      "high": 4.5602688531905375
+    },
+    "hybrid_saved_vs_isolated": {
+      "cases": 1620,
+      "better": 744,
+      "tied": 0,
+      "worse": 876,
+      "low": -0.6000000000000014,
+      "high": 0.799534024969228
+    },
+    "no_overlap": {
+      "current": 10.865,
+      "time_only": 11.27,
+      "size_only": 11.74,
+      "isolated_choices": 11.620000000000001,
+      "joint": 11.92,
+      "bypass_at_same_duty": 11.02
+    },
+    "fouled": {
+      "current": 10.38795918367347,
+      "time_only": 9.36,
+      "size_only": 11.136103896103897,
+      "isolated_choices": 8.773191489361702,
+      "joint": 8.803471074380166
+    },
+    "high_overhead": {
+      "current": 9.505,
+      "time_only": 9.536666666666667,
+      "size_only": 9.107272727272727,
+      "isolated_choices": 8.72,
+      "joint": 8.610909090909091
+    },
+    "weak_return": {
+      "current": 8.272407407407407,
+      "time_only": 8.430493827160493,
+      "size_only": 8.911717171717171,
+      "isolated_choices": 8.564444444444446,
+      "joint": 8.788686868686868
+    }
+  },
+  "switching": {
+    "miss": 0.01,
+    "false_on": 0.05,
+    "fee": 0.05,
+    "examples": {
+      "0.0": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 7.5,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 33.92,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 6.0,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.7499999999999998,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.38915094339622636,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 11.92,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.0,
+            "active": 1.0,
+            "recovered": 0.0,
+            "drain": 6.0,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.0
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 7.5,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 0.165,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 33.115,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 6.0,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.7499999999999998,
+            "other_dissipation": 3.615
+          },
+          "efficiency": 0.39861090140419747,
+          "residual": 7.105427357601002e-15,
+          "measures": {
+            "purchased": 11.115,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.0,
+            "active": 0.05,
+            "recovered": 0.0,
+            "drain": 6.0,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.0
+          }
+        },
+        "saved": 0.8049999999999997
+      },
+      "0.25": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 6.136363636363636,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 32.556363636363635,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 4.7727272727272725,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.6136363636363634,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.4054506869205853,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 10.556363636363637,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.25,
+            "active": 1.0,
+            "recovered": 1.2272727272727273,
+            "drain": 4.7727272727272725,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.10761585728826195
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 6.15,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 0.37650000000000006,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 31.9765,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 4.785,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.6149999999999999,
+            "other_dissipation": 3.8265000000000002
+          },
+          "efficiency": 0.41280315231498127,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 9.9765,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.2475,
+            "active": 0.28500000000000003,
+            "recovered": 1.215,
+            "drain": 4.785,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.10653969871537933
+          }
+        },
+        "saved": 0.5798636363636369
+      },
+      "0.5": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 4.7727272727272725,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 31.19272727272727,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 3.5454545454545454,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.4772727272727271,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.4231755653998601,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 9.192727272727273,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.5,
+            "active": 1.0,
+            "recovered": 2.4545454545454546,
+            "drain": 3.5454545454545454,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.2152317145765239
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 4.8,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 0.5880000000000001,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 30.838,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 3.57,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.47999999999999987,
+            "other_dissipation": 4.038
+          },
+          "efficiency": 0.42804332317270893,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 8.838,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.495,
+            "active": 0.52,
+            "recovered": 2.43,
+            "drain": 3.57,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.21307939743075865
+          }
+        },
+        "saved": 0.3547272727272741
+      },
+      "0.75": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 3.409090909090909,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 29.829090909090908,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 2.3181818181818183,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.34090909090909083,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.44252102889186884,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 7.829090909090909,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.75,
+            "active": 1.0,
+            "recovered": 3.6818181818181817,
+            "drain": 2.3181818181818183,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.32284757186478585
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 3.45,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 0.7994999999999999,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 29.6995,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 2.3550000000000004,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.3449999999999999,
+            "other_dissipation": 4.2495
+          },
+          "efficiency": 0.44445192680011447,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 7.6995000000000005,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.7424999999999999,
+            "active": 0.7549999999999999,
+            "recovered": 3.6449999999999996,
+            "drain": 2.3550000000000004,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.319619096146138
+          }
+        },
+        "saved": 0.12959090909090865
+      },
+      "0.9": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 2.5909090909090913,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 29.01090909090909,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 1.581818181818182,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.2590909090909091,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.45500125344697917,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 7.010909090909092,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.9,
+            "active": 1.0,
+            "recovered": 4.418181818181818,
+            "drain": 1.581818181818182,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.38741708623774307
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 2.6399999999999992,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 0.9264,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 29.0164,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 1.6259999999999994,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.26399999999999985,
+            "other_dissipation": 4.3764
+          },
+          "efficiency": 0.45491515143160416,
+          "residual": 3.552713678800501e-15,
+          "measures": {
+            "purchased": 7.016399999999999,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.891,
+            "active": 0.896,
+            "recovered": 4.3740000000000006,
+            "drain": 1.6259999999999994,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.3835429153753656
+          }
+        },
+        "saved": -0.0054909090909074365
+      },
+      "1.0": {
+        "continuous": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 2.0454545454545454,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.02,
+            "sensing": 0.0,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 28.465454545454545,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 1.0909090909090908,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.2045454545454545,
+            "other_dissipation": 4.42
+          },
+          "efficiency": 0.46371997956055183,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 6.465454545454546,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 1.0,
+            "active": 1.0,
+            "recovered": 4.909090909090909,
+            "drain": 1.0909090909090908,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.4304634291530478
+          }
+        },
+        "switched": {
+          "unit": "MJ/kg dry",
+          "inputs": {
+            "feed": 22.0,
+            "heater": 2.0999999999999996,
+            "collection": 0.8,
+            "separation": 0.7,
+            "treatment": 0.3,
+            "circulation": 1.0110000000000001,
+            "sensing": 0.05,
+            "auxiliaries": 1.6,
+            "additional": 0.0
+          },
+          "total_in": 28.561,
+          "useful": 13.2,
+          "other_outputs": {
+            "nonproduct_feed": 8.8,
+            "hot_return": 1.1399999999999997,
+            "jacket_loss": 0.75,
+            "heater_loss": 0.2099999999999999,
+            "other_dissipation": 4.461
+          },
+          "efficiency": 0.4621686915724239,
+          "residual": 0.0,
+          "measures": {
+            "purchased": 6.561,
+            "duty": 1.0,
+            "size": 4.5,
+            "ntu": 4.5,
+            "matched": 0.99,
+            "active": 0.99,
+            "recovered": 4.86,
+            "drain": 1.1399999999999997,
+            "effectiveness": 0.8181818181818182,
+            "remaining_gap": 0.18181818181818166,
+            "exergy_destroyed": 0.4261587948615173
+          }
+        },
+        "saved": -0.09554545454545416
+      }
+    },
+    "stress_MJ_per_kg_saved": {
+      "cases": 162,
+      "better": 108,
+      "tied": 0,
+      "worse": 54,
+      "low": -0.42772727272727273,
+      "high": 0.8900000000000006
+    }
+  },
+  "purchased": {
+    "before": 8.865,
+    "after": 7.010909090909092,
+    "change_pct": -20.914731067015325
+  },
+  "all_input": {
+    "before": 30.865,
+    "after": 29.01090909090909,
+    "change_pct": -6.007098360897157
+  }
+}

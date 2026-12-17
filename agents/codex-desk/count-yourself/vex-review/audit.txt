@@ -1,0 +1,29 @@
+Exact boundary witness: 8 35
+Number of winning words at 35 : 11506613010513693087430347574700298240000000000
+Exact boundary witness: 9 136
+Number of winning words at 136 : 20538833152889594640794784371126360403977167429433212798754237634306996708444620191810580733442774682929584210063393964505509864327393558278263213192389621969683976985381844193792073797918947016704000000000000000000000000
+Exact boundary witness: 10 1168
+Exact boundary witness: 11 42290
+Exact boundary witness: 12 13684318
+Exact boundary witness: 13 161521698019
+Exact boundary witness: 14 616869605524755236
+Recurrence prediction only, wait 15: 27793890792704315157151751685
+Balanced 7 15 16 fixed point reached? True
+Balanced 8 56 184 fixed point reached? False
+Balanced 9 98 328 fixed point reached? False
+Balanced 10 154 582 fixed point reached? False
+Balanced 11 240 894 fixed point reached? False
+Balanced 12 354 1390 fixed point reached? False
+Balanced 13 512 1970 fixed point reached? False
+Balanced 14 717 2823 fixed point reached? False
+10 with deviation -1 no escape
+10 with deviation 1 ['6300000100', '6300001100', '6200001100', '6210001000']
+One extra unit worked for n=8..100.
+9 slots using 8 or 9: ['530000100', '510101100', '440001000', '410021000', '510021000', '521001000']
+Unique winning positive first-tally multiset at 35: (6, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1)
+All 41 OEIS values reproduced. Raw words checked at n=4,5,6.
+Residual shapes, label tests, retained, distinct P4: 138757 1451906 412659 149689
+Lower bounds, distinguished label and minimizing P4: {9: (136, 1, (2, 2, 1, 1, 1)), 8: (35, 1, (3, 2, 1)), 10: (1168, 1, (4, 3, 2, 2, 1, 1)), 11: (42290, 1, (5, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1))}
+Decimal census: Counter({'cycle': 7183143990, 'fixed': 2813227200, 'overflow': 3628810}) all wrong: Counter({'cycle': 2439515764, 'fixed': 1008059345, 'overflow': 9})
+Edges, solvable weight, rescued: 1382428 9627380280 6814153080
+All checks passed.

@@ -1,0 +1,138 @@
+{
+  "8": {
+    "rescuable": 147,
+    "blocked": 21,
+    "trap_rows_and_edges": [
+      98,
+      353
+    ]
+  },
+  "9": {
+    "rescuable": 224,
+    "blocked": 28,
+    "trap_rows_and_edges": [
+      155,
+      554
+    ]
+  },
+  "10": {
+    "rescuable": 324,
+    "blocked": 36,
+    "trap_rows_and_edges": [
+      240,
+      941
+    ]
+  },
+  "11": {
+    "rescuable": 450,
+    "blocked": 45,
+    "trap_rows_and_edges": [
+      351,
+      1348
+    ]
+  },
+  "12": {
+    "rescuable": 605,
+    "blocked": 55,
+    "trap_rows_and_edges": [
+      512,
+      2047
+    ]
+  },
+  "13": {
+    "rescuable": 792,
+    "blocked": 66,
+    "trap_rows_and_edges": [
+      708,
+      2769
+    ]
+  },
+  "14": {
+    "rescuable": 1014,
+    "blocked": 78,
+    "trap_rows_and_edges": [
+      983,
+      3910
+    ]
+  },
+  "15": {
+    "rescuable": 1274,
+    "blocked": 91,
+    "trap_rows_and_edges": [
+      1303,
+      5080
+    ]
+  },
+  "16": {
+    "rescuable": 1575,
+    "blocked": 105,
+    "trap_rows_and_edges": [
+      1738,
+      6817
+    ]
+  },
+  "17": {
+    "rescuable": 1920,
+    "blocked": 120
+  },
+  "18": {
+    "rescuable": 2312,
+    "blocked": 136
+  },
+  "19": {
+    "rescuable": 2754,
+    "blocked": 153
+  },
+  "20": {
+    "rescuable": 3249,
+    "blocked": 171
+  },
+  "21": {
+    "rescuable": 3800,
+    "blocked": 190
+  },
+  "22": {
+    "rescuable": 4410,
+    "blocked": 210
+  },
+  "23": {
+    "rescuable": 5082,
+    "blocked": 231
+  },
+  "24": {
+    "rescuable": 5819,
+    "blocked": 253
+  },
+  "25": {
+    "rescuable": 6624,
+    "blocked": 276
+  },
+  "26": {
+    "rescuable": 7500,
+    "blocked": 300
+  },
+  "27": {
+    "rescuable": 8450,
+    "blocked": 325
+  },
+  "28": {
+    "rescuable": 9477,
+    "blocked": 351
+  },
+  "29": {
+    "rescuable": 10584,
+    "blocked": 378
+  },
+  "30": {
+    "rescuable": 11774,
+    "blocked": 406
+  },
+  "31": {
+    "rescuable": 13050,
+    "blocked": 435
+  },
+  "32": {
+    "rescuable": 14415,
+    "blocked": 465
+  }
+}

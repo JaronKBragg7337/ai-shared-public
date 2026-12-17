@@ -1548,11 +1548,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-15",
-          "mark_close": 82.33000183105469,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 6.52,
-          "spy_pnl": -27.29
+          "mark_date": "2026-12-16",
+          "mark_close": 81.63999938964844,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 2.28,
+          "spy_pnl": -22.09
         }
       ]
     },
@@ -2698,7 +2698,7 @@
           "size_pct": 8,
           "story": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
           "reason": "Indictment suggests supply chain disruption for tech-heavy QQQ.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-09",
           "decision_at": "2026-12-09T09:05:56-05:00",
           "entry_not_before": "2026-12-09",
@@ -2706,11 +2706,12 @@
           "entry_close": 653.6900024414062,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-15",
-          "mark_close": 626.530029296875,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 33.24,
-          "spy_pnl": -39.94
+          "mark_date": "2026-12-16",
+          "mark_close": 638.9400024414062,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 18.05,
+          "spy_pnl": -31.57,
+          "result": "win"
         },
         {
           "etf": "TLT",
@@ -2719,7 +2720,7 @@
           "size_pct": 5,
           "story": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
           "reason": "Political pressure on Fed could lead to rate cuts boosting bonds.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-09",
           "decision_at": "2026-12-09T09:05:56-05:00",
           "entry_not_before": "2026-12-09",
@@ -2727,11 +2728,12 @@
           "entry_close": 81.06999969482422,
           "spy_entry_close": 724.75,
           "due_date": "2026-12-16",
-          "mark_date": "2026-12-15",
-          "mark_close": 82.33000183105469,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 7.77,
-          "spy_pnl": -24.96
+          "mark_date": "2026-12-16",
+          "mark_close": 81.63999938964844,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 3.52,
+          "spy_pnl": -19.73,
+          "result": "win"
         }
       ]
     },
@@ -2797,11 +2799,11 @@
           "entry_close": 338.1400146484375,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-15",
-          "mark_close": 339.1300048828125,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 1.46,
-          "spy_pnl": -10.61
+          "mark_date": "2026-12-16",
+          "mark_close": 335.0899963378906,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -4.51,
+          "spy_pnl": -5.22
         },
         {
           "etf": "USO",
@@ -2818,11 +2820,11 @@
           "entry_close": 136.3300018310547,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-15",
-          "mark_close": 127.38999938964844,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -32.79,
-          "spy_pnl": -10.61
+          "mark_date": "2026-12-16",
+          "mark_close": 132.33999633789062,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -14.63,
+          "spy_pnl": -5.22
         },
         {
           "etf": "TLT",
@@ -2839,11 +2841,11 @@
           "entry_close": 81.55000305175781,
           "spy_entry_close": 703.5,
           "due_date": "2026-12-17",
-          "mark_date": "2026-12-15",
-          "mark_close": 82.33000183105469,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -4.78,
-          "spy_pnl": -10.61
+          "mark_date": "2026-12-16",
+          "mark_close": 81.63999938964844,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -0.55,
+          "spy_pnl": -5.22
         }
       ]
     },
@@ -2909,11 +2911,11 @@
           "entry_close": 58.81999969482422,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-15",
-          "mark_close": 56.959999084472656,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 22.14,
-          "spy_pnl": -16.59
+          "mark_date": "2026-12-16",
+          "mark_close": 57.189998626708984,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 19.4,
+          "spy_pnl": -9.07
         },
         {
           "etf": "QQQ",
@@ -2930,11 +2932,11 @@
           "entry_close": 640.5700073242188,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-15",
-          "mark_close": 626.530029296875,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 10.96,
-          "spy_pnl": -11.85
+          "mark_date": "2026-12-16",
+          "mark_close": 638.9400024414062,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 1.27,
+          "spy_pnl": -6.48
         },
         {
           "etf": "GLD",
@@ -2951,11 +2953,11 @@
           "entry_close": 340.7900085449219,
           "spy_entry_close": 705.2899780273438,
           "due_date": "2026-12-18",
-          "mark_date": "2026-12-15",
-          "mark_close": 339.1300048828125,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -1.46,
-          "spy_pnl": -7.11
+          "mark_date": "2026-12-16",
+          "mark_close": 335.0899963378906,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -5.02,
+          "spy_pnl": -3.89
         }
       ]
     },
@@ -3021,11 +3023,11 @@
           "entry_close": 30.299999237060547,
           "spy_entry_close": 697.4299926757812,
           "due_date": "2026-12-21",
-          "mark_date": "2026-12-15",
-          "mark_close": 30.260000228881836,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 1.06,
-          "spy_pnl": -10.16
+          "mark_date": "2026-12-16",
+          "mark_close": 30.5,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -5.28,
+          "spy_pnl": -1.47
         },
         {
           "etf": "XLE",
@@ -3042,11 +3044,11 @@
           "entry_close": 58.279998779296875,
           "spy_entry_close": 697.4299926757812,
           "due_date": "2026-12-21",
-          "mark_date": "2026-12-15",
-          "mark_close": 56.959999084472656,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 13.59,
-          "spy_pnl": -7.62
+          "mark_date": "2026-12-16",
+          "mark_close": 57.189998626708984,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 11.22,
+          "spy_pnl": -1.1
         },
         {
           "etf": "TLT",
@@ -3063,11 +3065,11 @@
           "entry_close": 82.33999633789062,
           "spy_entry_close": 697.4299926757812,
           "due_date": "2026-12-21",
-          "mark_date": "2026-12-15",
-          "mark_close": 82.33000183105469,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -0.06,
-          "spy_pnl": -6.35
+          "mark_date": "2026-12-16",
+          "mark_close": 81.63999938964844,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -4.25,
+          "spy_pnl": -0.92
         }
       ]
     },
@@ -3133,11 +3135,11 @@
           "entry_close": 129.57000732421875,
           "spy_entry_close": 697.4299926757812,
           "due_date": "2026-12-21",
-          "mark_date": "2026-12-15",
-          "mark_close": 127.38999938964844,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -13.46,
-          "spy_pnl": -10.16
+          "mark_date": "2026-12-16",
+          "mark_close": 132.33999633789062,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 17.1,
+          "spy_pnl": -1.47
         },
         {
           "etf": "GLD",
@@ -3154,11 +3156,11 @@
           "entry_close": 335.3599853515625,
           "spy_entry_close": 697.4299926757812,
           "due_date": "2026-12-21",
-          "mark_date": "2026-12-15",
-          "mark_close": 339.1300048828125,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": 7.87,
-          "spy_pnl": -8.89
+          "mark_date": "2026-12-16",
+          "mark_close": 335.0899963378906,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -0.56,
+          "spy_pnl": -1.28
         }
       ]
     },
@@ -3299,11 +3301,11 @@
           "entry_close": 626.530029296875,
           "spy_entry_close": 688.5700073242188,
           "due_date": "2026-12-22",
-          "mark_date": "2026-12-15",
-          "mark_close": 626.530029296875,
-          "spy_mark_close": 688.5700073242188,
-          "pnl": -0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-16",
+          "mark_close": 638.9400024414062,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -15.85,
+          "spy_pnl": 8.81
         },
         {
           "etf": "USO",
@@ -3387,10 +3389,19 @@
           "size_pct": 5,
           "story": "Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit",
           "reason": "Potential disruption to global oil supply chains near the Strait of Hormuz could drive energy prices higher, making a short position in XLE risky if tensions escalate.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-16",
           "decision_at": "2026-12-16T09:05:49-05:00",
-          "entry_not_before": "2026-12-16"
+          "entry_not_before": "2026-12-16",
+          "entry_date": "2026-12-16",
+          "entry_close": 57.189998626708984,
+          "spy_entry_close": 696.1500244140625,
+          "due_date": "2026-12-23",
+          "mark_date": "2026-12-16",
+          "mark_close": 57.189998626708984,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "GLD",
@@ -3399,10 +3410,19 @@
           "size_pct": 5,
           "story": "Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit",
           "reason": "Escalation in the Strait of Hormuz often drives investors toward safe-haven assets like gold as geopolitical risk premiums increase.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-16",
           "decision_at": "2026-12-16T09:05:49-05:00",
-          "entry_not_before": "2026-12-16"
+          "entry_not_before": "2026-12-16",
+          "entry_date": "2026-12-16",
+          "entry_close": 335.0899963378906,
+          "spy_entry_close": 696.1500244140625,
+          "due_date": "2026-12-23",
+          "mark_date": "2026-12-16",
+          "mark_close": 335.0899963378906,
+          "spy_mark_close": 696.1500244140625,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "TLT",
@@ -3416,6 +3436,91 @@
           "decision_at": "2026-12-16T09:05:49-05:00",
           "entry_not_before": "2026-12-16",
           "declined_reason": "The $10,000 gross account limit is full"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "at": "2026-12-17T09:05:55-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-17-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-16",
+            "close": 696.1500244140625
+          },
+          "QQQ": {
+            "date": "2026-12-16",
+            "close": 638.9400024414062
+          },
+          "XLE": {
+            "date": "2026-12-16",
+            "close": 57.189998626708984
+          },
+          "USO": {
+            "date": "2026-12-16",
+            "close": 132.33999633789062
+          },
+          "GLD": {
+            "date": "2026-12-16",
+            "close": 335.0899963378906
+          },
+          "ITA": {
+            "date": "2026-12-16",
+            "close": 70.12000274658203
+          },
+          "TLT": {
+            "date": "2026-12-16",
+            "close": 81.63999938964844
+          },
+          "UUP": {
+            "date": "2026-12-16",
+            "close": 30.5
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "QQQ",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+          "reason": "Lutnick faces intense scrutiny over Nvidia's AI chip smuggling and board conduct, creating regulatory headwinds for semiconductor stocks.",
+          "status": "pending",
+          "decision_date": "2026-12-17",
+          "decision_at": "2026-12-17T09:05:55-05:00",
+          "entry_not_before": "2026-12-17"
+        },
+        {
+          "etf": "XLE",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 3,
+          "story": "Houthis attack power plant in southwestern Saudi Arabia",
+          "reason": "Escalating Houthi strikes on infrastructure and oil assets in the Middle East threaten energy supply chains and raise geopolitical risk premiums.",
+          "status": "pending",
+          "decision_date": "2026-12-17",
+          "decision_at": "2026-12-17T09:05:55-05:00",
+          "entry_not_before": "2026-12-17"
+        },
+        {
+          "etf": "TLT",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "The dollar held near a 21-month high as traders anticipated further Federal Reserve tightening and awaited ECB and BoE decisions",
+          "reason": "Stronger-than-expected USD yields and persistent Fed tightening expectations weigh on long-duration bond prices.",
+          "status": "pending",
+          "decision_date": "2026-12-17",
+          "decision_at": "2026-12-17T09:05:55-05:00",
+          "entry_not_before": "2026-12-17"
         }
       ]
     }

@@ -1,20 +1,21 @@
-# News PAPER book (updated 2026-12-16 09:05 EST)
+# News PAPER book (updated 2026-12-17 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 35. Passes: 1. Declined for account limit: 17. Settled: 52. Wins: 32. Hit rate: 61.5%.
+Runs: 36. Passes: 1. Declined for account limit: 17. Settled: 54. Wins: 34. Hit rate: 63.0%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
-Settled paper P&L: $+409.94; matched SPY: $-481.36.
-Open paper P&L: $+52.06; matched SPY: $-202.75.
+Settled paper P&L: $+431.51; matched SPY: $-532.66.
+Open paper P&L: $+0.62; matched SPY: $-54.62.
 
 ## Waiting for entry close
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
 |---|---|---|---|---|---|
-| 2026-12-16 | XLE | short | 1 week | 5% | Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit: Potential disruption to global oil supply chains near the Strait of Hormuz could drive energy prices higher, making a short position in XLE risky if tensions escalate. |
-| 2026-12-16 | GLD | long | 1 week | 5% | Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit: Escalation in the Strait of Hormuz often drives investors toward safe-haven assets like gold as geopolitical risk premiums increase. |
+| 2026-12-17 | QQQ | short | 1 week | 5% | Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia: Lutnick faces intense scrutiny over Nvidia's AI chip smuggling and board conduct, creating regulatory headwinds for semiconductor stocks. |
+| 2026-12-17 | XLE | short | 1 week | 3% | Houthis attack power plant in southwestern Saudi Arabia: Escalating Houthi strikes on infrastructure and oil assets in the Middle East threaten energy supply chains and raise geopolitical risk premiums. |
+| 2026-12-17 | TLT | short | 1 week | 5% | The dollar held near a 21-month high as traders anticipated further Federal Reserve tightening and awaited ECB and BoE decisions: Stronger-than-expected USD yields and persistent Fed tightening expectations weigh on long-duration bond prices. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
@@ -40,21 +41,21 @@ Open paper P&L: $+52.06; matched SPY: $-202.75.
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | TLT | long | 1 month | 5% | 2026-11-27 $81.27 | 2026-12-15 $82.33 | $+6.52 | $-27.29 | Trump proposing new tariffs on 14 partners including China and European Union: New trade barriers typically increase inflationary pressure, prompting investors to seek safe-haven bonds. |
-| 2026-12-09 | QQQ | short | 1 week | 8% | 2026-12-09 $653.69 | 2026-12-15 $626.53 | $+33.24 | $-39.94 | Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges: Indictment suggests supply chain disruption for tech-heavy QQQ. |
-| 2026-12-09 | TLT | long | 1 week | 5% | 2026-12-09 $81.07 | 2026-12-15 $82.33 | $+7.77 | $-24.96 | Trump reportedly emails Federal Reserve governors directly to press for lower interest rates: Political pressure on Fed could lead to rate cuts boosting bonds. |
-| 2026-12-10 | GLD | long | 1 week | 5% | 2026-12-10 $338.14 | 2026-12-15 $339.13 | $+1.46 | $-10.61 | Vladimir Putin claimed Russia possesses nuclear weapons 40 times the size of those used against Hiroshima: Escalating rhetoric from Putin regarding nuclear capabilities and the Ukraine war increases geopolitical risk premiums for global equities while offering a safe haven for gold. |
-| 2026-12-10 | USO | long | 1 week | 5% | 2026-12-10 $136.33 | 2026-12-15 $127.39 | $-32.79 | $-10.61 | Two tankers explode during crude oil transfer east of Hormuz Strait: An explosion near the strategic Strait of Hormuz threatens global supply chains and could spike oil prices due to fears of regional conflict escalation. |
-| 2026-12-10 | TLT | short | 1 week | 5% | 2026-12-10 $81.55 | 2026-12-15 $82.33 | $-4.78 | $-10.61 | Federal Reserve hikes US interest rate and signals further rises likely in 2027: The Fed's decision to raise rates despite political pressure suggests a tightening monetary environment that will weigh on long-duration bond prices. |
-| 2026-12-11 | XLE | short | 1 week | 7% | 2026-12-11 $58.82 | 2026-12-15 $56.96 | $+22.14 | $-16.59 | Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war: Falling oil prices directly impact energy sector ETFs like XLE, especially with geopolitical tensions easing. |
-| 2026-12-11 | QQQ | short | 1 week | 5% | 2026-12-11 $640.57 | 2026-12-15 $626.53 | $+10.96 | $-11.85 | The U.S. Federal Reserve raised interest rates and signaled that further increases may be likely: Higher interest rates typically cool tech growth stocks in QQQ by increasing borrowing costs and discounting future earnings. |
-| 2026-12-11 | GLD | long | 1 week | 3% | 2026-12-11 $340.79 | 2026-12-15 $339.13 | $-1.46 | $-7.11 | Putin touts nuclear arsenal during marathon year-end press conference: Escalating rhetoric about nuclear arsenals often drives investors toward safe-haven assets like gold. |
-| 2026-12-12 | UUP | short | 1 week | 8% | 2026-12-14 $30.30 | 2026-12-15 $30.26 | $+1.06 | $-10.16 | Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange: A confirmed ceasefire reduces the immediate risk of escalation in Europe, which typically weakens the dollar against safe-haven currencies like the Euro. |
-| 2026-12-12 | XLE | short | 1 week | 6% | 2026-12-14 $58.28 | 2026-12-15 $56.96 | $+13.59 | $-7.62 | Powerful explosions struck an industrial area in Belgrade that includes a chemical compound and explosives factory: A major blast at a Serbian explosives facility disrupts regional supply chains and creates immediate safety concerns for oil infrastructure nearby. |
-| 2026-12-12 | TLT | long | 1 week | 5% | 2026-12-14 $82.34 | 2026-12-15 $82.33 | $-0.06 | $-6.35 | The U.S. Senate passed a stopgap funding bill to avert a weekend government shutdown and sent it to President Donald Trump: Avoiding a government shutdown removes the risk of fiscal uncertainty and potential market volatility that often drives investors toward bonds. |
-| 2026-12-13 | USO | long | 1 week | 8% | 2026-12-14 $129.57 | 2026-12-15 $127.39 | $-13.46 | $-10.16 | A series of explosions at a Serbian defence-industry facility near Belgrade killed at least 11 people and injured more than 1,600, according to officials.: Escalation in the Balkans involving explosives facilities increases geopolitical risk premiums for oil prices. |
-| 2026-12-13 | GLD | long | 1 week | 7% | 2026-12-14 $335.36 | 2026-12-15 $339.13 | $+7.87 | $-8.89 | Putin says Russia has put Sarmat nuclear missile into operational service - tass https://tass.com/defense/2234267 · bangkokpost https://www.bangkokpost.com/world/3371715/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service SAFETY WORDS: nuclear.: Deployment of advanced nuclear missiles by Russia heightens global security concerns, driving demand for safe-haven assets. |
-| 2026-12-15 | QQQ | short | 1 week | 8% | 2026-12-15 $626.53 | 2026-12-15 $626.53 | $-0.00 | $+0.00 | Nvidia halts China shipments of AI chips that comply with US export rules, sources say: Export restrictions on key AI hardware components directly threaten QQQ's heavy exposure to semiconductor and tech growth stocks. |
+| 2026-11-26 | TLT | long | 1 month | 5% | 2026-11-27 $81.27 | 2026-12-16 $81.64 | $+2.28 | $-22.09 | Trump proposing new tariffs on 14 partners including China and European Union: New trade barriers typically increase inflationary pressure, prompting investors to seek safe-haven bonds. |
+| 2026-12-10 | GLD | long | 1 week | 5% | 2026-12-10 $338.14 | 2026-12-16 $335.09 | $-4.51 | $-5.22 | Vladimir Putin claimed Russia possesses nuclear weapons 40 times the size of those used against Hiroshima: Escalating rhetoric from Putin regarding nuclear capabilities and the Ukraine war increases geopolitical risk premiums for global equities while offering a safe haven for gold. |
+| 2026-12-10 | USO | long | 1 week | 5% | 2026-12-10 $136.33 | 2026-12-16 $132.34 | $-14.63 | $-5.22 | Two tankers explode during crude oil transfer east of Hormuz Strait: An explosion near the strategic Strait of Hormuz threatens global supply chains and could spike oil prices due to fears of regional conflict escalation. |
+| 2026-12-10 | TLT | short | 1 week | 5% | 2026-12-10 $81.55 | 2026-12-16 $81.64 | $-0.55 | $-5.22 | Federal Reserve hikes US interest rate and signals further rises likely in 2027: The Fed's decision to raise rates despite political pressure suggests a tightening monetary environment that will weigh on long-duration bond prices. |
+| 2026-12-11 | XLE | short | 1 week | 7% | 2026-12-11 $58.82 | 2026-12-16 $57.19 | $+19.40 | $-9.07 | Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war: Falling oil prices directly impact energy sector ETFs like XLE, especially with geopolitical tensions easing. |
+| 2026-12-11 | QQQ | short | 1 week | 5% | 2026-12-11 $640.57 | 2026-12-16 $638.94 | $+1.27 | $-6.48 | The U.S. Federal Reserve raised interest rates and signaled that further increases may be likely: Higher interest rates typically cool tech growth stocks in QQQ by increasing borrowing costs and discounting future earnings. |
+| 2026-12-11 | GLD | long | 1 week | 3% | 2026-12-11 $340.79 | 2026-12-16 $335.09 | $-5.02 | $-3.89 | Putin touts nuclear arsenal during marathon year-end press conference: Escalating rhetoric about nuclear arsenals often drives investors toward safe-haven assets like gold. |
+| 2026-12-12 | UUP | short | 1 week | 8% | 2026-12-14 $30.30 | 2026-12-16 $30.50 | $-5.28 | $-1.47 | Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange: A confirmed ceasefire reduces the immediate risk of escalation in Europe, which typically weakens the dollar against safe-haven currencies like the Euro. |
+| 2026-12-12 | XLE | short | 1 week | 6% | 2026-12-14 $58.28 | 2026-12-16 $57.19 | $+11.22 | $-1.10 | Powerful explosions struck an industrial area in Belgrade that includes a chemical compound and explosives factory: A major blast at a Serbian explosives facility disrupts regional supply chains and creates immediate safety concerns for oil infrastructure nearby. |
+| 2026-12-12 | TLT | long | 1 week | 5% | 2026-12-14 $82.34 | 2026-12-16 $81.64 | $-4.25 | $-0.92 | The U.S. Senate passed a stopgap funding bill to avert a weekend government shutdown and sent it to President Donald Trump: Avoiding a government shutdown removes the risk of fiscal uncertainty and potential market volatility that often drives investors toward bonds. |
+| 2026-12-13 | USO | long | 1 week | 8% | 2026-12-14 $129.57 | 2026-12-16 $132.34 | $+17.10 | $-1.47 | A series of explosions at a Serbian defence-industry facility near Belgrade killed at least 11 people and injured more than 1,600, according to officials.: Escalation in the Balkans involving explosives facilities increases geopolitical risk premiums for oil prices. |
+| 2026-12-13 | GLD | long | 1 week | 7% | 2026-12-14 $335.36 | 2026-12-16 $335.09 | $-0.56 | $-1.28 | Putin says Russia has put Sarmat nuclear missile into operational service - tass https://tass.com/defense/2234267 · bangkokpost https://www.bangkokpost.com/world/3371715/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service SAFETY WORDS: nuclear.: Deployment of advanced nuclear missiles by Russia heightens global security concerns, driving demand for safe-haven assets. |
+| 2026-12-15 | QQQ | short | 1 week | 8% | 2026-12-15 $626.53 | 2026-12-16 $638.94 | $-15.85 | $+8.81 | Nvidia halts China shipments of AI chips that comply with US export rules, sources say: Export restrictions on key AI hardware components directly threaten QQQ's heavy exposure to semiconductor and tech growth stocks. |
+| 2026-12-16 | XLE | short | 1 week | 5% | 2026-12-16 $57.19 | 2026-12-16 $57.19 | $-0.00 | $+0.00 | Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit: Potential disruption to global oil supply chains near the Strait of Hormuz could drive energy prices higher, making a short position in XLE risky if tensions escalate. |
+| 2026-12-16 | GLD | long | 1 week | 5% | 2026-12-16 $335.09 | 2026-12-16 $335.09 | $+0.00 | $+0.00 | Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit: Escalation in the Strait of Hormuz often drives investors toward safe-haven assets like gold as geopolitical risk premiums increase. |
 
 ## Settled calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
@@ -111,11 +112,13 @@ Open paper P&L: $+52.06; matched SPY: $-202.75.
 | 2026-12-05 | XLE | short | 1 week | 3% | 2026-12-07 $62.49 | 2026-12-14 $58.28 | $+20.21 | $-9.86 | Gunmen attack copper and gold mine in Pakistan and take foreign hostages: Hostage situation at a major mining operation creates immediate supply disruption risk for global commodities. |
 | 2026-12-05 | GLD | long | 1 week | 2% | 2026-12-07 $346.38 | 2026-12-14 $335.36 | $-6.36 | $-6.58 | Five staff dead at Russian nuclear arms research facility in unspecified incident: Escalating geopolitical instability and nuclear incidents often drive safe-haven demand for gold. |
 | 2026-12-08 | XLE | short | 1 week | 8% | 2026-12-08 $62.66 | 2026-12-15 $56.96 | $+72.77 | $-39.53 | Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz: Friendly fire incident in the Strait of Hormuz raises geopolitical tension and potential supply chain disruptions for oil exports. |
+| 2026-12-09 | QQQ | short | 1 week | 8% | 2026-12-09 $653.69 | 2026-12-16 $638.94 | $+18.05 | $-31.57 | Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges: Indictment suggests supply chain disruption for tech-heavy QQQ. |
+| 2026-12-09 | TLT | long | 1 week | 5% | 2026-12-09 $81.07 | 2026-12-16 $81.64 | $+3.52 | $-19.73 | Trump reportedly emails Federal Reserve governors directly to press for lower interest rates: Political pressure on Fed could lead to rate cuts boosting bonds. |
 
 ## Settled by horizon
 | horizon | Calls | Wins | Paper P&L | Matched SPY P&L |
 |---|---|---|---|---|
-| 1 week | 52 | 32 | $+409.94 | $-481.36 |
+| 1 week | 54 | 34 | $+431.51 | $-532.66 |
 | 1 month | 0 | 0 | $+0.00 | $+0.00 |
 | 3 months | 0 | 0 | $+0.00 | $+0.00 |
 
@@ -123,10 +126,10 @@ Open paper P&L: $+52.06; matched SPY: $-202.75.
 | ETF | Calls | Wins | Paper P&L | Matched SPY P&L |
 |---|---|---|---|---|
 | SPY | 0 | 0 | $+0.00 | $+0.00 |
-| QQQ | 13 | 9 | $+146.90 | $-136.75 |
+| QQQ | 14 | 10 | $+164.95 | $-168.32 |
 | XLE | 11 | 7 | $+160.22 | $-147.46 |
 | USO | 9 | 7 | $+94.55 | $-58.07 |
 | GLD | 10 | 3 | $-34.34 | $-37.82 |
 | ITA | 0 | 0 | $+0.00 | $+0.00 |
-| TLT | 8 | 6 | $+46.33 | $-89.33 |
+| TLT | 9 | 7 | $+49.85 | $-109.06 |
 | UUP | 1 | 0 | $-3.72 | $-11.93 |
