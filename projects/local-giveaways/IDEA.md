@@ -27,3 +27,10 @@ winners announced ~Dec 21-23 (before Christmas). Phone reminder set for Nov 10 t
 
 ## Downtown Fort Wayne give-back (Jaron 10/11) - 3D-printed items (water harvesters first) for the 20-50 homeless people
 downtown, done with the groups already serving them. Free, never sold. Waits on the printer + a tested design (projects/seeds/README.md).
+
+## Status 12/18/2026 (Jaron, talking with Vex): Christmas 2026 run did NOT happen (no prize money yet; the 11/10 start reminder
+passed). Jaron now: "going around locally next year during the holidays... pictures of their house... voted on... whoever wins gets
+like $500 or something... I know I would be able to do that by next year... the whole point was for people to hear about the
+company... growing our network." Prize stays conditional on actually having the money (his rule: won't promise what he doesn't have).
+Next runs: Halloween 2027 + Christmas 2027. Vex's adds worth keeping: community vote on our site (friends/family come to vote = reach),
+local businesses may sponsor later, a yearly archive of entries (permission, no addresses) as preserved local history in the Museum.

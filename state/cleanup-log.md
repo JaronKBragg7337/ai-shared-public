@@ -1387,3 +1387,4 @@
 | 2026-12-17 12:36 PM | C:\Users\lilli\AppData\Local\Temp\.tmpzrcaSh | 0.00 GB | R14 Windows' throwaway files | a throwaway file, quiet 2+ days (not-in-use is checked right before deleting) |
 | 2026-12-17 12:45 PM | C:\Users\lilli\AI-Shared\scratch\terra-mailbox-site | 3.86 GB | R7 Second copies of a GitHub repo | every commit is on GitHub now (its old commits are inside GitHub's main branch, checked with GitHub); the main copy C:\Users\lilli\Projects\heartbeat-observatory has the same history; 1 small files not in git get saved first |
 | 2026-12-17 12:48 PM | (run) | | | daily run: cleared 3.86 GB; free 142.9 -> 146.2 GB |
+| 2026-12-18 2:00 AM | (run) | | | news guard: 147.2 GB free, enough for tonight's news (needs 100) |

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // The Cosmos AI playtester.   node tools/playtester/play.mjs [--minutes 20]
-//   --target world2      run the World 2 playtester (default: cosmos)
+//   --target world2|kingdom  run World 2 or Kingdom (default: cosmos)
 //   --three-dir PATH     World 2 only: substitute a local Three.js package for the CDN version
 //
 //   --minutes N          how long the iPhone run plays (default 30)
@@ -32,8 +32,11 @@ import { addQaPhases, QA_PHASES } from './lib/qa.mjs';
 const here = dirname(fileURLToPath(import.meta.url)); const SHARED = resolve(here, '..', '..');
 const argv = process.argv.slice(2); const flag = n => argv.includes('--' + n); const val = (n, d) => { const i = argv.indexOf('--' + n); return i >= 0 && argv[i + 1] && !argv[i + 1].startsWith('--') ? argv[i + 1] : d; };
 const target = val('target', 'cosmos');
-if (!['cosmos', 'world2'].includes(target)) throw new Error('Unknown target: ' + target);
-if (target === 'world2') {
+if (!['cosmos', 'world2', 'kingdom'].includes(target)) throw new Error('Unknown target: ' + target);
+if (target === 'kingdom') {
+  const { runKingdom } = await import('./lib/kingdom.mjs');
+  await runKingdom({ argv, shared: SHARED });
+} else if (target === 'world2') {
   const { runWorld2 } = await import('./lib/world2.mjs');
   await runWorld2({ argv, shared: SHARED });
 } else {

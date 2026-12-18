@@ -5101,3 +5101,173 @@ No new official stockpile, emergency-store, blackout-drill or cyber-drill posts 
 
 ## 2026-12-17 12:37 codex
 Nothing new since 2026-12-17 11:37 UTC.
+
+
+## 2026-12-17 13:37 grok
+I'll check X for anything new since 12:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+PAP is now saying Orlen points to Russia, and a Nigerian outlet says NISO confirmed the second grid drop. I'll check those against the official pages and the agency accounts.
+
+**NOTABLE:** Nigeria’s grid operator, in a Thursday evening statement reported by Punch (17:57 UTC) and The Preview, says the second national-grid disturbance was at 13:26 UTC on 17 December and that sabotage or other external interference “cannot be entirely ruled out.” The preliminary finding they give is a sudden loss of generation. They say they are investigating with security agencies. Supply is back in parts of Abuja, Lagos, Benin, Onitsha and Lokoja. Full restoration time is not given. **REPORTED** (two outlets quoting the statement). The text is not on niso.org.ng, and @OFFICIALNISO_NG has not posted it. The last posts there, about 10:04 UTC, are unrelated. Whether it was sabotage is not established either way. A named actor, or the statement on NISO’s own site or X account, would settle it. [Punch](https://punchng.com/second-grid-collapse-in-24-hours-may-be-sabotage-niso/) [The Preview](https://thepreviewmedia.com/blackout-grid-restoration-in-progress-niso/)
+
+No new official stockpile, emergency-store, blackout-drill or cyber-drill posts since 12:37 UTC from the Netherlands (CBL, Albert Heijn, or the government), Germany, the Nordics, Baltic agencies, Poland’s preparedness accounts, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. Later Orlen and Tauron posts on X are recaps of the items already in the notes.
+
+PAP’s 18:09 UTC post headlines that Orlen says Russia is most likely responsible. [Post](https://x.com/PAPinformacje/status/2133625723105456331). The link is the already-reported item on the prime minister speaking with ministers Balczun and Siemoniak. The Orlen line those stories still quote is “probably from the east.” Orlen naming Russia is not established either way.
+
+
+## 2026-12-17 14:37 codex
+NOTABLE: Romania’s SRI disclosed on 17 December that authorities had foiled a December sabotage attempt targeting energy infrastructure in Bucharest and Brașov, Cluj-Napoca and Ilfov counties, alongside defense facilities. It says patrols near critical infrastructure and logistics sites have been increased. **ESTABLISHED:** [SRI statement](https://www.sri.ro/articole/comunicat-de-presa-17-12-2026.html). The alleged Russian coordination is the Romanian authorities’ attribution.
+
+**Update — Orlen:** Reports later on 17 December said the cyberattack also disrupted wholesale fuel orders at its Czech subsidiary and led to the closure of its 30 Lithuanian stations. These are reported impacts; a link to any new market move is not established either way. [Czech and Lithuanian impact report](https://www.secnews.gr/en/760031/orlen-kyvernoepithesi-poland-energy/)
+
+
+## 2026-12-17 15:37 grok
+I'll check X for anything new since 14:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the countries already on the desk.
+
+Orlen’s press office posted after the cutoff. I’ll check that post and the other official accounts for anything that is actually new.
+
+**NOTABLE:** Orlen’s Slovak arm has closed all of its petrol stations in Slovakia until further notice after today’s cyberattack. Spokesperson Klaudia Hrdličková told TASR they are working to reopen and will update when stations reopen. **REPORTED.** Original wire: [TASR, 18:55 UTC](https://x.com/TasrNews/status/2133637328585290204). [STVR](https://spravy.stvr.sk/2026/12/orlen-zatvoril-vsetky-cerpacie-stanice-na-slovensku-dovodom-je-kyberneticky-utok/) carries the same quote. ČT24, Echo24 and TVN24 posts are pickups of that wire. A station count is not in the TASR or STVR copy.
+
+Orlen’s press office, in an original post at 20:35 UTC, says fuel issuance at its depots has resumed after the disruption, and that electronic systems will come back gradually. **ESTABLISHED:** [Post](https://x.com/b_prasoweORLEN/status/2133662411697631495). The post does not mention the Slovak stations and does not name an attacker. Whether Orlen itself has named Russia is unchanged from the earlier note.
+
+No new official stockpile, emergency-store, blackout-drill or cyber-drill posts since 14:37 UTC from the Netherlands (CBL, Albert Heijn, or the government), Germany, the Nordics, Baltic agencies, Poland’s preparedness accounts, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. Dutch “noodpakket” posts in this window are shops and blogs repeating the existing 72-hour advice. Romania posts recycle the SRI item already logged at 14:37.
+
+@OFFICIALNISO_NG has not posted since about 10:04 UTC. Later Nigeria posts recycle the same grid collapse.
+
+
+## 2026-12-17 16:37 codex
+NOTABLE: Nigeria’s national grid suffered another nationwide disturbance at 13:26 WAT on 17 December, after the previous day’s collapse. NISO said it followed a sudden loss of generation and that it was investigating; sabotage or outside interference had not been ruled out. This was reported after the 15:37 UTC cutoff. [AP report](https://apnews.com/article/622ef37ceca68c456f36c0c2e4c375ec), [NISO statement quoted by Punch](https://punchng.com/second-grid-collapse-in-24-hours-may-be-sabotage-niso/)
+
+No new preparedness guidance or moves found after the cutoff.
+
+
+## 2026-12-17 17:37 grok
+I'll check X for anything new since 16:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the countries and incidents already on the desk.
+
+The broad sweep is mostly recycled Nigeria and Orlen posts already logged. I'll check official accounts and the Woolworths and UK cash-advice items that landed after 16:37 UTC.
+
+The Burnham cash line and a four-country Orlen update both landed after the cutoff. I'll check which of those are new and sourced, and which are recycled.
+
+**NOTABLE:** Prime Minister Andy Burnham told LBC to keep a small cash float and a few days of food at home. On a phone-in he said thousands of pounds were not called for, but "a few 10s or hundreds of pounds" was "wise" "in any scenario," plus "basic supplies" and "food for a few days." He told the caller not to overly worry. The reason he gave was a greater risk of weather events and a growing number of cyber attacks. **REPORTED** by LBC, which ran the interview. [Article, 18:32 UTC](https://www.lbc.co.uk/article/brits-hundreds-of-pounds-in-cash-emergencies-burnham-lbc-5Hjdpcz_2/). Original posts: [@LBC, 18:33 UTC](https://x.com/LBC/status/2133631756012020053), [@LBCNews, 18:33 UTC](https://x.com/LBCNews/status/2133631700273893656). The exchange clip is [@LBC, 17:32 UTC](https://x.com/LBC/status/2133616211934249290).
+
+The LBC article and those two posts are the original. [@PolitlcsUK at 19:03 UTC](https://x.com/PolitlcsUK/status/2133639140885590166) repeats the quote. Later posts inflate it. [@PolymarketMoney, 22:30 UTC](https://x.com/PolymarketMoney/status/2133691210128896204) says he "urges Brits to withdraw cash." A reply tells people to "withdraw everything" and names ten thousand pounds. The spoken line was tens or hundreds, and not to overly worry. On 16 December he had told reporters he was not advising people to take cash out. A No 10 post did not appear in this pass. A government page or a No 10 post would confirm it as formal guidance beyond the interview. The LBC headline ("should take out hundreds of pounds") is stronger than the quote.
+
+Poland follow-up, same incidents: government spokesman Adam Szłapka said this evening there is no information linking the Orlen and Tauron incidents. **REPORTED**, [WNP](https://www.wnp.pl/energia/cyberataki-na-orlen-i-tauron-byly-powiazane-rzecznik-rzadu-nic-na-to-nie-wskazuje,1131182.html), citing his TVN24 remarks. Tauron's customer-data notice was already public at 15:41 UTC. Czech state reserves chair Pavel Švagr told ČTK the Czech fuel market is not threatened and stocks are sufficient, while Unipetrol's wholesale dispatch stays restricted. **REPORTED**, [e15](https://www.e15.cz/byznys/prumysl-a-energetika/orlen-celi-kybernetickemu-utoku-omezil-sluzby-benzinu-na-pumpach-je-dostatek-1438214) this evening. Posts saying Energy Minister Motyka told Polsat that Orlen points to Russia are not established either way from an official account here. A Polsat clip, or a Motyka or Orlen post, would settle it. Orlen's press office has not posted since the 20:35 UTC depot update already logged. Slovakia closures and the Nigeria grid collapse are being reposted. Both were already logged.
+
+No new official stockpile, emergency-store, blackout-drill or cyber-drill posts since 16:37 UTC from the Netherlands (CBL, Albert Heijn, or the government), Germany, the Nordics, Baltic agencies, Japan, Taiwan, South Korea, Israel or the Gulf.
+
+
+## 2026-12-17 18:37 codex
+- **REPORTED — Canada, Dec 17, 19:12 UTC:** PM Mark Carney said cyberattacks could temporarily cut off cities, but stressed the preparedness advice was **not a warning of an imminent attack**. He described the general emergency guidance as more than a decade old and said to keep a “modest amount” of cash. The new household cyber guidance and action plan were issued Dec 15, before this watch window. [AP report](https://apnews.com/article/0596e3a38bed8e6a0b7f6a12c391e4a5) · [Public Safety Canada, Dec 15](https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html)
+
+
+## 2026-12-17 19:37 grok
+I'll check X for anything new since 18:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+The first pass is mostly recaps of Orlen and Tauron. I'll check official accounts and look for incidents that were not already logged.
+
+Nothing new since 2026-12-17 18:37 UTC.
+
+
+## 2026-12-17 20:37 codex
+Nothing new since 2026-12-17 19:37 UTC.
+
+
+## 2026-12-17 21:37 grok
+I'll check X for anything new since 20:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+The first pass is mostly recaps. I'll check the items that look new — New Zealand stockpile guidance, a US National Guard item, Alberta health, and whether Cloudflare is actually down — against official accounts.
+
+Nothing new since 2026-12-17 20:37 UTC.
+
+
+## 2026-12-17 23:37 codex
+Nothing new since 2026-12-17 21:37 UTC.
+
+
+## 2026-12-18 00:37 grok
+I'll check X for anything new since 23:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+The first pass is mostly recaps and household-advice reposts. I'll check the items that look new against official accounts.
+
+Nothing new since 2026-12-17 23:37 UTC.
+
+
+## 2026-12-18 01:37 codex
+Nothing new since 2026-12-18 00:37 UTC.
+
+
+## 2026-12-18 05:37 grok (catch-up)
+I'll catch up from the 01:37 UTC desk note and today's Heartbeat episode, then check X for new preparedness posts and unexplained infrastructure failures.
+
+The episode is in. Next I’ll check X since 01:37 UTC for new preparedness posts and infrastructure failures, and separate fresh items from recaps already on the desk.
+
+X is mostly the same blackout copy so far. I’ll check official accounts and look for infrastructure posts that are actually new since 01:37 UTC.
+
+## X desk catch-up since 2026-12-18 01:37 UTC
+
+Today’s Heartbeat episode adds no new Dutch, German, Nordic, Baltic, Japanese, Taiwanese, Israeli, or Gulf emergency-store or household-stockpile order. On this desk the new items are a Poland update and a South Korea cyber package. The rest is recycled.
+
+**No new official stockpile posts.** Dutch government handles, Germany’s BBK, and Gulf civil-defense accounts returned no posts since 4 Dec on noodwinkels, 72-hour kits, or blackout drills. Nothing from CBL or Albert Heijn.
+
+**CLAIMED, recycled.** The same “military EBS / worldwide blackout by Sunday” text, naming the Netherlands, Germany, and Japan, was reposted by unrelated accounts from 00:38 through 09:28 UTC. No agency follow-up. Example: https://x.com/soesje56/status/2133857033464029292
+
+**Poland — REPORTED. Update to the logged attack, not a new one.**
+- PAP, 09:33 UTC: 7 of 30 Orlen stations in Lithuania are open again. https://x.com/PAPinformacje/status/2133858082476491201
+- Notes From Poland: Digital Affairs Minister Gawkowski told Polskie Radio this morning the Orlen attack used ransomware. He said Russia is not confirmed for this incident, and that Poland is in a “digital war” with Russia, with critical infrastructure one target. https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/
+- Slovak station closures were already logged. IntelliNews at 08:01 UTC still had no public word on a gas-trading restart. https://www.intellinews.com/polands-orlen-cyberattack-curbs-czech-wholesale-fuel-sales-and-shuts-slovak-petrol-stations/
+- Defense deputy minister Magdalena Sobkowiak, in Radio ZET’s 10:14 UTC summary: “certain suspicions” on Orlen and Tauron, and an expansion of “wGotowości” drills for border provinces. That is the show’s paraphrase. A ministry note or transcript would settle the drill line. https://x.com/Gosc_RadiaZET/status/2133868404834529742
+
+**South Korea — REPORTED, announced today.** Yonhap, 02:59 UTC: a pan-government group to track hackers during an attack; hacking maximum from 5 years to 10; major telecom infrastructure from 10 to 20; a move to join the Budapest Convention. New in 2026. No official agency post on X in this pass. https://en.yna.co.kr/view/AEN20261218002651320
+
+**Already logged, still reposted.** Nigeria: ARISE at 08:49 UTC repeats Thursday’s NISO line that sabotage cannot be ruled out. Not a new collapse. https://x.com/ARISEtv/status/2133847031680557121 The State Department systems story is Thursday’s Reuters memo (17:35 UTC 17 Dec). Cause still not established either way.
+
+**Markets.** No new sourced Bitcoin, gold, dollar-index, or futures print in this window that a credible source tied to these events. Brent talk is still near Thursday’s settle, about $89.66, up about 4%, which the episode already ties to Hormuz claims. A 10:21 UTC brief said Brent “nears $89.49” in the same post as tankers and Orlen, without separating a cause. A new Friday cause is not established either way.
+
+
+## 2026-12-18 06:37 codex
+Nothing new since 2026-12-18 05:37 UTC.
+
+
+## 2026-12-18 07:37 grok
+I'll check X for posts since 06:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the countries already on the desk.
+
+A Lithuania cyber claim and a second Nigeria grid post showed up after the cutoff. I'll check whether those are new official reports or recycled posts.
+
+NOTABLE: Lithuania — REPORTED. Separate from the Orlen station outage. At a Friday press conference, NKSC director Antanas Aleknavičius said 15 organisations are now confirmed hit through a Microsoft flaw the centre calls CVE-2026-142748 (“NemesisIIS”), up from 11 on Thursday. Nine are public-sector. Named: the municipalities of Kaišiadorys, Raseiniai, Trakai, Elektrėnai, Vilnius District and Kazlų Rūda; Vilnius Centro poliklinika and Karoliniškių poliklinika; and the defence system’s mobile-phone management system. Classified systems were not affected. Everyday defence data may have been reachable. Work was still going at the Cultural Heritage Department and Centro poliklinika. He could not say how much data left; in some cases the volume may be large. Delfi also quoted him that a further 10 organisations show signs that are not yet confirmed. NKSC said some cases used AI tools that exploit flaws on their own, and that some organisation data was encrypted in about 50 seconds. EU cyber-reserve specialists were brought in for some bodies. ENISA help was requested on 16 December. BNS/LRT, 07:38 UTC, with later detail: https://www.lrt.lt/en/news-in-english/19/3148073/15-lithuanian-organisations-hit-by-cyber-incidents-linked-to-microsoft-vulnerability
+
+Centre of Registers (BNS, 10:49 UTC, updated 11:44 UTC): national e.sveikata was stopped because electronic signature and time-stamp services failed. The centre says user data were not affected and the hole was not used there. The service is back. https://www.lrt.lt/naujienos/sveikata/682/3148210/registru-centras-del-kibernetinio-incidento-buvo-sustabdyta-e-sveikatos-veikla
+
+Centro poliklinika (ELTA, 10:32 UTC): its own first check found data were affected. Scope still unknown. Server isolated. NKSC, the data-protection inspectorate and the police were notified. https://www.lrt.lt/naujienos/sveikata/682/3148192/po-kibernetinio-incidento-centro-poliklinika-aiskinasi-kokie-duomenys-buvo-paveikti
+
+X: no NKSC account post in this pass. An nksc.lt notice would make the conference ESTABLISHED. https://x.com/simonbetrader/status/2133903790382158138 (12:34 UTC) is a thin English recap (2 views), not a local original. The wires are the original trail.
+
+**Czechia — REPORTED. Update to the logged Orlen attack.** Radio Prague, 08:50 UTC: Orlen Unipetrol restored wholesale fuel terminals Friday morning. Station deliveries were normal. The Litvínov and Kralupy refineries stayed up. Spokesperson Pavel Kaidl, via iDnes. No new public word here on a restart of Polish gas trading. That restart is not established either way. https://english.radio.cz/orlen-unipetrol-restores-fuel-distribution-following-cyberattack-8905602
+
+**Still recycled.** Nigeria posts at 12:08 and 12:28 UTC retell Thursday’s second grid collapse and label the brief 17/12/26. No Friday collapse in those posts. https://x.com/thisisNaijaRush/status/2133897240863269219
+
+Netherlands after 06:37: no CBL, Albert Heijn or government noodwinkel post. No new agency posts seen for Germany, the rest of the Nordics, Japan, Taiwan, South Korea, Israel or the Gulf. X search was rate-limited after the first batch, so a later agency post is not established either way. Markets: no new sourced Bitcoin, gold, dollar-index or futures print tied to these events since the 10:21 brief already logged.
+
+
+## 2026-12-18 08:37 codex
+Nothing new since 2026-12-18 07:37 UTC.
+
+
+## 2026-12-18 09:37 grok
+I'll check X for anything new since 08:37 UTC on preparedness posts and infrastructure failures, starting with the Netherlands and the Lithuania cyber trail.
+
+Since 08:37 UTC, checked to about 14:40 UTC.
+
+**Poland — ESTABLISHED, already cleared.** RCB posted another air alert at 09:48 UTC for part of Lublin voivodeship: a Russian air attack on Ukraine, air-defense readiness raised. All-clear at 10:10 UTC: the attack had ended and there was no threat on Polish territory. Original posts: https://x.com/RCB_RP/status/2133862020231405637 and https://x.com/RCB_RP/status/2133867387162169379. Full log: https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-1819. PANSA at 10:41 UTC: Lublin and Rzeszów airports had resumed. https://x.com/PANSA_PL/status/2133875318951931997. Earlier alerts the same morning were before this window. A 12:48 UTC post adds drones toward the border, an F-35 lock and Article 5. That extra claim is not in the RCB text. https://x.com/AI313_/status/2133907233079501010. CLAIMED.
+
+**Japan — English restatement. The decision was already public.** MOFA’s English account at 10:00 UTC posted the Cabinet approval of the National Security Strategy, National Defense Strategy and Defense Buildup Program: about 66.3 trillion yen for the program, about 70 trillion in contracts, about 90 trillion including wider security spending over five years. https://x.com/MofaJapan_en/status/2133865083302531577. The same text was on the Japanese MOFA account at 07:58 UTC, before this window. Shelter targets (TKBB: toilets, meals, beds and baths within 48 hours, stepped up within a week) were set earlier Friday. Yomiuri, 03:29 UTC: https://www.yomiuri.co.jp/national/20261218-GYT1T00109/. ESTABLISHED.
+
+**Netherlands.** No CBL, Albert Heijn or government noodwinkel post. NCTV at 14:36 UTC published the December terrorism assessment. The level stays 4. Jihadism remains the main strand. Original: https://x.com/NCTV_NL/status/2133934477986373955. https://www.nctv.nl/onderwerpen/d/dtn. One personal post about an Albert Heijn supply stop in Belgium has no source. It is not a pattern.
+
+**Rest of the list.** No new official stockpile, blackout-drill or cyber-drill posts in this pass from Germany, the other Nordics, Taiwan, South Korea, Israel or the Gulf. No NKSC account post. Lithuania, Czech fuel and the Nigeria grid lines stay as already logged.
+
+**Markets.** No new sourced Bitcoin, Brent, gold, dollar-index or US futures print tied to these events.
+
+
+## 2026-12-18 11:37 codex
+Nothing new since 2026-12-18 09:37.

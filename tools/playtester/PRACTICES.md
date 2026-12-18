@@ -1,5 +1,26 @@
 # How real game QA works, and what our playtester does about it
 
+## Before handing a game back
+
+Run the target against the build being handed over. Open its report and check the evidence against [Jaron's eye](JARONS-EYE.md). Attach the run folder, verified issues, unresolved views and any failed steps to the handoff. Repeat after changes. The shared vision prompt applies to Cosmos, World 2 and Kingdom. Stills leave motion untested. A skipped review, an interrupted walk or a missing clip must be called out.
+
+### Kingdom
+
+From the shared repository run the live test with Playwright and ffmpeg installed.
+
+```sh
+node tools/playtester/play.mjs --target kingdom
+```
+
+For a local build, serve the game's public folder and give the tester its plain URL using `--url http://127.0.0.1:8000/`. Chromium uses a fresh touch profile. Supply `--chromium PATH` if the Chromium build selected by Playwright or the team's fallback is missing. The default walk budget is 25 minutes. `--minutes N` changes the walk deadline. `--out PATH` selects a fresh report directory. `--no-vision` is for a capture-only check and `--no-timeline` leaves shared notes alone. The existing vision pass uses `--vision-cap` for the API cost estimate and the signed-in CLI fallback has its own image limit.
+
+1. Check the seated controls, map, bag, menu and settings at 393 × 852 and 852 × 393. Confirm the action button, resting stick and edges are visible. Check rotation again at the vault, gate, farm and hedge. The map check looks for merged dark badges on the canvas. Verify the numbers by eye, especially if the style has changed.
+2. Verify the king touches Stand up, uses the on-screen stick and reaches the intended rooms, including both levels of the chamber block, the cell, kitchen stores, cottage, barn, paddock and fields. The test reads the game's position to confirm arrivals. An unexpected room or blocked waypoint needs investigation.
+3. Open the eight labelled headings per stop. Inspect openings from both sides and look at the joins where the field meets each boundary. Check the full video during transitions. The tester taps Settings to switch to first person for motion sequences and switches back before each turn. Watch the farmhand and sacks and the moving plough team. Check legs against the ground, including the difference between horses in the paddock and oxen pulling the plough.
+4. Review `REPORT.md`, `run.json`, `walk.webm`, `highlights.mp4`, `frames/` and `shots-kingdom/` under `state/playtest/<run>/`. The report lists the captured and reviewed views separately. Confirm each model flag against the original frames or the recording. A missing review is open. The phone layout uses Chromium touch emulation. iOS behaviour, physical thumb feel and sustained device speed still need device testing.
+
+To inspect a saved set again, use `node tools/playtester/review.mjs state/playtest/<run>` with the team vision CLI. This reads labelled sheets without repeating the walk.
+
 ## World 2 target
 
 Run `node tools/playtester/play.mjs --target world2 --url http://127.0.0.1:8000/world2/ --only phone --minutes 2` after serving the site repository locally. Omit `--only phone` to include desktop WASD. The World 2 report is saved under `state/playtest/` and records loading, entering, ground taps, the floating stick or keyboard, map opening, and a short walk. `--minutes` sets the exploration time budget, not a required duration: exploration stops after six gestures or when the budget runs out; fixed checks and loading can exceed the budget. It uses `dev=1` to read position, actual Playwright taps, and synthetic pointer events for held touches. It is not a real iPhone or a full world tour. World 2 needs its CDN dependencies; an explicit `--three-dir PATH` serves Three.js from a local package as an offline approximation, and the report identifies that substitution and version. `--out PATH` chooses a separate report directory. The Cosmos target remains the default.

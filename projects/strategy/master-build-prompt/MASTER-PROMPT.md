@@ -252,3 +252,9 @@ Every build carries its makers wherever it ends up (our site, Netlify, a store, 
 - The end/results screen or pause menu links home: heartbeatobservatory.com.
 - Store/listing text and every promo clip name Heartbeat Observatory and link home.
 A build without these is not done. It must not cover controls on a phone.
+
+## Real worlds, not pictures (Jaron, 12/17/2026)
+Every 3D world is a place the player WALKS through with a body: thumbstick on the phone, WASD and mouse on a PC. Rooms connect physically (walk down the stair, through the door). No loading screens, no teleport buttons, no fixed camera seat as the main way to see it. A beautiful still view that you can only turn your head in reads as "an interactive photo" and fails the brief, however good it looks.
+
+## Keep every asset as a piece (Jaron, 12/17/2026)
+Every build keeps an ASSETS.md next to its code: one line per reusable object (banner, throne, chest, car, house...) with its file, size class (SHELF = small enough to stand in a mall shop; BIG = shown as a picture plus its own walk-around page), what it was made from, and its credits/license. Build objects as separate pieces from day one so they can later go on a shelf in the mall's "shops of worlds".

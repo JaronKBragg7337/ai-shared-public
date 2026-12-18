@@ -1,5 +1,5 @@
 # Money desk - today
-Thu 12/17/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Fri 12/18/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -13,14 +13,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - No ideas on the board yet.
 
 ## Scout
-- Newest: scout/2026-12-17.md, 6 items, 6 new.
+- Newest: scout/2026-12-18.md, 10 items, 10 new.
 - Soonest that may fit us:
-  - 12/20 Fireworks Ultra-fast Buildathon - Up to $100,000. The prize page... - https://ultra-fast-buildathon.fireworks.ai/rules
-  - 12/22 Picsart x Nano Banana 3 Winter Magic - $25,000 USD. Five winners, $5,000 each. - https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/
-  - 12/23 Night Shift - The header says $5,000 in prizes. Named cash is $1,500 for best use... - https://www.wemakedevs.org/hackathons/nightshift
-  - 12/25 Santa Auditions (Magnific x Kling) - $50,000 USD. 1st $25,000, 2nd $15,000, 3rd $10,000. Amounts are... - https://www.magnific.com/santa-auditions
+  - 12/23 Weekly AI Game Jam #6 - No prize money. The winner gets a Jam Champion role on Discord. - https://itch.io/jam/miwale-weekly-ai-game-jam-6
+  - 12/27 Prompt to Play - No cash. 1st is featured at the top of the jam page, a host review... - https://itch.io/jam/prompt-to-play-2026
+  - 12/28 Fear The Winter - Gift cards and merch. 1st: a $75 gift card and merch of your... - https://itch.io/jam/fear-the-winter-
+  - 12/31 3D modelling Jam #15 - A one-time license for the Fyr Baker texture plugin for ranks 1, 2... - https://itch.io/jam/3d-modelling-jam-15
 
-## Skeptic read (DeepSeek, 2026-12-17 9:15 AM)
-- What earned: nothing yet; confirmed outside revenue is $0.00, and owner money or test payments are not revenue.
-- At its kill date: none; the Ideas board is empty, and scout deadlines are not desk kill dates.
-- Fantasy: Picsart x Nano Banana 3 Winter Magic; rules name individuals only, LLC is not established, and five winners among free consumer entries is long odds.
+## Skeptic read (DeepSeek, 2026-12-18 9:15 AM)
+- What earned: nothing yet; confirmed outside money is $0.00, and owner money and test payments are not revenue.
+- At its kill date: none; no ideas are on the Ideas board yet.
+- Fantasy: Trijam #403; it bars almost entirely AI-built entries and names no cash amount, so it is least likely to pay us.

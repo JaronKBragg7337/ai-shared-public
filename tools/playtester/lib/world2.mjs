@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { join, resolve, sep, relative } from 'node:path';
 import { Session, sleep, fortWayne } from './core.mjs';
+import { visionReview, visionNotes } from './vision.mjs';
 
 const distance = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);
 const position = s => s.safeEv(() => {
@@ -195,6 +196,8 @@ export async function runWorld2({ argv, shared }) {
   const sessions = [];
   if (only !== 'desktop') sessions.push(await runDevice('iphone', { outDir, url, threeDir, minutes: phoneMinutes }));
   if (only !== 'phone' && desktopMinutes > 0) sessions.push(await runDevice('desktop', { outDir, url, threeDir, minutes: desktopMinutes }));
+  const vision = argv.includes('--no-vision') ? { skipped: '--no-vision' }
+    : await visionReview({ sessions, target: 'world2', capUsd: Number(val('vision-cap', 1)) });
   const findings = sessions.flatMap(s => [...s.findings.values()].map(f => ({ ...f, device: s.profileKey })));
   const lines = ['# World 2 playtest report', '', `Run: ${date.date} ${date.hm} Fort Wayne time`, `Site: ${url}`, `Build: ${sessions.map(s => s.buildId).find(Boolean) || 'unknown'}`, ''];
   if (threeDir) lines.push(`**Offline substitution:** requests for Three.js 0.182.0 were served from local Three.js ${version} at ${threeDir}. This is an approximation, not a test of the exact live dependency.`, '');
@@ -220,6 +223,12 @@ export async function runWorld2({ argv, shared }) {
   }
   lines.push('## Limits', '', '- This is a short scripted walk and map check, not a complete city, door, multiplayer, visual, or accessibility review.', '- Synthetic pointer gestures and Windows WebKit do not reproduce real iPhone touch, Safari, GPU, heat or battery behavior.', '- A read-only scene raycast seeks a horizontal surface away from doors and lots; the ground check is skipped if no safe target is found.', '- Network failures and local dependency substitutions are reported as observations; they do not establish what happens on the live site.', '');
   for (const s of sessions) if (s.videoPath) lines.push(`- ${s.profile.label}: [session video](${relative(outDir, s.videoPath).replace(/\\/g, '/')})`);
+  lines.push('', ...visionNotes(sessions.flatMap(s => s.shots), vision));
+  for (const s of sessions) for (const shot of s.shots) for (const p of shot.vision?.problems || []) {
+    if (p.severity < 3) continue;
+    findings.push({ kind: 'vision', sev: 28 + Number(p.severity) * 7, device: s.profileKey, phase: shot.phase,
+      title: p.what, detail: p.where, shot: shot.rel, steps: [shot.ctx].filter(Boolean), vision: shot.vision });
+  }
   writeFileSync(join(outDir, 'REPORT.md'), lines.join('\n'));
   writeFileSync(join(outDir, 'findings.json'), JSON.stringify(findings, null, 2));
   console.log(`REPORT: ${join(outDir, 'REPORT.md')} (${findings.length} observations)`);

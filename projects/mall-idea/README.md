@@ -131,3 +131,8 @@ He told it fresh first, then went back himself to see what he'd pulled from wher
 ChatGPT's line for it (its words): "You were retaining possibilities, not necessarily implementations." and "A finished
 build gives you a product. An understood build gives you possibilities beyond that product."
 
+
+## Add 12/17/2026 (Jaron): shops of worlds
+Every game, world or episode we make that has assets gets a shop in the mall where those assets stand as real objects. People walk up to one and can download it just from seeing it. Some shops are for fun and entertainment (the cafe, a shop where you buy rides). First candidate piece: the Kingdom's two-sided swallow-tail banner (swappable design). Rule for every build from now: keep assets as separate, reusable pieces with their credits and licenses, so they can go on a shelf.
+- **Big assets (Jaron 12/17 5:56 PM):** a shop doesn't hold every asset at full size. Huge ones (a whole house someone might want for a world they made) show as a picture in the shop, plus their own page where you can walk around that one object alone and see it fully. Small ones stand on the shelf as real objects.
+- **Asset collection day:** one pass over everything already built so each asset is pulled out, named, credited and ready, so the mall build is easy later.
