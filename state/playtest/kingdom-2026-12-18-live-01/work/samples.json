@@ -1,0 +1,74 @@
+{
+  "hashes": {
+    "main.mjs": "18a1ffcef25b",
+    "world.json": "68b5117f709a"
+  },
+  "runs": [
+    {
+      "subject": "court",
+      "start": 9.222,
+      "frames": [
+        "court-0.jpg",
+        "court-1.jpg",
+        "court-2.jpg",
+        "court-3.jpg",
+        "court-4.jpg",
+        "court-5.jpg"
+      ],
+      "labels": [
+        "court +0.00s",
+        "court +0.49s",
+        "court +0.94s",
+        "court +1.42s",
+        "court +1.88s",
+        "court +2.34s"
+      ],
+      "rel": "court.jpg",
+      "position": {
+        "x": 8.844195635564571e-8,
+        "y": 7.953054156723117,
+        "h": 0.00018777262394727596,
+        "region": "hall",
+        "mode": "free",
+        "yaw": -9.765624997548628e-8,
+        "pitch": -0.13000001220703125,
+        "frames": 451,
+        "gate": 0,
+        "stick": false
+      }
+    },
+    {
+      "subject": "cook",
+      "start": 28.246,
+      "frames": [
+        "cook-0.jpg",
+        "cook-1.jpg",
+        "cook-2.jpg",
+        "cook-3.jpg",
+        "cook-4.jpg",
+        "cook-5.jpg"
+      ],
+      "labels": [
+        "cook +0.00s",
+        "cook +0.45s",
+        "cook +0.90s",
+        "cook +1.35s",
+        "cook +1.80s",
+        "cook +2.25s"
+      ],
+      "rel": "cook.jpg",
+      "position": {
+        "x": 9.58325153089274,
+        "y": 34.537140668362696,
+        "h": 2.145060012716047e-129,
+        "region": "kitchen",
+        "mode": "free",
+        "yaw": -1.5633318237304685,
+        "pitch": -0.13000001220703114,
+        "frames": 2880,
+        "gate": 0,
+        "stick": false
+      }
+    }
+  ]
+}

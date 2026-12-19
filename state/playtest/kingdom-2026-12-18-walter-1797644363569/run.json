@@ -1,0 +1,2607 @@
+{
+  "url": "http://127.0.0.1:8797/",
+  "phase": "wheat",
+  "build": "main.mjs 6c92250d8fad · world.json 59ba448cf5c2",
+  "start": 1797644364263,
+  "stops": [
+    {
+      "name": "field-gate",
+      "region": "lane",
+      "begin": 8.12,
+      "waypoints": [
+        [
+          0,
+          8
+        ],
+        [
+          -2.6,
+          9
+        ],
+        [
+          -3,
+          12
+        ],
+        [
+          -3,
+          20
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          0,
+          26.6
+        ],
+        [
+          0,
+          33.2
+        ],
+        [
+          0,
+          39.5
+        ],
+        [
+          0,
+          43.5
+        ],
+        [
+          0,
+          47.5
+        ],
+        [
+          0,
+          51.5
+        ],
+        [
+          0,
+          55.2
+        ],
+        [
+          0,
+          60
+        ],
+        [
+          0,
+          65.2
+        ]
+      ],
+      "frames": [
+        "frames/01-field-gate-000.jpg",
+        "frames/01-field-gate-045.jpg",
+        "frames/01-field-gate-090.jpg",
+        "frames/01-field-gate-135.jpg",
+        "frames/01-field-gate-180.jpg",
+        "frames/01-field-gate-225.jpg",
+        "frames/01-field-gate-270.jpg",
+        "frames/01-field-gate-315.jpg"
+      ],
+      "arrived": 33.74,
+      "pose": {
+        "x": -1.051258637207024e-7,
+        "y": 65.13205277185413,
+        "h": 1.9542017608930307e-153,
+        "region": "lane",
+        "mode": "free",
+        "yaw": -0.016923583984375185,
+        "pitch": -0.13000001220703125,
+        "frames": 5236,
+        "gate": 0.5392427310317648,
+        "stick": false
+      },
+      "turnAt": 34.99,
+      "degrees": 360,
+      "done": 41.58
+    },
+    {
+      "name": "farmyard",
+      "region": "fyard",
+      "begin": 41.58,
+      "waypoints": [
+        [
+          0,
+          71
+        ],
+        [
+          0,
+          86
+        ],
+        [
+          -0.5,
+          89
+        ],
+        [
+          -5.2,
+          89.1
+        ]
+      ],
+      "frames": [
+        "frames/02-farmyard-000.jpg",
+        "frames/02-farmyard-045.jpg",
+        "frames/02-farmyard-090.jpg",
+        "frames/02-farmyard-135.jpg",
+        "frames/02-farmyard-180.jpg",
+        "frames/02-farmyard-225.jpg",
+        "frames/02-farmyard-270.jpg",
+        "frames/02-farmyard-315.jpg"
+      ],
+      "arrived": 52.49,
+      "pose": {
+        "x": -5.139718413500039,
+        "y": 89.09793538224018,
+        "h": 1.5420787992477877e-272,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": 7.819746191406276,
+        "pitch": -0.13000001220703125,
+        "frames": 8730,
+        "gate": 0.9999999999999623,
+        "stick": false
+      },
+      "turnAt": 66.5,
+      "degrees": 360,
+      "done": 72.99
+    },
+    {
+      "name": "barn",
+      "region": "barn",
+      "begin": 72.99,
+      "waypoints": [
+        [
+          -13,
+          88.85
+        ],
+        [
+          -13,
+          86.8
+        ],
+        [
+          -13.6,
+          85.2
+        ]
+      ],
+      "frames": [
+        "frames/03-barn-000.jpg",
+        "frames/03-barn-045.jpg",
+        "frames/03-barn-090.jpg",
+        "frames/03-barn-135.jpg",
+        "frames/03-barn-180.jpg",
+        "frames/03-barn-225.jpg",
+        "frames/03-barn-270.jpg",
+        "frames/03-barn-315.jpg"
+      ],
+      "arrived": 77.98,
+      "pose": {
+        "x": -13.572414015718175,
+        "y": 85.27618382111478,
+        "h": 1e-323,
+        "region": "barn",
+        "mode": "free",
+        "yaw": 15.360551074218826,
+        "pitch": -0.13000001220703133,
+        "frames": 14041,
+        "gate": 0.9999999999999973,
+        "stick": false
+      },
+      "turnAt": 77.98,
+      "degrees": 360,
+      "done": 84.65
+    },
+    {
+      "name": "paddock",
+      "region": "fyard",
+      "begin": 84.65,
+      "waypoints": [
+        [
+          -13,
+          86.8
+        ],
+        [
+          -13,
+          88.9
+        ],
+        [
+          -12.3,
+          93.5
+        ],
+        [
+          -10.7,
+          97.3
+        ]
+      ],
+      "frames": [
+        "frames/04-paddock-000.jpg",
+        "frames/04-paddock-045.jpg",
+        "frames/04-paddock-090.jpg",
+        "frames/04-paddock-135.jpg",
+        "frames/04-paddock-180.jpg",
+        "frames/04-paddock-225.jpg",
+        "frames/04-paddock-270.jpg",
+        "frames/04-paddock-315.jpg"
+      ],
+      "arrived": 90.12,
+      "pose": {
+        "x": -10.726897884613447,
+        "y": 97.23539142705035,
+        "h": 1e-323,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": 18.455061108398393,
+        "pitch": -0.13000001220703128,
+        "frames": 16415,
+        "gate": 0.9999999999999974,
+        "stick": false
+      },
+      "turnAt": 93.93,
+      "degrees": 360,
+      "done": 100.58
+    },
+    {
+      "name": "sty",
+      "region": "fyard",
+      "begin": 100.58,
+      "waypoints": [
+        [
+          -8.6,
+          97.2
+        ],
+        [
+          -7.6,
+          95.4
+        ]
+      ],
+      "frames": [
+        "frames/05-sty-000.jpg",
+        "frames/05-sty-045.jpg",
+        "frames/05-sty-090.jpg",
+        "frames/05-sty-135.jpg",
+        "frames/05-sty-180.jpg",
+        "frames/05-sty-225.jpg",
+        "frames/05-sty-270.jpg",
+        "frames/05-sty-315.jpg"
+      ],
+      "arrived": 102.91,
+      "pose": {
+        "x": -7.633002002051229,
+        "y": 95.4548824922757,
+        "h": 5e-324,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": 22.53253903808567,
+        "pitch": -0.13000001220703125,
+        "frames": 18803,
+        "gate": 0.9999999999999984,
+        "stick": false
+      },
+      "turnAt": 106.57,
+      "degrees": 360,
+      "done": 113
+    },
+    {
+      "name": "plough",
+      "region": "fallow",
+      "begin": 113,
+      "waypoints": [
+        [
+          -8,
+          92.8
+        ],
+        [
+          -1.4,
+          92.7
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          -2.6,
+          106.4
+        ],
+        [
+          -2.6,
+          116.5
+        ]
+      ],
+      "frames": [
+        "frames/06-plough-000.jpg",
+        "frames/06-plough-045.jpg",
+        "frames/06-plough-090.jpg",
+        "frames/06-plough-135.jpg",
+        "frames/06-plough-180.jpg",
+        "frames/06-plough-225.jpg",
+        "frames/06-plough-270.jpg",
+        "frames/06-plough-315.jpg"
+      ],
+      "arrived": 126.57,
+      "pose": {
+        "x": -2.599839303216947,
+        "y": 116.44550334456379,
+        "h": 0,
+        "region": "fallow",
+        "mode": "free",
+        "yaw": 31.418874865722167,
+        "pitch": -0.1300000122070312,
+        "frames": 24177,
+        "gate": 0.9999999999999987,
+        "stick": false
+      },
+      "turnAt": 129.87,
+      "degrees": 360,
+      "done": 136.44
+    },
+    {
+      "name": "wheat",
+      "region": "roam",
+      "begin": 136.44,
+      "waypoints": [
+        [
+          0,
+          108
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          14,
+          96
+        ],
+        [
+          22,
+          90
+        ]
+      ],
+      "frames": [
+        "frames/07-wheat-000.jpg",
+        "frames/07-wheat-045.jpg",
+        "frames/07-wheat-090.jpg",
+        "frames/07-wheat-135.jpg",
+        "frames/07-wheat-180.jpg",
+        "frames/07-wheat-225.jpg",
+        "frames/07-wheat-270.jpg",
+        "frames/07-wheat-315.jpg"
+      ],
+      "arrived": 152.07,
+      "pose": {
+        "x": 21.940431692869716,
+        "y": 90.04449234683241,
+        "h": 0,
+        "region": "roam",
+        "mode": "free",
+        "yaw": 41.7699764892571,
+        "pitch": -0.13000001220703117,
+        "frames": 29698,
+        "gate": 0.9999999999999987,
+        "stick": false
+      },
+      "turnAt": 152.07,
+      "degrees": 360,
+      "done": 158.72
+    }
+  ],
+  "groups": [
+    {
+      "phase": "ui-portrait",
+      "rel": "shots-kingdom/01-ui-portrait.jpg",
+      "frames": [
+        "frames/portrait-throne-play.jpg",
+        "frames/portrait-throne-map.jpg",
+        "frames/portrait-throne-bag.jpg",
+        "frames/portrait-throne-menu.jpg",
+        "frames/portrait-throne-settings.jpg"
+      ],
+      "labels": [
+        "play",
+        "map",
+        "bag",
+        "menu",
+        "settings"
+      ],
+      "frameCount": 5,
+      "columns": 5,
+      "width": 305,
+      "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+      "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap."
+    },
+    {
+      "phase": "ui-landscape",
+      "rel": "shots-kingdom/02-ui-landscape.jpg",
+      "frames": [
+        "frames/landscape-throne-play.jpg",
+        "frames/landscape-throne-map.jpg",
+        "frames/landscape-throne-bag.jpg",
+        "frames/landscape-throne-menu.jpg",
+        "frames/landscape-throne-settings.jpg"
+      ],
+      "labels": [
+        "play",
+        "map",
+        "bag",
+        "menu",
+        "settings"
+      ],
+      "frameCount": 5,
+      "columns": 2,
+      "width": 580,
+      "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+      "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached."
+    },
+    {
+      "phase": "field-gate-portrait",
+      "rel": "shots-kingdom/03-field-gate-portrait.jpg",
+      "frames": [
+        "frames/01-field-gate-portrait.jpg"
+      ],
+      "labels": [
+        "field-gate portrait"
+      ],
+      "frameCount": 1,
+      "width": 393,
+      "columns": 1,
+      "ctx": "Portrait in play. Check line of sight and overlays."
+    },
+    {
+      "phase": "field-gate-panorama",
+      "rel": "shots-kingdom/04-field-gate-panorama.jpg",
+      "frames": [
+        "frames/01-field-gate-000.jpg",
+        "frames/01-field-gate-045.jpg",
+        "frames/01-field-gate-090.jpg",
+        "frames/01-field-gate-135.jpg",
+        "frames/01-field-gate-180.jpg",
+        "frames/01-field-gate-225.jpg",
+        "frames/01-field-gate-270.jpg",
+        "frames/01-field-gate-315.jpg"
+      ],
+      "labels": [
+        "field-gate 0 deg",
+        "field-gate 45 deg",
+        "field-gate 90 deg",
+        "field-gate 135 deg",
+        "field-gate 180 deg",
+        "field-gate 225 deg",
+        "field-gate 270 deg",
+        "field-gate 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at field-gate. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "farmyard-portrait",
+      "rel": "shots-kingdom/05-farmyard-portrait.jpg",
+      "frames": [
+        "frames/02-farmyard-portrait.jpg"
+      ],
+      "labels": [
+        "farmyard portrait"
+      ],
+      "frameCount": 1,
+      "width": 393,
+      "columns": 1,
+      "ctx": "Portrait in play. Check line of sight and overlays."
+    },
+    {
+      "phase": "motion-farmhand",
+      "rel": "shots-kingdom/06-motion-farmhand.jpg",
+      "frames": [
+        "frames/02-motion-farmhand-00.jpg",
+        "frames/02-motion-farmhand-01.jpg",
+        "frames/02-motion-farmhand-02.jpg",
+        "frames/02-motion-farmhand-03.jpg",
+        "frames/02-motion-farmhand-04.jpg",
+        "frames/02-motion-farmhand-05.jpg",
+        "frames/02-motion-farmhand-06.jpg",
+        "frames/02-motion-farmhand-07.jpg",
+        "frames/02-motion-farmhand-08.jpg"
+      ],
+      "labels": [
+        "farmhand +0s",
+        "farmhand +1.33s",
+        "farmhand +2.67s",
+        "farmhand +4s",
+        "farmhand +5.34s",
+        "farmhand +6.65s",
+        "farmhand +7.99s",
+        "farmhand +9.33s",
+        "farmhand +10.66s"
+      ],
+      "frameCount": 9,
+      "motion": true,
+      "columns": 3,
+      "width": 490,
+      "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+      "whatToLookFor": "Check farmhand for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+      "changes": [
+        {
+          "fraction": 0.018834459459459458,
+          "mean": 1.4439752252252251
+        },
+        {
+          "fraction": 0.017989864864864865,
+          "mean": 1.3768862612612613
+        },
+        {
+          "fraction": 0.024746621621621622,
+          "mean": 1.786204954954955
+        },
+        {
+          "fraction": 0.007432432432432433,
+          "mean": 0.8051238738738739
+        },
+        {
+          "fraction": 0.026858108108108108,
+          "mean": 1.8807713963963963
+        },
+        {
+          "fraction": 0.010472972972972974,
+          "mean": 0.9644144144144144
+        },
+        {
+          "fraction": 0.024662162162162164,
+          "mean": 1.7660191441441442
+        },
+        {
+          "fraction": 0.021030405405405406,
+          "mean": 1.5266328828828828
+        }
+      ]
+    },
+    {
+      "phase": "farmyard-panorama",
+      "rel": "shots-kingdom/07-farmyard-panorama.jpg",
+      "frames": [
+        "frames/02-farmyard-000.jpg",
+        "frames/02-farmyard-045.jpg",
+        "frames/02-farmyard-090.jpg",
+        "frames/02-farmyard-135.jpg",
+        "frames/02-farmyard-180.jpg",
+        "frames/02-farmyard-225.jpg",
+        "frames/02-farmyard-270.jpg",
+        "frames/02-farmyard-315.jpg"
+      ],
+      "labels": [
+        "farmyard 0 deg",
+        "farmyard 45 deg",
+        "farmyard 90 deg",
+        "farmyard 135 deg",
+        "farmyard 180 deg",
+        "farmyard 225 deg",
+        "farmyard 270 deg",
+        "farmyard 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at farmyard. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "barn-panorama",
+      "rel": "shots-kingdom/08-barn-panorama.jpg",
+      "frames": [
+        "frames/03-barn-000.jpg",
+        "frames/03-barn-045.jpg",
+        "frames/03-barn-090.jpg",
+        "frames/03-barn-135.jpg",
+        "frames/03-barn-180.jpg",
+        "frames/03-barn-225.jpg",
+        "frames/03-barn-270.jpg",
+        "frames/03-barn-315.jpg"
+      ],
+      "labels": [
+        "barn 0 deg",
+        "barn 45 deg",
+        "barn 90 deg",
+        "barn 135 deg",
+        "barn 180 deg",
+        "barn 225 deg",
+        "barn 270 deg",
+        "barn 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at barn. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "motion-horses",
+      "rel": "shots-kingdom/09-motion-horses.jpg",
+      "frames": [
+        "frames/04-motion-horses-00.jpg",
+        "frames/04-motion-horses-01.jpg",
+        "frames/04-motion-horses-02.jpg",
+        "frames/04-motion-horses-03.jpg",
+        "frames/04-motion-horses-04.jpg",
+        "frames/04-motion-horses-05.jpg"
+      ],
+      "labels": [
+        "horses +0s",
+        "horses +0.46s",
+        "horses +0.91s",
+        "horses +1.36s",
+        "horses +1.83s",
+        "horses +2.27s"
+      ],
+      "frameCount": 6,
+      "motion": true,
+      "columns": 3,
+      "width": 490,
+      "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+      "whatToLookFor": "Check horses for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+      "changes": [
+        {
+          "fraction": 0.0018581081081081082,
+          "mean": 0.7481418918918918
+        },
+        {
+          "fraction": 0.00016891891891891893,
+          "mean": 0.5507038288288288
+        },
+        {
+          "fraction": 0.00016891891891891893,
+          "mean": 0.2972972972972973
+        },
+        {
+          "fraction": 0.0002533783783783784,
+          "mean": 0.5937781531531532
+        },
+        {
+          "fraction": 0.002195945945945946,
+          "mean": 0.7530968468468469
+        }
+      ]
+    },
+    {
+      "phase": "paddock-panorama",
+      "rel": "shots-kingdom/10-paddock-panorama.jpg",
+      "frames": [
+        "frames/04-paddock-000.jpg",
+        "frames/04-paddock-045.jpg",
+        "frames/04-paddock-090.jpg",
+        "frames/04-paddock-135.jpg",
+        "frames/04-paddock-180.jpg",
+        "frames/04-paddock-225.jpg",
+        "frames/04-paddock-270.jpg",
+        "frames/04-paddock-315.jpg"
+      ],
+      "labels": [
+        "paddock 0 deg",
+        "paddock 45 deg",
+        "paddock 90 deg",
+        "paddock 135 deg",
+        "paddock 180 deg",
+        "paddock 225 deg",
+        "paddock 270 deg",
+        "paddock 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at paddock. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "motion-pigs",
+      "rel": "shots-kingdom/11-motion-pigs.jpg",
+      "frames": [
+        "frames/05-motion-pigs-00.jpg",
+        "frames/05-motion-pigs-01.jpg",
+        "frames/05-motion-pigs-02.jpg",
+        "frames/05-motion-pigs-03.jpg",
+        "frames/05-motion-pigs-04.jpg",
+        "frames/05-motion-pigs-05.jpg"
+      ],
+      "labels": [
+        "pigs +0s",
+        "pigs +0.44s",
+        "pigs +0.87s",
+        "pigs +1.31s",
+        "pigs +1.75s",
+        "pigs +2.19s"
+      ],
+      "frameCount": 6,
+      "motion": true,
+      "columns": 3,
+      "width": 490,
+      "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+      "whatToLookFor": "Check pigs for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+      "changes": [
+        {
+          "fraction": 0.003125,
+          "mean": 0.8608671171171172
+        },
+        {
+          "fraction": 0.007770270270270271,
+          "mean": 1.3748873873873875
+        },
+        {
+          "fraction": 0.01097972972972973,
+          "mean": 1.5973254504504504
+        },
+        {
+          "fraction": 0.009881756756756756,
+          "mean": 1.4828547297297296
+        },
+        {
+          "fraction": 0.010472972972972974,
+          "mean": 1.1243524774774776
+        }
+      ]
+    },
+    {
+      "phase": "sty-panorama",
+      "rel": "shots-kingdom/12-sty-panorama.jpg",
+      "frames": [
+        "frames/05-sty-000.jpg",
+        "frames/05-sty-045.jpg",
+        "frames/05-sty-090.jpg",
+        "frames/05-sty-135.jpg",
+        "frames/05-sty-180.jpg",
+        "frames/05-sty-225.jpg",
+        "frames/05-sty-270.jpg",
+        "frames/05-sty-315.jpg"
+      ],
+      "labels": [
+        "sty 0 deg",
+        "sty 45 deg",
+        "sty 90 deg",
+        "sty 135 deg",
+        "sty 180 deg",
+        "sty 225 deg",
+        "sty 270 deg",
+        "sty 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at sty. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "motion-ploughman",
+      "rel": "shots-kingdom/13-motion-ploughman.jpg",
+      "frames": [
+        "frames/06-motion-ploughman-00.jpg",
+        "frames/06-motion-ploughman-01.jpg",
+        "frames/06-motion-ploughman-02.jpg",
+        "frames/06-motion-ploughman-03.jpg",
+        "frames/06-motion-ploughman-04.jpg",
+        "frames/06-motion-ploughman-05.jpg"
+      ],
+      "labels": [
+        "ploughman +0s",
+        "ploughman +0.37s",
+        "ploughman +0.74s",
+        "ploughman +1.1s",
+        "ploughman +1.49s",
+        "ploughman +1.87s"
+      ],
+      "frameCount": 6,
+      "motion": true,
+      "columns": 3,
+      "width": 490,
+      "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+      "whatToLookFor": "Check ploughman for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+      "changes": [
+        {
+          "fraction": 0.0027871621621621623,
+          "mean": 0.4666666666666667
+        },
+        {
+          "fraction": 0.0029560810810810812,
+          "mean": 0.490259009009009
+        },
+        {
+          "fraction": 0.003462837837837838,
+          "mean": 0.5155686936936937
+        },
+        {
+          "fraction": 0.0032094594594594596,
+          "mean": 0.4929054054054054
+        },
+        {
+          "fraction": 0.003631756756756757,
+          "mean": 0.45230855855855856
+        }
+      ]
+    },
+    {
+      "phase": "plough-panorama",
+      "rel": "shots-kingdom/14-plough-panorama.jpg",
+      "frames": [
+        "frames/06-plough-000.jpg",
+        "frames/06-plough-045.jpg",
+        "frames/06-plough-090.jpg",
+        "frames/06-plough-135.jpg",
+        "frames/06-plough-180.jpg",
+        "frames/06-plough-225.jpg",
+        "frames/06-plough-270.jpg",
+        "frames/06-plough-315.jpg"
+      ],
+      "labels": [
+        "plough 0 deg",
+        "plough 45 deg",
+        "plough 90 deg",
+        "plough 135 deg",
+        "plough 180 deg",
+        "plough 225 deg",
+        "plough 270 deg",
+        "plough 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at plough. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    },
+    {
+      "phase": "wheat-panorama",
+      "rel": "shots-kingdom/15-wheat-panorama.jpg",
+      "frames": [
+        "frames/07-wheat-000.jpg",
+        "frames/07-wheat-045.jpg",
+        "frames/07-wheat-090.jpg",
+        "frames/07-wheat-135.jpg",
+        "frames/07-wheat-180.jpg",
+        "frames/07-wheat-225.jpg",
+        "frames/07-wheat-270.jpg",
+        "frames/07-wheat-315.jpg"
+      ],
+      "labels": [
+        "wheat 0 deg",
+        "wheat 45 deg",
+        "wheat 90 deg",
+        "wheat 135 deg",
+        "wheat 180 deg",
+        "wheat 225 deg",
+        "wheat 270 deg",
+        "wheat 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at wheat. Views 45 degrees apart.",
+      "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+    }
+  ],
+  "crossings": [
+    {
+      "at": 8.12,
+      "region": "hall",
+      "x": 0,
+      "y": 2.35,
+      "height": 0.7
+    },
+    {
+      "at": 19.94,
+      "region": "sdoor",
+      "x": 0,
+      "y": 28,
+      "height": 0
+    },
+    {
+      "at": 20.52,
+      "region": "yard",
+      "x": 0,
+      "y": 29.67,
+      "height": 0
+    },
+    {
+      "at": 24.78,
+      "region": "gate",
+      "x": 0,
+      "y": 41.26,
+      "height": 0
+    },
+    {
+      "at": 26.65,
+      "region": "lane",
+      "x": 0,
+      "y": 46.27,
+      "height": 0
+    },
+    {
+      "at": 42.88,
+      "region": "track",
+      "x": 0,
+      "y": 68.16,
+      "height": 0
+    },
+    {
+      "at": 51.31,
+      "region": "fyard",
+      "x": -1.79,
+      "y": 88.98,
+      "height": 0
+    },
+    {
+      "at": 75.66,
+      "region": "barnd",
+      "x": -11.9,
+      "y": 88.88,
+      "height": 0
+    },
+    {
+      "at": 77.06,
+      "region": "barn",
+      "x": -12.99,
+      "y": 87.09,
+      "height": 0
+    },
+    {
+      "at": 86.03,
+      "region": "barnd",
+      "x": -13.02,
+      "y": 87.19,
+      "height": 0
+    },
+    {
+      "at": 86.98,
+      "region": "fyard",
+      "x": -12.93,
+      "y": 89.28,
+      "height": 0
+    },
+    {
+      "at": 117.19,
+      "region": "track",
+      "x": -1.62,
+      "y": 92.7,
+      "height": 0
+    },
+    {
+      "at": 122.05,
+      "region": "fgap",
+      "x": -1.75,
+      "y": 104.26,
+      "height": 0
+    },
+    {
+      "at": 122.38,
+      "region": "headland",
+      "x": -2.11,
+      "y": 105.17,
+      "height": 0
+    },
+    {
+      "at": 123.76,
+      "region": "fallow",
+      "x": -2.58,
+      "y": 108.38,
+      "height": 0
+    },
+    {
+      "at": 138.1,
+      "region": "track",
+      "x": -1.63,
+      "y": 113.31,
+      "height": 0
+    },
+    {
+      "at": 144.04,
+      "region": "roam",
+      "x": 1.88,
+      "y": 99.53,
+      "height": 0
+    }
+  ],
+  "layout": [
+    {
+      "name": "portrait-throne-play",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-map",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Close the map"
+      ],
+      "issues": [],
+      "badges": {
+        "count": 21,
+        "detected": 19,
+        "joined": [],
+        "unknown": false
+      }
+    },
+    {
+      "name": "portrait-throne-bag",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Close"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-menu",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Heartbeat Observatory",
+        "Resume",
+        "Settings",
+        "Credits",
+        "heartbeatobservatory.com"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-settings",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Back to the menu",
+        "setVol",
+        "setSens",
+        "setInvert",
+        "setView",
+        "setQuality"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-play",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-map",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Close the map"
+      ],
+      "issues": [],
+      "badges": {
+        "count": 21,
+        "detected": 18,
+        "joined": [],
+        "unknown": false
+      }
+    },
+    {
+      "name": "landscape-throne-bag",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Close"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-menu",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Heartbeat Observatory",
+        "Resume",
+        "Settings",
+        "Credits",
+        "heartbeatobservatory.com"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-settings",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Back to the menu",
+        "setVol",
+        "setSens",
+        "setInvert",
+        "setView",
+        "setQuality"
+      ],
+      "issues": []
+    },
+    {
+      "name": "standing",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": []
+    },
+    {
+      "name": "field-gate portrait",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "field-gate landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "farmyard portrait",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "farmyard landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "barn landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "paddock landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "sty landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "plough landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    },
+    {
+      "name": "wheat landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": []
+    }
+  ],
+  "bursts": [
+    {
+      "name": "farmhand",
+      "at": 54.96,
+      "samples": [
+        {
+          "frame": 9249,
+          "time": 51.81260000002528,
+          "farmhand": [
+            -11.370940797374839,
+            84.63
+          ],
+          "ploughman": [
+            -1.8797125049587653,
+            107.19178953532793
+          ],
+          "ox": [
+            -7.742680280126645,
+            107.43477309826288
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8205127120018005,
+              -89.27363586425781
+            ],
+            [
+              -11.740941047668457,
+              0.6657325625419617,
+              -84.62999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 9528,
+          "time": 53.144300000013345,
+          "farmhand": [
+            -12.600770170883223,
+            84.79158162659502
+          ],
+          "ploughman": [
+            -2.3672576488550865,
+            106.47441868442135
+          ],
+          "ox": [
+            -8.032918588634985,
+            108.00206990769385
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.821195662021637,
+              -89.27337646484375
+            ],
+            [
+              -12.905786514282227,
+              0.6725870370864868,
+              -85.00102233886719
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 9802,
+          "time": 54.48120000004916,
+          "farmhand": [
+            -13,
+            86.03544932313973
+          ],
+          "ploughman": [
+            -3.003480894081922,
+            105.87994111041156
+          ],
+          "ox": [
+            -8.191503860200282,
+            108.62181088258203
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8204857110977173,
+              -89.27364349365234
+            ],
+            [
+              -13,
+              0.696341872215271,
+              -86.40544891357422
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 10077,
+          "time": 55.817400000037274,
+          "farmhand": [
+            -13,
+            87.41173532312749
+          ],
+          "ploughman": [
+            -3.7549245343168427,
+            105.44093589233567
+          ],
+          "ox": [
+            -8.20924794323258,
+            109.26094048831445
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8202959299087524,
+              -89.27371978759766
+            ],
+            [
+              -13,
+              0.6657090187072754,
+              -87.78173828125
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 10370,
+          "time": 57.14970000004927,
+          "farmhand": [
+            -13.32516407747239,
+            88.67118358500797
+          ],
+          "ploughman": [
+            -4.582274236049831,
+            105.17923193744416
+          ],
+          "ox": [
+            -8.08595655450357,
+            109.88642243240696
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8205417990684509,
+              -89.27362823486328
+            ],
+            [
+              -13.637646675109863,
+              0.6814478635787964,
+              -88.86930847167969
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 10658,
+          "time": 58.46750000000168,
+          "farmhand": [
+            -14.661780894334395,
+            88.78
+          ],
+          "ploughman": [
+            -5.437485378832598,
+            105.10591897027017
+          ],
+          "ox": [
+            -7.8314361739692355,
+            110.46338401775095
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8200539946556091,
+              -89.27381134033203
+            ],
+            [
+              -15.031781196594238,
+              0.694807767868042,
+              -88.77999877929688
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 10912,
+          "time": 59.8063000000136,
+          "farmhand": [
+            -16.040744894346673,
+            88.78
+          ],
+          "ploughman": [
+            -6.301419237745773,
+            105.22402708128566
+          ],
+          "ox": [
+            -7.450487363553208,
+            110.97842319093668
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8205076456069946,
+              -89.27363586425781
+            ],
+            [
+              -16.41074562072754,
+              0.6637436747550964,
+              -88.77999877929688
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 11188,
+          "time": 61.14180000001366,
+          "farmhand": [
+            -17.416309894346735,
+            88.78
+          ],
+          "ploughman": [
+            -7.115879534404984,
+            105.52940795904198
+          ],
+          "ox": [
+            -6.9663179340268355,
+            111.39550235584517
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8211957216262817,
+              -89.27337646484375
+            ],
+            [
+              -17.78631019592285,
+              0.6867974996566772,
+              -88.77999877929688
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 11462,
+          "time": 62.468300000013706,
+          "farmhand": [
+            -18.782604894346782,
+            88.78
+          ],
+          "ploughman": [
+            -7.82590060058413,
+            105.97784144438772
+          ],
+          "ox": [
+            -6.412715245649544,
+            111.69436965780918
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8204936385154724,
+              -89.27364349365234
+            ],
+            [
+              -19.152605056762695,
+              0.6895087361335754,
+              -88.77999877929688
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.20999908447266
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "seconds": 10.66,
+      "workerMetres": 8.49,
+      "sackMetres": 8.49
+    },
+    {
+      "name": "horses",
+      "at": 91.24,
+      "samples": [
+        {
+          "frame": 16617,
+          "time": 88.09830000001116,
+          "farmhand": [
+            -12.957142491388026,
+            85.85247333497192
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            113.64586397408445
+          ],
+          "ox": [
+            -4.07,
+            120.44586397408446
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8203890919685364,
+              -89.273681640625
+            ],
+            [
+              -22.899999618530273,
+              0.7203115224838257,
+              -88.19833374023438
+            ],
+            [
+              -13.068756103515625,
+              0.6959284543991089,
+              -86.20523834228516
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 16716,
+          "time": 88.5582000000469,
+          "farmhand": [
+            -13,
+            86.32177893974246
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            113.90076717380879
+          ],
+          "ox": [
+            -4.07,
+            120.7007671738088
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.820526659488678,
+              -89.27362823486328
+            ],
+            [
+              -22.899999618530273,
+              0.7201666235923767,
+              -88.19830322265625
+            ],
+            [
+              -13,
+              0.6936780214309692,
+              -86.69178009033203
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 16822,
+          "time": 89.00620000004686,
+          "farmhand": [
+            -13,
+            86.78321893974243
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            114.1494003772307
+          ],
+          "ox": [
+            -4.07,
+            120.94940037723072
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.820560872554779,
+              -89.27362060546875
+            ],
+            [
+              -22.899999618530273,
+              0.7201305031776428,
+              -88.19829559326172
+            ],
+            [
+              -13,
+              0.6822118163108826,
+              -87.1532211303711
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 16928,
+          "time": 89.45660000002297,
+          "farmhand": [
+            -13,
+            87.24713093971782
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            114.3995083840241
+          ],
+          "ox": [
+            -4.07,
+            121.19950838402411
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8204581141471863,
+              -89.2736587524414
+            ],
+            [
+              -22.899999618530273,
+              0.7202388644218445,
+              -88.19831848144531
+            ],
+            [
+              -13,
+              0.6688930988311768,
+              -87.61713409423828
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 16997,
+          "time": 89.92460000002292,
+          "farmhand": [
+            -13,
+            87.72917093971776
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            114.65945667266269
+          ],
+          "ox": [
+            -4.07,
+            121.4594566726627
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8202571868896484,
+              -89.27373504638672
+            ],
+            [
+              -22.899999618530273,
+              0.7204504609107971,
+              -88.19835662841797
+            ],
+            [
+              -13,
+              0.6635806560516357,
+              -88.09917449951172
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 17101,
+          "time": 90.37280000001098,
+          "farmhand": [
+            -13.008753405649658,
+            88.1903546365091
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            114.90843506148744
+          ],
+          "ox": [
+            -4.07,
+            121.70843506148745
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8200766444206238,
+              -89.2738037109375
+            ],
+            [
+              -22.899999618530273,
+              0.7206405997276306,
+              -88.19839477539062
+            ],
+            [
+              -13.067083358764648,
+              0.6718346476554871,
+              -88.55572509765625
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "seconds": 2.27
+    },
+    {
+      "name": "pigs",
+      "at": 104,
+      "samples": [
+        {
+          "frame": 19024,
+          "time": 100.85160000002183,
+          "farmhand": [
+            -22.308317535016563,
+            86.88
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            120.72997331305811
+          ],
+          "ox": [
+            -4.07,
+            127.52997331305812
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8211691975593567,
+              -89.27338409423828
+            ],
+            [
+              -22.899999618530273,
+              0.7194893956184387,
+              -88.19818115234375
+            ],
+            [
+              -22.67831802368164,
+              0.6959841847419739,
+              -86.87999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 19129,
+          "time": 101.28870000004558,
+          "farmhand": [
+            -22.758530535041025,
+            86.88
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            120.97280664640459
+          ],
+          "ox": [
+            -4.07,
+            127.7728066464046
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8211725354194641,
+              -89.27338409423828
+            ],
+            [
+              -22.899999618530273,
+              0.719485878944397,
+              -88.19818115234375
+            ],
+            [
+              -23.128530502319336,
+              0.6894764304161072,
+              -86.87999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 19234,
+          "time": 101.72620000004548,
+          "farmhand": [
+            -23.20915553504092,
+            86.88
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            121.21586220195985
+          ],
+          "ox": [
+            -4.07,
+            128.01586220195986
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8209896087646484,
+              -89.27345275878906
+            ],
+            [
+              -22.899999618530273,
+              0.7196786999702454,
+              -88.1982192993164
+            ],
+            [
+              -23.57915496826172,
+              0.679199755191803,
+              -86.87999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 19339,
+          "time": 102.16370000004552,
+          "farmhand": [
+            -23.659780535040966,
+            86.88
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            121.45891775751535
+          ],
+          "ox": [
+            -4.07,
+            128.25891775751535
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8206982016563416,
+              -89.27356719970703
+            ],
+            [
+              -22.899999618530273,
+              0.719985842704773,
+              -88.19827270507812
+            ],
+            [
+              -24.029781341552734,
+              0.669238269329071,
+              -86.87999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 19443,
+          "time": 102.59690000003361,
+          "farmhand": [
+            -24.1059765350287,
+            86.88
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            121.69958442417546
+          ],
+          "ox": [
+            -4.07,
+            128.49958442417545
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8204153776168823,
+              -89.27367401123047
+            ],
+            [
+              -22.899999618530273,
+              0.7202838063240051,
+              -88.19832611083984
+            ],
+            [
+              -24.475976943969727,
+              0.6638363003730774,
+              -86.87999725341797
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 19549,
+          "time": 103.03870000004552,
+          "farmhand": [
+            -24.559104311398315,
+            86.90147963035476
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            121.94502886862658
+          ],
+          "ox": [
+            -4.07,
+            128.74502886862658
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8202409744262695,
+              -89.27374267578125
+            ],
+            [
+              -22.899999618530273,
+              0.7204675674438477,
+              -88.19835662841797
+            ],
+            [
+              -24.91585922241211,
+              0.6642858982086182,
+              -86.99959564208984
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "seconds": 2.19
+    },
+    {
+      "name": "ploughman",
+      "at": 127.57,
+      "samples": [
+        {
+          "frame": 24362,
+          "time": 124.42810000001973,
+          "farmhand": [
+            -12.516985249637175,
+            85.32040510648872
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            133.8280288686109
+          ],
+          "ox": [
+            -4.07,
+            140.62802886861087
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8209795355796814,
+              -89.2734603881836
+            ],
+            [
+              -22.899999618530273,
+              0.7196893095970154,
+              -88.1982192993164
+            ],
+            [
+              -23.5,
+              0.8209795355796814,
+              -89.2734603881836
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 24425,
+          "time": 124.79999999999593,
+          "farmhand": [
+            -12.068020607245359,
+            85.21
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            134.03463997970871
+          ],
+          "ox": [
+            -4.07,
+            140.8346399797087
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8211585283279419,
+              -89.27339172363281
+            ],
+            [
+              -22.899999618530273,
+              0.7195006608963013,
+              -88.19818115234375
+            ],
+            [
+              -23.5,
+              0.8211585283279419,
+              -89.27339172363281
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 24485,
+          "time": 125.1697000000435,
+          "farmhand": [
+            -11.603983513582047,
+            85.21
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            134.24002886862417
+          ],
+          "ox": [
+            -4.07,
+            141.04002886862415
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8211954236030579,
+              -89.27337646484375
+            ],
+            [
+              -22.899999618530273,
+              0.7194617390632629,
+              -88.19817352294922
+            ],
+            [
+              -23.5,
+              0.8211954236030579,
+              -89.27337646484375
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 24541,
+          "time": 125.52970000004349,
+          "farmhand": [
+            -11.335875639762207,
+            85.21
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            134.44002886862415
+          ],
+          "ox": [
+            -4.07,
+            141.24002886862414
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8210917115211487,
+              -89.2734146118164
+            ],
+            [
+              -22.899999618530273,
+              0.7195711135864258,
+              -88.19819641113281
+            ],
+            [
+              -23.5,
+              0.8210917115211487,
+              -89.2734146118164
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 24603,
+          "time": 125.92060000001962,
+          "farmhand": [
+            -11.32,
+            85.29608656673267
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            134.65719553527754
+          ],
+          "ox": [
+            -4.07,
+            141.45719553527752
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8208667635917664,
+              -89.27349853515625
+            ],
+            [
+              -22.899999618530273,
+              0.7198081612586975,
+              -88.1982421875
+            ],
+            [
+              -23.5,
+              0.8208667635917664,
+              -89.27349853515625
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "frame": 24661,
+          "time": 126.29370000004342,
+          "farmhand": [
+            -11.32,
+            85.5582939100351
+          ],
+          "ploughman": [
+            -3.5999999999999988,
+            134.8644733130686
+          ],
+          "ox": [
+            -4.07,
+            141.66447331306858
+          ],
+          "sacks": [
+            [
+              -22.899999618530273,
+              0.8206081986427307,
+              -89.27359771728516
+            ],
+            [
+              -22.899999618530273,
+              0.7200806736946106,
+              -88.19828796386719
+            ],
+            [
+              -23.5,
+              0.8206081986427307,
+              -89.27359771728516
+            ],
+            [
+              -10.696000099182129,
+              0.22100000083446503,
+              -85.79000091552734
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "seconds": 1.87,
+      "workerMetres": 1.04,
+      "oxMetres": 1.04
+    }
+  ],
+  "findings": [],
+  "fullVideo": true,
+  "shortVideo": true,
+  "vision": {
+    "skipped": "--no-vision"
+  }
+}

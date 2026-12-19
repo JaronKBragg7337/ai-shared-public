@@ -16,7 +16,7 @@ to him - do the safe repair yourself and report. Public by default, CC0 - except
 questions. Shared links stay plain (heartbeatobservatory.com or a real page) - never ?c=2 or any tag. End every reply with ONE "Next thing" + its first step (max 2 more; full list `state/open-list.md`). Plain words, no jargon. **No human approve buttons anywhere** - AIs act inside
 hard limits built into scripts, not fear written into prompts.
 
-## Current focus (Jaron, 11/4): big build order World 2 remake -> Ashgrove + roofs -> The Cosmos; sweeps keep everything else growing
+## Current focus (Jaron, 12/18): THE KINGDOM is the front big build (projects/games/ideas/kingdom/ROADMAP.md); then World 2 remake -> Ashgrove + roofs -> The Cosmos get pieces when Jaron says or when he's quiet a long time; sweeps keep everything else growing
 Big builds go in that order (`projects/games/README.md` BUILD ORDER). TV/news keep running. Small pieces for every page live in `state/backlog.json`
 (map: `projects/strategy/SITE-BACKLOG.md`), handed out one at a time through the day; its "Paused on purpose" list (PAM, fruit fly brain, hidden pages) stays untouched.
 Default for work *you* start: keep existing things valuable (realism, fixes, finish, phone width). **Jaron's own tests and trend experiments are always

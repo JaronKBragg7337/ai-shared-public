@@ -1,0 +1,63 @@
+[
+  {
+    "phase": "ui-portrait",
+    "rel": "shots-kingdom/01-ui-portrait.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap."
+  },
+  {
+    "phase": "ui-landscape",
+    "rel": "shots-kingdom/02-ui-landscape.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached."
+  },
+  {
+    "phase": "motion-court",
+    "rel": "shots-kingdom/03-motion-court.jpg",
+    "labels": [
+      "court +0s",
+      "court +0.46s",
+      "court +0.93s",
+      "court +1.45s",
+      "court +1.92s",
+      "court +2.39s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check court for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "hall-panorama",
+    "rel": "shots-kingdom/04-hall-panorama.jpg",
+    "labels": [
+      "hall 0 deg",
+      "hall 45 deg",
+      "hall 90 deg",
+      "hall 135 deg",
+      "hall 180 deg",
+      "hall 225 deg",
+      "hall 270 deg",
+      "hall 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hall. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  }
+]

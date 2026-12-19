@@ -168,3 +168,5 @@ Kimi rating after Callisto (10/10, Sonnet review): B+ - complete, honest, well-t
 - 12/13 cost note: Claude Sonnet 5.5 full cafe game build (master prompt, one subagent run, 83 min, ~736K tokens, 231 tool uses) = about 3% of the Claude all-models week (63 -> 66%).
 
 - 12/13 Astra 6.3 'Touch' episode (Blender Cycles + generated projection art, 30 min to a 64 s draft, then the 5-hour limit): Jaron: "it seemed like it was pictures but they just were animated and could have parts that move." Third time Astra solved looks with generated pictures (GRIDSHIFT, city build, Touch): strong for still beauty, not for built worlds. Stopped at the draft; no resume.
+
+- 2026-12-19 news: Anthropic (anthropic.com, 12/18): from the next Opus model, Claude blocks help with LLM pretraining research (data, tokenizers, architectures, optimizers, scaling), falling back visibly to an earlier model; normal coding/non-LLM ML unaffected -> keep Sapling pretraining work with Kimi. Google: Gemini Helium launched (app, AI Studio/API, Antigravity). OpenAI: GPT-Live-1.2 voice/video model; Skydive on ChatGPT Windows desktop.

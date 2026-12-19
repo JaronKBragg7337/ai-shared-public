@@ -279,7 +279,16 @@ def save_manifest(m):
         tmp = MANIFEST + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(m, f, separators=(",", ":"))
-        os.replace(tmp, MANIFEST)
+        # Windows can briefly lock the target (git, antivirus, an editor). 12/18 21:38 the run
+        # crashed here with WinError 5 after all uploads succeeded, so retry before giving up.
+        for attempt in range(8):
+            try:
+                os.replace(tmp, MANIFEST)
+                return
+            except PermissionError:
+                if attempt == 7:
+                    raise
+                time.sleep(0.5 * (attempt + 1))
 
 
 # ---------- listing files ----------

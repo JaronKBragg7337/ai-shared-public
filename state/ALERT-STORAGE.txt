@@ -1,3 +1,3 @@
-SUPABASE FILE STORAGE 88.2 GB of 100 GB as of 2026-12-18 11:25.
-2026-12-18 11:25 | storage 88.2 GB of 100 GB | msi-backups 83.7GB, news-video 2.6GB, sapling-archive 1.8GB
+SUPABASE FILE STORAGE 89.3 GB of 100 GB as of 2026-12-19 12:25.
+2026-12-19 12:25 | storage 89.3 GB of 100 GB | msi-backups 84.7GB, news-video 2.6GB, sapling-archive 1.8GB
 Biggest is usually msi-backups (offsite_backup.py). Options: let retired blobs expire (30 days), trim what the backup sets include, or buy more (about $0.021 per GB-month; spend cap is ON).

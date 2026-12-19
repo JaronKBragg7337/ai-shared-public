@@ -1,0 +1,711 @@
+{
+  "url": "http://127.0.0.1:19391/",
+  "phase": "treasury-stair",
+  "build": "main.mjs 2779397160a7 · world.json 59ba448cf5c2",
+  "start": 1797606133067,
+  "stops": [
+    {
+      "name": "hall",
+      "region": "hall",
+      "begin": 8.65,
+      "waypoints": [
+        [
+          0,
+          8
+        ]
+      ],
+      "frames": [
+        "frames/01-hall-000.jpg",
+        "frames/01-hall-045.jpg",
+        "frames/01-hall-090.jpg",
+        "frames/01-hall-135.jpg",
+        "frames/01-hall-180.jpg",
+        "frames/01-hall-225.jpg",
+        "frames/01-hall-270.jpg",
+        "frames/01-hall-315.jpg"
+      ],
+      "arrived": 10.91,
+      "pose": {
+        "x": 8.991022289776775e-8,
+        "y": 7.974881969259711,
+        "h": 0.00013209131360216453,
+        "region": "hall",
+        "mode": "free",
+        "yaw": -9.765624997548628e-8,
+        "pitch": -0.13000001220703125,
+        "frames": 1086,
+        "gate": 0,
+        "stick": false
+      },
+      "turnAt": 13.83,
+      "degrees": 360,
+      "done": 20.5
+    },
+    {
+      "name": "treasury-stair",
+      "region": "stair",
+      "begin": 20.5,
+      "waypoints": [
+        [
+          -3.2,
+          13.6
+        ],
+        [
+          -4.6,
+          14
+        ],
+        [
+          -8.3,
+          14
+        ]
+      ],
+      "frames": [
+        "frames/02-treasury-stair-000.jpg",
+        "frames/02-treasury-stair-045.jpg"
+      ],
+      "arrived": 25.3,
+      "pose": {
+        "x": -8.234836370478007,
+        "y": 13.999624239672961,
+        "h": -1.3616942693501624,
+        "region": "stair",
+        "mode": "free",
+        "yaw": 7.848216381835964,
+        "pitch": -0.13000001220703122,
+        "frames": 3346,
+        "gate": 0,
+        "stick": false
+      },
+      "turnAt": 25.3
+    }
+  ],
+  "groups": [
+    {
+      "phase": "ui-portrait",
+      "rel": "shots-kingdom/01-ui-portrait.jpg",
+      "frames": [
+        "frames/portrait-throne-play.jpg",
+        "frames/portrait-throne-map.jpg",
+        "frames/portrait-throne-bag.jpg",
+        "frames/portrait-throne-menu.jpg",
+        "frames/portrait-throne-settings.jpg"
+      ],
+      "labels": [
+        "play",
+        "map",
+        "bag",
+        "menu",
+        "settings"
+      ],
+      "frameCount": 5,
+      "columns": 5,
+      "width": 305,
+      "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+      "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap."
+    },
+    {
+      "phase": "ui-landscape",
+      "rel": "shots-kingdom/02-ui-landscape.jpg",
+      "frames": [
+        "frames/landscape-throne-play.jpg",
+        "frames/landscape-throne-map.jpg",
+        "frames/landscape-throne-bag.jpg",
+        "frames/landscape-throne-menu.jpg",
+        "frames/landscape-throne-settings.jpg"
+      ],
+      "labels": [
+        "play",
+        "map",
+        "bag",
+        "menu",
+        "settings"
+      ],
+      "frameCount": 5,
+      "columns": 2,
+      "width": 580,
+      "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+      "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached."
+    },
+    {
+      "phase": "motion-court",
+      "rel": "shots-kingdom/03-motion-court.jpg",
+      "frames": [
+        "frames/01-motion-court-00.jpg",
+        "frames/01-motion-court-01.jpg",
+        "frames/01-motion-court-02.jpg",
+        "frames/01-motion-court-03.jpg",
+        "frames/01-motion-court-04.jpg",
+        "frames/01-motion-court-05.jpg"
+      ],
+      "labels": [
+        "court +0s",
+        "court +0.46s",
+        "court +0.93s",
+        "court +1.45s",
+        "court +1.92s",
+        "court +2.39s"
+      ],
+      "frameCount": 6,
+      "motion": true,
+      "columns": 3,
+      "width": 490,
+      "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+      "whatToLookFor": "Check court for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+      "changes": [
+        {
+          "fraction": 0.002364864864864865,
+          "mean": 0.8491272522522523
+        },
+        {
+          "fraction": 0.0016047297297297298,
+          "mean": 0.808445945945946
+        },
+        {
+          "fraction": 0.0013513513513513514,
+          "mean": 0.8032939189189189
+        },
+        {
+          "fraction": 0.001266891891891892,
+          "mean": 0.764893018018018
+        },
+        {
+          "fraction": 0.0011824324324324325,
+          "mean": 0.780884009009009
+        }
+      ]
+    },
+    {
+      "phase": "hall-panorama",
+      "rel": "shots-kingdom/04-hall-panorama.jpg",
+      "frames": [
+        "frames/01-hall-000.jpg",
+        "frames/01-hall-045.jpg",
+        "frames/01-hall-090.jpg",
+        "frames/01-hall-135.jpg",
+        "frames/01-hall-180.jpg",
+        "frames/01-hall-225.jpg",
+        "frames/01-hall-270.jpg",
+        "frames/01-hall-315.jpg"
+      ],
+      "labels": [
+        "hall 0 deg",
+        "hall 45 deg",
+        "hall 90 deg",
+        "hall 135 deg",
+        "hall 180 deg",
+        "hall 225 deg",
+        "hall 270 deg",
+        "hall 315 deg"
+      ],
+      "frameCount": 8,
+      "columns": 2,
+      "width": 545,
+      "ctx": "One slow turn at hall. Views 45 degrees apart.",
+      "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+    }
+  ],
+  "crossings": [
+    {
+      "at": 8.66,
+      "region": "hall",
+      "x": 0,
+      "y": 2.35,
+      "height": 0.7
+    },
+    {
+      "at": 24.33,
+      "region": "stair",
+      "x": -5.52,
+      "y": 13.98,
+      "height": 0
+    }
+  ],
+  "layout": [
+    {
+      "name": "portrait-throne-play",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": [
+        "stick extends outside the viewport"
+      ]
+    },
+    {
+      "name": "portrait-throne-map",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Close the map"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-bag",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Close"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-menu",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Heartbeat Observatory",
+        "Resume",
+        "Settings",
+        "Credits",
+        "heartbeatobservatory.com"
+      ],
+      "issues": []
+    },
+    {
+      "name": "portrait-throne-settings",
+      "width": 393,
+      "height": 852,
+      "items": [
+        "Back to the menu",
+        "setVol",
+        "setSens",
+        "setInvert",
+        "setView",
+        "setQuality"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-play",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": [
+        "stick extends outside the viewport"
+      ]
+    },
+    {
+      "name": "landscape-throne-map",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Close the map"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-bag",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Close"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-menu",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Heartbeat Observatory",
+        "Resume",
+        "Settings",
+        "Credits",
+        "heartbeatobservatory.com"
+      ],
+      "issues": []
+    },
+    {
+      "name": "landscape-throne-settings",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "Back to the menu",
+        "setVol",
+        "setSens",
+        "setInvert",
+        "setView",
+        "setQuality"
+      ],
+      "issues": []
+    },
+    {
+      "name": "standing",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "actBtn",
+        "stick",
+        "hintWalk"
+      ],
+      "issues": [
+        "stick extends outside the viewport"
+      ]
+    },
+    {
+      "name": "hall landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": [
+        "stick extends outside the viewport"
+      ]
+    },
+    {
+      "name": "treasury-stair landscape",
+      "width": 852,
+      "height": 393,
+      "items": [
+        "menuBtn",
+        "KINGDOMworking name · A Hear",
+        "purse",
+        "mapBtn",
+        "bagBtn",
+        "stick"
+      ],
+      "issues": [
+        "stick extends outside the viewport"
+      ]
+    }
+  ],
+  "bursts": [
+    {
+      "name": "court",
+      "at": 11.39,
+      "samples": [
+        {
+          "frame": 1127,
+          "time": 7.631399999976159,
+          "farmhand": [
+            -6.31652039042136,
+            91.1065040975008
+          ],
+          "ploughman": [
+            -5.25,
+            126.30433524196349
+          ],
+          "ox": [
+            -5.72,
+            120.46433524196348
+          ],
+          "sacks": [
+            [
+              -6.660762786865234,
+              0.949999988079071,
+              -91.21184539794922
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        },
+        {
+          "frame": 1178,
+          "time": 8.09260000002384,
+          "farmhand": [
+            -6.691381142286995,
+            91.22121720548115
+          ],
+          "ploughman": [
+            -5.25,
+            126.03083155971106
+          ],
+          "ox": [
+            -5.72,
+            120.19083155971106
+          ],
+          "sacks": [
+            [
+              -7.035623550415039,
+              0.949999988079071,
+              -91.3265609741211
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        },
+        {
+          "frame": 1224,
+          "time": 8.557600000023836,
+          "farmhand": [
+            -7.069330512624155,
+            91.33687547782576
+          ],
+          "ploughman": [
+            -5.25,
+            125.74555009655698
+          ],
+          "ox": [
+            -5.72,
+            119.90555009655698
+          ],
+          "sacks": [
+            [
+              -7.413572788238525,
+              0.949999988079071,
+              -91.44222259521484
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        },
+        {
+          "frame": 1277,
+          "time": 9.081600000023833,
+          "farmhand": [
+            -7.495234749305167,
+            91.46720867074745
+          ],
+          "ploughman": [
+            -5.25,
+            125.42130042051305
+          ],
+          "ox": [
+            -5.72,
+            119.58130042051305
+          ],
+          "sacks": [
+            [
+              -7.839477062225342,
+              0.949999988079071,
+              -91.57255554199219
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        },
+        {
+          "frame": 1329,
+          "time": 9.546699999988062,
+          "farmhand": [
+            -7.684778390505435,
+            91.525211916144
+          ],
+          "ploughman": [
+            -5.25,
+            125.13920582974097
+          ],
+          "ox": [
+            -5.72,
+            119.29920582974097
+          ],
+          "sacks": [
+            [
+              -8.042682647705078,
+              0.8702970743179321,
+              -91.48641967773438
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        },
+        {
+          "frame": 1383,
+          "time": 10.01769999998806,
+          "farmhand": [
+            -7.684778390505435,
+            91.525211916144
+          ],
+          "ploughman": [
+            -5.25,
+            124.86584625834959
+          ],
+          "ox": [
+            -5.72,
+            119.02584625834959
+          ],
+          "sacks": [
+            [
+              -8.884509086608887,
+              0.7900000214576721,
+              -91.41984558105469
+            ],
+            [
+              -3.369999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -2.869999885559082,
+              0.003000000026077032,
+              -90.3499984741211
+            ],
+            [
+              -3.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -3.1700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ],
+            [
+              -2.6700000762939453,
+              0.003000000026077032,
+              -90.8499984741211
+            ]
+          ]
+        }
+      ],
+      "seconds": 2.39
+    }
+  ],
+  "findings": [
+    "portrait-throne-play — stick extends outside the viewport",
+    "landscape-throne-play — stick extends outside the viewport",
+    "standing — stick extends outside the viewport",
+    "hall landscape — stick extends outside the viewport",
+    "treasury-stair landscape — stick extends outside the viewport"
+  ],
+  "failure": "Walk budget exhausted during treasury-stair",
+  "fullVideo": true,
+  "shortVideo": true,
+  "vision": {
+    "skipped": "--no-vision"
+  }
+}

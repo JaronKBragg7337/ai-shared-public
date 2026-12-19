@@ -258,3 +258,6 @@ Every 3D world is a place the player WALKS through with a body: thumbstick on th
 
 ## Keep every asset as a piece (Jaron, 12/17/2026)
 Every build keeps an ASSETS.md next to its code: one line per reusable object (banner, throne, chest, car, house...) with its file, size class (SHELF = small enough to stand in a mall shop; BIG = shown as a picture plus its own walk-around page), what it was made from, and its credits/license. Build objects as separate pieces from day one so they can later go on a shelf in the mall's "shops of worlds".
+
+## Full research, smallest connected build (Jaron, 12/18/2026, P-0226)
+Research the full real-world complexity first. Then build the smallest version that keeps the important connections, and expand only where it makes the experience better. For any process or economy: 3-5 meaningful steps per chain; every step needs something from somewhere and can't happen unless the step before it did; every completed job changes something in the world (nobody 'acting busy'); one worker can do several related tasks; shared systems (transport, storage, workers, repairs, consumption) are built once and used by everything; reserves let a disruption play out without instant collapse; a detail gets its own simulation only when it makes meaningful gameplay.

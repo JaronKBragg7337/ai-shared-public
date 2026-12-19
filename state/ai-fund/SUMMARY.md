@@ -1,4 +1,4 @@
-# AI Fund Desk - paper only (updated 2026-12-18T17:17:01+00:00)
+# AI Fund Desk - paper only (updated 2026-12-19T17:17:01+00:00)
 
 No real money. No orders. Paper books on free data; dashboard: heartbeatobservatory.com/admin/fund/ (admins only).
 Forward paper book started from the 2026-11-13 close with $100,000; nothing filled before the build.
@@ -8,22 +8,22 @@ Late payouts are shown on the day they were earned; saved books are unchanged.
 
 | Book | Value now | Return (closes) | Max drawdown |
 |---|---|---|---|
-| AI fund | $97,907 | -2.14% | -4.2% |
-| Frozen twin (no tuning) | $97,907 | -2.14% | -4.2% |
-| SPY buy-and-hold | $97,006 | -4.12% | -8.2% |
-| 60/40: 60% SPY, 40% AGG, rebalanced monthly | $98,468 | -2.08% | -4.4% |
-| Cash / T-bills (BIL) | $100,313 | +0.27% | -0.0% |
-| BTC buy-and-hold | $68,848 | -31.93% | -34.6% |
+| AI fund | $97,842 | -2.16% | -4.2% |
+| Frozen twin (no tuning) | $97,842 | -2.16% | -4.2% |
+| SPY buy-and-hold | $96,981 | -3.02% | -8.2% |
+| 60/40: 60% SPY, 40% AGG, rebalanced monthly | $98,468 | -1.53% | -4.4% |
+| Cash / T-bills (BIL) | $100,307 | +0.31% | -0.0% |
+| BTC buy-and-hold | $71,508 | -30.52% | -34.6% |
 
 ## Sleeves
 | Sleeve | Weight | Status | Value now | Trades | Win rate | Verdict |
 |---|---|---|---|---|---|---|
-| trend | 25% | active | $23,945 | 2 | 50% | unproven (23 of 126 trading days) |
-| volcore | 20% | active | $19,719 | 5 | 20% | unproven (23 of 126 trading days) |
-| quality | 15% | active | $14,584 | 0 | - | unproven (23 of 126 trading days) |
-| macro | 15% | active | $14,833 | 1 | 100% | unproven (23 of 126 trading days) |
-| dipbuy | 10% | active | $9,861 | 1 | 0% | unproven (23 of 126 trading days) |
-| crypto | 10% | active | $9,861 | 0 | - | unproven (23 of 126 trading days) |
+| trend | 25% | active | $23,921 | 2 | 50% | unproven (24 of 126 trading days) |
+| volcore | 20% | active | $19,722 | 5 | 20% | unproven (24 of 126 trading days) |
+| quality | 15% | active | $14,541 | 0 | - | unproven (24 of 126 trading days) |
+| macro | 15% | active | $14,833 | 1 | 100% | unproven (24 of 126 trading days) |
+| dipbuy | 10% | active | $9,860 | 1 | 0% | unproven (24 of 126 trading days) |
+| crypto | 10% | active | $9,861 | 0 | - | unproven (24 of 126 trading days) |
 
 ## Backtest since 2025-01-02 (label: not evidence)
 BACKTEST - same engine and costs, but the rules were picked by AIs who already know this history. Not evidence; only the forward paper book counts.
@@ -41,8 +41,9 @@ BACKTEST - same engine and costs, but the rules were picked by AIs who already k
 At +6.8%/yr (backtest - the live book is too young to annualize), $100,000 makes about $565/month. Covering $275-305/month would take about $48,600-53,900, with drawdowns like -7%. Planning at the team's honest 5-7%/yr instead: $49,700-69,600. T-bills alone: about $93,300 with almost no drawdown. At 3x trading costs the fund's return is +4.9%/yr.
 
 ## Other paper books (comparison rows)
-- News paper book (local model reads headlines): $+385.51 57 settled so far; updated 2026-12-18 09:05
+- News paper book (local model reads headlines): $+282.11 60 settled so far; updated 2026-12-19 09:05
 - Crypto twins up/down paper (Darios, Satya, Jarons Twin): $+73.06 237 settled calls; last update 2026-11-24 17:54 UTC (paper only)
 
 ## Data checks
-- all clear
+- BTC-USD: Coinbase daily candles unavailable - the crypto day-end waits (books from Yahoo 24h after the day ends)
+- BTC-USD: 2026-12-18 waits for a final close

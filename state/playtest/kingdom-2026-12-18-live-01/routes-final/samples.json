@@ -1,0 +1,80 @@
+{
+  "hashes": {
+    "main.mjs": "18a1ffcef25b",
+    "world.json": "68b5117f709a"
+  },
+  "runs": [
+    {
+      "subject": "goodwife",
+      "start": 31.529,
+      "frames": [
+        "goodwife-0.jpg",
+        "goodwife-1.jpg",
+        "goodwife-2.jpg",
+        "goodwife-3.jpg",
+        "goodwife-4.jpg",
+        "goodwife-5.jpg"
+      ],
+      "labels": [
+        "goodwife +0.00s",
+        "goodwife +0.46s",
+        "goodwife +0.91s",
+        "goodwife +1.37s",
+        "goodwife +1.81s",
+        "goodwife +2.25s"
+      ],
+      "rel": "goodwife.jpg",
+      "position": {
+        "x": -4.578177338105972,
+        "y": 55.19847369082455,
+        "h": 0.011966681592113391,
+        "region": "cot",
+        "mode": "free",
+        "yaw": 1.5495492797851562,
+        "pitch": -0.13000001220703125,
+        "frames": 4119,
+        "gate": 0,
+        "stick": false
+      }
+    },
+    {
+      "subject": "farmhand",
+      "start": 53.194,
+      "frames": [
+        "farmhand-0.jpg",
+        "farmhand-1.jpg",
+        "farmhand-2.jpg",
+        "farmhand-3.jpg",
+        "farmhand-4.jpg",
+        "farmhand-5.jpg",
+        "farmhand-6.jpg",
+        "farmhand-7.jpg",
+        "farmhand-8.jpg"
+      ],
+      "labels": [
+        "farmhand +0.00s",
+        "farmhand +1.33s",
+        "farmhand +2.66s",
+        "farmhand +4.01s",
+        "farmhand +5.35s",
+        "farmhand +6.69s",
+        "farmhand +8.02s",
+        "farmhand +9.35s",
+        "farmhand +10.67s"
+      ],
+      "rel": "farmhand.jpg",
+      "position": {
+        "x": -5.131298168187494,
+        "y": 89.09759874172863,
+        "h": 7.97327737190067e-105,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": 7.819042712402342,
+        "pitch": -0.1300000122070314,
+        "frames": 8343,
+        "gate": 0.9999999922983585,
+        "stick": false
+      }
+    }
+  ]
+}

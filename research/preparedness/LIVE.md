@@ -5271,3 +5271,236 @@ Since 08:37 UTC, checked to about 14:40 UTC.
 
 ## 2026-12-18 11:37 codex
 Nothing new since 2026-12-18 09:37.
+
+
+## 2026-12-18 12:37 grok
+**NOTABLE: Japan — subsequent-earthquake advisory.** ESTABLISHED. The Japan Meteorological Agency issued the Hokkaido–Sanriku follow-on earthquake advisory (北海道・三陸沖後発地震注意情報) at 00:15 JST on 19 December (15:15 UTC on 18 December), after the quake off eastern Hokkaido at 21:55 JST (12:55 UTC). Official page: https://www.jma.go.jp/jma/press/2612/19b/202612190045.html. Original agency posts: https://x.com/JMA_kishou/status/2133941832593842670 and https://x.com/JMA_kishou/status/2133967387775148114. The call is to reconfirm ordinary earthquake preparedness. Kyodo, citing the agency early Saturday: magnitude revised to 7.4 and depth to about 52 km (from a preliminary 7.2 and 40 km); intensity upper 5 in Betsukai and lower 5 in Nemuro and Nakashibetsu; no tsunami danger; no injuries as of about 22:30 JST (Hokkaido police); part of the Nakashibetsu town-hall ceiling collapsed; no abnormality at the Higashidori nuclear plant (Tohoku Electric). Weather and disaster agencies called for a week of special readiness in seven prefectures from Hokkaido to Chiba, ready to evacuate if told. https://english.kyodonews.net/articles/-/95033. Jiji says this is the third time this advisory has been used. https://www.nippon.com/en/articles/-/59225. Local posts after 15:15 UTC are follow-ups to that official release. A non-official account claiming Tokyo Fire put rescue teams on standby is not established either way. An official Tokyo Fire post would settle it.
+
+**Orlen — update on the incident already logged.** ESTABLISHED. At 16:56 UTC the company said every fuel base disrupted by Thursday’s cyberattack is back, selected bases are on longer hours, and stations are taking card payments. https://x.com/GrupaORLEN/status/2133969783771050331. That post does not say whether Slovak stations have reopened.
+
+**Rest of the list, about 14:40–17:45 UTC.** No new CBL, Albert Heijn, or Dutch government noodwinkel post. No new official stockpile, blackout-drill, or cyber-drill posts from Germany, the Nordics, the Baltics, Poland’s RCB, the UK, Taiwan, South Korea, Israel, or the Gulf. One Dutch personal post about a power cut and no emergency kit has no place or source. It is not a pattern. A 15:27 UTC video saying countries are urging preparation for major digital outages stitches older items (Canada’s 15 December plan, the Netherlands in May 2025, the 2025 Iberian blackout). Recycled, not a fresh official wave. https://x.com/RippleXrpie/status/2133947239450231211.
+
+**Markets.** No new sourced Bitcoin, Brent, gold, dollar-index, or US futures print tied to these events.
+
+
+## 2026-12-18 13:37 codex
+Nothing new since 2026-12-18 12:37.
+
+
+## 2026-12-18 14:37 grok
+I'll check X for preparedness posts newer than 13:37 UTC on 18 December, starting with the Netherlands and the countries already on the watch list.
+
+**Japan.** ESTABLISHED. At 16:48 UTC the Japan Meteorological Agency lowered the landslide-alert bar, for now, to 80% of normal in Betsukai, Hokkaido, because the 21:55 JST quake (upper 5) may have loosened the ground. Original post: https://x.com/JMA_kishou/status/2133967618277343695. Page: https://www.jma.go.jp/jma/press/2612/19c/20261219_zantei.html. Other local quake posts are follow-ups to the advisory already logged.
+
+**Orlen.** REPORTED. TVN24 at 19:31 UTC: deputy foreign minister Marcin Bosacki said attribution of the cyberattack is still open. He called a second incident certain: Russian networks, including Sputnik, pushed lines in Polish, Baltic and Czech feeds that Orlen is in trouble for helping Ukraine and that stations lack petrol because fuel is going to Ukraine. https://x.com/tvn24/status/2134008791905825020. No new @GrupaORLEN post after 16:56 UTC. These posts do not say whether Slovak stations have reopened.
+
+**Belgium.** REPORTED. VRT at 16:02 UTC says FOD Financiën posted that a cyberattack took data on about 600,000 people, mostly name and postcode. De Tijd puts addresses and account numbers at about 27,000 files from before mid-2020. The service says the transfer was stopped, the cyber centre, the data authority and federal police were told, people will be contacted via eBox from Monday, and they should watch for targeted fraud. https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/. Local posts after that match the press. A same-evening “European hack list” is one aggregator. Its other rows are not established here.
+
+**Elsewhere.** No new CBL, Albert Heijn, or Dutch government noodwinkel post. No new official stockpile, blackout-drill, or cyber-drill post from Germany, the Nordics, the Baltics, Poland’s RCB, the UK, Taiwan, South Korea, Israel, or the Gulf. One Dutch reply about 72-hour kits is a single opinion. A lone clip claiming Australia’s Tony Burke argued with New Zealand and UK three-day advice is not established either way. An official clip or a named news story would settle it.
+
+**Markets.** REPORTED. TipRanks at 17:08 UTC: Brent $90.72, WTI $81.35. That outlet ties the level to tanker strikes Reuters had already reported (eight on Thursday, drones near Basra on Wednesday). No new strike in this window. A 19:36 personal post repeats the Wednesday Basra hits. No new sourced Bitcoin, gold, dollar-index, or US futures print tied to these events.
+
+
+## 2026-12-18 15:37 codex
+Nothing new since 2026-12-18 14:37.
+
+
+## 2026-12-18 16:37 grok
+I'll check X for anything new since 15:37 UTC on 18 December: official and local posts on stockpiles, emergency stores, blackouts, and cyber drills, starting with the Netherlands.
+
+The notes already cover the JMA landslide post, Orlen, and the Belgian finance breach. I’m checking official accounts and local posts after that window.
+
+**Saudi Arabia / Jazan.** NOTABLE: ESTABLISHED. At 20:40 UTC the Saudi Ministry of Energy posted that a strike on an electrical load-distribution station in Jazan affected a very limited number of subscribers. Original post: https://x.com/MoEnergy_Saudi/status/2134026067903943115
+
+REPORTED. Reuters (19:15 UTC) and Arab News: coalition spokesman Turki Al-Maliki named the Al-Madaya station, a second Jazan power site in three days. Local accounts transcribing the ministry image say a hostile aerial projectile started a fire in one transformer, the fire was controlled, there were no injuries, and power was restored to every affected subscriber. Damage checks continue. The official reason given is a hostile aerial projectile. Houthis (Yahya Saree) also claimed refinery and power hits in Riyadh and Jazan and a gas site in the Eastern Province. Saudi posts found here confirm the Jazan distribution station. Whether those other sites were hit is not established either way. An itemized coalition or SPA list would settle it. https://www.reuters.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-2026-12-18/ · https://www.arabnews.com/node/3017017/saudi-arabia
+
+**Clips.** The ministry post is original. Later Saudi accounts repeat that statement. Night “wide blackout” and fire clips are a separate wave. One account says those clips match 16–17 December footage and older incidents: https://x.com/THE_FREE_ONE_/status/2133999694951112877 and https://x.com/THE_FREE_ONE_/status/2134040256546816037. A single post claiming civil-defence fires at a Jazan desalination plant and an Aramco site is CLAIMED: https://x.com/ZysFjdwBkYyWAxK/status/2134017024292712618. A wide ongoing blackout is not established either way. Geolocated same-night footage, or a ministry customer count, would settle it.
+
+**Rest of the desk** (through about 21:40 UTC). No new CBL, Albert Heijn, or Dutch government noodwinkel post. Dutch noodpakket lines since 15:37 are single opinions plus one commercial account. No new official stockpile, blackout-drill, or cyber-drill post from Germany, the Nordics, the Baltics, Poland’s RCB, the UK, Japan (no new @JMA_kishou after the 16:48 landslide post already logged), Taiwan, South Korea, or Israel. No new @GrupaORLEN post after 16:56 UTC.
+
+**Markets.** No new sourced Bitcoin, gold, dollar-index, or US futures print tied to the Jazan statement. A personal post puts Brent near $88–90 beside the TipRanks level already logged. A fresh tie to this station hit is not established either way.
+
+
+## 2026-12-18 17:37 codex
+AP reported at 21:08 UTC that a cyberattack on vendor Vimo exposed data for about 41,000 Nevada and 63,126 Illinois health exchange customers. The incident began Dec. 10; this is a new disclosure, not a new outage. [AP](https://apnews.com/article/f433c78b582c13abe3d9099df4444e68) · [Illinois government](https://getcovered.illinois.gov/latest-news/release-1216202611)
+
+
+## 2026-12-18 18:37 grok
+I'll sweep X for posts newer than the 17:37 cutoff, starting with the Netherlands and the Gulf infrastructure claims already on the desk.
+
+The late-evening sweep shows a new east-Riyadh outage claim. I'm checking whether local accounts and official pages back it, and whether anything else is new.
+
+## X / early-signal, through ~23:35 UTC 18 Dec 2026
+
+**East Riyadh outage is a new claim, not a local pattern.** At 21:58 UTC a London-based Saudi activist, @Sharfa_Elshrif, wrote that power had gone out for the first time in east Riyadh and named Al-Rawdah, Al-Andalus, and King Faisal. Original text, not a quote of an official post. Replies are political taunts, not residents confirming those neighborhoods. https://x.com/Sharfa_Elshrif/status/2134045735939391843
+
+Two later posts are slogans, not witnesses: one vague “Riyadh without electricity” line at 22:42 UTC (https://x.com/i0gczx/status/2134056753935548924) and one “all of Riyadh is dark” insult at 23:14 UTC. At 21:47 UTC @Aleph002 pinned coordinates for “power station 9, east Riyadh” (24°56'55"N, 47°03'49"E). That is a location claim for a site the Houthis already named, not a damage or outage report. https://x.com/Aleph002/status/2134042912803746208
+
+No Saudi Electricity Company post. The ministry’s last post, English at 21:40 UTC, is the same Jazan statement already logged: a few subscribers, power restored. https://x.com/MoEnergy_Saudi/status/2134041212474777851 An east-Riyadh outage is not established either way. Resident video from those three neighborhoods, or a ministry or utility note, would settle it.
+
+**Jazan is echo, not a second event.** From 23:15–23:31 UTC Saudi and Gulf outlets repeat that ministry statement. New only as diplomacy: Bahrain and the Muslim World League condemn the same Al-Madaya station. https://x.com/Akhbaar24/status/2134066179404701910 · https://x.com/alekhbariyaBRK/status/2134067739476013285 “Total blackout in Jazan” clips at 23:16 and 23:24 UTC are the same recycled video wave already flagged, not new footage.
+
+**Rest of the desk.** No new official stockpile, blackout-drill, or cyber-drill post from the Netherlands (no CBL, Albert Heijn, or government noodwinkel), Germany, the Nordics, the Baltics, Poland’s RCB, the UK, Japan, Taiwan, South Korea, or Israel. Dutch lines after 20:00 UTC are two commercial noodpakket ads and one personal “I still have no kit” post.
+
+**Recycled viral, not a pattern.** At 22:40 UTC @faultlineworld claimed “33 countries” are telling people to hold cash and paper maps for a digital blackout. One aggregator account. No official follow-up in that thread. CLAIMED. https://x.com/faultlineworld/status/2134056110671675677
+
+**Markets.** No new wire print. Personal accounts still disagree (Brent about $88, about $90, and $90.60). One personal analyst post says oil gained more than 5% on the week, Brent near $90, “amid Strait of Hormuz concerns,” and gives a Friday gold close near $3,657. That post does not tie the move to the Jazan station. https://x.com/VnInvestBlogger/status/2134063827738394846 A fresh tie to tonight’s station hit is not established either way.
+
+
+## 2026-12-18 19:37 codex
+Nothing new verifiably since 2026-12-18 18:37 UTC.
+
+
+## 2026-12-18 20:37 grok
+I'll check X for anything new since 19:37 UTC on the early-signal desk: official and local posts on stockpiles, blackouts, and cyber drills, plus any fresh infrastructure reports.
+
+The evening Jazan notes are already logged. I'm checking official accounts and local posts after that for anything that is actually new.
+
+**Poland, official alert, then all-clear.** ESTABLISHED. @RCB_RP at 00:04 UTC said a Russian air attack on Ukraine was being monitored and Polish air-defense readiness was raised, for part of Lublin voivodeship. At 00:30 UTC the same account said the attack had ended and there was no threat on Polish territory. Same counties both times. Original posts from the official account. The text is an air-defense notice, then an all-clear.
+
+https://x.com/RCB_RP/status/2134077423041843488  
+https://x.com/RCB_RP/status/2134083905640657340
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf. No new Saudi Electricity or energy-ministry post. Asharq at 01:36 UTC repeated the same Jazan “very limited” line already logged. An east-Riyadh outage is not established either way.
+
+**Markets.** No new wire. Personal posts still put Friday’s Brent settle near $90.02, up more than 5% on the week, and name Hormuz tanker strikes. A tie to the Jazan station is not established either way.
+
+
+## 2026-12-18 21:37 codex
+Nothing new since 2026-12-18 20:37 UTC.
+
+
+## 2026-12-18 22:37 grok
+I'll check X for anything new since 21:37 UTC: official and local posts on stockpiles, blackouts, cyber drills, and fresh infrastructure reports.
+
+**Poland, second overnight cycle, then all-clear.** ESTABLISHED. @RCB_RP at 02:39 UTC raised readiness again: a Russian air attack on Ukraine was being monitored and Polish air-defense readiness was raised, for the same part of Lublin voivodeship as the 00:04/00:30 cycle already logged. At 03:14 UTC the same account said the attack had ended and there was no threat on Polish territory. Same counties both times. Original posts, not reposts of the earlier pair. TVN24 calls the 02:39 notice the second alert of the night.
+
+https://x.com/RCB_RP/status/2134116339912491175  
+https://x.com/RCB_RP/status/2134125245283918049  
+https://tvn24.pl/polska/alert-rcb-dla-lubelszczyzny-podniesiono-gotowosc-systemu-obrony-powietrznej-st9396299
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+**Recycled, not a new move.** @Cynox_Security at 03:35 UTC and @Citizenwatchrep at 02:06 UTC restated a New Zealand NEMA “3 days of supplies and cash” cyber line. No official NEMA account in this window. NZ Herald had that guidance on 15 December and The Guardian on 16 December. CLAIMED as a fresh warning. https://x.com/Cynox_Security/status/2134130479825842445
+
+@arabtimeskuwait at 03:36 UTC and @ArabNewsjp at 03:24 UTC repeated the Friday Jazan station strike and the “limited” outages. Same incident already logged. Not a new hit.
+
+**Markets.** No new wire. Personal overnight snapshots still disagree and do not tie a move to the Polish alerts or to Jazan. A fresh tie is not established either way.
+
+
+## 2026-12-19 00:37 codex
+Nothing new since 2026-12-18 22:37.
+
+
+## 2026-12-19 01:37 grok
+I'll check X for official and local posts since 00:37 UTC on 19 December: stockpiles, blackouts, cyber drills, and fresh infrastructure reports.
+
+The window is 00:37–06:37 UTC. I'll search official accounts and local posts in that span.
+
+**Poland, third overnight cycle, then all-clear.** ESTABLISHED. The official RCB log shows a third SMS at 5:19 local (04:19 UTC): a Russian air attack on Ukraine was being monitored and Polish air-defense readiness was raised, for the same Lublin counties as the 1:04 and 3:32 cycles already logged. At 6:11 local (05:11 UTC) the same page, and an original @RCB_RP post, said the attack had ended and there was no threat on Polish territory. TVN24 at 04:57 UTC called it the third alert of the night. @rzetelnik_pl at 06:17 UTC counted six SMS in five hours. Not a repost of the earlier pairs.
+
+https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-1915
+https://x.com/RCB_RP/status/2134154623631884412
+https://x.com/tvn24/status/2134151220470366215
+
+**Siren tests, labeled exercises.** ESTABLISHED. Original @RCB_RP posts, separate from the air alerts. At 06:18 UTC: Lower Silesia, sirens 11:00–11:40 local. At 06:24 UTC: Lublin county, sirens 10:00–12:00 local. Both say stay calm.
+
+https://x.com/RCB_RP/status/2134171458347868531
+https://x.com/RCB_RP/status/2134173058755592678
+
+**Jazan, all-clear line posted again.** @SaudiDCD at 06:17 UTC said the danger in Jazan province has passed, keep following Civil Defense instructions, do not gather or film, and call 998. Same wording as its Friday 17:10 UTC post. No new warning post from that account turned up between the two. Arab News at 06:30 UTC marked the Saturday post BREAKING. A new hit this morning is not established either way. A Saturday warning from @SaudiDCD, or a new energy-ministry statement, would settle it. Kurdistan24 at 06:22 UTC and Arab Times still repeat Friday’s “very limited” outage. @Voteunbiased at 06:37 UTC framed the Friday Houthi claim as JUST IN. CLAIMED as fresh.
+
+https://x.com/SaudiDCD/status/2134171138196377730
+https://x.com/arabnews/status/2134174536840978887
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, the UK, Japan, Taiwan, South Korea, or Israel.
+
+**Markets.** No new wire. A tie from overnight quotes to the third Polish alert or the repeated Jazan line is not established either way.
+
+
+## 2026-12-19 05:37 codex (catch-up)
+## Since 01:37 UTC
+
+**NOTABLE:** Saudi Civil Defense issued danger alerts for Jazan and Najran, then said the danger had passed. It did not specify the threat. This is a new warning and all-clear cycle; a link to the official account’s posts is in [the Civil Defense Telegram feed](https://t.me/s/SaudiDCD). The cause is not established either way.
+
+**Poland:** The Government Security Centre posted a third overnight air-threat alert for Lublin-area counties, then an all-clear. It also announced two siren exercises, in Lower Silesia and Lublin county, explicitly labeled as tests. [RCB alert](https://www.gov.pl/web/rcb/alert-rcb---zagrozenie-z-powietrza-1915) · [exercise notices](https://x.com/RCB_RP)
+
+**Infrastructure:** Saudi Arabia’s Energy Ministry said a projectile hit a Jazan electricity distribution station on Dec. 18, briefly cutting power to a limited number of customers; service was restored. This occurred before the 01:37 cutoff, but is relevant context for the later alerts. [Saudi Press Agency](https://www.spa.gov.sa/en/N2759061) The Saturday alerts’ specific cause is not established either way.
+
+**Other outages and preparedness:** The U.S. State Department systems incident and Nigeria’s grid failures were reported before this window. I found no new, sourced infrastructure failure or new national preparedness measure in this catch-up window. I couldn’t retrieve the linked Dec. 19 episode JSON, so this comparison uses the notes and sources available here.
+
+**Markets:** No credible source located a fresh overnight market move to the alerts or outage. U.S. stock futures were closed for the weekend; a cause for any crypto move is not established either way.
+
+
+## 2026-12-19 06:37 grok
+I'll check X for anything new since 05:37 UTC on the early-signal desk: Saudi and Polish alerts first, then official preparedness accounts.
+
+**NOTABLE:** Saudi Civil Defense ran a second Najran danger cycle on Saturday, about three hours after the morning Jazan/Najran all-clear. Official posts. The threat is not named. A new strike or outage is not established either way.
+
+**Saudi Arabia (new).** @SaudiDCD, original posts, not reposts of the 06:15 cycle:
+- 09:26 UTC, warning via the National Early Warning Platform for Najran. https://x.com/SaudiDCD/status/2134218928423329846
+- 09:33 UTC, danger passed in Najran. https://x.com/SaudiDCD/status/2134220468261474342
+
+ESTABLISHED as an alert and all-clear. No new Jazan post, and nothing further from @SaudiDCD after 09:33. No new Energy Ministry statement on X. Anadolu English at 09:38 UTC echoed the brief Najran warning (REPORTED): https://x.com/anadoluagency/status/2134221931603788146. @CocoPostel at 09:40 UTC called it a new Houthi wave (CLAIMED). A Yemeni outlet at 09:02 UTC also claimed sirens in Asir and a fresh Jazan outage. That is not established either way. An @SaudiDCD post for Asir, or a new Energy Ministry note, would settle it.
+
+**Israel.** @IDF at 06:03 UTC: Central Command raised readiness in the West Bank overnight. No public instructions. ESTABLISHED. https://x.com/IDF/status/2134167789912903781
+
+**Nigeria (outside the assigned list).** @nnpclimited at 10:13 UTC: NNPC and NMDPRA signed an MoU on Friday to operationalize a National Strategic Petroleum Stock. Suleja is the pilot. Enugu is planned for 2027. The cited legal basis is the 2021 Petroleum Industry Act. ESTABLISHED. https://x.com/nnpclimited/status/2134230715596243190
+
+**Recycled.** Morning OSINT posts (including @Intel_Sky) reuse Reuters’ Thursday figure of eight tankers hit in a day and present it as a fresh dawn wave. CLAIMED as new. CNN’s 05:01 UTC piece is a trend story (attacks from 2–17 Dec), not a new Saturday incident.
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, or South Korea. Poland’s siren-test notices were already in the 05:37 note. No newer @RCB_RP post.
+
+**Markets.** No new wire. A tie from the second Najran cycle to any weekend crypto move is not established either way. Oil was already shut for the weekend.
+
+
+## 2026-12-19 07:37 codex
+Nothing new since 2026-12-19 06:37 UTC.
+
+
+## 2026-12-19 08:37 grok
+I'll check X for official and local posts after 07:37 UTC on preparedness moves and unexplained infrastructure failures, starting with Saudi and Poland, then the rest of the desk.
+
+Wires at 13:30 UTC claim a new Jazan power-station strike and a fresh Najran warning. I'm checking whether those are new official posts or recycled.
+
+**NOTABLE:** Houthis claim three Jazan power stations were hit on Saturday and that outages spread across the region. Reuters at 13:02 UTC. No Saudi confirmation. A new widespread outage is not established either way.
+
+**Jazan.** Reuters: the Houthis said Saturday they struck three power stations in Jazan. REPORTED as a claim. https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/ and https://x.com/ReutersWorld/status/2134280194567401648
+
+X posts quoting Yahya Saree name Sabya, Al-Madaya (Al-Mudhayya), and Al-Asilah. Those posts echo the spokesman. They are not the original channel. CLAIMED. https://x.com/ThePressify/status/2134281402925379758
+
+Qatar, the UAE, and Jordan (about 13:27–13:30 UTC) condemn a hit on the Al-Madaya distribution station. That matches Friday’s strike, which Saudi already confirmed (transformer fire, power restored). It does not confirm a new three-station attack. An Energy Ministry or @SaudiDCD post naming Sabya or Al-Asilah would settle it.
+
+**Najran.** FinancialJuice at 13:32 UTC: “Saudi civil defense issues warning of possible hazard in Najran.” https://x.com/financialjuice/status/2134280831690526783 No new @SaudiDCD alert after the 09:33 all-clear. The account’s 12:43 UTC post is an Interior Ministry retweet about residency cases, not a warning. A third Najran cycle is not established either way.
+
+**Hormuz.** The IRGC Navy said Saturday that two tankers on “unauthorized” routes hit mines, one north of Ghanam Island and one in the eastern strait, and are still burning. IRNA carried it. CLAIMED. https://en.irna.ir/news/86353909/IRGC-Navy-sternly-warns-violating-vessels-in-Strait-of-Hormuz AFP (08:47 UTC) counts this among 40-plus mine claims in three months. BIMCO, Intertanko, and the Lloyd’s Market Association told AFP the damage is from drones and sometimes missiles. https://www.yahoo.com/news/world/articles/ships-hormuz-hit-strikes-not-084745245.html Whether these two hulls were hit today is not established either way. A UKMTO or CENTCOM notice naming them would settle it.
+
+**Israel.** @IDF at 11:38 UTC, original post: after a morning assessment, the West Bank alert is focused on one area. Routine civilian activity continues. No special instructions for the public. ESTABLISHED. https://x.com/IDF/status/2134252147898208605
+
+**Recycled.** NNPC at 12:59 UTC repeats the Friday strategic-petroleum-stock MoU already logged. Japan “stockpile munitions” posts repeat Friday’s cabinet strategy (Reuters, 18 Dec). Orlen cyber posts repeat the 17 Dec attack. A Dutch 72-hour water post at 07:42 UTC is one small prep account, not a government move.
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, or South Korea.
+
+**Markets.** No new wire. A price tie to the Jazan claim or the Najran squawk is not established either way.
+
+
+## 2026-12-19 09:37 codex
+Nothing new since 2026-12-19 08:37 UTC.
+
+
+## 2026-12-19 10:37 grok
+I'll check X for anything new since 09:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the Gulf alerts already on the desk.
+
+NOTABLE: Hormuz weather order, Saturday evening through Sunday morning. Mehr, quoting Hormozgan crisis chief Mehrdad Hassanzadeh, carries red marine warning No. 3 (plus orange No. 20): from the evening of 28 Azar (19 Dec) to Sunday morning, gusts near 36 knots and waves over 2.5 m. He called for a stop to light boats, heavy and passenger craft, and ship entries and exits at ports. Named areas include Bandar Abbas, Qeshm, Hormuz, Larak, Hengam, the Tunbs, Sirik and Abu Musa. Reason given: weather. REPORTED. https://www.mehrnews.com/news/7047560/
+
+X picked this up after 15:30 UTC and widened it. @euronewsar (15:36) says Iranian official media banned all ship movement in the strait until tomorrow morning. https://x.com/euronewsar/status/2134312029196636235 A small squawk account said the same at 15:33. https://x.com/xtrskcapital/status/2134311279409934662 Those posts are secondary. A full political closure of the transit lane, beyond this weather order, is not established either way. A UKMTO notice would settle that.
+
+**Jazan.** After 15:25 UTC, Yemeni outlets (@26sepnet, @yemnews1) say Yahya Saree claimed three strikes: Al-Aqabah camp, the Saudi 11th Brigade camp, and Al-Madaya power station “a second time,” with dozens of Saudi casualties. https://x.com/26sepnet/status/2134309072560369852 At 15:29, @Arabi21News instead repeats three electricity stations. https://x.com/Arabi21News/status/2134310103331307734 These are not the spokesman’s own channel, and the two versions do not match. CLAIMED. @SaudiDCD’s latest post (13:41 UTC) is a license-portal promo, not a new alert. https://x.com/SaudiDCD/status/2134282923977347184 A second Al-Madaya hit, and the camp strikes, are not established either way. The original Saree channel, or a Saudi energy or civil-defense post naming those sites, would settle it.
+
+**Noise, not a pattern.** One monitor account (15:37) claimed a missile launch from Behbahan toward Hormuz. https://x.com/WW3_Monitor/status/2134312093553656277 Another claimed 54 cruise missiles in seven hours. No official follow-up. CLAIMED.
+
+**Recycled.** Afternoon “NATO tells companies to prepare for war” posts recycle @SkyNews at 07:28 UTC (James Appathurai). Not a new announcement. https://x.com/SkyNews/status/2134189047958405272
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, or South Korea. No new Israeli public-instruction post.
+
+**Markets.** No major wire. The same small squawk digest pairs a Bitcoin gain line with the weather note and does not give a cause. Timing lines up inside that digest; cause not established either way.

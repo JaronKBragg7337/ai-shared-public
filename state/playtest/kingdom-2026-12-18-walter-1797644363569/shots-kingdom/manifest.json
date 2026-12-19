@@ -1,0 +1,234 @@
+[
+  {
+    "phase": "ui-portrait",
+    "rel": "shots-kingdom/01-ui-portrait.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap."
+  },
+  {
+    "phase": "ui-landscape",
+    "rel": "shots-kingdom/02-ui-landscape.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached."
+  },
+  {
+    "phase": "field-gate-portrait",
+    "rel": "shots-kingdom/03-field-gate-portrait.jpg",
+    "labels": [
+      "field-gate portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "field-gate-panorama",
+    "rel": "shots-kingdom/04-field-gate-panorama.jpg",
+    "labels": [
+      "field-gate 0 deg",
+      "field-gate 45 deg",
+      "field-gate 90 deg",
+      "field-gate 135 deg",
+      "field-gate 180 deg",
+      "field-gate 225 deg",
+      "field-gate 270 deg",
+      "field-gate 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at field-gate. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "farmyard-portrait",
+    "rel": "shots-kingdom/05-farmyard-portrait.jpg",
+    "labels": [
+      "farmyard portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "motion-farmhand",
+    "rel": "shots-kingdom/06-motion-farmhand.jpg",
+    "labels": [
+      "farmhand +0s",
+      "farmhand +1.33s",
+      "farmhand +2.67s",
+      "farmhand +4s",
+      "farmhand +5.34s",
+      "farmhand +6.65s",
+      "farmhand +7.99s",
+      "farmhand +9.33s",
+      "farmhand +10.66s"
+    ],
+    "frameCount": 9,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check farmhand for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "farmyard-panorama",
+    "rel": "shots-kingdom/07-farmyard-panorama.jpg",
+    "labels": [
+      "farmyard 0 deg",
+      "farmyard 45 deg",
+      "farmyard 90 deg",
+      "farmyard 135 deg",
+      "farmyard 180 deg",
+      "farmyard 225 deg",
+      "farmyard 270 deg",
+      "farmyard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at farmyard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "barn-panorama",
+    "rel": "shots-kingdom/08-barn-panorama.jpg",
+    "labels": [
+      "barn 0 deg",
+      "barn 45 deg",
+      "barn 90 deg",
+      "barn 135 deg",
+      "barn 180 deg",
+      "barn 225 deg",
+      "barn 270 deg",
+      "barn 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at barn. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-horses",
+    "rel": "shots-kingdom/09-motion-horses.jpg",
+    "labels": [
+      "horses +0s",
+      "horses +0.46s",
+      "horses +0.91s",
+      "horses +1.36s",
+      "horses +1.83s",
+      "horses +2.27s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check horses for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "paddock-panorama",
+    "rel": "shots-kingdom/10-paddock-panorama.jpg",
+    "labels": [
+      "paddock 0 deg",
+      "paddock 45 deg",
+      "paddock 90 deg",
+      "paddock 135 deg",
+      "paddock 180 deg",
+      "paddock 225 deg",
+      "paddock 270 deg",
+      "paddock 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at paddock. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-pigs",
+    "rel": "shots-kingdom/11-motion-pigs.jpg",
+    "labels": [
+      "pigs +0s",
+      "pigs +0.44s",
+      "pigs +0.87s",
+      "pigs +1.31s",
+      "pigs +1.75s",
+      "pigs +2.19s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check pigs for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "sty-panorama",
+    "rel": "shots-kingdom/12-sty-panorama.jpg",
+    "labels": [
+      "sty 0 deg",
+      "sty 45 deg",
+      "sty 90 deg",
+      "sty 135 deg",
+      "sty 180 deg",
+      "sty 225 deg",
+      "sty 270 deg",
+      "sty 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at sty. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-ploughman",
+    "rel": "shots-kingdom/13-motion-ploughman.jpg",
+    "labels": [
+      "ploughman +0s",
+      "ploughman +0.37s",
+      "ploughman +0.74s",
+      "ploughman +1.1s",
+      "ploughman +1.49s",
+      "ploughman +1.87s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check ploughman for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "plough-panorama",
+    "rel": "shots-kingdom/14-plough-panorama.jpg",
+    "labels": [
+      "plough 0 deg",
+      "plough 45 deg",
+      "plough 90 deg",
+      "plough 135 deg",
+      "plough 180 deg",
+      "plough 225 deg",
+      "plough 270 deg",
+      "plough 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at plough. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "wheat-panorama",
+    "rel": "shots-kingdom/15-wheat-panorama.jpg",
+    "labels": [
+      "wheat 0 deg",
+      "wheat 45 deg",
+      "wheat 90 deg",
+      "wheat 135 deg",
+      "wheat 180 deg",
+      "wheat 225 deg",
+      "wheat 270 deg",
+      "wheat 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at wheat. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  }
+]

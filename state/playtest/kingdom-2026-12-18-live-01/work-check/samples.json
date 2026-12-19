@@ -1,0 +1,245 @@
+{
+  "hashes": {
+    "main.mjs": "18a1ffcef25b",
+    "world.json": "68b5117f709a"
+  },
+  "runs": [
+    {
+      "subject": "court",
+      "start": 9.204,
+      "frames": [
+        "court-0.jpg",
+        "court-1.jpg",
+        "court-2.jpg",
+        "court-3.jpg",
+        "court-4.jpg",
+        "court-5.jpg"
+      ],
+      "labels": [
+        "court +0.00s",
+        "court +0.48s",
+        "court +0.95s",
+        "court +1.42s",
+        "court +1.88s",
+        "court +2.36s"
+      ],
+      "rel": "court.jpg",
+      "position": {
+        "x": 1.0899200003293087e-7,
+        "y": 7.930606123700494,
+        "h": 0.00019144647948289237,
+        "region": "hall",
+        "mode": "free",
+        "yaw": -9.765624997548628e-8,
+        "pitch": -0.13000001220703125,
+        "frames": 407,
+        "gate": 0,
+        "stick": false
+      }
+    },
+    {
+      "subject": "cook",
+      "start": 28.639,
+      "frames": [
+        "cook-0.jpg",
+        "cook-1.jpg",
+        "cook-2.jpg",
+        "cook-3.jpg",
+        "cook-4.jpg",
+        "cook-5.jpg"
+      ],
+      "labels": [
+        "cook +0.00s",
+        "cook +0.46s",
+        "cook +0.91s",
+        "cook +1.37s",
+        "cook +1.84s",
+        "cook +2.29s"
+      ],
+      "rel": "cook.jpg",
+      "position": {
+        "x": 9.58315564568597,
+        "y": 34.53402056601056,
+        "h": 5.998578575928471e-132,
+        "region": "kitchen",
+        "mode": "free",
+        "yaw": -1.559898059082031,
+        "pitch": -0.1300000122070312,
+        "frames": 2905,
+        "gate": 0,
+        "stick": false
+      }
+    },
+    {
+      "subject": "goodwife",
+      "start": 47.535,
+      "frames": [
+        "goodwife-0.jpg",
+        "goodwife-1.jpg",
+        "goodwife-2.jpg",
+        "goodwife-3.jpg",
+        "goodwife-4.jpg",
+        "goodwife-5.jpg"
+      ],
+      "labels": [
+        "goodwife +0.00s",
+        "goodwife +0.45s",
+        "goodwife +0.91s",
+        "goodwife +1.36s",
+        "goodwife +1.82s",
+        "goodwife +2.26s"
+      ],
+      "rel": "goodwife.jpg",
+      "position": {
+        "x": -4.577307341090274,
+        "y": 55.199049408152106,
+        "h": 0.011972569753386031,
+        "region": "cot",
+        "mode": "free",
+        "yaw": -4.731215368652343,
+        "pitch": -0.13000001220703114,
+        "frames": 5608,
+        "gate": 0,
+        "stick": false
+      }
+    },
+    {
+      "subject": "farmhand",
+      "start": 68.43,
+      "frames": [
+        "farmhand-0.jpg",
+        "farmhand-1.jpg",
+        "farmhand-2.jpg",
+        "farmhand-3.jpg",
+        "farmhand-4.jpg",
+        "farmhand-5.jpg",
+        "farmhand-6.jpg",
+        "farmhand-7.jpg",
+        "farmhand-8.jpg"
+      ],
+      "labels": [
+        "farmhand +0.00s",
+        "farmhand +1.33s",
+        "farmhand +2.68s",
+        "farmhand +4.03s",
+        "farmhand +5.38s",
+        "farmhand +6.73s",
+        "farmhand +8.07s",
+        "farmhand +9.42s",
+        "farmhand +10.76s"
+      ],
+      "rel": "farmhand.jpg",
+      "position": {
+        "x": -5.1324787471723345,
+        "y": 89.09758577742306,
+        "h": 1.3258334347588445e-105,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": 1.5350574218750035,
+        "pitch": -0.12999997253417944,
+        "frames": 9340,
+        "gate": 0.9999999922104522,
+        "stick": false
+      }
+    },
+    {
+      "subject": "horses",
+      "start": 87.466,
+      "frames": [
+        "horses-0.jpg",
+        "horses-1.jpg",
+        "horses-2.jpg",
+        "horses-3.jpg",
+        "horses-4.jpg",
+        "horses-5.jpg"
+      ],
+      "labels": [
+        "horses +0.00s",
+        "horses +0.44s",
+        "horses +0.88s",
+        "horses +1.33s",
+        "horses +1.79s",
+        "horses +2.25s"
+      ],
+      "rel": "horses.jpg",
+      "position": {
+        "x": -10.724424260623412,
+        "y": 97.24118454414308,
+        "h": 1.7675266685128583e-226,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": -0.3936012817382777,
+        "pitch": -0.1299999725341794,
+        "frames": 12880,
+        "gate": 0.9999999999999974,
+        "stick": false
+      }
+    },
+    {
+      "subject": "pigs",
+      "start": 93.57,
+      "frames": [
+        "pigs-0.jpg",
+        "pigs-1.jpg",
+        "pigs-2.jpg",
+        "pigs-3.jpg",
+        "pigs-4.jpg",
+        "pigs-5.jpg"
+      ],
+      "labels": [
+        "pigs +0.00s",
+        "pigs +0.46s",
+        "pigs +0.91s",
+        "pigs +1.35s",
+        "pigs +1.80s",
+        "pigs +2.25s"
+      ],
+      "rel": "pigs.jpg",
+      "position": {
+        "x": -7.629955160133462,
+        "y": 95.45169527877327,
+        "h": 1.829920587820708e-265,
+        "region": "fyard",
+        "mode": "free",
+        "yaw": -2.6164154541015594,
+        "pitch": -0.12999997253417936,
+        "frames": 13980,
+        "gate": 0.9999999999999976,
+        "stick": false
+      }
+    },
+    {
+      "subject": "ploughman",
+      "start": 110.955,
+      "frames": [
+        "ploughman-0.jpg",
+        "ploughman-1.jpg",
+        "ploughman-2.jpg",
+        "ploughman-3.jpg",
+        "ploughman-4.jpg",
+        "ploughman-5.jpg"
+      ],
+      "labels": [
+        "ploughman +0.00s",
+        "ploughman +0.37s",
+        "ploughman +0.74s",
+        "ploughman +1.12s",
+        "ploughman +1.49s",
+        "ploughman +1.88s"
+      ],
+      "rel": "ploughman.jpg",
+      "position": {
+        "x": -2.5999016144744607,
+        "y": 116.4625369455784,
+        "h": 1e-323,
+        "region": "fallow",
+        "mode": "free",
+        "yaw": 0.0026233886718782795,
+        "pitch": -0.1300000518798825,
+        "frames": 17308,
+        "gate": 0.9999999999999978,
+        "stick": false
+      }
+    }
+  ]
+}

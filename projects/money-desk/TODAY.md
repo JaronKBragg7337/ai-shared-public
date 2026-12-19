@@ -1,5 +1,5 @@
 # Money desk - today
-Fri 12/18/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sat 12/19/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -13,14 +13,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - No ideas on the board yet.
 
 ## Scout
-- Newest: scout/2026-12-18.md, 10 items, 10 new.
+- Newest: scout/2026-12-19.md, 8 items, 8 new.
 - Soonest that may fit us:
-  - 12/23 Weekly AI Game Jam #6 - No prize money. The winner gets a Jam Champion role on Discord. - https://itch.io/jam/miwale-weekly-ai-game-jam-6
-  - 12/27 Prompt to Play - No cash. 1st is featured at the top of the jam page, a host review... - https://itch.io/jam/prompt-to-play-2026
-  - 12/28 Fear The Winter - Gift cards and merch. 1st: a $75 gift card and merch of your... - https://itch.io/jam/fear-the-winter-
-  - 12/31 3D modelling Jam #15 - A one-time license for the Fyr Baker texture plugin for ranks 1, 2... - https://itch.io/jam/3d-modelling-jam-15
+  - 12/25 You Are The Tool Jam - NOT ESTABLISHED - https://itch.io/jam/you-are-the-tool-jam
+  - 12/26 PROMPT & SHOOT (AI FIREPOWER JAM #1) - NOT ESTABLISHED. The page lists judging criteria and does not name a... - https://itch.io/jam/the-best-ai-shooter
+  - 12/29 AI Agent Battle #1: Christmas Jam - Bragging rights, and the game is featured in the results post. Best... - https://itch.io/jam/ai-agent-battle-christmas-jam
+  - 12/30 Weekly AI Game Jam #7 - No prize money. The winner gets a Jam Champion role on Discord. - https://itch.io/jam/weekly-ai-game-jam-5
 
-## Skeptic read (DeepSeek, 2026-12-18 9:15 AM)
-- What earned: nothing yet; confirmed outside money is $0.00, and owner money and test payments are not revenue.
-- At its kill date: none; no ideas are on the Ideas board yet.
-- Fantasy: Trijam #403; it bars almost entirely AI-built entries and names no cash amount, so it is least likely to pay us.
+## Skeptic read (DeepSeek, 2026-12-19 9:15 AM)
+- What earned: nothing yet; CONFIRMED outside money is $0.00 and first outside dollar not yet, owner money is never revenue.
+- At its kill date: none; no ideas are on the board.
+- Fantasy: Human Touch; $15,000 but only undergraduate/graduate students may enter, so the LLC cannot be paid.

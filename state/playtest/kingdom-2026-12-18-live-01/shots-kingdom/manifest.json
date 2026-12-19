@@ -1,0 +1,1385 @@
+[
+  {
+    "phase": "ui-portrait",
+    "rel": "shots-kingdom/01-ui-portrait.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Portrait phone UI sheet showing the hall view with its controls, then the map, bag, menu and settings panels, all cream cards over a dimmed scene.",
+      "problems": [
+        {
+          "what": "The hint text box (walk and look instructions) overlaps the Map and Bag button column and sits over the scene. The subtitle 'working name · A Heartbeat Observatory...' is truncated.",
+          "where": "Frame 1, top left and middle",
+          "severity": 2
+        },
+        {
+          "what": "The map sheet's footer legend is cut off at the bottom, and the map card's lower edge is clipped.",
+          "where": "Frame 2, bottom",
+          "severity": 2
+        },
+        {
+          "what": "The king's crown and a red furniture piece sit in the bottom-left corner, close to the camera, and partly cover the view. The 'Stand up' button is small.",
+          "where": "Frame 1, bottom left",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The Stick versus Stand up distinction can't be judged from stills. The Settings card appears to fit, but it may be cut off lower down."
+    }
+  },
+  {
+    "phase": "ui-landscape",
+    "rel": "shots-kingdom/02-ui-landscape.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Landscape phone UI sheet with the hall view and the map, bag, menu and settings panels.",
+      "problems": [
+        {
+          "what": "The settings panel runs off the bottom of the screen. The 'Picture quality' label is cut and its control is not reachable.",
+          "where": "Frame 5, bottom",
+          "severity": 3
+        },
+        {
+          "what": "The map panel's legend text is cut off at the bottom edge, and the tiny map markers are hard to read.",
+          "where": "Frame 2, bottom",
+          "severity": 2
+        },
+        {
+          "what": "The hint line at the bottom of the play view is truncated ('keyboard: ...') and runs close to the stick and the Stand up button.",
+          "where": "Frame 1, bottom",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The settings panel may scroll. A still can't show that."
+    }
+  },
+  {
+    "phase": "motion-court",
+    "rel": "shots-kingdom/03-motion-court.jpg",
+    "labels": [
+      "court +0s",
+      "court +0.47s",
+      "court +0.93s",
+      "court +1.4s",
+      "court +1.87s",
+      "court +2.34s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check court for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A player in a crown and red/blue robes stands in a sunlit stone court hall while a robed courtier holding a paper stands to the right.",
+      "problems": [],
+      "uncertainty": "Across frames 1-6 (about 2.3s) both figures look nearly identical, so I can't tell whether the courtier is idle or just moving slowly. Motion quality can't be judged from this sequence."
+    }
+  },
+  {
+    "phase": "hall-panorama",
+    "rel": "shots-kingdom/04-hall-panorama.jpg",
+    "labels": [
+      "hall 0 deg",
+      "hall 45 deg",
+      "hall 90 deg",
+      "hall 135 deg",
+      "hall 180 deg",
+      "hall 225 deg",
+      "hall 270 deg",
+      "hall 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hall. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "An eight-view turn in the great hall, showing the king, a courtier and a scribe, banners, the throne dais with steps, a fire pit, windows and light shafts.",
+      "problems": [
+        {
+          "what": "The arched doorway or window is blown out to flat white and shows no destination.",
+          "where": "Frame 2 (right) and frame 8 (left)",
+          "severity": 2
+        },
+        {
+          "what": "The king's face is dark and almost featureless from behind or the side, and the crown sits oddly on his head.",
+          "where": "Frames 3 and 4",
+          "severity": 1
+        },
+        {
+          "what": "A section of ceiling or lintel looks like a flat grey slab at the top of the frame, and the wall above the dais ends abruptly.",
+          "where": "Frame 5, top centre",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The white arch could be a bright outdoor view and not a missing face. A still can't tell. The stair meshes look fine, but I can't be sure how they join the floor."
+    }
+  },
+  {
+    "phase": "treasury-stair-panorama",
+    "rel": "shots-kingdom/05-treasury-stair-panorama.jpg",
+    "labels": [
+      "treasury-stair 0 deg",
+      "treasury-stair 45 deg",
+      "treasury-stair 90 deg",
+      "treasury-stair 135 deg",
+      "treasury-stair 180 deg",
+      "treasury-stair 225 deg",
+      "treasury-stair 270 deg",
+      "treasury-stair 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at treasury-stair. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "vault-portrait",
+    "rel": "shots-kingdom/06-vault-portrait.jpg",
+    "labels": [
+      "vault portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A portrait view in the stone treasury vault showing the crowned king from behind, an open chest of silver, coin sacks, a chessboard table, a stool and a narrow barred window.",
+      "problems": [
+        {
+          "what": "The king stands in front of the chest and blocks the view of it. The foreground is very dark.",
+          "where": "Centre of the frame",
+          "severity": 2
+        },
+        {
+          "what": "The 'Fill or empty (test)' debug button sits over the scene.",
+          "where": "Bottom right",
+          "severity": 1
+        },
+        {
+          "what": "The chessboard table is clipped by the left edge of the frame.",
+          "where": "Left edge, mid-height",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "I can't tell from this still whether the coin pile matches the £86 treasury."
+    }
+  },
+  {
+    "phase": "vault-panorama",
+    "rel": "shots-kingdom/07-vault-panorama.jpg",
+    "labels": [
+      "vault 0 deg",
+      "vault 45 deg",
+      "vault 90 deg",
+      "vault 135 deg",
+      "vault 180 deg",
+      "vault 225 deg",
+      "vault 270 deg",
+      "vault 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at vault. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "An eight-view turn in the stone vault with the king, a chest of coins, a chessboard table, candles, wall torches, vaulted arches and a barred window.",
+      "problems": [
+        {
+          "what": "Dark chests or boxes at the frame edges show as flat black blocks with no readable detail.",
+          "where": "Frames 4 and 5, lower left",
+          "severity": 2
+        },
+        {
+          "what": "The chessboard table in frame 8 overlaps the joystick, and pieces appear to float and bunch on the board.",
+          "where": "Frames 6 and 8, bottom",
+          "severity": 1
+        },
+        {
+          "what": "A grey stone slab or stair shape sits in the far arch, with an unclear join to the floor.",
+          "where": "Frames 4 and 6, back archway",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The far archway's destination is unclear and may just be a dark recess. Stairs can't be judged from these dark stills."
+    }
+  },
+  {
+    "phase": "chancellor-panorama",
+    "rel": "shots-kingdom/08-chancellor-panorama.jpg",
+    "labels": [
+      "chancellor 0 deg",
+      "chancellor 45 deg",
+      "chancellor 90 deg",
+      "chancellor 135 deg",
+      "chancellor 180 deg",
+      "chancellor 225 deg",
+      "chancellor 270 deg",
+      "chancellor 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at chancellor. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character in a warm candle-lit chancellor's study with bookshelves, tapestries, a lancet window and a brazier.",
+      "problems": [
+        {
+          "what": "Pure black rectangle fills the left of the view, with no texture or lighting, next to the door or wall edge. It looks like a missing face or an unlit backface.",
+          "where": "Frame 1 (0 deg), left third of the screen beside the dark wooden door or panel",
+          "severity": 3
+        },
+        {
+          "what": "The character's face is hidden by a dark band across the eyes and hair, so it looks like a clipped fringe or an eye-mask artifact.",
+          "where": "Frames 1, 2 and 3, the crowned character's head",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "Cannot tell whether the black area in frame 1 is a door interior or a missing face. The doorway in frames 2 to 4 shows a passage beyond it, so its destination looks fine."
+    }
+  },
+  {
+    "phase": "great-chamber-panorama",
+    "rel": "shots-kingdom/09-great-chamber-panorama.jpg",
+    "labels": [
+      "great-chamber 0 deg",
+      "great-chamber 45 deg",
+      "great-chamber 90 deg",
+      "great-chamber 135 deg",
+      "great-chamber 180 deg",
+      "great-chamber 225 deg",
+      "great-chamber 270 deg",
+      "great-chamber 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at great-chamber. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "bedchamber-panorama",
+    "rel": "shots-kingdom/10-bedchamber-panorama.jpg",
+    "labels": [
+      "bedchamber 0 deg",
+      "bedchamber 45 deg",
+      "bedchamber 90 deg",
+      "bedchamber 135 deg",
+      "bedchamber 180 deg",
+      "bedchamber 225 deg",
+      "bedchamber 270 deg",
+      "bedchamber 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at bedchamber. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character in a royal bedchamber with patterned plaster walls, a red canopy bed, a fireplace, a red patterned rug and arched doorways.",
+      "problems": [
+        {
+          "what": "A flat red rectangular panel hangs or floats against the wall and next to the arch, with no visible support. A grey and red pair of panels hangs on the wall in frame 5.",
+          "where": "Frame 4 (135 deg), left of the arched doorway; frame 5 (180 deg), wall left of the arch",
+          "severity": 2
+        },
+        {
+          "what": "A black, untextured box stands beside the fireplace, reading as a missing-texture or unlit prop.",
+          "where": "Frame 6 (225 deg), left of the fireplace; also frames 7 and 8",
+          "severity": 2
+        },
+        {
+          "what": "The character's eyes are covered by a dark band, so the face looks clipped.",
+          "where": "Frames 5 and 6, head of the crowned character",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The red panels may be intended banners or curtains. Their attachment is unclear from the stills."
+    }
+  },
+  {
+    "phase": "hall-doors-panorama",
+    "rel": "shots-kingdom/11-hall-doors-panorama.jpg",
+    "labels": [
+      "hall-doors 0 deg",
+      "hall-doors 45 deg",
+      "hall-doors 90 deg",
+      "hall-doors 135 deg",
+      "hall-doors 180 deg",
+      "hall-doors 225 deg",
+      "hall-doors 270 deg",
+      "hall-doors 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hall-doors. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character at the great hall doors, with big open wooden doors, a sunlit courtyard outside and a hall with banners, tables and a central hearth inside.",
+      "problems": [
+        {
+          "what": "A large pure-black polygon covers the upper left of the frame, cutting across the hall view. It looks like a door backface or a missing face.",
+          "where": "Frame 4 (135 deg), upper left over the hearth and tables",
+          "severity": 4
+        },
+        {
+          "what": "A thin bright line cuts down the edge of the door, showing a gap or seam in the door geometry.",
+          "where": "Frame 3 (90 deg), right side of the dark door",
+          "severity": 2
+        },
+        {
+          "what": "Large areas of the door and left side are solid black with no shading.",
+          "where": "Frame 7 (270 deg), left half; frame 3, door face",
+          "severity": 3
+        },
+        {
+          "what": "The character's eyes are hidden by a dark band over the face.",
+          "where": "Frames 4 and 6",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The door interiors may just be heavily shadowed rather than missing faces. The doorways do lead to the courtyard and the hall, so door destinations look fine."
+    }
+  },
+  {
+    "phase": "courtyard-panorama",
+    "rel": "shots-kingdom/12-courtyard-panorama.jpg",
+    "labels": [
+      "courtyard 0 deg",
+      "courtyard 45 deg",
+      "courtyard 90 deg",
+      "courtyard 135 deg",
+      "courtyard 180 deg",
+      "courtyard 225 deg",
+      "courtyard 270 deg",
+      "courtyard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at courtyard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character in a stone castle courtyard with a well, battlements, a portcullis gate and arched doorways to other rooms.",
+      "problems": [
+        {
+          "what": "The character's eyes are covered by a dark band over the face.",
+          "where": "Frame 5 (180 deg), head",
+          "severity": 2
+        },
+        {
+          "what": "The courtyard walls are plain, flat stone with no details beyond a few small doors, so the space looks empty and backdrop-like.",
+          "where": "Frames 3, 7 and 8, the wall faces",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The doorways show rooms and the gate shows the village beyond, so the doors look fine. Scale of the doors and well against the character looks plausible."
+    }
+  },
+  {
+    "phase": "motion-cook",
+    "rel": "shots-kingdom/13-motion-cook.jpg",
+    "labels": [
+      "cook +0s",
+      "cook +0.45s",
+      "cook +0.89s",
+      "cook +1.32s",
+      "cook +1.77s",
+      "cook +2.22s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check cook for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A very dark kitchen with a fireplace, table, pots and a torch; a dark figure in a crown stands close to the camera in the foreground.",
+      "problems": [
+        {
+          "what": "The foreground figure is almost black, and the cook can't be identified or confirmed visible. The scene is too underlit to read the character, any tool, or any work.",
+          "where": "Foreground figure at left-center, frames 1-6",
+          "severity": 3
+        }
+      ],
+      "uncertainty": "I can't see a distinct cook or any tool contact. The crowned figure may be the player blocking the view. Nothing visibly changes across the 2.2s, so walking or working can't be judged."
+    }
+  },
+  {
+    "phase": "kitchen-panorama",
+    "rel": "shots-kingdom/14-kitchen-panorama.jpg",
+    "labels": [
+      "kitchen 0 deg",
+      "kitchen 45 deg",
+      "kitchen 90 deg",
+      "kitchen 135 deg",
+      "kitchen 180 deg",
+      "kitchen 225 deg",
+      "kitchen 270 deg",
+      "kitchen 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at kitchen. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "pantry-panorama",
+    "rel": "shots-kingdom/15-pantry-panorama.jpg",
+    "labels": [
+      "pantry 0 deg",
+      "pantry 45 deg",
+      "pantry 90 deg",
+      "pantry 135 deg",
+      "pantry 180 deg",
+      "pantry 225 deg",
+      "pantry 270 deg",
+      "pantry 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at pantry. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character in a dim stone pantry with shelves of bread loaves, a candle on a table and an arch leading to a kitchen.",
+      "problems": [
+        {
+          "what": "Shirt collar and shoulder geometry looks ragged and jagged against the dark torso, and the crown appears to float above the head with a gap.",
+          "where": "Frames 7 and 8 (270 and 315 deg), crown and collar",
+          "severity": 2
+        },
+        {
+          "what": "The character's eyes are covered by a dark band, so the face looks clipped.",
+          "where": "Frames 2, 3 and 4",
+          "severity": 2
+        },
+        {
+          "what": "The loaves are oversized relative to the shelves and the character, so they read as toy-like.",
+          "where": "Frame 4 (135 deg), right shelves",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The overly dark areas may be deliberate lighting. The arch in frames 4 and 6 leads to a visible kitchen, so it looks fine."
+    }
+  },
+  {
+    "phase": "buttery-panorama",
+    "rel": "shots-kingdom/16-buttery-panorama.jpg",
+    "labels": [
+      "buttery 0 deg",
+      "buttery 45 deg",
+      "buttery 90 deg",
+      "buttery 135 deg",
+      "buttery 180 deg",
+      "buttery 225 deg",
+      "buttery 270 deg",
+      "buttery 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at buttery. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around a crowned character in a dim buttery cellar with barrels, shelves of clay pots, wall torches and an arch leading to a kitchen.",
+      "problems": [
+        {
+          "what": "The wall torch bracket is a floating dark slanted stick with no visible attachment, and it is sometimes away from the wall.",
+          "where": "Frame 2 (45 deg), top right; frame 8 (315 deg), top center",
+          "severity": 2
+        },
+        {
+          "what": "The character's face has a dark band over the eyes, so it looks clipped. The collar is also jagged.",
+          "where": "Frames 2, 3 and 4",
+          "severity": 2
+        },
+        {
+          "what": "The character is close to the camera and clips into the barrel or shelf edges.",
+          "where": "Frame 5 (180 deg), character overlapping the barrel and cabinet",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The torch may be mounted on the wall in a way the lighting hides. Overlap with the barrel could be a depth illusion from the camera angle."
+    }
+  },
+  {
+    "phase": "larder-panorama",
+    "rel": "shots-kingdom/17-larder-panorama.jpg",
+    "labels": [
+      "larder 0 deg",
+      "larder 45 deg",
+      "larder 90 deg",
+      "larder 135 deg",
+      "larder 180 deg",
+      "larder 225 deg",
+      "larder 270 deg",
+      "larder 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at larder. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A very dark stone-vaulted larder cellar with hanging pots, arched doorways, a candle and a crowned player character in a blue and red tunic, shown in eight turns.",
+      "problems": [
+        {
+          "what": "The scene is so dark that the larder interior is mostly unreadable. Shelves, stores and food are hard to see, and the character sits in near-black shadow.",
+          "where": "Frames 3, 5, 7 and 8, most of the frame",
+          "severity": 3
+        },
+        {
+          "what": "The player's crown and head sit very close to the camera and fill the view. This hides the room and makes the character look oversized.",
+          "where": "Frames 2, 3, 7 and 8",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "I can't tell whether the arched doorways lead to real rooms. Frame 4 does show a fireplace room, and frame 6 shows a table room through an arch. No food or stores are clearly visible, so I can't judge whether the larder is stocked."
+    }
+  },
+  {
+    "phase": "chapel-panorama",
+    "rel": "shots-kingdom/18-chapel-panorama.jpg",
+    "labels": [
+      "chapel 0 deg",
+      "chapel 45 deg",
+      "chapel 90 deg",
+      "chapel 135 deg",
+      "chapel 180 deg",
+      "chapel 225 deg",
+      "chapel 270 deg",
+      "chapel 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at chapel. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "guest-panorama",
+    "rel": "shots-kingdom/19-guest-panorama.jpg",
+    "labels": [
+      "guest 0 deg",
+      "guest 45 deg",
+      "guest 90 deg",
+      "guest 135 deg",
+      "guest 180 deg",
+      "guest 225 deg",
+      "guest 270 deg",
+      "guest 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at guest. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A small plaster guest room with timber beams, a green bed, a tapestry, a chest, a candle stand and a glowing brazier, with the crowned player in the middle, shown in eight turns.",
+      "problems": [
+        {
+          "what": "The arched doorway beside the plank door shows only a flat grey stone area outside, with no clear destination.",
+          "where": "Frames 4 and 6, door area",
+          "severity": 2
+        },
+        {
+          "what": "The brazier coals glow as a flat, blown-out orange-white patch that looks like a texture rather than fire.",
+          "where": "Brazier, frames 1, 3 and 8",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The stone-floored area beyond the arch may be a real corridor. I can't confirm the door's destination from these views."
+    }
+  },
+  {
+    "phase": "guard-panorama",
+    "rel": "shots-kingdom/20-guard-panorama.jpg",
+    "labels": [
+      "guard 0 deg",
+      "guard 45 deg",
+      "guard 90 deg",
+      "guard 135 deg",
+      "guard 180 deg",
+      "guard 225 deg",
+      "guard 270 deg",
+      "guard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at guard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A stone guardroom with a staircase, a table with bread and goblets, a spear rack, a heraldic shield and a guard in dark armour, with the crowned player nearby, shown in eight turns.",
+      "problems": [
+        {
+          "what": "A chainmail-textured head fills the left half of the frame. It looks like a guard or helmet pressed against the camera, with a moiré mesh texture and no visible body.",
+          "where": "Frame 6, left half",
+          "severity": 3
+        },
+        {
+          "what": "The player's head and crown clip into or overlap the wall shield and shelf, so the crown appears to merge with the shield.",
+          "where": "Frame 4, centre top",
+          "severity": 2
+        },
+        {
+          "what": "The brazier appears as a flat glowing orange disc at the bottom edge.",
+          "where": "Frames 2, 3 and 8, bottom",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "I can't tell whether the guard's stance is idle or working. The stairs end at the frame edge, so their destination is not visible."
+    }
+  },
+  {
+    "phase": "marshal-panorama",
+    "rel": "shots-kingdom/21-marshal-panorama.jpg",
+    "labels": [
+      "marshal 0 deg",
+      "marshal 45 deg",
+      "marshal 90 deg",
+      "marshal 135 deg",
+      "marshal 180 deg",
+      "marshal 225 deg",
+      "marshal 270 deg",
+      "marshal 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at marshal. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A plaster upper-floor marshal's room with a railing, a map table, armour on a stand, a shield, a tapestry, windows and a brazier, with the crowned player present, shown in eight turns.",
+      "problems": [
+        {
+          "what": "The floor behind the wooden railing is not visible, and the railing is next to a plain wall. This leaves it unclear whether the room is a loft with an open drop.",
+          "where": "Frames 1 to 4, railing",
+          "severity": 2
+        },
+        {
+          "what": "The window recess is wide and extremely bright against the wall, and it looks like a flat cutout slab.",
+          "where": "Frame 1, upper right, and frame 6, left",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "I can't see where the stairs or the entrance are. The wall scale and the tabletop items look plausible."
+    }
+  },
+  {
+    "phase": "cell-panorama",
+    "rel": "shots-kingdom/22-cell-panorama.jpg",
+    "labels": [
+      "cell 0 deg",
+      "cell 45 deg",
+      "cell 90 deg",
+      "cell 135 deg",
+      "cell 180 deg",
+      "cell 225 deg",
+      "cell 270 deg",
+      "cell 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at cell. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "gatehouse-panorama",
+    "rel": "shots-kingdom/23-gatehouse-panorama.jpg",
+    "labels": [
+      "gatehouse 0 deg",
+      "gatehouse 45 deg",
+      "gatehouse 90 deg",
+      "gatehouse 135 deg",
+      "gatehouse 180 deg",
+      "gatehouse 225 deg",
+      "gatehouse 270 deg",
+      "gatehouse 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at gatehouse. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A stone gatehouse passage with torches, a portcullis at the top and a courtyard beyond, with the crowned player in blue and red, shown in eight turns.",
+      "problems": [
+        {
+          "what": "The portcullis bars are a thin black strip at the top of the archway, so it reads as a flat band rather than a heavy gate.",
+          "where": "Frame 1, top of arch",
+          "severity": 1
+        },
+        {
+          "what": "The player model is large against the narrow passage, and the character is shown in profile or from behind in most frames.",
+          "where": "Frames 2, 3, 4 and 7",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The passage walls are solid and show no gaps. In frames 4 and 6 the building behind the courtyard shows a lit interior with a red banner. I can't judge its depth from this angle."
+    }
+  },
+  {
+    "phase": "lane-panorama",
+    "rel": "shots-kingdom/24-lane-panorama.jpg",
+    "labels": [
+      "lane 0 deg",
+      "lane 45 deg",
+      "lane 90 deg",
+      "lane 135 deg",
+      "lane 180 deg",
+      "lane 225 deg",
+      "lane 270 deg",
+      "lane 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at lane. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A village lane with thatched timber houses, wooden fences, haystacks and a gatehouse tower, with the crowned player standing on a dirt path, shown in eight turns.",
+      "problems": [
+        {
+          "what": "The house walls are a flat orange-brown with a few dark rectangular holes and no windows, frames or shutters, so they look like painted boxes.",
+          "where": "Frames 1, 3 and 4, house walls",
+          "severity": 2
+        },
+        {
+          "what": "The thatch roofs are very dark, flat grey-black slabs with little texture.",
+          "where": "Frames 6, 7 and 8, roofs",
+          "severity": 2
+        },
+        {
+          "what": "The distant skyline and fields look like a flat backdrop, with faint rectangular seams in the sky.",
+          "where": "Frames 1, 2 and 8, horizon",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "No villagers, animals or workers are visible in these views, so I can't judge village life. The open doorway in frame 3 shows a dark interior with no visible content."
+    }
+  },
+  {
+    "phase": "motion-goodwife",
+    "rel": "shots-kingdom/25-motion-goodwife.jpg",
+    "labels": [
+      "goodwife +0s",
+      "goodwife +0.46s",
+      "goodwife +0.9s",
+      "goodwife +1.35s",
+      "goodwife +1.81s",
+      "goodwife +2.27s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check goodwife for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Inside a dim thatched hut, a crowned player stands seen from behind, with a grey-clothed woman partly hidden beside them next to wooden partitions.",
+      "problems": [
+        {
+          "what": "The goodwife is mostly hidden behind the player and very dark, so her feet, hands and any task can't be seen. The player's body also clips or overlaps her.",
+          "where": "Left of center, the goodwife's shoulder against the player's back, frames 1-6",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "Her legs and hands are not visible. Only a slight head tilt may differ between frames, so I can't say whether she is working or idle."
+    }
+  },
+  {
+    "phase": "cottage-panorama",
+    "rel": "shots-kingdom/26-cottage-panorama.jpg",
+    "labels": [
+      "cottage 0 deg",
+      "cottage 45 deg",
+      "cottage 90 deg",
+      "cottage 135 deg",
+      "cottage 180 deg",
+      "cottage 225 deg",
+      "cottage 270 deg",
+      "cottage 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at cottage. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Interior of a dark thatched cottage panorama with a crowned player and a villager, a tripod cauldron, a ladder, a bed and a table, and an open doorway showing the street.",
+      "problems": [
+        {
+          "what": "Player and villager overlap closely and block much of the view; in view 3 a large pure-black slab fills the left half, which looks like an unlit or missing-face wall or door",
+          "where": "view 3 (90 deg), left half; views 1, 2 and 8, characters in the foreground",
+          "severity": 3
+        },
+        {
+          "what": "The interior is very dark with heavy shadow, so props and surfaces are hard to read",
+          "where": "views 3, 6 and 7, left and corner areas",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The black area in view 3 may be a closed door or a shadowed wall. Its cause is not clear from a still. The doorways in views 4, 5, 6 and 7 do open onto the street, so they lead somewhere."
+    }
+  },
+  {
+    "phase": "field-gate-portrait",
+    "rel": "shots-kingdom/27-field-gate-portrait.jpg",
+    "labels": [
+      "field-gate portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "field-gate-panorama",
+    "rel": "shots-kingdom/28-field-gate-panorama.jpg",
+    "labels": [
+      "field-gate 0 deg",
+      "field-gate 45 deg",
+      "field-gate 90 deg",
+      "field-gate 135 deg",
+      "field-gate 180 deg",
+      "field-gate 225 deg",
+      "field-gate 270 deg",
+      "field-gate 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at field-gate. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Village lane at the field gate, with thatched barns and fences, a stone gatehouse and tower in the distance, and the crowned player standing in the lane.",
+      "problems": [],
+      "uncertainty": "No defect is clearly visible. The gatehouse archway shows bright daylight. Whether it leads anywhere is not established, and the player's feet and the ground contact look plausible. No motion can be judged from stills."
+    }
+  },
+  {
+    "phase": "farmyard-portrait",
+    "rel": "shots-kingdom/29-farmyard-portrait.jpg",
+    "labels": [
+      "farmyard portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Portrait view of the crowned player on a farmyard path, with a cottage wall on the left, a cart with clay jars under a shelter, and a villager partly visible at the right edge.",
+      "problems": [
+        {
+          "what": "The hint banner 'Turn your phone sideways for the full view.' sits over the scene, and the subtitle under KINGDOM is cut off with an ellipsis",
+          "where": "top left under the menu button",
+          "severity": 1
+        },
+        {
+          "what": "The cottage wall shows a very flat tan surface with little texture, and its roof edge looks thin",
+          "where": "left side of the frame",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The villager at the right edge is cropped, so the pose is unclear. Nothing is visible in the portrait view that blocks controls."
+    }
+  },
+  {
+    "phase": "motion-farmhand",
+    "rel": "shots-kingdom/30-motion-farmhand.jpg",
+    "labels": [
+      "farmhand +0s",
+      "farmhand +1.34s",
+      "farmhand +2.69s",
+      "farmhand +4.02s",
+      "farmhand +5.37s",
+      "farmhand +6.72s",
+      "farmhand +8.07s",
+      "farmhand +9.41s",
+      "farmhand +10.75s"
+    ],
+    "frameCount": 9,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check farmhand for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "On a sunny farmyard with a cart, clay jars, a pig pen and a wheat field, a farmhand walks around while the crowned player stands still in red and blue.",
+      "problems": [],
+      "uncertainty": "In frames 2-9 the farmhand moves from the pen side to the cart and back, apparently carrying a jar in frames 6-7. The frames are too far apart (1.3s each) to judge foot sliding or leg direction. Whether the task completed is unclear. The farmhand is partly hidden by the player in frames 1 and 4."
+    }
+  },
+  {
+    "phase": "farmyard-panorama",
+    "rel": "shots-kingdom/31-farmyard-panorama.jpg",
+    "labels": [
+      "farmyard 0 deg",
+      "farmyard 45 deg",
+      "farmyard 90 deg",
+      "farmyard 135 deg",
+      "farmyard 180 deg",
+      "farmyard 225 deg",
+      "farmyard 270 deg",
+      "farmyard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at farmyard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Farmyard panorama of the crowned player with a villager carrying jars, a cart, clay pots, a hay-roofed barn, a vegetable plot, wheat fields and horses.",
+      "problems": [
+        {
+          "what": "View 7 is a completely black frame with only the UI showing, so it is a blank render",
+          "where": "view 7 (270 deg)",
+          "severity": 4
+        },
+        {
+          "what": "A white blob intrudes into the lower right foreground, probably a villager's head or a clipped object up against the camera",
+          "where": "view 5 (180 deg), lower right",
+          "severity": 2
+        },
+        {
+          "what": "The villager's face is turned away or covered, and the character looks pale or flat",
+          "where": "views 2 and 4, white-haired villager",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The black frame could be a capture timing issue rather than a persistent game fault. Whether the villager carries jars or just stands cannot be judged from separate viewpoints."
+    }
+  },
+  {
+    "phase": "barn-panorama",
+    "rel": "shots-kingdom/32-barn-panorama.jpg",
+    "labels": [
+      "barn 0 deg",
+      "barn 45 deg",
+      "barn 90 deg",
+      "barn 135 deg",
+      "barn 180 deg",
+      "barn 225 deg",
+      "barn 270 deg",
+      "barn 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at barn. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "motion-horses",
+    "rel": "shots-kingdom/33-motion-horses.jpg",
+    "labels": [
+      "horses +0s",
+      "horses +0.45s",
+      "horses +0.91s",
+      "horses +1.36s",
+      "horses +1.81s",
+      "horses +2.28s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check horses for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A player in a crown and red/blue robes stands by a wooden fence with brown horses behind it, a trough at right and a field beyond.",
+      "problems": [],
+      "uncertainty": "The horses are small, distant and partly hidden behind the player and fence. Their poses look almost the same across frames 1-6, so leg motion can't be judged and I can't tell whether they are idle."
+    }
+  },
+  {
+    "phase": "paddock-panorama",
+    "rel": "shots-kingdom/34-paddock-panorama.jpg",
+    "labels": [
+      "paddock 0 deg",
+      "paddock 45 deg",
+      "paddock 90 deg",
+      "paddock 135 deg",
+      "paddock 180 deg",
+      "paddock 225 deg",
+      "paddock 270 deg",
+      "paddock 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at paddock. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Paddock panorama with the crowned player, horses behind fences, a water trough, open sheds, a cart, a pig sty and wheat fields on flat ground.",
+      "problems": [
+        {
+          "what": "The distant horizon trees and fields look like a flat backdrop band, and the fence beside the horse in view 2 cuts into the foreground",
+          "where": "views 7 and 8, horizon",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "Horse and villager positions can't be compared across views, so movement is unknown. No clear clipping or floating is visible."
+    }
+  },
+  {
+    "phase": "motion-pigs",
+    "rel": "shots-kingdom/35-motion-pigs.jpg",
+    "labels": [
+      "pigs +0s",
+      "pigs +0.46s",
+      "pigs +0.93s",
+      "pigs +1.39s",
+      "pigs +1.84s",
+      "pigs +2.3s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check pigs for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A player in a crown stands beside a dark wooden pig shed in front of a wheat field, while a villager carrying a sack walks in from the right edge.",
+      "problems": [
+        {
+          "what": "No pigs can be seen. The pen interior is hidden by the player and fence, so the subject of this check is not visible.",
+          "where": "Pig pen at center, frames 1-6",
+          "severity": 3
+        }
+      ],
+      "uncertainty": "The pigs may be inside the shed or behind the player. The villager moves off the right edge, so their steps can't be judged. Whether the villager is carrying goods can't be confirmed."
+    }
+  },
+  {
+    "phase": "sty-panorama",
+    "rel": "shots-kingdom/36-sty-panorama.jpg",
+    "labels": [
+      "sty 0 deg",
+      "sty 45 deg",
+      "sty 90 deg",
+      "sty 135 deg",
+      "sty 180 deg",
+      "sty 225 deg",
+      "sty 270 deg",
+      "sty 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at sty. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Panorama at the pig sty, with the crowned player beside a wooden pen with a small shed, plus a horse paddock, sheds, a cart with milk churns, a barn and a distant villager.",
+      "problems": [
+        {
+          "what": "The sty roof and fence planks show stretched, smeared low-resolution texture where they come close to the camera",
+          "where": "views 5 and 6, lower foreground roof",
+          "severity": 2
+        },
+        {
+          "what": "A pink object, probably a pig, is clipped or cut off at the frame edge and appears as a flat blob",
+          "where": "views 3 and 4, lower right near the sty",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "No animal is clearly readable inside the pen, so what the pink object is remains unclear. Pig activity cannot be judged from stills."
+    }
+  },
+  {
+    "phase": "motion-ploughman",
+    "rel": "shots-kingdom/37-motion-ploughman.jpg",
+    "labels": [
+      "ploughman +0s",
+      "ploughman +0.35s",
+      "ploughman +0.71s",
+      "ploughman +1.06s",
+      "ploughman +1.43s",
+      "ploughman +1.79s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "Fixed camera. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check ploughman for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "A phone-view farm field with a ploughman in the distance steering a plough behind an ox, a sheep nearby, and the crowned king standing in the foreground.",
+      "problems": [
+        {
+          "what": "The ploughman is small and far away. His legs and the plough contact with the soil can't be judged, and the king in the foreground partly hides the ox.",
+          "where": "Left-middle of the field, frames 1-6",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The ploughman and plough shift position slightly across frames 1-6, but at this size I can't tell whether his feet step or slide, whether the share cuts the soil, or whether the furrow progresses. The camera is fixed, but the player character may also have moved."
+    }
+  },
+  {
+    "phase": "plough-panorama",
+    "rel": "shots-kingdom/38-plough-panorama.jpg",
+    "labels": [
+      "plough 0 deg",
+      "plough 45 deg",
+      "plough 90 deg",
+      "plough 135 deg",
+      "plough 180 deg",
+      "plough 225 deg",
+      "plough 270 deg",
+      "plough 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at plough. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around the crowned player standing beside a ploughed field with a ploughman, oxen, a barn and gatehouse, wheat strips and grass paths under a soft sky.",
+      "problems": [
+        {
+          "what": "Wheat field strips have a hard, straight, flat-looking edge, and the horizon tree line is a thin repeated row of the same tree shapes, which reads as a backdrop",
+          "where": "views 5-7 (180-270 deg), far horizon behind the wheat",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "Plough and oxen motion cannot be judged from stills. The ploughman's tool contact is unclear at this distance. Views 1, 2 and 8 show the plough and oxen in different positions, but that is probably the camera turning."
+    }
+  },
+  {
+    "phase": "wheat-panorama",
+    "rel": "shots-kingdom/39-wheat-panorama.jpg",
+    "labels": [
+      "wheat 0 deg",
+      "wheat 45 deg",
+      "wheat 90 deg",
+      "wheat 135 deg",
+      "wheat 180 deg",
+      "wheat 225 deg",
+      "wheat 270 deg",
+      "wheat 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at wheat. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "hedge-near-panorama",
+    "rel": "shots-kingdom/40-hedge-near-panorama.jpg",
+    "labels": [
+      "hedge-near 0 deg",
+      "hedge-near 45 deg",
+      "hedge-near 90 deg",
+      "hedge-near 135 deg",
+      "hedge-near 180 deg",
+      "hedge-near 225 deg",
+      "hedge-near 270 deg",
+      "hedge-near 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-near. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views turning at a hedge beside wheat fields and a dirt path, with a castle, barn and trees on the horizon.",
+      "problems": [
+        {
+          "what": "Camera is inside or against a hedge, so the whole frame is smeared, stretched hedge texture with no scene visible",
+          "where": "view 5 (180 deg)",
+          "severity": 3
+        },
+        {
+          "what": "Hedge texture stretches and blurs at its sloped surfaces, and the hedge is a plain faceted block with a hard polygonal top edge",
+          "where": "views 4 and 6, hedge in the foreground",
+          "severity": 2
+        },
+        {
+          "what": "The player is partly hidden behind the hedge, with only the upper body showing, so it looks sunk or clipped into the hedge",
+          "where": "view 4 (135 deg), player behind the hedge ridge",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The player may be occluded by the hedge rather than sunk. The hedge ridge cannot be told apart from the camera angle."
+    }
+  },
+  {
+    "phase": "hedge-east-portrait",
+    "rel": "shots-kingdom/41-hedge-east-portrait.jpg",
+    "labels": [
+      "hedge-east portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Portrait view of the crowned player seen from behind, standing on a path between dark, shadowed hedge walls, with a hint overlay reading 'Turn your phone sideways for the full view.'",
+      "problems": [
+        {
+          "what": "A hedge block floats overhead and cuts across the sky. A flat grey-white wedge with no texture fills the upper left, and its underside is visible, which breaks the scene",
+          "where": "top half of the frame, above the player's head",
+          "severity": 3
+        },
+        {
+          "what": "The path ends in a very dark, almost black hedge face with no detail",
+          "where": "behind the player, centre",
+          "severity": 2
+        },
+        {
+          "what": "The title subtitle is cut off with an ellipsis ('A Heartbeat Observator...')",
+          "where": "top left HUD",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "The hint pill may be a one-time message. Its overlap with the play view is minor."
+    }
+  },
+  {
+    "phase": "hedge-east-panorama",
+    "rel": "shots-kingdom/42-hedge-east-panorama.jpg",
+    "labels": [
+      "hedge-east 0 deg",
+      "hedge-east 45 deg",
+      "hedge-east 90 deg",
+      "hedge-east 135 deg",
+      "hedge-east 180 deg",
+      "hedge-east 225 deg",
+      "hedge-east 270 deg",
+      "hedge-east 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-east. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views around the player at the east hedges, among tall hedge walls, a tree trunk, a dirt path and green and wheat fields in the distance.",
+      "problems": [
+        {
+          "what": "A tree trunk hangs from the top of the frame with no visible canopy, and a dark hedge slab overhead sits against the sky, so the geometry looks floating",
+          "where": "views 1, 7 and 8, top of the frame",
+          "severity": 3
+        },
+        {
+          "what": "Hedge walls are very dark and flat, and sit at hard polygonal angles with no foliage detail",
+          "where": "views 1-3, left-hand hedge",
+          "severity": 2
+        },
+        {
+          "what": "The player's shadow falls in a different direction from the hedge shading, and in view 5 it points to the left and separates from the feet",
+          "where": "views 5 and 7",
+          "severity": 1
+        },
+        {
+          "what": "Hedge edges end abruptly with a hard seam and an open gap where they meet the path and field",
+          "where": "view 4 (135 deg), left hedge and field edge",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "The overhead tree trunks may have canopies out of frame. The shadow direction may be a sun-angle effect."
+    }
+  },
+  {
+    "phase": "brook-east-panorama",
+    "rel": "shots-kingdom/43-brook-east-panorama.jpg",
+    "labels": [
+      "brook-east 0 deg",
+      "brook-east 45 deg",
+      "brook-east 90 deg",
+      "brook-east 135 deg",
+      "brook-east 180 deg",
+      "brook-east 225 deg",
+      "brook-east 270 deg",
+      "brook-east 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at brook-east. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone"
+  },
+  {
+    "phase": "brook-west-panorama",
+    "rel": "shots-kingdom/44-brook-west-panorama.jpg",
+    "labels": [
+      "brook-west 0 deg",
+      "brook-west 45 deg",
+      "brook-west 90 deg",
+      "brook-west 135 deg",
+      "brook-west 180 deg",
+      "brook-west 225 deg",
+      "brook-west 270 deg",
+      "brook-west 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at brook-west. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views at the brook-west spot, among hedges, trees, wheat edges and a dirt path, with a flat green field and distant farmstead.",
+      "problems": [
+        {
+          "what": "The green field beyond the hedge is a flat, nearly featureless plane that runs straight to a thin horizon, so it reads as a backdrop",
+          "where": "views 4 and 5, field behind the player",
+          "severity": 2
+        },
+        {
+          "what": "The hedge is a smooth, faceted slab with a tiled-looking texture, and it ends in a hard corner with a gap",
+          "where": "views 3 and 8, left foreground",
+          "severity": 2
+        },
+        {
+          "what": "The wheat edge is a thin, flat strip of billboard-looking blades",
+          "where": "views 1, 2 and 7",
+          "severity": 2
+        }
+      ],
+      "uncertainty": "No brook is visible in any view, so the brook itself could not be checked."
+    }
+  },
+  {
+    "phase": "hedge-west-panorama",
+    "rel": "shots-kingdom/45-hedge-west-panorama.jpg",
+    "labels": [
+      "hedge-west 0 deg",
+      "hedge-west 45 deg",
+      "hedge-west 90 deg",
+      "hedge-west 135 deg",
+      "hedge-west 180 deg",
+      "hedge-west 225 deg",
+      "hedge-west 270 deg",
+      "hedge-west 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-west. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone",
+    "vision": {
+      "description": "Eight views at the west hedges, with hedge blocks, a tree trunk, a path and a distant barn and haystacks.",
+      "problems": [
+        {
+          "what": "The camera is inside the tree trunk or hedge, so the frame is a blurred brown and green smear",
+          "where": "views 6 (225 deg) and 7 (270 deg)",
+          "severity": 4
+        },
+        {
+          "what": "A tree trunk hangs from the top of the frame over the hedge with no visible canopy, and the hedge sits at odd angles",
+          "where": "views 1-3",
+          "severity": 3
+        },
+        {
+          "what": "The player's feet are cut off at the bottom of the frame, or look as if they are sunk",
+          "where": "views 4 and 5",
+          "severity": 1
+        }
+      ],
+      "uncertainty": "Whether the camera really passes through the trunk or is just pressed against it cannot be told from stills."
+    }
+  },
+  {
+    "phase": "hedge-return-panorama",
+    "rel": "shots-kingdom/46-hedge-return-panorama.jpg",
+    "labels": [
+      "hedge-return 0 deg",
+      "hedge-return 45 deg",
+      "hedge-return 90 deg",
+      "hedge-return 135 deg",
+      "hedge-return 180 deg",
+      "hedge-return 225 deg",
+      "hedge-return 270 deg",
+      "hedge-return 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-return. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain.",
+    "device": "Chromium touch phone"
+  }
+]

@@ -1,0 +1,742 @@
+[
+  {
+    "phase": "ui-portrait",
+    "rel": "shots-kingdom/01-ui-portrait.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Portrait 393 x 852. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Stick versus Stand up, labels, clipping and overlap."
+  },
+  {
+    "phase": "ui-landscape",
+    "rel": "shots-kingdom/02-ui-landscape.jpg",
+    "labels": [
+      "play",
+      "map",
+      "bag",
+      "menu",
+      "settings"
+    ],
+    "frameCount": 5,
+    "ctx": "Landscape 852 x 393. Seated controls, map, bag, menu and settings.",
+    "whatToLookFor": "Controls and panels that overlap, clip or cannot be reached."
+  },
+  {
+    "phase": "motion-court",
+    "rel": "shots-kingdom/03-motion-court.jpg",
+    "labels": [
+      "court +0s",
+      "court +0.45s",
+      "court +0.9s",
+      "court +1.35s",
+      "court +1.82s",
+      "court +2.27s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check court for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "hall-panorama",
+    "rel": "shots-kingdom/04-hall-panorama.jpg",
+    "labels": [
+      "hall 0 deg",
+      "hall 45 deg",
+      "hall 90 deg",
+      "hall 135 deg",
+      "hall 180 deg",
+      "hall 225 deg",
+      "hall 270 deg",
+      "hall 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hall. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "treasury-stair-panorama",
+    "rel": "shots-kingdom/05-treasury-stair-panorama.jpg",
+    "labels": [
+      "treasury-stair 0 deg",
+      "treasury-stair 45 deg",
+      "treasury-stair 90 deg",
+      "treasury-stair 135 deg",
+      "treasury-stair 180 deg",
+      "treasury-stair 225 deg",
+      "treasury-stair 270 deg",
+      "treasury-stair 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at treasury-stair. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "vault-portrait",
+    "rel": "shots-kingdom/06-vault-portrait.jpg",
+    "labels": [
+      "vault portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "vault-panorama",
+    "rel": "shots-kingdom/07-vault-panorama.jpg",
+    "labels": [
+      "vault 0 deg",
+      "vault 45 deg",
+      "vault 90 deg",
+      "vault 135 deg",
+      "vault 180 deg",
+      "vault 225 deg",
+      "vault 270 deg",
+      "vault 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at vault. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "chancellor-panorama",
+    "rel": "shots-kingdom/08-chancellor-panorama.jpg",
+    "labels": [
+      "chancellor 0 deg",
+      "chancellor 45 deg",
+      "chancellor 90 deg",
+      "chancellor 135 deg",
+      "chancellor 180 deg",
+      "chancellor 225 deg",
+      "chancellor 270 deg",
+      "chancellor 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at chancellor. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "great-chamber-panorama",
+    "rel": "shots-kingdom/09-great-chamber-panorama.jpg",
+    "labels": [
+      "great-chamber 0 deg",
+      "great-chamber 45 deg",
+      "great-chamber 90 deg",
+      "great-chamber 135 deg",
+      "great-chamber 180 deg",
+      "great-chamber 225 deg",
+      "great-chamber 270 deg",
+      "great-chamber 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at great-chamber. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "bedchamber-panorama",
+    "rel": "shots-kingdom/10-bedchamber-panorama.jpg",
+    "labels": [
+      "bedchamber 0 deg",
+      "bedchamber 45 deg",
+      "bedchamber 90 deg",
+      "bedchamber 135 deg",
+      "bedchamber 180 deg",
+      "bedchamber 225 deg",
+      "bedchamber 270 deg",
+      "bedchamber 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at bedchamber. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "hall-doors-panorama",
+    "rel": "shots-kingdom/11-hall-doors-panorama.jpg",
+    "labels": [
+      "hall-doors 0 deg",
+      "hall-doors 45 deg",
+      "hall-doors 90 deg",
+      "hall-doors 135 deg",
+      "hall-doors 180 deg",
+      "hall-doors 225 deg",
+      "hall-doors 270 deg",
+      "hall-doors 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hall-doors. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "courtyard-panorama",
+    "rel": "shots-kingdom/12-courtyard-panorama.jpg",
+    "labels": [
+      "courtyard 0 deg",
+      "courtyard 45 deg",
+      "courtyard 90 deg",
+      "courtyard 135 deg",
+      "courtyard 180 deg",
+      "courtyard 225 deg",
+      "courtyard 270 deg",
+      "courtyard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at courtyard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-cook",
+    "rel": "shots-kingdom/13-motion-cook.jpg",
+    "labels": [
+      "cook +0s",
+      "cook +0.44s",
+      "cook +0.88s",
+      "cook +1.33s",
+      "cook +1.77s",
+      "cook +2.21s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check cook for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "kitchen-panorama",
+    "rel": "shots-kingdom/14-kitchen-panorama.jpg",
+    "labels": [
+      "kitchen 0 deg",
+      "kitchen 45 deg",
+      "kitchen 90 deg",
+      "kitchen 135 deg",
+      "kitchen 180 deg",
+      "kitchen 225 deg",
+      "kitchen 270 deg",
+      "kitchen 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at kitchen. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "pantry-panorama",
+    "rel": "shots-kingdom/15-pantry-panorama.jpg",
+    "labels": [
+      "pantry 0 deg",
+      "pantry 45 deg",
+      "pantry 90 deg",
+      "pantry 135 deg",
+      "pantry 180 deg",
+      "pantry 225 deg",
+      "pantry 270 deg",
+      "pantry 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at pantry. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "buttery-panorama",
+    "rel": "shots-kingdom/16-buttery-panorama.jpg",
+    "labels": [
+      "buttery 0 deg",
+      "buttery 45 deg",
+      "buttery 90 deg",
+      "buttery 135 deg",
+      "buttery 180 deg",
+      "buttery 225 deg",
+      "buttery 270 deg",
+      "buttery 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at buttery. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "larder-panorama",
+    "rel": "shots-kingdom/17-larder-panorama.jpg",
+    "labels": [
+      "larder 0 deg",
+      "larder 45 deg",
+      "larder 90 deg",
+      "larder 135 deg",
+      "larder 180 deg",
+      "larder 225 deg",
+      "larder 270 deg",
+      "larder 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at larder. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "chapel-panorama",
+    "rel": "shots-kingdom/18-chapel-panorama.jpg",
+    "labels": [
+      "chapel 0 deg",
+      "chapel 45 deg",
+      "chapel 90 deg",
+      "chapel 135 deg",
+      "chapel 180 deg",
+      "chapel 225 deg",
+      "chapel 270 deg",
+      "chapel 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at chapel. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "guest-panorama",
+    "rel": "shots-kingdom/19-guest-panorama.jpg",
+    "labels": [
+      "guest 0 deg",
+      "guest 45 deg",
+      "guest 90 deg",
+      "guest 135 deg",
+      "guest 180 deg",
+      "guest 225 deg",
+      "guest 270 deg",
+      "guest 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at guest. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "guard-panorama",
+    "rel": "shots-kingdom/20-guard-panorama.jpg",
+    "labels": [
+      "guard 0 deg",
+      "guard 45 deg",
+      "guard 90 deg",
+      "guard 135 deg",
+      "guard 180 deg",
+      "guard 225 deg",
+      "guard 270 deg",
+      "guard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at guard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "marshal-panorama",
+    "rel": "shots-kingdom/21-marshal-panorama.jpg",
+    "labels": [
+      "marshal 0 deg",
+      "marshal 45 deg",
+      "marshal 90 deg",
+      "marshal 135 deg",
+      "marshal 180 deg",
+      "marshal 225 deg",
+      "marshal 270 deg",
+      "marshal 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at marshal. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "cell-panorama",
+    "rel": "shots-kingdom/22-cell-panorama.jpg",
+    "labels": [
+      "cell 0 deg",
+      "cell 45 deg",
+      "cell 90 deg",
+      "cell 135 deg",
+      "cell 180 deg",
+      "cell 225 deg",
+      "cell 270 deg",
+      "cell 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at cell. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "gatehouse-panorama",
+    "rel": "shots-kingdom/23-gatehouse-panorama.jpg",
+    "labels": [
+      "gatehouse 0 deg",
+      "gatehouse 45 deg",
+      "gatehouse 90 deg",
+      "gatehouse 135 deg",
+      "gatehouse 180 deg",
+      "gatehouse 225 deg",
+      "gatehouse 270 deg",
+      "gatehouse 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at gatehouse. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "lane-panorama",
+    "rel": "shots-kingdom/24-lane-panorama.jpg",
+    "labels": [
+      "lane 0 deg",
+      "lane 45 deg",
+      "lane 90 deg",
+      "lane 135 deg",
+      "lane 180 deg",
+      "lane 225 deg",
+      "lane 270 deg",
+      "lane 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at lane. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-goodwife",
+    "rel": "shots-kingdom/25-motion-goodwife.jpg",
+    "labels": [
+      "goodwife +0s",
+      "goodwife +0.45s",
+      "goodwife +0.9s",
+      "goodwife +1.35s",
+      "goodwife +1.81s",
+      "goodwife +2.26s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check goodwife for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "cottage-panorama",
+    "rel": "shots-kingdom/26-cottage-panorama.jpg",
+    "labels": [
+      "cottage 0 deg",
+      "cottage 45 deg",
+      "cottage 90 deg",
+      "cottage 135 deg",
+      "cottage 180 deg",
+      "cottage 225 deg",
+      "cottage 270 deg",
+      "cottage 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at cottage. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "field-gate-portrait",
+    "rel": "shots-kingdom/27-field-gate-portrait.jpg",
+    "labels": [
+      "field-gate portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "field-gate-panorama",
+    "rel": "shots-kingdom/28-field-gate-panorama.jpg",
+    "labels": [
+      "field-gate 0 deg",
+      "field-gate 45 deg",
+      "field-gate 90 deg",
+      "field-gate 135 deg",
+      "field-gate 180 deg",
+      "field-gate 225 deg",
+      "field-gate 270 deg",
+      "field-gate 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at field-gate. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "farmyard-portrait",
+    "rel": "shots-kingdom/29-farmyard-portrait.jpg",
+    "labels": [
+      "farmyard portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "motion-farmhand",
+    "rel": "shots-kingdom/30-motion-farmhand.jpg",
+    "labels": [
+      "farmhand +0s",
+      "farmhand +1.33s",
+      "farmhand +2.66s",
+      "farmhand +4s",
+      "farmhand +5.35s",
+      "farmhand +6.69s",
+      "farmhand +8.02s",
+      "farmhand +9.36s",
+      "farmhand +10.72s"
+    ],
+    "frameCount": 9,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check farmhand for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "farmyard-panorama",
+    "rel": "shots-kingdom/31-farmyard-panorama.jpg",
+    "labels": [
+      "farmyard 0 deg",
+      "farmyard 45 deg",
+      "farmyard 90 deg",
+      "farmyard 135 deg",
+      "farmyard 180 deg",
+      "farmyard 225 deg",
+      "farmyard 270 deg",
+      "farmyard 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at farmyard. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "barn-panorama",
+    "rel": "shots-kingdom/32-barn-panorama.jpg",
+    "labels": [
+      "barn 0 deg",
+      "barn 45 deg",
+      "barn 90 deg",
+      "barn 135 deg",
+      "barn 180 deg",
+      "barn 225 deg",
+      "barn 270 deg",
+      "barn 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at barn. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-horses",
+    "rel": "shots-kingdom/33-motion-horses.jpg",
+    "labels": [
+      "horses +0s",
+      "horses +0.44s",
+      "horses +0.88s",
+      "horses +1.32s",
+      "horses +1.75s",
+      "horses +2.18s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check horses for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "paddock-panorama",
+    "rel": "shots-kingdom/34-paddock-panorama.jpg",
+    "labels": [
+      "paddock 0 deg",
+      "paddock 45 deg",
+      "paddock 90 deg",
+      "paddock 135 deg",
+      "paddock 180 deg",
+      "paddock 225 deg",
+      "paddock 270 deg",
+      "paddock 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at paddock. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-pigs",
+    "rel": "shots-kingdom/35-motion-pigs.jpg",
+    "labels": [
+      "pigs +0s",
+      "pigs +0.44s",
+      "pigs +0.88s",
+      "pigs +1.32s",
+      "pigs +1.76s",
+      "pigs +2.2s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check pigs for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "sty-panorama",
+    "rel": "shots-kingdom/36-sty-panorama.jpg",
+    "labels": [
+      "sty 0 deg",
+      "sty 45 deg",
+      "sty 90 deg",
+      "sty 135 deg",
+      "sty 180 deg",
+      "sty 225 deg",
+      "sty 270 deg",
+      "sty 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at sty. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "motion-ploughman",
+    "rel": "shots-kingdom/37-motion-ploughman.jpg",
+    "labels": [
+      "ploughman +0s",
+      "ploughman +0.35s",
+      "ploughman +0.7s",
+      "ploughman +1.06s",
+      "ploughman +1.42s",
+      "ploughman +1.77s"
+    ],
+    "frameCount": 6,
+    "motion": true,
+    "ctx": "First person, stationary. Read across, then down. Times are game seconds.",
+    "whatToLookFor": "Check ploughman for sliding or sideways legs, weight, tool contact, stillness and progress. Confirm that the subject is actually visible."
+  },
+  {
+    "phase": "plough-panorama",
+    "rel": "shots-kingdom/38-plough-panorama.jpg",
+    "labels": [
+      "plough 0 deg",
+      "plough 45 deg",
+      "plough 90 deg",
+      "plough 135 deg",
+      "plough 180 deg",
+      "plough 225 deg",
+      "plough 270 deg",
+      "plough 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at plough. Views 45 degrees apart.",
+    "whatToLookFor": "Check door destinations, missing faces, stairs, floating or overlapping props and close-up scale. Ignore normal camera turns."
+  },
+  {
+    "phase": "wheat-panorama",
+    "rel": "shots-kingdom/39-wheat-panorama.jpg",
+    "labels": [
+      "wheat 0 deg",
+      "wheat 45 deg",
+      "wheat 90 deg",
+      "wheat 135 deg",
+      "wheat 180 deg",
+      "wheat 225 deg",
+      "wheat 270 deg",
+      "wheat 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at wheat. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "hedge-near-panorama",
+    "rel": "shots-kingdom/40-hedge-near-panorama.jpg",
+    "labels": [
+      "hedge-near 0 deg",
+      "hedge-near 45 deg",
+      "hedge-near 90 deg",
+      "hedge-near 135 deg",
+      "hedge-near 180 deg",
+      "hedge-near 225 deg",
+      "hedge-near 270 deg",
+      "hedge-near 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-near. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "hedge-east-portrait",
+    "rel": "shots-kingdom/41-hedge-east-portrait.jpg",
+    "labels": [
+      "hedge-east portrait"
+    ],
+    "frameCount": 1,
+    "ctx": "Portrait in play. Check line of sight and overlays."
+  },
+  {
+    "phase": "hedge-east-panorama",
+    "rel": "shots-kingdom/42-hedge-east-panorama.jpg",
+    "labels": [
+      "hedge-east 0 deg",
+      "hedge-east 45 deg",
+      "hedge-east 90 deg",
+      "hedge-east 135 deg",
+      "hedge-east 180 deg",
+      "hedge-east 225 deg",
+      "hedge-east 270 deg",
+      "hedge-east 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-east. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "brook-east-panorama",
+    "rel": "shots-kingdom/43-brook-east-panorama.jpg",
+    "labels": [
+      "brook-east 0 deg",
+      "brook-east 45 deg",
+      "brook-east 90 deg",
+      "brook-east 135 deg",
+      "brook-east 180 deg",
+      "brook-east 225 deg",
+      "brook-east 270 deg",
+      "brook-east 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at brook-east. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "brook-west-panorama",
+    "rel": "shots-kingdom/44-brook-west-panorama.jpg",
+    "labels": [
+      "brook-west 0 deg",
+      "brook-west 45 deg",
+      "brook-west 90 deg",
+      "brook-west 135 deg",
+      "brook-west 180 deg",
+      "brook-west 225 deg",
+      "brook-west 270 deg",
+      "brook-west 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at brook-west. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "hedge-west-panorama",
+    "rel": "shots-kingdom/45-hedge-west-panorama.jpg",
+    "labels": [
+      "hedge-west 0 deg",
+      "hedge-west 45 deg",
+      "hedge-west 90 deg",
+      "hedge-west 135 deg",
+      "hedge-west 180 deg",
+      "hedge-west 225 deg",
+      "hedge-west 270 deg",
+      "hedge-west 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-west. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  },
+  {
+    "phase": "hedge-return-panorama",
+    "rel": "shots-kingdom/46-hedge-return-panorama.jpg",
+    "labels": [
+      "hedge-return 0 deg",
+      "hedge-return 45 deg",
+      "hedge-return 90 deg",
+      "hedge-return 135 deg",
+      "hedge-return 180 deg",
+      "hedge-return 225 deg",
+      "hedge-return 270 deg",
+      "hedge-return 315 deg"
+    ],
+    "frameCount": 8,
+    "ctx": "One slow turn at hedge-return. Views 45 degrees apart.",
+    "whatToLookFor": "Field edges, seams where hedges meet, holes, horizon and distant terrain."
+  }
+]
