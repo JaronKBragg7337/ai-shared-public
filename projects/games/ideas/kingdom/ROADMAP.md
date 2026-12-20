@@ -1,14 +1,27 @@
 # Kingdom · Production roadmap
 
-**18 December 2026 · Kite for Heartbeat Observatory · Revised after [Fable’s review](REVIEW-FABLE.md)**
+**19 December 2026 · Kite for Heartbeat Observatory · Revised after [Fable’s review](REVIEW-FABLE.md)**
 
 [Game design](GDD.md) · [Current inventory](STATE.md) · [Decisions](PLAN.md) · [Lab evidence](../../../../state/playtest/kingdom-2026-12-18-live-01/FINDINGS.md)
+
+**Clock B · decided 19 December.** One kingdom day takes 20 real minutes, whether the king is here or away. After 90 days away (30 real hours), the Chancellor and Marshal hold the kingdom steady. Major decisions wait for the king. The clerk reports the season and the hold.
+
+## Next · One living world · 19 December
+
+Before another resident or room, close [the gap Jaron found](PLAN.md#gap-found-the-world-must-keep-living-when-jaron-is-away-jaron-12192026-954-pm).
+
+1. **One saved reign per browser on this device.** A free solo clock settles the elapsed time on return, including a hidden tab. This replaces the earlier freeze rule. Keep the dated fields, people, jobs, food, orders and time together. Only **New reign** starts over. Keep earlier records and flag failed saves.
+2. **One farm to see and touch.** Show each strip at its actual age, Hugh, Alice and Walter on their current jobs, and what’s really in store. The clerk compares departure with return for “While you were away” and reports harvest, food eaten and arrivals. Test a return mid-job, overnight, after a meal and after a failed write against uninterrupted play.
+3. **Fast food through existing jobs.** First the goodwife and households tend cottage peas, beans, onions, leeks and cabbage with staggered pickings every few weeks. Hens lay daily. A cow or goats give milk, some kept as cheese. Count what reaches the table, what spoils and what is left. Test a night and a whole season with and without the cart. No new chain. Next use the spring barley, oats and peas already in the rotation for meals. Expand gardens, livestock and fields as households grow. Brook fishing comes later.
+4. **One clock owner.** The scene reads a snapshot and sends orders. Later, before multiplayer or live advisers, a Durable Object like heartbeat-rooms will own the clock and orders. Clients will resume from its revision without applying local catch-up again.
+
+**Then** finish the food chain, 1A and 1B on that same clock. Alpha A brings newcomers along roads. B adds the next village. C collects its taxes. D puts hired people on the road. E opens forest and enemy territory and connects rival villages to their own treasury. Each depends on the previous step and keeps its saved people and goods.
 
 ## Decided on 18 December · five jobs and one shared village
 
 **Farmer → Harvester → Miller → Baker → Household.** Jaron chose [the reduced proposal](VEX-FLOW-REVIEW-2026-12-18.md) and [option A](PLAN.md). The farmer finishes ploughing, then sows. Wait advances the same clock for everyone. Already planted strips show different stages side by side. [P-0226](../../../strategy/master-build-prompt/MASTER-PROMPT.md) keeps each chain to three to five jobs. Smaller actions belong to one of those jobs. The farm comes first, then the miller’s hearing in 1A, then a full day in 1B.
 
-**Decisions saved for later.** Keep the company build order open alongside World 2, Ashgrove and The Cosmos. Test a 15–25 minute visit, travel at up to 120×, waiting at up to 7,200× and an exact return to the walk. Before Fate, settle whether both advisers speak before alternating or one sits out. Later choose world scale and defences, sitting view, combat and succession, audience and content controls, release channels and the title. Kingdom remains a working name given the [existing series](https://kingdomthegame.com/). Keep a mute and exit option and avoid personal abuse.
+**Decisions saved for later.** Keep the company build order open alongside World 2, Ashgrove and The Cosmos. Test travel at up to 120×, waiting at up to 7,200× and an exact return to the walk. Before Fate, settle whether both advisers speak before alternating or one sits out. Later choose world scale and defences, sitting view, combat and succession, audience and content controls, release channels and the title. Kingdom remains a working name given the [existing series](https://kingdomthegame.com/). Keep a mute and exit option and avoid personal abuse.
 
 **Keep settled decisions settled.** A walkable king, two camera views, the visible treasury, harsh and generous rule, a common start with personal roads, heirs, disguise, news on foot, shared stores, the small bell, Grok as rival, the last walk and independent copies stay in the [design](GDD.md). The surrender keys and travelling song remain parked.
 
@@ -58,6 +71,10 @@ Fable makes one short art bible pass here. Lock reference frames, metre scale, s
 
 ## 1A · Hear the miller
 
+**One payment brought forward on 20 December.** The daybook can pay Gilbert from the same 40d treasury that the Bag and vault show. Keep this release independent of household food. Preserve older saves, payment orders outside the cashier shift, trips across sleep or reload, one receipt and a separately ordered cart. The full hearing, four choices and visible handover remain here in 1A.
+
+**Already playable on 20 December.** The king can recall the team on credit through the date and daybook. Preserve that choice when the Chancellor presents the four offers. The 30d claim covers hire of the miller’s team. Record custody separately from the bill. Test a return at 06:00, one at 06:01, and a day when the mill has too little grain even with the cart back. Let the clerk explain each difference from that day’s supply record.
+
 The guard can return the team while the debt remains. Payment alone leaves the miller without transport. Compare a hand delivery from last year’s flour with a load stranded at the barn. Record the day’s orders separately from the bread protected in homes.
 
 Use the existing hall, vault, yard, gate, lane, cottage and farm. Add the crossing 200 m beyond the gate and the working store. Keep mill and bakehouse as timed, staffed records with real stock and deliveries at the visible boundary in 1A.
@@ -78,6 +95,18 @@ Use the existing hall, vault, yard, gate, lane, cottage and farm. Add the crossi
 
 **Exit.** Play from bed to the following dawn, repeat offline and compare stocks and obligations. Reset with payment in transit, keep the prior history and refuse late replies. Run the common gate. Jaron tries the first five minutes and a full day on his phone. Record real play length, whether fast travel felt continuous, which consequence he went to inspect and whether he wanted to wake up again. Only smoke-test PC through 1B. Save the 120-resident test for alpha.
 
+### Different solutions to one need
+
+Design goal from 20 December. Use the [miller’s case and its alternatives](GDD.md#several-ways-to-solve-the-same-problem) as each system comes online. Keep the first hearing small. These are planned tests for the named milestones.
+
+| When | What to try |
+|---|---|
+| 1A → 1B | Compare paying and releasing the team with the king or a household member carrying a sack. Check carrying limits, a missed duty, tonight’s bread and the outstanding bill separately. |
+| 2A → 2B | Build and gift a cart. Trace timber, fittings, labour and the delayed roof. With no spare horses the cart must stay put. Once equipped, show which future hire it saves. |
+| 2C | Compare a guard’s threat with voluntary help that delivers the same bread. Follow a witness, a delayed rumour, an appeal and the next request for help. Compare how the king handled similar claims. |
+| 2D | Offer a lower wage to another carrier. Test refusal, travel, a vacancy, payroll and an uncovered guard post. |
+| 2E | Let an unpaid tradesman weigh a real offer from East Court. Follow the vacancy and the debt if he leaves. |
+
 ## 2 · Alpha — connect a campaign
 
 **Later chains, planned only.** Use the existing population, transport, stores, upkeep and consumption. Start each only at its milestone.
@@ -94,11 +123,11 @@ Finish one working example of every core system in this order. Keep fewer exampl
 
 | Group and dependency | Kite builds | Fable builds | Claude proves |
 |---|---|---|---|
-| A · Households need supplies | Seasons, weather, illness, harvest, herds, storage, arrivals, shifts, markets and changing prices | Working farm, housing, trades, seasonal land and crowded square | Broken rope, wet year, feed shortage, guest, absent worker and 120 residents after detail levels pass |
+| A · Households need supplies | Seasons, weather, illness, harvest, herds, storage, newcomers travelling by road to a real home or job, shifts, markets and changing prices | Working farm, housing, trades, seasonal land and crowded square | Broken rope, wet year, feed shortage, guest, absent worker and 120 residents after detail levels pass |
 | B · Construction needs people and goods | Rights, paid crews, roads, individual crafts, repairs and trials | Worksites, castle services, new homes, workshops and second village | Interrupt wages, resume a build, save separate roads and learn a method without a maker |
-| C · Justice needs memory | Taxes, laws, witnesses, guard action, news, disguise, fear, loyalty, unrest, bell and king-directed requests | Notices, volunteers, crowd, damage, repair and custody | Compare a fair exemption, arbitrary favour and feast in a shortage. Test silence, relief and confrontation |
-| D · Service removes real workers | Muster, payroll, patrol, sabotage, raids, siege, captivity, ransom and regency | Outer homes, single gate, moat, walls, towers, camps, escorts and prisoners | Shut the gate beside a cart, lose 18 person-days to service and pay a ransom before release |
-| E · Rivals need their own resources | Grok and local rival, claims, treaties, travel, ships, trade, heirs and debt | Generated island with walkable climates, detailed ports, rival court and overseas destination | Break a voyage, lose the live rival, deliver a late treaty and change rulers during a debt |
+| C · Justice needs memory | Village taxes carried to the king’s treasury, laws, witnesses, guard action, news, disguise, fear, loyalty, unrest, bell and king-directed requests | Notices, volunteers, crowd, damage, repair and custody | Compare a fair exemption, arbitrary favour and feast in a shortage. Test silence, relief and confrontation |
+| D · Service removes real workers | Hire named residents who leave their jobs and travel to duty, muster, payroll, patrol, sabotage, raids, siege, captivity, ransom and regency | Outer homes, single gate, moat, walls, towers, camps, escorts and prisoners | Shut the gate beside a cart, lose 18 person-days to service and pay a ransom before release |
+| E · Rivals need their own resources | Grok and local rival, claims, treaties, travel, ships, trade, heirs and debt | Walkable forest and enemy lands, villages paying their own ruler, island with varied climates, detailed ports, rival court and overseas destination | Break a voyage, lose the live rival, deliver a late treaty and change rulers during a debt |
 | F · Sharing needs one authority | Role knowledge, reconnect, local copies, recorded examples and history | Gallery, third-person bystander, roles and last-walk views | Drop the host, lose an adviser and send a spectator an order they cannot execute. Diverge two copies |
 
 **Exit.** Play a full year, a succession and a lost connection. Trace who holds the goods, claims and debts. Run the common gate. Jaron revisits an earlier decision on his iPhone and tells us what changed without a guided tour. Confirm he can find the cause and cares about its effect.

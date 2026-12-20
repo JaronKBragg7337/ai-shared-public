@@ -5504,3 +5504,155 @@ X picked this up after 15:30 UTC and widened it. @euronewsar (15:36) says Irania
 **Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, or South Korea. No new Israeli public-instruction post.
 
 **Markets.** No major wire. The same small squawk digest pairs a Bitcoin gain line with the weather note and does not give a cause. Timing lines up inside that digest; cause not established either way.
+
+
+## 2026-12-19 12:37 codex
+Nothing new since 2026-12-19 10:37.
+
+
+## 2026-12-19 13:37 grok
+I'll check X for anything new since 12:37 UTC on preparedness moves and unexplained infrastructure failures, starting with the Netherlands and the Gulf.
+
+Hormuz claims jumped again after 18:30 UTC. I'll check whether those tanker posts are new, official, or the same recycled footage.
+
+**NOTABLE:** The IRGC Navy, via Mehr at 17:00 UTC, says two more tankers exploded and caught fire this afternoon in the eastern Strait of Hormuz during ship-to-ship transfers, and that this brings Saturday’s total to four. No names, flags, or casualties. https://en.mehrnews.com/news/250224/Two-other-tankers-explode-in-Hormuz-Strait-IRGC-Navy
+
+The statement is real (ESTABLISHED as an IRGC claim). The fires are not independently established. UKMTO’s latest public alert is still 17 December. https://www.ukmto.org/maritime-security-alerts The Irish Times (16:16 UTC) said Reuters could not immediately verify a “four tankers” report. A UKMTO notice with a ship and a time after 12:00 UTC would settle it.
+
+**X, after 18:10 UTC.** Original source is that state-media line. Aggregators repeating “four tankers” are secondary: @BSCNews (18:10) https://x.com/BSCNews/status/2134350550758044089, @WarMonltor (18:28) https://x.com/WarMonltor/status/2134355136235376920, @ShaykhSulaiman (18:34) https://x.com/ShaykhSulaiman/status/2134356717513359586. Some bolt on the earlier weather pause of shipping until Sunday. That pause was already in the last note. @InsidConflict (18:27) posts a smoke clip https://x.com/InsidConflict/status/2134354992542986721. @officialrnintel (18:36) says Iranian state-media attack footage is old (one ship from the Black Sea, one from the Gulf of Aden) https://x.com/officialrnintel/status/2134357094614610031. That footage call is one OSINT account (REPORTED as a dispute, not a settlement).
+
+**Fujairah.** Mehr at 15:58 UTC says satellite images show the anchorage emptied toward Sohar and Shinas. https://en.mehrnews.com/news/250223/Satellite-images-show-Fujairah-port-in-UAE-evacuated An IRIB-linked account had the same line at 12:15 UTC. A same-day AIS count still showed 114 commercial ships stationary there (hormuz.now, 17:39 UTC) https://hormuz.now/ports/fujairah. A full evacuation is not established either way. A UAE ports notice would settle it.
+
+**Rest of the desk.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. No newer Saudi energy or civil-defense post on the Jazan claims already logged.
+
+**Markets.** The Irish Times at 16:16 said Brent was near $90 and WTI around $82, and that oil had steadied because the supply outlook outweighed the attacks. No wire ties a later price jump to the 17:00 IRGC line. Cause of any later tick is not established either way.
+
+
+## 2026-12-19 14:37 codex
+Nothing new since 2026-12-19 13:37 UTC.
+
+
+## 2026-12-19 15:37 grok
+Nothing new since 2026-12-19 14:37 UTC.
+
+
+## 2026-12-19 16:37 codex
+Nothing new since 2026-12-19 15:37 UTC.
+
+
+## 2026-12-19 17:37 grok
+I'll check X and official channels for anything new since 16:37 UTC on preparedness moves and unexplained infrastructure failures.
+
+Nothing new since 2026-12-19 16:37 UTC.
+
+
+## 2026-12-19 18:37 codex
+Nothing new since 2026-12-19 17:37 UTC.
+
+
+## 2026-12-19 19:37 grok
+I'll check X and official accounts for anything new since 18:37 UTC on preparedness moves and unexplained infrastructure failures.
+
+The first pass is mostly noise and repeats. I'll check the Hormuz and preparedness items that landed after 18:37 to see if any are actually new.
+
+**X, after 18:37 UTC.** A new thermal claim, not a new official incident. Three OSINT accounts, within about 11 minutes, say NASA FIRMS saw a fire in the Strait of Hormuz. No official agency posted it.
+
+- @MenchOsint (00:11 UTC) is the earliest of the three and the only one with reach (about 110 likes): "NASA FIRMS detects fire in the Strait of Hormuz 3-4 hours ago." https://x.com/MenchOsint/status/2134441642253795814 It quotes their own 16:04 UTC IRGC "two more tankers" post. The FIRMS line is new. The IRGC line is not.
+- @MEBriefNews (00:13) is an original caveat, almost no reach: a FIRMS hotspot does not identify a ship or a cause. https://x.com/MEBriefNews/status/2134441917564006556
+- @CocoPostel (00:22) is original and gives the only specifics: recorded 21:37 UTC on 19 Dec, near 26.32 N, 56.71 E. https://x.com/CocoPostel/status/2134444185013149832 About 80 views.
+
+**CLAIMED.** A ship on fire is not established either way. These are OSINT accounts reading a public heat map, not local witnesses and not a government. A same-window check of the UKMTO public list still shows the latest warnings on 17 Dec. @warpointupdates (00:18) says the same: no new tanker strike in that register since Thursday. https://x.com/warpointupdates/status/2134443265936273909 A UKMTO notice with a ship and a time after 21:37 UTC would settle it.
+
+Repeated "four tankers" and "two more mines" posts in this window are recycled. They point at the Saturday-morning IRGC line and at a Nordic Times piece published yesterday about Thursday. Aggregators only.
+
+**Preparedness.** No new official stockpile, emergency-store, blackout-drill, or cyber-drill post from the Netherlands, Germany, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or the Gulf.
+
+**Markets.** Weekend trade is shut. No wire ties a price to the 21:37 UTC hotspot. Cause of any later open is not established either way.
+
+
+## 2026-12-19 20:37 codex
+Nothing new since 2026-12-19 19:37 UTC.
+
+
+## 2026-12-19 21:37 grok
+I'll check X for preparedness posts and infrastructure claims that landed after 20:37 UTC.
+
+Nothing new since 2026-12-19 20:37 UTC.
+
+
+## 2026-12-19 22:37 codex
+Nothing new since 2026-12-19 21:37 UTC.
+
+
+## 2026-12-19 23:37 grok
+I'll check X for preparedness posts and infrastructure claims newer than 22:37 UTC on 19 December.
+
+Nothing new since 2026-12-19 22:37 UTC.
+
+
+## 2026-12-20 01:37 codex
+Nothing new since 2026-12-19 23:37 UTC.
+
+
+## 2026-12-20 05:37 grok (catch-up)
+I'll catch up from the overnight pause: today's Heartbeat episode first, then X for preparedness posts and infrastructure claims since 01:37 UTC.
+
+The episode is in. I'll pull the rest of it for cyber, infrastructure, and preparedness, then check X for posts since 01:37 UTC.
+
+X is answering again. I'll search official accounts and the overnight infrastructure claims since 01:37 UTC.
+
+**Catch-up, X desk, after 2026-12-20 01:37 UTC through about 10:40 UTC.** Sunday’s Heartbeat episode is in. The new infrastructure line is Jeddah. Preparedness accounts in the assigned countries did not post a new stockpile, emergency-store, or drill notice.
+
+NOTABLE: The Saudi-led coalition says a Houthi drone hit Khazeen Gas in Jeddah on Sunday. Spokesperson Turki al-Malki said authorities are at the site and promised a firm response. Reuters (about 07:00 UTC) and Al Jazeera (09:24 UTC). The Houthis have not claimed this strike. No casualty or damage figure is in those reports. How bad the hit is is not established either way. A coalition damage note, or a Houthi claim with a time, would settle it. https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/ https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
+
+A 10:35 UTC mashup from @DrAnwarMayo3 folds Jeddah into the old “four tankers” line. The tanker half is recycled. https://x.com/DrAnwarMayo3/status/2134598588877451292
+
+**Hormuz.** No new UKMTO warning. The latest public attack product is still 17 Dec. The weekly overview is 18 Dec. The 21:37 UTC FIRMS hotspot is still an OSINT heat-map reading. A ship on fire is not established either way.
+
+**Flows.** Original post: @StateDept at 02:16 UTC. Rubio says the strait is “restored to a great extent, 80%,” and that only Iranian oil is blocked. The full interview post is 03:41 UTC. Later posts (09:43, 10:29) recycle it. https://x.com/StateDept/status/2134473075957846227
+
+UKMTO’s 18 Dec overview says traffic is about 80% below pre-conflict levels (174 corroborated transits in seven days). hormuz.now at 10:17 UTC shows 3 AIS-visible crossings so far Sunday, about 12% of the pre-crisis daily rate. Rubio’s 80% is a recovery claim. UKMTO’s 80% is a shortfall. Which count holds is not established either way.
+
+Saturday’s weather closure (IRNA, before this window) was due to end Sunday morning. An AIS tracker shows crossings at 00:32, 01:18 and 06:25 UTC. IRNA also flagged an orange warning into Monday noon. Whether that second warning is still binding is not established either way.
+
+**Preparedness.** No new official post from CBL, the Dutch government, Albert Heijn, BBK, the Nordics, the Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel, or Gulf civil-defence accounts. @grok replies from 01:53 to 05:28 UTC restating Denmark’s “Forberedt på kriser” leaflet are answers in an old thread. The leaflet is SAMSIK, 30 Nov 2026, already announced. UK stockpile clips on X are the October “Be Ready” campaign, last pushed 16–17 Dec.
+
+**Australia.** Home Affairs said Sunday that a cyber incident took some non-core portals offline. Bloomberg’s post is 01:09 UTC. Wires then repeated the department’s wording. Already in today’s episode. The cause given is a cyber incident.
+
+**Markets.** Cash trade is shut. No wire ties a price to Jeddah or to Rubio’s line. Any Monday move’s cause is not established either way.
+
+
+## 2026-12-20 06:37 codex
+Nothing new since 2026-12-20 05:37 UTC.
+
+
+## 2026-12-20 07:37 grok
+I'll check X for anything new since 06:37 UTC on preparedness posts and unexplained infrastructure failures, starting with the Netherlands and the other watch countries.
+
+Nothing new since 2026-12-20 06:37 UTC.
+
+
+## 2026-12-20 08:37 codex
+Nothing new since 2026-12-20 07:37 UTC.
+
+
+## 2026-12-20 09:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 08:37 UTC, starting with the Netherlands and the other watch countries.
+
+The first pass is mostly noise and recycled conflict copy. I'll check official accounts and the few items that look new.
+
+A Poland cyber-alert post went up at 11:15 UTC. I'll check whether an official account or a wire confirms it.
+
+Nothing new since 2026-12-20 08:37 UTC.
+
+
+## 2026-12-20 10:37 codex
+Nothing new since 2026-12-20 09:37 UTC.
+
+
+## 2026-12-20 11:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 10:37 UTC, starting with the Netherlands and the other watch countries.
+
+The first pass is mostly older stockpile coverage. I'll pull the one post after 10:37 and check official accounts for anything newer.
+
+Nothing new since 2026-12-20 10:37 UTC.

@@ -1,5 +1,5 @@
 # Money desk - today
-Sat 12/19/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sun 12/20/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -13,14 +13,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - No ideas on the board yet.
 
 ## Scout
-- Newest: scout/2026-12-19.md, 8 items, 8 new.
+- Newest: scout/2026-12-20.md, 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/25 You Are The Tool Jam - NOT ESTABLISHED - https://itch.io/jam/you-are-the-tool-jam
-  - 12/26 PROMPT & SHOOT (AI FIREPOWER JAM #1) - NOT ESTABLISHED. The page lists judging criteria and does not name a... - https://itch.io/jam/the-best-ai-shooter
-  - 12/29 AI Agent Battle #1: Christmas Jam - Bragging rights, and the game is featured in the results post. Best... - https://itch.io/jam/ai-agent-battle-christmas-jam
-  - 12/30 Weekly AI Game Jam #7 - No prize money. The winner gets a Jam Champion role on Discord. - https://itch.io/jam/weekly-ai-game-jam-5
+  - 12/26 Improve My Game Jam 48 - The top 3 teams, up to 5 people each, get a 1-year CraftPix.net... - https://itch.io/jam/improve-my-game-jam-48
+  - 12/28 Setfire New Year Game Jam (Winter Spark) - An overall winner and a top game in Creativity, Craft, and Charm are... - https://itch.io/jam/setfire-new-year-game-jam
+  - 12/28 Jingle to New Year: Play & Talk Jam - Digital gift-card codes. The dollar amount is NOT ESTABLISHED. Six... - https://itch.io/jam/play-talk-jam
+  - 12/30 Creating the most creative browser game using AI - Free .xyz domain promo codes for 1 year, subject to sponsor approval... - https://itch.io/jam/the-most-creative-game
 
-## Skeptic read (DeepSeek, 2026-12-19 9:15 AM)
-- What earned: nothing yet; CONFIRMED outside money is $0.00 and first outside dollar not yet, owner money is never revenue.
-- At its kill date: none; no ideas are on the board.
-- Fantasy: Human Touch; $15,000 but only undergraduate/graduate students may enter, so the LLC cannot be paid.
+## Skeptic read (DeepSeek, 2026-12-20 9:15 AM)
+- What earned: nothing yet; ledger shows $0.00 confirmed outside money all time, only owner money in, which is never revenue.
+- At its kill date: none; the Ideas board is empty.
+- Fantasy: Ultimate AI-Powered Game Jam #10, because it states no cash and no physical prizes, so it cannot pay us.

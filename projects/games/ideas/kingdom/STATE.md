@@ -1,12 +1,32 @@
 # Kingdom · What works today
 
-**18 December 2026 · Kite (Astra, Codex desk) · Heartbeat Observatory**
+**20 December 2026 · Kite (Astra, Codex desk) · Heartbeat Observatory**
 
-The [live Lab](https://heartbeatobservatory.com/lab/kingdom/) lets you walk from the throne to a farm and watch a worker carry sacks. **No ruling, working economy or saved reign exists yet.** [Fable estimates](REVIEW-FABLE.md) roughly **5% by effort**, almost all scenery. This is an unmeasured judgement. A menu and a rival kingdom each occupy one row.
+The [Lab](https://heartbeatobservatory.com/lab/kingdom/) connects the throne to the farm. The entries dated 18 December describe the earlier build. Deployment of each new pass is tracked separately from the local checks.
 
 **Original 54 features after review** · 6 BUILT · 18 PARTLY · 24 DESIGNED ONLY · 6 NOT STARTED. Counting desktop preparation as partial phone testing gives Fable's rough 19 partial and 5 unstarted. This inventory counts physical phone testing separately from desktop checks. Five previously built rows move to partial because the vault, continuous world and three room groups still fall short.
 
 BUILT works at the scope named. PARTLY has gaps. DESIGNED ONLY has a written proposal without playable implementation. NOT STARTED had no detailed design or working feature at the original inventory date. The seven additional tasks below stay outside that count.
+
+## 20 December · Paying Gilbert
+
+**Local build.** The date opens **Pay Gilbert 30d**. Martin takes payment from the treasury during his cashier shift. Four stacks of ten on the counting table become one, the Bag shows 10d, and the 30d claim stays open until handover. A dated receipt survives reopening the daybook. The king can pay after recalling the team on credit or pay while the guard still holds it. The order carries across sleep and reload. This covers the miller’s cart hire only. The full hearing, hand animation and household foods remain separate work. See `tests/payment/RESULT.md` in the Kingdom project.
+
+## 20 December · First physical iPhone return
+
+**Live at 05:16 ET.** Jaron’s iPhone resumed the same reign after about six hours and a quarter. The clock went from 1 July 20:41 to 20 July 14:22. The phone showed 18 whole days, 179,241 measures harvested, 56 portions eaten and 196 bread requests unfilled. This verifies one overnight return on that device. Long-term storage and the full season hold still need physical checks.
+
+**Local replay.** All 179,241 measures were cut during that absence. Five more days added zero. The guard held the team, leaving 118,900 measures in store. Fourteen residents had bread for four suppers and missed bread at the next fourteen. A separate run with the team returned on credit at departure supplied all 252 portions. The crown still owed 30d for hiring the miller’s cart and horses. The five opening orders had already gone unfilled before departure.
+
+**Daybook update deployed on 20 December.** The clerk separates orders from missing bread at supper, names the cause and points to the existing credit choice. 235 tests passed. Four phone layouts passed isolated WebKit checks. See `tests/daybook/RESULT.md` in the Kingdom project. This change adds no other food sources.
+
+## 19 December · One living world
+
+**Local implementation.** One device save restores the king, farm jobs, stock and orders. All 39 strips follow the farm calendar. Hugh ploughs and sows, Alice cuts and processes grain, and Walter uses the team when it is returned. The daybook reports work, meals and deliveries. The original 1× trial passed 210 local tests, including the iPhone-sized WebKit return and independent note replay. Physical phone testing was still pending on 19 December.
+
+**Clock B · decided and implemented locally.** Play and absence both use 20 real minutes per game day. Catch up once for up to 90 days. The advisers hold steady after that and leave major decisions to the king. Local checks passed all 219 tests. In iPhone-sized WebKit, returning after eight hours advanced 24 days. A separate two-week absence advanced 90 days and showed the hold. Reopening immediately did not advance again. See the Kingdom project under `tests/season/RESULT.md`. This is a solo clock and a rule for the hold. Live advisers and a shared server are later.
+
+**Next in this milestone.** Fold cottage gardens, daily eggs, milk and cheese into the existing goodwife and household jobs. Then use the spring barley, oats and peas in meals. The current wheat and rye bread calculation alone cannot cover a growing year-round population. Test how many actually eat after eight hours and after 30 hours away, with the cart held and released.
 
 ## 18 December · the revised farm
 
@@ -63,7 +83,7 @@ The [systems proposal](SYSTEMS.md) and [historical notes](WORLD-RESEARCH.md) des
 
 | Feature | State | Evidence and what remains | Milestone / Depends on |
 |---|---|---|---|
-| World clock and durable state | DESIGNED ONLY | One clock, stable IDs, scheduled jobs and saved random choices proposed. Day length and speed controls remain open. | 0 / Named entities, clock and durable storage |
+| World clock and durable state | PARTLY | Local solo clock, per-browser record and activity on return. See 19 December above. | Verify device retention, then add hosted authority for multiplayer and advisers |
 | Household lives | DESIGNED ONLY | Home, kin, skill, shift, mood, needs and substitutes. [Food](FOOD.md) proposed 12 people for the original test. Budget 14 including goodwife and chaplain, about five new character builds. Test 120 in 2A. | 1A–2A / Paths, beds, schedules and needs |
 | Treasury and accounts | DESIGNED ONLY | Separate crown, manor and household money. Display accepts pennies. Proposed ledger uses farthings. Resolve rounding and overflow. | 0–1A / Ledger units, custody, receipts and vault view |
 | First hearing | DESIGNED ONLY | Chosen. Miller owed 30d from 40d, leaving 10d after payment. Return of cart and horses is separate. Credits mention the case. Only the petitioner is staged. | 1A / Real debt, testimony, playable delivery and authority |
@@ -80,7 +100,7 @@ The [systems proposal](SYSTEMS.md) and [historical notes](WORLD-RESEARCH.md) des
 | Feature | State | Evidence and what remains | Milestone / Depends on |
 |---|---|---|---|
 | Food, water and storage | DESIGNED ONLY | [Food](FOOD.md) connects well, carriers, vessels, granary, larder, cellar, preserving, spoilage and the king's share of meals. | 1A–2A / Lots, containers, shifts and recipes |
-| Fields and herds through time | DESIGNED ONLY | July scenery in the Lab. Start the field chain in 1A. Need seed, seasons, harvests, feed, breeding, maturation, slaughter, weather and disease. | 1A–2A / Plots, seasons, feed, animal records and labour |
+| Fields and herds through time | PARTLY | Local dated crop stages, rotation, jobs and stock. Need household food, feed, breeding, weather and disease. | One living world through 2A |
 | Trade and work chains | DESIGNED ONLY | Grain to mill, flour, oven, bread and buyer. Add fuel, brewing, traders, prices and caravans. Test failed and substitute deliveries. | 1A–2A / Power, reserves, deliveries and recorded sales |
 | Civilian trades and arrivals | DESIGNED ONLY | [Craft](CRAFT.md) covers skilled work. Newcomers bring trades, skills and traits. Need smiths, bowyers, fletchers, weavers, tanners, builders, gatherers, fishers, innkeepers and civic workers. | 2A–B / Homes, vacancies, skills and safe roads |
 | Workshops and research | DESIGNED ONLY | Trace timber, stone, iron, charcoal, wool and leather through transport and individual pieces. Staff trials to unlock methods, goods and shops. | 2B / Work hours, materials, maker and trial result |

@@ -6,20 +6,59 @@ Job names are safe topic summaries of the first prompt; short IDs keep separate 
 — means not logged. * means a partial total. Tokens show usage, not a dollar bill or a cheapest-AI ranking.
 Claude in-between is already included in Claude totals: turns that launch or receive builder work.
 
+## 2026-12-20
+
+| AI | Job | Model | In | Cached | Out | % cached |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Codex | Build: AI work / Computer / Mailbox [b17653c3] | gpt-6.3-astra | 490,570,122 | 489,031,082 | 8,656,754 | 99.7% |
+| Codex | Update: Images / AI work / Mailbox [9449ae0f] | gpt-6.3-astra | 24,680,936 | 24,517,646 | 127,998 | 99.3% |
+| Codex | Research: AI work / Planning / Repository [2570a29c] | gpt-6-luna | 6,571,519 | 6,210,540 | 170,174 | 94.5% |
+| Codex | Research: AI work / Computer / Planning [9888e200] | gpt-6-luna | 5,259,454 | 5,072,714 | 41,551 | 96.4% |
+| Grok Build | Other: Planning [f074c773] | grok-4.7-build | 3,013,014 | 2,645,120 | 38,882 | 87.8% |
+| Grok Build | Other: AI work / Planning [30d60fa0] | grok-4.7-build | 1,261,168 | 1,003,264 | 32,918 | 79.6% |
+| Grok Build | Other: Unlabelled work [ca966f92] | grok-4.7-build | 762,869 | 562,304 | 19,508 | 73.7% |
+| Grok Build | Other: Unlabelled work [60e866b8] | grok-4.7-build | 667,034 | 561,792 | 11,894 | 84.2% |
+| Codex | Research: AI work / Heartbeat / Social posts [06f871c5] | gpt-6-luna | 91,987 | 64,586 | 689 | 70.2% |
+| Kimi | Build: AI work / Planning [9232ee95] | unknown | — | — | — | — |
+| Kimi | Research: AI work / Heartbeat / Social posts [4447022b] | unknown | — | — | — | — |
+
 ## 2026-12-19
 
 | AI | Job | Model | In | Cached | Out | % cached |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Codex | Build: AI work / Computer / Mailbox [b17653c3] | gpt-6.3-astra | 26,232,228 | 26,170,860 | 475,164 | 99.8% |
+| Codex | Build: AI work / Computer / Mailbox [b17653c3] | gpt-6.3-astra | 3,441,590,190 | 3,431,718,278 | 60,660,093 | 99.7% |
+| Codex | Other: Unlabelled work [1b0321d1] | gpt-6.3-astra | 372,832,860 | 369,912,766 | 2,362,484 | 99.2% |
+| Codex | Update: Images / AI work / Mailbox [9449ae0f] | gpt-6.3-astra | 274,692,888 | 273,149,742 | 1,374,048 | 99.4% |
+| Codex | Update: Images / AI work / Mailbox [f0d6f8b0] | gpt-6.3-astra | 181,468,190 | 179,838,731 | 1,021,305 | 99.1% |
 | Codex | Research: AI work / Computer / Planning [860a4a77] | gpt-6-luna | 5,535,635 | 5,340,725 | 46,774 | 96.5% |
 | Grok Build | Other: Planning [d2adfb54] | grok-4.7-build | 2,411,528 | 2,138,624 | 25,955 | 88.7% |
+| Grok Build | Other: Games and buildings [46b247a6] | grok-4.7-build | 2,400,226 | 2,179,072 | 32,648 | 90.8% |
 | Codex | Research: AI work / Planning / Repository [dbef2fb0] | gpt-6-luna | 1,615,018 | 1,453,997 | 37,975 | 90.0% |
 | Grok Build | Other: AI work / Planning [2bd2cb53] | grok-4.7-build | 1,085,686 | 789,760 | 49,303 | 72.7% |
+| Grok Build | Other: Unlabelled work [1356734f] | grok-4.7-build | 904,452 | 724,992 | 27,025 | 80.2% |
 | Grok Build | Other: AI work [b7566ef9] | grok-4.7-build | 550,221 | 402,304 | 15,162 | 73.1% |
+| Grok Build | Other: Unlabelled work [e752c8d0] | grok-4.7-build | 522,604 | 425,600 | 13,476 | 81.4% |
 | Grok Build | Other: Unlabelled work [71bb55eb] | grok-4.7-build | 466,857 | 391,296 | 18,475 | 83.8% |
+| Grok Build | Other: Unlabelled work [fc5443cf] | grok-4.7-build | 440,027 | 359,552 | 8,662 | 81.7% |
+| Grok Build | Other: Unlabelled work [03968e6b] | grok-4.7-build | 414,874 | 304,256 | 12,291 | 73.3% |
+| Grok Build | Other: Unlabelled work [4203e5bb] | grok-4.7-build | 355,435 | 249,600 | 10,643 | 70.2% |
 | Codex | Research: AI work / Heartbeat / Social posts [44804bbf] | gpt-6-luna | 333,850 | 280,389 | 2,412 | 84.0% |
+| Grok Build | Other: Unlabelled work [31635283] | grok-4.7-build | 292,221 | 197,120 | 14,263 | 67.5% |
+| Grok Build | Other: Unlabelled work [85c2d888] | grok-4.7-build | 284,995 | 216,832 | 19,495 | 76.1% |
+| Grok Build | Other: Unlabelled work [d769600d] | grok-4.7-build | 282,732 | 212,864 | 7,742 | 75.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [7e3c4fcf] | gpt-6-luna | 221,020 | 187,162 | 1,163 | 84.7% |
+| Grok Build | Other: Unlabelled work [22080337] | grok-4.7-build | 206,619 | 149,248 | 9,521 | 72.2% |
+| Codex | Research: AI work / Heartbeat / Social posts [a4fc48c0] | gpt-6-luna | 183,067 | 148,797 | 1,561 | 81.3% |
 | Codex | Research: AI work / Heartbeat / Social posts [3d4c5201] | gpt-6-luna | 178,978 | 143,726 | 1,710 | 80.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [f40540e0] | gpt-6-luna | 160,540 | 136,680 | 1,357 | 85.1% |
+| Grok Build | Other: Unlabelled work [1a5f9e20] | grok-4.7-build | 136,905 | 92,672 | 8,191 | 67.7% |
+| Codex | Research: AI work / Heartbeat / Social posts [af325aef] | gpt-6-luna | 140,518 | 104,117 | 988 | 74.1% |
+| Codex | Research: AI work / Heartbeat / Social posts [43f66281] | gpt-6-luna | 135,979 | 102,667 | 1,074 | 75.5% |
+| Codex | Research: AI work / Heartbeat / Social posts [6d2b400b] | gpt-6-luna | 112,455 | 87,066 | 786 | 77.4% |
+| Codex | Research: AI work / Heartbeat / Social posts [43415956] | gpt-6-luna | 110,253 | 86,879 | 754 | 78.8% |
+| Codex | Research: AI work / Heartbeat / Social posts [47639791] | gpt-6-luna | 75,381 | 56,407 | 532 | 74.8% |
 | Kimi | Build: AI work / Planning [f75591d7] | unknown | — | — | — | — |
+| Kimi | Research: AI work / Heartbeat / Social posts [c36b4b12] | unknown | — | — | — | — |
 
 ## 2026-12-18
 
@@ -896,121 +935,29 @@ Claude in-between is already included in Claude totals: turns that launch or rec
 | Kimi | Research: AI work / Heartbeat / Social posts [11be38f6] | unknown | — | — | — | — |
 | Claude in-between | Included above; best effort | — | 12,296,383 | 12,064,041 | 54,623 | 98.1% |
 
-## 2026-12-06
-
-| AI | Job | Model | In | Cached | Out | % cached |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| Claude main | Other: AI work [3c079255] | claude-opus-5-5 | 14,432,309 | 13,768,839 | 31,070 | 95.4% |
-| Claude main | Build: Usage ledger / Games and buildings [c7314f59] | claude-opus-5-5 | 4,724,441 | 4,711,068 | 6,683 | 99.7% |
-| Claude main | Other: Unlabelled work [cb362f1a] | claude-opus-5-5 | 4,097,257 | 4,089,610 | 3,347 | 99.8% |
-| Claude main | Check: Heartbeat / Repository / Computer [bc6a342c] | claude-opus-5-5 | 3,994,660 | 3,441,942 | 6,904 | 86.2% |
-| Claude main | Other: News [be03406b] | claude-opus-5-5 | 3,968,655 | 3,926,437 | 23,953 | 98.9% |
-| Claude main | Other: Unlabelled work [938f7c85] | claude-opus-5-5 | 3,681,137 | 3,671,972 | 5,422 | 99.8% |
-| Claude main | Other: Unlabelled work [36eab36c] | claude-opus-5-5 | 3,469,328 | 3,459,347 | 4,752 | 99.7% |
-| Claude main | Update: Games and buildings [a91aed0d] | claude-opus-5-5 | 3,047,791 | 3,035,734 | 7,755 | 99.6% |
-| Claude main | Other: Unlabelled work [3a783ed6] | claude-opus-5-5 | 2,955,663 | 2,945,002 | 7,628 | 99.6% |
-| Claude main | Other: Unlabelled work [484660d8] | claude-opus-5-5 | 2,784,799 | 2,763,286 | 5,760 | 99.2% |
-| Claude main | Other: Unlabelled work [db50b491] | claude-opus-5-5 | 2,709,054 | 2,698,921 | 5,035 | 99.6% |
-| Claude main | Other: Games and buildings [f2103e4f] | claude-opus-5-5 | 2,696,720 | 2,690,422 | 2,655 | 99.8% |
-| Claude main | Other: AI work [a15bbbdc] | claude-opus-5-5 | 2,513,351 | 2,498,444 | 10,247 | 99.4% |
-| Grok Build | Other: Games and buildings [c11c9cbc] | grok-4.7-build | 2,397,574 | 2,175,104 | 29,299 | 90.7% |
-| Claude main | Build: Unlabelled work [875647ca] | claude-opus-5-5 | 2,391,951 | 2,382,310 | 4,756 | 99.6% |
-| Claude main | Build: Unlabelled work [e0d0a01e] | claude-opus-5-5 | 2,325,972 | 2,321,396 | 3,050 | 99.8% |
-| Grok Build | Other: Planning [d8cbbf9b] | grok-4.7-build | 2,189,528 | 1,882,880 | 30,765 | 86.0% |
-| Claude main | Other: Unlabelled work [d0bbb5ae] | claude-opus-5-5 | 2,121,481 | 2,109,402 | 7,324 | 99.4% |
-| Claude main | Other: Games and buildings [a9387af2] | claude-opus-5-5 | 1,982,797 | 1,979,694 | 1,910 | 99.8% |
-| Claude main | Other: AI work / Usage ledger [d223344a] | claude-opus-5-5 | 1,962,113 | 1,955,062 | 4,029 | 99.6% |
-| Claude main | Other: Video [932ffab1] | claude-opus-5-5 | 1,865,616 | 1,846,506 | 3,212 | 99.0% |
-| Claude main | Other: Unlabelled work [67dda3a7] | claude-opus-5-5 | 1,780,955 | 1,776,240 | 2,136 | 99.7% |
-| Claude main | Other: Unlabelled work [b25a1e53] | claude-opus-5-5 | 1,769,502 | 1,762,845 | 2,203 | 99.6% |
-| Claude main | Other: Unlabelled work [8a161867] | claude-opus-5-5 | 1,753,370 | 1,746,631 | 4,645 | 99.6% |
-| Claude main | Other: Usage ledger [4cc36fe6] | claude-opus-5-5 | 1,715,742 | 1,700,049 | 3,453 | 99.1% |
-| Claude main | Build: Phone layout / Heartbeat / Games and buildings [1c2094b2] | claude-opus-5-5 | 1,599,465 | 1,596,990 | 1,550 | 99.8% |
-| Claude main | Other: Unlabelled work [c88e1d12] | claude-opus-5-5 | 1,564,152 | 1,457,021 | 3,960 | 93.2% |
-| Grok Build | Other: Unlabelled work [b49e4e50] | grok-4.7-build | 1,516,792 | 1,325,696 | 26,432 | 87.4% |
-| Grok Build | Research: Unlabelled work [a1ef323e] | grok-4.7-build | 1,499,383 | 1,264,512 | 26,924 | 84.3% |
-| Claude main | Other: Unlabelled work [d2363e87] | claude-opus-5-5 | 1,494,715 | 1,489,103 | 2,763 | 99.6% |
-| Claude main | Other: Unlabelled work [b29b5230] | claude-opus-5-5 | 1,449,826 | 1,443,994 | 2,740 | 99.6% |
-| Claude main | Other: Unlabelled work [516bd84a] | claude-opus-5-5 | 1,390,599 | 1,388,748 | 691 | 99.9% |
-| Grok Build | Other: Unlabelled work [57dc6418] | grok-4.7-build | 1,321,759 | 1,114,880 | 23,199 | 84.3% |
-| Claude main | Other: Heartbeat [4895a789] | claude-opus-5-5 | 1,341,963 | 1,340,364 | 1,162 | 99.9% |
-| Claude main | Build: AI work [c2cc86ed] | claude-opus-5-5 | 1,312,683 | 1,306,949 | 3,497 | 99.6% |
-| Claude main | Other: Unlabelled work [11c84ffa] | claude-opus-5-5 | 1,243,147 | 1,241,633 | 1,223 | 99.9% |
-| Claude main | Other: AI work [330395dc] | claude-opus-5-5 | 1,228,165 | 1,223,096 | 2,415 | 99.6% |
-| Claude main | Other: Phone layout [04646dfa] | claude-opus-5-5 | 1,211,661 | 1,207,113 | 3,734 | 99.6% |
-| Grok Build | Other: Video [5a6e9ff7] | grok-4.7-build | 1,198,164 | 1,073,664 | 14,337 | 89.6% |
-| Claude main | Other: Video [4cec41c8] | claude-opus-5-5 | 1,208,210 | 1,203,220 | 2,572 | 99.6% |
-| Claude main | Other: Unlabelled work [58faea7d] | claude-opus-5-5 | 1,175,376 | 1,171,845 | 1,227 | 99.7% |
-| Claude main | Other: Unlabelled work [01b1dc39] | claude-opus-5-5 | 1,146,974 | 1,111,649 | 3,998 | 96.9% |
-| Grok Build | Other: AI work [ed531252] | grok-4.7-build | 1,128,579 | 950,016 | 22,378 | 84.2% |
-| Grok Build | Other: AI work / Planning [1bd486c6] | grok-4.7-build | 994,830 | 727,680 | 31,017 | 73.1% |
-| Claude main | Research: Safety watch / Markets [1beb0a42] | claude-opus-5-5 | 998,050 | 995,904 | 1,787 | 99.8% |
-| Claude main | Build: AI work [e4bf6023] | claude-opus-5-5 | 963,807 | 961,698 | 1,631 | 99.8% |
-| Claude main | Other: Safety watch [34d61ca9] | claude-opus-5-5 | 946,068 | 940,110 | 3,126 | 99.4% |
-| Claude main | Other: Unlabelled work [349f4eca] | claude-opus-5-5 | 917,644 | 915,229 | 2,598 | 99.7% |
-| Claude main | Other: Unlabelled work [ddc17c54] | claude-opus-5-5 | 916,769 | 910,342 | 1,811 | 99.3% |
-| Claude main | Build: Unlabelled work [15badc42] | claude-opus-5-5 | 911,618 | 905,627 | 3,045 | 99.3% |
-| Claude main | Research: Unlabelled work [059fdd1c] | claude-opus-5-5 | 888,895 | 885,671 | 2,460 | 99.6% |
-| Claude main | Build: Heartbeat / Website / Bills and subscriptions [ea35c694] | claude-opus-5-5 | 832,026 | 830,680 | 1,271 | 99.8% |
-| Claude main | Build: Unlabelled work [321111bf] | claude-opus-5-5 | 825,482 | 824,164 | 1,246 | 99.8% |
-| Claude main | Other: Unlabelled work [442fb313] | claude-opus-5-5 | 789,875 | 784,550 | 2,022 | 99.3% |
-| Claude main | Other: Unlabelled work [740d2896] | claude-opus-5-5 | 788,989 | 788,197 | 644 | 99.9% |
-| Claude main | Research: Unlabelled work [417213ea] | claude-opus-5-5 | 723,900 | 717,555 | 2,708 | 99.1% |
-| Grok Build | Research: Unlabelled work [529fe3e4] | grok-4.7-build | 615,523 | 427,264 | 32,671 | 69.4% |
-| Claude main | Other: Unlabelled work [974c5395] | claude-opus-5-5 | 626,503 | 623,621 | 890 | 99.5% |
-| Claude main | Other: Unlabelled work [287541dc] | claude-opus-5-5 | 609,770 | 568,886 | 3,641 | 93.3% |
-| Claude main | Other: Unlabelled work [85747e5e] | claude-opus-5-5 | 532,150 | 526,355 | 685 | 98.9% |
-| Claude main | Build: Checks [932ac20f] | claude-opus-5-5 | 527,259 | 519,835 | 2,749 | 98.6% |
-| Claude main | Other: Unlabelled work [44bed9bf] | claude-opus-5-5 | 520,601 | 519,662 | 435 | 99.8% |
-| Claude main | Update: Unlabelled work [86c4f9ce] | claude-opus-5-5 | 517,747 | 515,748 | 661 | 99.6% |
-| Claude main | Other: Video / Website [f515c9dc] | claude-opus-5-5 | 514,656 | 513,408 | 706 | 99.8% |
-| Claude main | Other: Unlabelled work [98ec3a6d] | claude-opus-5-5 | 460,036 | 339,828 | 2,130 | 73.9% |
-| Claude builder | Research: AI work / News / Heartbeat [2869a304] | claude-sonnet-5-5 | 438,879 | 315,722 | 2,054 | 71.9% |
-| Grok Build | Other: Unlabelled work [59cca5dc] | grok-4.7-build | 356,642 | 255,360 | 8,606 | 71.6% |
-| Claude main | Other: Unlabelled work [00f6b7c5] | claude-opus-5-5 | 346,541 | 346,359 | 113 | 99.9% |
-| Claude main | Other: Unlabelled work [44cff56c] | claude-opus-5-5 | 341,627 | 325,031 | 666 | 95.1% |
-| Claude main | Other: Unlabelled work [dc900158] | claude-opus-5-5 | 334,231 | 333,955 | 352 | 99.9% |
-| Grok Build | Other: Unlabelled work [4a3c24bb] | grok-4.7-build | 302,659 | 194,304 | 7,086 | 64.2% |
-| Grok Build | Other: Unlabelled work [b344ed8a] | grok-4.7-build | 281,017 | 203,648 | 6,946 | 72.5% |
-| Grok Build | Other: Unlabelled work [f0a77489] | grok-4.7-build | 250,123 | 141,568 | 5,991 | 56.6% |
-| Claude main | Other: Unlabelled work [58e1a378] | claude-opus-5-5 | 213,361 | 210,719 | 617 | 98.8% |
-| Claude main | Other: Unlabelled work [1a68cbb2] | claude-opus-5-5 | 210,245 | 207,536 | 476 | 98.7% |
-| Claude main | Other: Unlabelled work [eff0197f] | claude-opus-5-5 | 206,663 | 206,466 | 875 | 99.9% |
-| Grok Build | Other: Unlabelled work [db1504e7] | grok-4.7-build | 191,619 | 92,800 | 5,246 | 48.4% |
-| Claude main | Other: Unlabelled work [be7b783f] | claude-opus-5-5 | 192,608 | 192,310 | 760 | 99.8% |
-| Grok Build | Other: Unlabelled work [d012d77a] | grok-4.7-build | 175,178 | 118,272 | 6,311 | 67.5% |
-| Grok Build | Other: Unlabelled work [d8c021a4] | grok-4.7-build | 142,400 | 56,832 | 5,423 | 39.9% |
-| Grok Build | Other: Unlabelled work [5020f0ac] | grok-4.7-build | 141,985 | 97,280 | 5,157 | 68.5% |
-| Grok Build | Other: Unlabelled work [883e3c28] | grok-4.7-build | 137,025 | 6,656 | 6,189 | 4.9% |
-| Claude main | Other: Games and buildings [f2103e4f] | unknown | 0 | 0 | 0 | — |
-| Kimi | Build: AI work / Planning [9ed8dbdf] | unknown | — | — | — | — |
-| Kimi | Research: AI work / Heartbeat / Social posts [7668c41a] | unknown | — | — | — | — |
-| Kimi | Research: AI work / Heartbeat / Social posts [006c3bf4] | unknown | — | — | — | — |
-| Claude in-between | Included above; best effort | — | 1,962,113 | 1,955,062 | 4,029 | 99.6% |
-
 ## Weekly totals per AI
 
 The two weeks below each cover seven days, ending on the report date.
 
-### 2026-12-13 through 2026-12-19
+### 2026-12-14 through 2026-12-20
 
 | AI | Jobs | In | Cached | Out | % cached |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude | 47 | 272,483,559* | 270,807,724* | 618,974* | — |
-| Codex | 104 | 11,802,085,740* | 11,752,975,790* | 184,920,348* | — |
+| Claude | 0 | — | — | — | — |
+| Codex | 106 | 16,443,104,234* | 16,377,736,390* | 257,490,541* | — |
 | Kimi | 19 | —* | —* | —* | — |
-| Grok Build | 100 | 71,390,904 | 56,082,560 | 1,655,405 | 78.6% |
-| Claude in-between (included) | — | 53,159,822 | 52,757,649 | 113,598 | 99.2% |
+| Grok Build | 94 | 70,597,134 | 56,473,472 | 1,609,440 | 80.0% |
+| Claude in-between (included) | — | — | — | — | — |
 
-### 2026-12-06 through 2026-12-12
+### 2026-12-07 through 2026-12-13
 
 | AI | Jobs | In | Cached | Out | % cached |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude | 436 | 1,795,371,362 | 1,783,491,046 | 3,225,740 | 99.3% |
-| Codex | 50 | 205,101,670* | 200,714,624* | 1,836,901* | — |
+| Claude | 418 | 1,958,647,321* | 1,947,110,718* | 3,613,094* | — |
+| Codex | 59 | 336,748,307* | 330,209,024* | 3,214,855* | — |
 | Kimi | 20 | —* | —* | —* | — |
-| Grok Build | 116 | 82,846,412 | 64,533,120 | 1,900,676 | 77.9% |
-| Claude in-between (included) | — | 166,514,479 | 165,883,174 | 254,315 | 99.6% |
+| Grok Build | 119 | 80,744,577 | 61,918,080 | 1,919,823 | 76.7% |
+| Claude in-between (included) | — | 217,712,188 | 216,685,761 | 363,884 | 99.5% |
 
 ## What was counted
 
@@ -1022,7 +969,7 @@ The two weeks below each cover seven days, ending on the report date.
 - A job crossing midnight is split by the timestamps of its usage records. A single response belongs to the day it was logged.
 - No prices or subscription percentages are converted into money. Different jobs and model tokenizers need care when comparing efficiency.
 
-- codex counter resets: 6,340; coverage may be incomplete.
-- Local files covered: claude builder 283; claude main 1; codex 153; grok 672; kimi 484.
+- codex counter resets: 7,868; coverage may be incomplete.
+- Local files covered: claude builder 283; claude main 1; codex 164; grok 687; kimi 487.
 
-Scan: 1560 unchanged files reused; 3 appended files; 30 full file reads; 434,203,496 bytes read; 10.42 seconds.
+Scan: 1589 unchanged files reused; 4 appended files; 29 full file reads; 139,822,343 bytes read; 7.18 seconds.

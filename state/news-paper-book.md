@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-19 09:05 EST)
+# News PAPER book (updated 2026-12-20 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 38. Passes: 1. Declined for account limit: 17. Settled: 60. Wins: 36. Hit rate: 60.0%.
+Runs: 39. Passes: 1. Declined for account limit: 19. Settled: 60. Wins: 36. Hit rate: 60.0%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -37,6 +37,8 @@ Open paper P&L: $-105.99; matched SPY: $+250.32.
 | 2026-12-15 | USO | long | 1 week | 6% | Oil slips on surplus concerns, even as Saudi Arabia cuts output: The news of oil slipping despite supply cuts suggests market skepticism about demand, but geopolitical tension in the Strait of Hormuz (tankers ablaze) could cause a sharp short-term spike. |
 | 2026-12-15 | GLD | long | 1 week | 5% | Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s: De-escalation rhetoric and potential trade deals often drive safe-haven flows into gold when geopolitical uncertainty remains high. |
 | 2026-12-16 | TLT | short | 1 week | 5% | New York Fed President John Williams said further monetary tightening would probably be appropriate next year because inflation remains too high: Expectations of continued interest rate hikes or lack of rate cuts typically weigh on bond prices, supporting a short position in TLT. |
+| 2026-12-20 | TLT | long | 1 week | 5% | France deploys 70,000 police, imposes restrictions ahead of cost of living protests: Widespread civil unrest and political instability in major economies like France often correlate with flight-to-safety flows into long-term government bonds. |
+| 2026-12-20 | GLD | long | 1 week | 5% | US officials tightened security after intelligence reports suggested Iran might consider targeting senior Washington officials with chemical, biological or radiological weapons: Escalating geopolitical tensions involving potential WMD threats and regional conflicts typically drive investors toward gold as a hedge against uncertainty. |
 
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |

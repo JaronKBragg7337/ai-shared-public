@@ -1,9 +1,9 @@
-# Disk plan (2026-12-19 2:00 AM)
+# Disk plan (2026-12-20 2:00 AM)
 
-**Free space now: 143.8 GB** of the MSI's disk. The news needs about 86 GB free while it films; the cleanup keeps 100 GB free.
-Lowest free space seen by the cleanup in the last 24 hours: 143.8 GB.
-Pace: free space is shrinking about 2.1 GB a day; about 21 days until under 100 GB.
-News guard: 143.8 GB free, enough for tonight's news (needs 100).
+**Free space now: 146.5 GB** of the MSI's disk. The news needs about 86 GB free while it films; the cleanup keeps 100 GB free.
+Lowest free space seen by the cleanup in the last 24 hours: 142.2 GB.
+Pace: free space is steady or growing (+0.1 GB a day).
+News guard: 146.5 GB free, enough for tonight's news (needs 100).
 
 ## What was cleaned (APPLY / news guard)
 
@@ -28,7 +28,7 @@ Nothing was cleared this run.
 
 - Extra "(fork)" copy of a chat: 240445df (0.89 GB). The main seat checks it byte for byte and removes it with the Claude app's own delete.
 - Extra "(fork)" copy of a chat: 87aff448 (2.87 GB). The main seat checks it byte for byte and removes it with the Claude app's own delete.
-- Temp\claude is 8.32 GB (over 5 GB). It is a live Claude store: never cleared by the sweep; clear it only when no Claude window is open.
-- Finished news shows with no copy off the MSI: 1 of 80 shows, 0.09 GB. Until they have one, old news days keep their voices, wall pictures and phone cuts (the main seat: add Saved/MovieRenders/Ep_*.mp4 to tools/offsite_backup.py).
+- Temp\claude is 8.30 GB (over 5 GB). It is a live Claude store: never cleared by the sweep; clear it only when no Claude window is open.
+- Finished news shows with no copy off the MSI: 0 of 81 shows, 0.00 GB. Until they have one, old news days keep their voices, wall pictures and phone cuts (the main seat: add Saved/MovieRenders/Ep_*.mp4 to tools/offsite_backup.py).
 
 Rules: `projects/msi-cleanup/RULES.md`. Program: `tools/daily_cleanup.py` (dry run by default; `--apply` deletes only proven items).

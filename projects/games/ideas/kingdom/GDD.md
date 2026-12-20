@@ -15,7 +15,7 @@
 
 An original, physical world inspired by England and France around 1300. Borrow the feeling of judging cases, making difficult choices and running a household. Create our own people, places, stories, crest and art. Keep the walk continuous. No fixed throne view, teleport or loading screen between places.
 
-**Decision boundary.** Jaron chose the walkable kingdom, real work and needs, two advisers, ongoing events, both ways of ruling, a shared opening map with personal roads, heirs, a rival and independent copies. Jaron chose the field-to-cellar chain underneath the miller’s case. He chose the same farmer ploughing and then sowing, with the crop growing over time. Clock speeds, revised Fate rotation and project priority remain open. Names, quantities, durations and outcomes below are test values. See [State](STATE.md) for the boundary between the Lab and the local simulation.
+**Decision boundary.** Jaron chose the walkable kingdom, real work and needs, two advisers, ongoing events, both ways of ruling, a shared opening map with personal roads, heirs, a rival and independent copies. Jaron chose the field-to-cellar chain underneath the miller’s case. He chose the same farmer ploughing and then sowing, with the crop growing over time. The base clock was settled on 19 December. Revised Fate rotation and project priority remain open. Names, quantities, durations and outcomes below are test values. See [State](STATE.md) for the boundary between the Lab and the local simulation.
 
 ## 1 · What playing feels like
 
@@ -51,17 +51,21 @@ The [miller’s case](SYSTEMS.md) opens the game. Witness a command, a separate 
 
 The cashier carrying 30d leaves 10d in the vault. The debt clears at handover. Return requires both horses, the cart and an actual receiver. A closed bridge can separate a paid claim from an undelivered team. In a test of eight bread orders across six households, flour covers three. Supply five more before the oven closes and all eight can be filled. Track the buyers. Missing a purchase alone does not establish hunger. A resolved obligation can prevent the whole case.
 
+**Daybook on 20 December.** The first payment from 1A is now in the local build. Tap the date and choose **Pay Gilbert 30d**. The order is valid before or after a return on credit. Martin leaves during his 14:00–15:00 cashier shift when he has time for the whole trip. Otherwise the order waits for his next shift. The treasury and Bag show 10d when he leaves. Only Gilbert taking the coins clears the claim and creates a dated receipt. The choice to release the team stays separate.
+
+Tap the date, then **Return the cart and horses** under **On the farm**. The guard returns the miller’s team on credit. The crown still owes 30d for cart hire. The team takes ten game minutes to come back and must reach the farm by 06:00 to carry grain that morning. The miller needs grain at the mill. The baker needs flour at the oven. Report missing bread at each supper separately from opening orders. Only credit another food when someone actually eats it. The full hearing and payment choices above belong to [1A](ROADMAP.md#1a--hear-the-miller).
+
 ## 2 · One clock and a world that remembers
 
-**Pace to try with Jaron.** Aim for a 15–25 minute day with about 20 minutes typical, using skips. At 1× alone a full day would take 1,440 real minutes. A possible 20-minute visit spends 12 minutes in direct play, roughly seven following work or travel, and a few seconds sleeping through the rest. The player controls when to hurry.
+**Clock B · 19 December, Jaron’s choice.** A kingdom day lasts 20 real minutes. One real hour gives three days and eight hours give 24 days, whether the king is present or away. On return, advance only to the earlier of the elapsed time and one 90-day season. After 30 real hours the Chancellor and Marshal keep daily life steady. No new war, runaway shortage or major decision during the hold. The clerk reports harvest, meals, arrivals and any hold. Save the full real return time so the same absence cannot count twice. Only the king starts a new reign.
 
-| Proposed mode | Effect |
+| Clock mode | Effect |
 |---|---|
-| Direct control, 1× | One real second per world second. The 200 m walk takes about 2 min 23 sec at 1.4 m/s. |
+| Play and away, 72× | One real second advances 72 kingdom seconds. Keep the king’s controls and camera at human speed. A day takes 20 real minutes. |
 | Follow on the map or from high above, up to 120× | A visible marker follows the real route. An eight-hour shift takes four minutes. A 22.15 km road takes about 132 seconds on foot or 46 mounted. A full day takes 12 minutes. |
 | Wait, up to 7,200× | A full day takes 12 seconds. Waiting 90 days to harvest takes 18 minutes uninterrupted. Four such seasons make a 72-minute year. Ten years would take 12 hours even at that speed. A reign has no prescribed length. Test longer waits before promising generations. |
 
-At 120× a walker covers 168 m each second. Follow the route on the map. Slow near a danger, hearing, essential blockage or requested birth. Show the party’s continuous progress. Prepare the ground at the actual stopping point before returning to eye level. Freeze hidden solo play. A shared host controls one clock, with active players ready before speeding up. Work, weather, growth, encounters, news and payments keep identical order at every speed.
+At 120× a walker covers 168 m each second. Follow the route on the map. Slow near a danger, hearing, essential blockage or requested birth. Show the party’s continuous progress. Prepare the ground at the actual stopping point before returning to eye level. Hidden play returns to the ordinary day rate and season limit. A shared host controls one clock, with active players ready before speeding up. Work, weather, growth, encounters, news and payments keep identical order at every speed.
 
 ### People and goods
 
@@ -70,6 +74,8 @@ Each person has a home, age, family, health, duties, skills, traits, mood, purse
 Keep the twelve-person [food calculation](FOOD.md) as a small test. **Budget about 14 visible roles for 1B, roughly five new or distinct character builds.** King, Chancellor, Marshal, watchkeeper, clerk, two field workers, herder, miller, carter, baker, cook, cottage resident and chaplain. Assign homes, relief for the watch and separate cashier duty. Match the six ordering households to actual people. Recalculate rations and water for the playable cast. Shared models do not imply shared identities.
 
 A newcomer arrives by a real road with skills, dependants, traits and possessions. Show beds, wages, food days, water trips and vacancies. Offer work, lodging, hospitality or passage. A guest eats that night. Someone can change trades, leave, die or pass tools and obligations to kin.
+
+**A better offer from East Court · Jaron’s idea, 20 December.** A tradesman who keeps waiting for payment might take work in Grok’s kingdom. Give the king a chance to settle the claim before the tradesman leaves. A real offer, safe road and household ties all matter. If he goes, the home village loses a skilled hand, East Court gains one when he arrives, and any unpaid debt follows him. A returned cart alone cannot grind grain. Explore this once rival hiring and travel work in Alpha 2E.
 
 Use stable identities for people, routes, places, lots, equipment, duties and orders. Save owner, holder, quantity, location, deadline and delivery proof. Reserve inputs, hands and capacity. Consume once, release unused reservations on cancellation and record losses. Track distant events by due time and stable order. Unloading scenery cannot restore a tree or duplicate a cart.
 
@@ -99,9 +105,18 @@ Follow a strip of dark earth back from the share. Come back after Hugh has finis
 
 **Fate reads the facts.** A broken wheel can delay grain. A mill with spare grain can keep grinding. Only tell the court of a shortage after checking the mill, oven, homes, outstanding loads and missed meals. Later, a witness can carry the news, and competing work at a forge can explain the delay. A particular theft or arrest is never guaranteed.
 
+### Faster meals during One living world
+
+The measured wheat and rye stretch to about 82 days of bread for fourteen people. Keep the five jobs. The goodwife and households use their existing tending, gathering and cooking time for the following foods.
+
+- Harvest staggered cottage beds of peas, beans, onions, leeks and cabbage every few weeks. Pick ripe beds only and give them a new due date.
+- Gather the hens’ eggs daily. Milk a cow or goats. Use fresh milk now or spend that milk once to make cheese that keeps longer.
+- Count a meal only when its food reaches someone. Keep a missed bread order distinct from an empty plate. Account for household stock, feed, failed care, spoilage and saved seed. A growing population needs more gardens, animals and fields.
+- After those additions, bring spring-sown barley, oats and peas from the existing open-field rotation into the meal calculation. Brook fishing comes later. No extra production chain.
+
 ### Clock, land and quantities
 
-[Food research](FOOD.md) describes the real seasonal order and the evidence for medieval grain rates. The following distances, dates, work speeds and spoiling rules are game settings. Preserve one 360-day calendar. Walking is 1×. A 120× follow turns a six-minute cut into three seconds. At 7,200×, one day takes 12 seconds, 90 days take 18 minutes and 270 days take 54 minutes. All other jobs and deadlines move during Wait.
+[Food research](FOOD.md) describes the real seasonal order and the evidence for medieval grain rates. The following distances, dates, work speeds and spoiling rules are game settings. Preserve one 360-day calendar. The calendar runs at 72× in ordinary play. A 120× follow turns a six-minute cut into three seconds. At 7,200×, one day takes 12 seconds, 90 days take 18 minutes and 270 days take 54 minutes. All other jobs and deadlines move during Wait.
 
 - Use the 39 surveyed strips in `land.mjs`. Together they cover 39,780 m² or 9.83 acres. Winter grows ten strips of wheat and three of rye. Spring grows five barley, five oats and three peas. Thirteen rest. Stagger prior sowings so the July opening shows green cover, pods, grain turning gold, ripe grain and resting ground. The first ripe grain can be cut at the next morning shift. Winter grain takes 270 days, peas 120, barley and oats 135. The example of a 15-day season stays outside this trial.
 - Hugh ploughs seven 70 cm lanes on 4.90 × 200 m of crop ground. The full-width summer preparation covers 5.50 m on wide fallow strips. Leave 30 cm margins on each side when those rotate into crops. A pass takes 360 seconds per lane and 50 seconds per raised turn. Seven lanes take 47 minutes. Change tools, then sow back across all seven, finishing in 94 minutes 50 seconds total. Never run the share over standing crops. Check clear turns against the hedge 3.4 m away and the brook. Mask the existing static crop and soil inside the worked patch.
@@ -150,6 +165,23 @@ Trace a road, walk its stakes and meet the affected landholder. For every new ro
 **Consequences.** Fear can hold power. Generosity can win loyalty. Give each path an immediate emotional reward and lasting costs. Track the ruler, households and realm separately. Compare like rulings, reasons, who sacrificed and who benefited. A predictable harsh tax can hurt. An unexplained favour adds unfairness. A private feast during rationing can break trust fastest. Test all three without a universal revolt score. [RULERS](RULERS.md) gives contrasting cases.
 
 News travels with clergy, collectors, guards, traders, relatives, messengers and returning workers. A rumour changes on the road. Only informed people react. Walk in disguise and risk recognition by face or escort. Ring a single bell for volunteers and watch who can spare the time. Some people flee, petition, stand by or gather. A riot needs a real crowd and confrontation. Remember who broke a stall, sheltered a neighbour or restored order.
+
+### Several ways to solve the same problem
+
+**Jaron’s idea, 20 December · design for later.** Start each case with a need, a place and a deadline. Let the king use the people, goods and authority he has. Show what each choice would take, what work it would delay and who might refuse. A missing tool or absent worker is a reason to try another route. Keep the result open until the work is done.
+
+**First case.** The bakery needs flour before the oven fires. The guard holds Gilbert’s cart and horses at the crossing. The granary has grain. The king could carry one load tonight and arrange a permanent solution for the next harvest. Paying Gilbert, releasing his team and feeding a family are three different outcomes. Gilbert keeps his 30d claim until settlement. Add further hire only for days actually chargeable under the agreement.
+
+| What the king tries | What must actually happen | What people see and what it costs | [Roadmap](ROADMAP.md) |
+|---|---|---|---|
+| Make and give a cart | Secure timber and fittings. Work with the carpenter or build it personally after learning the craft. Move the finished cart and transfer ownership to a named household. Find a free team, harness and driver. | A village can stop renting for future runs it can now make itself. A family waiting for that timber can point to its unfinished roof. The gift creates no horses and settles no past debt. | 2A horses and feed, 2B wood, iron, skills and construction |
+| Shoulder a sack | Walk to the store, take a load within the king’s carrying limit and get it to the mill. Or ask a household member who can spare the time. Follow the flour to the oven and the loaf home. | The miller can see the king work. Someone waiting in court sees an empty chair. A household helper misses a shift. A late sack can still miss supper. | 1A handover, 1B carrying, shifts, baking and witnesses |
+| Send guards to demand the work | A named guard leaves a post to deliver the order. Gilbert may comply, refuse or appeal. A guard who still holds the team must release it or provide another way to move the grain. | The oven may fill today. The family remembers the threat, the watch has a gap, and next time the miller may ask for payment in advance. | 2C law, enforcement, witnesses and fear, 2D patrol staffing |
+| Hire a cheaper carrier | Find a willing worker, agree a price and supply a usable cart and team or a smaller hand load. Track the trip, pay and the shift they left. | A household gains a wage. Another loses a job or a worker. A low offer can draw no takers. A replacement carrier still needs a working mill. | 2A markets and workers, 2D hiring, travel and payroll |
+
+**Who tells the story.** Keep a record of who saw the order, the work, the reward and the loss. A baker might say the bread arrived. A carpenter knows whose roof had to wait. A guard can tell a neighbour what Gilbert was threatened with. Let each listener compare the report with earlier promises and similar cases. A missed payment matters more to a tradesman who saw a favourite paid first. Let the player hear the difference in a conversation, a price, a petition or a refusal. Only in 2E can East Court make a real competing offer.
+
+**Replay check.** Start with the same grain and households. Get exactly the same number of loaves home once by carrying a sack and once by coercion. Ask for volunteers the next morning. Check that the two witnesses can give different reasons for helping or refusing, that an uninformed neighbour knows only about supper, and that a later report can change their mind. Reload before the report arrives. Close the road and check that news waits too.
 
 ## 5 · Beyond the gate
 
