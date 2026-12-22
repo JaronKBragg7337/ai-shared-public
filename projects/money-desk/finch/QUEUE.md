@@ -17,3 +17,8 @@ Current state is the last dated entry per item. Keep the log append-only. Use ET
 - 2026-12-14 22:40 ET | Finch | D LIVE · F-WEB-01 | https://heartbeatobservatory.com/work/cleaning/ linked from Work. All four live pages matched the tested build. Estimator, five-row sample, print privacy and email link verified on the live site. Same hourly schedule now checks the designated business subject read-only. See START.md. Next action only on genuine inquiry or weekly change. Hold A–C and E. No send, order, payment or spend.
 
 - 2026-12-15 07:10 ET | Finch | Weekly backup check closed (3ea917e3) | Claude confirmed HB Finch Weekly is ready for Mondays at 9:30 AM ET with no duplicate. Dec 7–13 MSI CSVs match both manifests. Austin has 13 distinct permits totaling 52,714 reported sq ft. SF has 17 aggregate rows and 18 latest-week starts including 12 catering or mobile. Next refresh Dec 21. A–C and E remain on hold.
+
+
+- 2026-12-21 10:10 ET | Finch | Dec 14–20 weekly check claimed until 10:40 ET | Both MSI folders arrived. Checking dates, counts, links and outliers before closing the review.
+
+- 2026-12-21 10:13 ET | Finch | Dec 14–20 weekly check closed | Both sources and all four file hashes verified. Austin has 8 permits and 41,468 reported sq ft. Apply issues/2026-12-14/REVIEW.md before reuse for the restaurant exterior area and warehouse scope. SF has 8 starts, 4 mobile and 0 catering. Next check on inquiry or Dec 28 refresh.

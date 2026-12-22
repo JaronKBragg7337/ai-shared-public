@@ -1,6 +1,6 @@
 # The mall (Jaron, Fri 12/11/2026, 11:43 AM sneak peek + 12:16 PM full telling)
 
-**Status: idea, told fresh (P-0220). Not a build yet; he hasn't said build.** His telling below IS the spec. Screenshots of
+**Status: BUILD GREENLIT 12/22/2026 11:37 AM ("Mall build?") -> Dello (Opus 5.6), brief agents/dello/BRIEF-02-THE-MALL.md. Told fresh (P-0220).** His telling below IS the spec. Screenshots of
 his notes: [originals/](originals/).
 
 How it came: he saw the splat-portal post on X, thought about his old idea and the doors idea from 12/9, and "thought of
@@ -136,3 +136,11 @@ build gives you a product. An understood build gives you possibilities beyond th
 Every game, world or episode we make that has assets gets a shop in the mall where those assets stand as real objects. People walk up to one and can download it just from seeing it. Some shops are for fun and entertainment (the cafe, a shop where you buy rides). First candidate piece: the Kingdom's two-sided swallow-tail banner (swappable design). Rule for every build from now: keep assets as separate, reusable pieces with their credits and licenses, so they can go on a shelf.
 - **Big assets (Jaron 12/17 5:56 PM):** a shop doesn't hold every asset at full size. Huge ones (a whole house someone might want for a world they made) show as a picture in the shop, plus their own page where you can walk around that one object alone and see it fully. Small ones stand on the shelf as real objects.
 - **Asset collection day:** one pass over everything already built so each asset is pulled out, named, credited and ready, so the mall build is easy later.
+
+## 2026-12-21 additions (Jaron, 7:44-7:50 PM)
+- The Road's pieces (log truck, skidder, forklifts, semi, chair shop) are the first stock (agents/dello/the-road/).
+- A car dealership inside the mall: people look for vehicles for their worlds. Huge things (a semi, a house) get a display
+  plus their own page to walk around (his 12/17 rule).
+- Assets from every world go in, ours and the open-source ones we used, small and big.
+- Downloads: whatever is easiest for the user that the license allows. Shareable licenses = download straight from us; only
+  the ones we can't share link out to the maker's page. ALWAYS credit the maker, even when the license doesn't require it.

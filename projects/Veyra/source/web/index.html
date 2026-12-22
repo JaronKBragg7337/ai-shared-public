@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 36'%3E%3Cpath fill='%23ff622f' d='M0 2h9.5l10.4 19L30 2h10L20 36zM13 2h13.8l-7 13z'/%3E%3C/svg%3E">
+  <title>Veyra · Language playground</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="logo" viewBox="0 0 40 36">
+    <path fill="currentColor" stroke="none" d="M0 2h9.5l10.4 19L30 2h10L20 36zM13 2h13.8l-7 13z"/>
+  </symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2-2-6-2.5-10-1v14c4-1.5 8-1 10 1 2-2 6-2.5 10-1V5c-4-1.5-8-1-10 1v14"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/></symbol>
+  <symbol id="run" viewBox="0 0 24 24"><path d="M5 4Q5 2 7 3L21 11Q23 12 21 13L7 21Q5 22 5 20Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+  <symbol id="trace" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 17 3-8h5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+<header>
+  <div class="wrap">
+    <div class="brand"><svg><use href="#logo"/></svg>Veyra</div>
+    <span class="breadcrumb">Playground</span>
+    <div class="spacer"></div>
+    <button id="help"><svg><use href="#book"/></svg><span>Language guide</span></button>
+    <button id="save" class="outlined" title="Save this program" aria-label="Save .vey file"><svg><use href="#download"/></svg><span>Save .vey</span></button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div>
+      <h1><span id="title"></span><svg><use href="#arrow"/></svg>
+        <select id="examples" aria-label="Choose an example">
+          <option value="router">AI model router</option>
+          <option value="glyphs">Glyph matching</option>
+          <option value="intent">Intent classifier</option>
+          <option value="energy">Rover planner</option>
+          <option value="custom">New program</option>
+        </select>
+      </h1>
+      <p id="subtitle"></p>
+    </div>
+    <div class="actions">
+      <button id="resetBtn" title="Restore this example"><svg><use href="#reset"/></svg>Reset</button>
+      <button id="runBtn" title="Run program"><svg><use href="#run"/></svg>Run<kbd id="shortcut">Ctrl ↵</kbd></button>
+    </div>
+  </div>
+  <div class="workspace">
+    <section class="editor" aria-label="Code editor">
+      <div class="bar">
+        <svg><use href="#logo"/></svg><span id="filename"></span><span class="spacer"></span>
+        <button id="copyBtn" aria-label="Copy program" title="Copy program"><svg><use href="#copy"/></svg></button>
+      </div>
+      <div class="source">
+        <pre id="gutter" aria-hidden="true"></pre>
+        <pre id="colored" aria-hidden="true"></pre>
+        <textarea id="code" aria-label="Veyra source" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+      </div>
+      <div class="bar bottom">
+        <span id="state" aria-live="polite"></span><span class="spacer"></span><span id="position"></span>
+      </div>
+    </section>
+    <div class="analysis">
+      <section id="inputs" class="card">
+        <div class="heading"><svg><use href="#sliders"/></svg><h2>Inputs</h2><span class="spacer"></span><span class="live">Live</span></div>
+        <div id="controls"></div>
+      </section>
+      <section class="card results">
+        <div class="heading"><h2>Output</h2><span id="status"></span><span class="spacer"></span>
+          <button id="jsonBtn" class="small" title="Show raw result">{ } JSON</button>
+        </div>
+        <div id="output" aria-live="polite"></div>
+        <pre id="json" hidden tabindex="0"></pre>
+        <div id="decision"></div>
+      </section>
+      <details class="card" id="traceBox">
+        <summary><svg><use href="#trace"/></svg><h2>Execution trace</h2><span class="spacer"></span><span id="counts"></span><svg class="chevron"><use href="#arrow"/></svg></summary>
+        <div id="traceContent"></div>
+      </details>
+    </div>
+  </div>
+  <footer><span>Veyra 0.1</span><i></i>Runs locally in your browser<span class="spacer"></span><button id="getOffline"><svg><use href="#download"/></svg>Offline playground</button></footer>
+</main>
+<dialog id="guide" aria-label="Language guide">
+  <div class="heading"><svg><use href="#book"/></svg><h2>Language guide</h2><div class="spacer"></div><button aria-label="Close guide" id="closeBtn"><svg><use href="#close"/></svg></button></div>
+  <div class="guideBody">
+    <h3>Start with a decision</h3>
+    <p>Give Veyra some choices, rule out the ones that won't work, then say how to choose a winner. No loops are needed.</p>
+    <pre>input limit = 7
+pick size from [2, 4, 6]
+cost = size * 2
+keep cost &lt;= limit
+best size
+show size, cost</pre>
+    <p>Only size 2 fits. Change the limit to 8 and size 4 wins. To try your own code, select <strong>New program</strong> from the example menu.</p>
+    <h3>Six ways to write a line</h3>
+    <dl>
+      <dt>input</dt><dd>Set a default value. Simple numbers and short numeric lists also get live controls.</dd>
+      <dt>pick … from</dt><dd>Try members of a nonempty list. Multiple picks form combinations. A list may depend on inputs, never on a pick.</dd>
+      <dt>name = …</dt><dd>Define a fact once. Veyra calculates it on demand and reuses it while its dependencies stay the same.</dd>
+      <dt>keep</dt><dd>Require a true condition. Rules run in order. The first failed rule explains the rejection.</dd>
+      <dt>best</dt><dd>Maximize the first number. Break ties with later numbers. Use <code>-cost</code> to minimize cost. Ties go to the first match, as does a program without a goal.</dd>
+      <dt>show</dt><dd>Name the values to return, separated by commas. Required once per program.</dd>
+    </dl>
+    <h3>Data and calculations</h3>
+    <p>Use numbers, <code>"text"</code>, <code>true</code>, <code>false</code>, lists like <code>[2, 3]</code> and records like <code>{fee: 2}</code>. Access with <code>list[0]</code> or <code>model.fee</code>. Start comments with <code>#</code>.</p>
+    <p><code>+ - * / %</code> &nbsp; <code>== != &lt; &lt;= &gt; &gt;=</code> &nbsp; <code>and or not</code></p>
+    <p><code>if(test, yes, no)</code> evaluates just one branch. Other functions include <code>abs floor ceil round sqrt min max len sum mean</code>.</p>
+    <p>For numeric lists use <code>dot(a, b)</code>, <code>cosine(a, b)</code>, <code>softmax(scores)</code> or <code>argmax(scores)</code>. <code>sigmoid(x)</code> takes a single number.</p>
+    <h3>Reading a run</h3>
+    <p>Each cell shows the first goal for a combination. Select one to inspect its scores or see why it failed. The map covers up to 64 combinations. Search supports up to 100,000.</p>
+    <p>Drag an input to rerun with a warm cache. The trace counts new calculations and cache hits for named expressions, pick lists, checks and goals. These counts don't measure elapsed time.</p>
+    <p>Run after editing code. Save your file before reloading. Everything stays in this tab. These examples use fictional data and make no external AI calls.</p>
+  </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script id="vm" type="text/plain">/* VM */</script>
+<script>
+const programs = /* EXAMPLES */;
+/* APP */
+</script>
+</body>
+</html>

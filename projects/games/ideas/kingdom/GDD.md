@@ -114,6 +114,8 @@ The measured wheat and rye stretch to about 82 days of bread for fourteen people
 - Count a meal only when its food reaches someone. Keep a missed bread order distinct from an empty plate. Account for household stock, feed, failed care, spoilage and saved seed. A growing population needs more gardens, animals and fields.
 - After those additions, bring spring-sown barley, oats and peas from the existing open-field rotation into the meal calculation. Brook fishing comes later. No extra production chain.
 
+**20 December trial.** Maud’s existing housekeeping shift covers 14:01–15:58 outdoors. A free member collects each household’s share from 17:10 to 17:20 after the bread run. Supper settles at 18:00. The daybook distinguishes an empty plate, food alongside bread and food instead of bread. Preserve the date of the first cottage round on old saves. See [the measured trial](STATE.md#20-december--cottage-garden-hens-and-dairy).
+
 ### Clock, land and quantities
 
 [Food research](FOOD.md) describes the real seasonal order and the evidence for medieval grain rates. The following distances, dates, work speeds and spoiling rules are game settings. Preserve one 360-day calendar. The calendar runs at 72× in ordinary play. A 120× follow turns a six-minute cut into three seconds. At 7,200×, one day takes 12 seconds, 90 days take 18 minutes and 270 days take 54 minutes. All other jobs and deadlines move during Wait.

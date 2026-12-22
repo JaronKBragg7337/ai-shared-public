@@ -1,0 +1,18 @@
+﻿Window,From,Through,Metric,Records,Data as of,Source,License
+Latest week,2026-12-14,2026-12-20,Food-service location starts (722 prefix),8,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Latest week,2026-12-14,2026-12-20,Catering and mobile food combined,4,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Latest week,2026-12-14,2026-12-20,Catering,0,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Latest week,2026-12-14,2026-12-20,Mobile food,4,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Latest week,2026-12-14,2026-12-20,Other food services,4,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Prior four weeks,2026-11-16,2026-12-13,Food-service location starts (722 prefix),52,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Prior four weeks,2026-11-16,2026-12-13,Catering and mobile food combined,19,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Prior four weeks,2026-11-16,2026-12-13,Catering,8,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Prior four weeks,2026-11-16,2026-12-13,Mobile food,11,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Prior four weeks,2026-11-16,2026-12-13,Other food services,33,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Food-service location starts (722 prefix),39,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Catering and mobile food combined,18,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Catering,7,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Mobile food,11,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Other food services,21,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Catering and mobile food in Bayview Hunters Point,3,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0
+Rolling four weeks,2026-11-23,2026-12-20,Catering and mobile food in Mission,3,2026-12-21,https://data.sfgov.org/d/g8m3-pdis,ODC PDDL 1.0

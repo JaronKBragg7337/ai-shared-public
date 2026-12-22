@@ -2048,7 +2048,7 @@
  "R9:c:/users/lilli/appdata/local/npm-cache/_cacache": {
   "t": 1797184369.71478,
   "size": 136378111,
-  "seen": 1797184369.71478,
+  "seen": 1797788791.821991,
   "what": "npm download cache"
  },
  "R7:c:/users/lilli/ai-shared/projects/accumulation-sort/clones-b/ai-framing-study": {
@@ -4460,19 +4460,19 @@
  "R9:c:/users/lilli/appdata/local/pnpm/store": {
   "t": 1796579791.556681,
   "size": 441368802,
-  "seen": 1797184355.15327,
+  "seen": 1797788787.0693645,
   "what": "pnpm download cache"
  },
  "R9:c:/users/lilli/scoop/cache": {
-  "t": 1797184362.7681448,
-  "size": 201715782,
-  "seen": 1797184362.7681448,
+  "t": 1797788809.227934,
+  "size": 0,
+  "seen": 1797788809.227934,
   "what": "scoop download cache"
  },
  "R9:c:/users/lilli/appdata/local/pip/cache": {
-  "t": 1796579827.4071572,
-  "size": 4910,
-  "seen": 1797184386.3213263,
+  "t": 1797788801.2847285,
+  "size": 15257021,
+  "seen": 1797788801.2847285,
   "what": "pip download cache"
  },
  "R11:c:/users/lilli/scoop/apps/codex/0.141.0": {
@@ -9440,835 +9440,835 @@
  "R14:c:/users/lilli/appdata/local/temp/.tmpneg9a4": {
   "t": 1797701734.6836607,
   "size": 264638,
-  "seen": 1797701734.6836607,
+  "seen": 1797788146.16335,
   "what": "Temp item .tmpNeG9a4"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpyk8ldn": {
   "t": 1797701734.6836607,
   "size": 264638,
-  "seen": 1797701734.6836607,
+  "seen": 1797788148.3501143,
   "what": "Temp item .tmpYk8ldN"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261217-0017.log": {
   "t": 1797701736.845276,
   "size": 153224,
-  "seen": 1797701736.845276,
+  "seen": 1797788148.3657877,
   "what": "Temp item MSI-20261217-0017.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261217-0018.log": {
   "t": 1797701736.845276,
   "size": 98506,
-  "seen": 1797701736.845276,
+  "seen": 1797788148.37033,
   "what": "Temp item MSI-20261217-0018.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261216-2216.log": {
   "t": 1797701736.8567982,
   "size": 85878,
-  "seen": 1797701736.8567982,
+  "seen": 1797788148.374187,
   "what": "Temp item MSI-20261216-2216.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261217-0329.log": {
   "t": 1797701736.8567982,
   "size": 85876,
-  "seen": 1797701736.8567982,
+  "seen": 1797788148.3781915,
   "what": "Temp item MSI-20261217-0329.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261216-1845.log": {
   "t": 1797701736.8567982,
   "size": 85868,
-  "seen": 1797701736.8567982,
+  "seen": 1797788148.381188,
   "what": "Temp item MSI-20261216-1845.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261217-0636.log": {
   "t": 1797701736.8567982,
   "size": 85862,
-  "seen": 1797701736.8567982,
+  "seen": 1797788148.384614,
   "what": "Temp item MSI-20261217-0636.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/msi-20261216-1427.log": {
   "t": 1797701736.8610263,
   "size": 85638,
-  "seen": 1797701736.8610263,
+  "seen": 1797788148.3876488,
   "what": "Temp item MSI-20261216-1427.log"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0027ti": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.3920512,
   "what": "Temp item .tmp0027ti"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0o0uec": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.399568,
   "what": "Temp item .tmp0O0ueC"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0s3lm6": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4066868,
   "what": "Temp item .tmp0S3Lm6"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0c1wps": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4126701,
   "what": "Temp item .tmp0c1Wps"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0hrokh": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4211814,
   "what": "Temp item .tmp0hROKH"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp0iie7m": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4251814,
   "what": "Temp item .tmp0iie7M"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp167upv": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4282017,
   "what": "Temp item .tmp167uPV"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp1ypyqp": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4345143,
   "what": "Temp item .tmp1YpYqp"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp1xirib": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.44085,
   "what": "Temp item .tmp1xiRiB"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp1xkf7q": {
   "t": 1797701736.8750603,
   "size": 0,
-  "seen": 1797701736.8750603,
+  "seen": 1797788148.4482152,
   "what": "Temp item .tmp1xkF7q"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp2k3azz": {
   "t": 1797701736.8829143,
   "size": 0,
-  "seen": 1797701736.8829143,
+  "seen": 1797788148.4561524,
   "what": "Temp item .tmp2k3aZz"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp3gjcgo": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.4626708,
   "what": "Temp item .tmp3gjcgO"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp3rnesg": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.4703975,
   "what": "Temp item .tmp3rnesG"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp3u1mot": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.4774427,
   "what": "Temp item .tmp3u1MoT"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4j5eiz": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.4857268,
   "what": "Temp item .tmp4J5Eiz"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4qlk0k": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.493747,
   "what": "Temp item .tmp4QlK0k"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4rywig": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.5038111,
   "what": "Temp item .tmp4RYwig"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4wxcmv": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.5121865,
   "what": "Temp item .tmp4WxCmv"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp4b6j9g": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.5171857,
   "what": "Temp item .tmp4b6J9G"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp58qrft": {
   "t": 1797701736.8976786,
   "size": 0,
-  "seen": 1797701736.8976786,
+  "seen": 1797788148.5219858,
   "what": "Temp item .tmp58qrft"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp6at0u1": {
   "t": 1797701736.9131002,
   "size": 0,
-  "seen": 1797701736.9131002,
+  "seen": 1797788148.5298336,
   "what": "Temp item .tmp6aT0u1"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp76ndgx": {
   "t": 1797701736.9131002,
   "size": 0,
-  "seen": 1797701736.9131002,
+  "seen": 1797788148.5375245,
   "what": "Temp item .tmp76NdgX"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp99ifsd": {
   "t": 1797701736.9193113,
   "size": 0,
-  "seen": 1797701736.9193113,
+  "seen": 1797788148.5469482,
   "what": "Temp item .tmp99iFsD"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp9awcyg": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.5552304,
   "what": "Temp item .tmp9awCyg"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmp9yal36": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.5647886,
   "what": "Temp item .tmp9yAl36"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpaajp7k": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.573002,
   "what": "Temp item .tmpAAjP7k"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpauaoy8": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.5814672,
   "what": "Temp item .tmpAUaoy8"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpacomr2": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.5898137,
   "what": "Temp item .tmpAcoMr2"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpaemfbi": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.5991924,
   "what": "Temp item .tmpAemfBi"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpbfczwh": {
   "t": 1797701736.929198,
   "size": 0,
-  "seen": 1797701736.929198,
+  "seen": 1797788148.6071868,
   "what": "Temp item .tmpBfcZwH"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpd7cuci": {
   "t": 1797701736.9439933,
   "size": 0,
-  "seen": 1797701736.9439933,
+  "seen": 1797788148.615545,
   "what": "Temp item .tmpD7Cuci"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpdhffua": {
   "t": 1797701736.9439933,
   "size": 0,
-  "seen": 1797701736.9439933,
+  "seen": 1797788148.6235292,
   "what": "Temp item .tmpDhffUA"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpeeyb89": {
   "t": 1797701736.9509795,
   "size": 0,
-  "seen": 1797701736.9509795,
+  "seen": 1797788148.6311357,
   "what": "Temp item .tmpEEYB89"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpeied7o": {
   "t": 1797701736.9509795,
   "size": 0,
-  "seen": 1797701736.9509795,
+  "seen": 1797788148.6385663,
   "what": "Temp item .tmpEied7O"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpfn3tg5": {
   "t": 1797701736.9509795,
   "size": 0,
-  "seen": 1797701736.9509795,
+  "seen": 1797788148.6461494,
   "what": "Temp item .tmpFN3tg5"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpgfa11j": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.6481433,
   "what": "Temp item .tmpGFa11J"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpgiujjp": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.6565852,
   "what": "Temp item .tmpGiUJjP"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpgo4ors": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.6655562,
   "what": "Temp item .tmpGo4ors"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphdobyk": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.6728785,
   "what": "Temp item .tmpHDobYK"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphplig7": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.679893,
   "what": "Temp item .tmpHPLIg7"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphr1s5e": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.686901,
   "what": "Temp item .tmpHR1S5e"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphryugp": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.6954498,
   "what": "Temp item .tmpHRYugp"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphw43gw": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.702261,
   "what": "Temp item .tmpHW43Gw"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphi2tcs": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.710804,
   "what": "Temp item .tmpHi2tcS"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmphi4jbu": {
   "t": 1797701736.9587111,
   "size": 0,
-  "seen": 1797701736.9587111,
+  "seen": 1797788148.7181714,
   "what": "Temp item .tmpHi4JBU"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpi387ql": {
   "t": 1797701736.9596393,
   "size": 0,
-  "seen": 1797701736.9596393,
+  "seen": 1797788148.7265058,
   "what": "Temp item .tmpI387QL"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpigkjzy": {
   "t": 1797701736.9596393,
   "size": 0,
-  "seen": 1797701736.9596393,
+  "seen": 1797788148.734213,
   "what": "Temp item .tmpIGkjzY"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpiv4gf1": {
   "t": 1797701736.966361,
   "size": 0,
-  "seen": 1797701736.966361,
+  "seen": 1797788148.740814,
   "what": "Temp item .tmpIv4gF1"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpj0ws6t": {
   "t": 1797701736.966361,
   "size": 0,
-  "seen": 1797701736.966361,
+  "seen": 1797788148.7494261,
   "what": "Temp item .tmpJ0wS6T"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpjfiqfh": {
   "t": 1797701736.966361,
   "size": 0,
-  "seen": 1797701736.966361,
+  "seen": 1797788148.7570863,
   "what": "Temp item .tmpJfIqFH"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpjm9h9h": {
   "t": 1797701736.966361,
   "size": 0,
-  "seen": 1797701736.966361,
+  "seen": 1797788148.7648365,
   "what": "Temp item .tmpJm9h9H"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpkso2bx": {
   "t": 1797701737.0019376,
   "size": 0,
-  "seen": 1797701737.0019376,
+  "seen": 1797788148.7719917,
   "what": "Temp item .tmpKsO2bx"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpkyhdmw": {
   "t": 1797701737.0019376,
   "size": 0,
-  "seen": 1797701737.0019376,
+  "seen": 1797788148.7810674,
   "what": "Temp item .tmpKyHDMW"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpliywzd": {
   "t": 1797701737.0019376,
   "size": 0,
-  "seen": 1797701737.0019376,
+  "seen": 1797788148.7911413,
   "what": "Temp item .tmpLiYwzD"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmplxiwh0": {
   "t": 1797701737.0019376,
   "size": 0,
-  "seen": 1797701737.0019376,
+  "seen": 1797788148.8003614,
   "what": "Temp item .tmpLxiWh0"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpmmuehg": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.807487,
   "what": "Temp item .tmpMMuEHG"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpmtsc8w": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8151224,
   "what": "Temp item .tmpMtsC8w"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpn3y2m7": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.82248,
   "what": "Temp item .tmpN3y2m7"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnclpiq": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.831578,
   "what": "Temp item .tmpNCLpiQ"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnefy2q": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8405735,
   "what": "Temp item .tmpNEfY2q"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnxbkxm": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8504727,
   "what": "Temp item .tmpNXBKxM"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnzm0aw": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.860018,
   "what": "Temp item .tmpNZM0aw"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnei2sz": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8682668,
   "what": "Temp item .tmpNei2SZ"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpnnrzdh": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8772714,
   "what": "Temp item .tmpNnRZdh"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpo8hluk": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.886077,
   "what": "Temp item .tmpO8hlUK"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpo8ksht": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.8937569,
   "what": "Temp item .tmpO8ksht"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpoicl5s": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.901021,
   "what": "Temp item .tmpOICL5s"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpojxdbp": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.9094498,
   "what": "Temp item .tmpOjXdbP"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpp1zfgk": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.9167209,
   "what": "Temp item .tmpP1ZFgK"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppdmt0p": {
   "t": 1797701737.0097277,
   "size": 0,
-  "seen": 1797701737.0097277,
+  "seen": 1797788148.9265652,
   "what": "Temp item .tmpPDMT0p"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpqwttpj": {
   "t": 1797701737.02253,
   "size": 0,
-  "seen": 1797701737.02253,
+  "seen": 1797788148.9385993,
   "what": "Temp item .tmpQwtTPj"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmptxyxoj": {
   "t": 1797701737.036428,
   "size": 0,
-  "seen": 1797701737.036428,
+  "seen": 1797788148.9467928,
   "what": "Temp item .tmpTXyxoj"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmptzuc9k": {
   "t": 1797701737.044506,
   "size": 0,
-  "seen": 1797701737.044506,
+  "seen": 1797788148.955193,
   "what": "Temp item .tmpTzuC9k"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpu9wenq": {
   "t": 1797701737.053129,
   "size": 0,
-  "seen": 1797701737.053129,
+  "seen": 1797788148.9648905,
   "what": "Temp item .tmpU9weNq"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpubyygk": {
   "t": 1797701737.053129,
   "size": 0,
-  "seen": 1797701737.053129,
+  "seen": 1797788148.9739423,
   "what": "Temp item .tmpUbyygK"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpullfpw": {
   "t": 1797701737.0681944,
   "size": 0,
-  "seen": 1797701737.0681944,
+  "seen": 1797788148.9834943,
   "what": "Temp item .tmpUllFpW"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpvzvheo": {
   "t": 1797701737.079551,
   "size": 0,
-  "seen": 1797701737.079551,
+  "seen": 1797788148.991645,
   "what": "Temp item .tmpVZvhEo"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpw8ccps": {
   "t": 1797701737.079551,
   "size": 0,
-  "seen": 1797701737.079551,
+  "seen": 1797788149.000398,
   "what": "Temp item .tmpW8CCPs"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpwkzqpw": {
   "t": 1797701737.0979037,
   "size": 0,
-  "seen": 1797701737.0979037,
+  "seen": 1797788149.0079145,
   "what": "Temp item .tmpWkzQpW"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpwrkj6q": {
   "t": 1797701737.0979037,
   "size": 0,
-  "seen": 1797701737.0979037,
+  "seen": 1797788149.0154555,
   "what": "Temp item .tmpWrkj6Q"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpxo0m4z": {
   "t": 1797701737.1060324,
   "size": 0,
-  "seen": 1797701737.1060324,
+  "seen": 1797788149.0231817,
   "what": "Temp item .tmpXO0M4Z"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpymk0hn": {
   "t": 1797701737.1060324,
   "size": 0,
-  "seen": 1797701737.1060324,
+  "seen": 1797788149.0315397,
   "what": "Temp item .tmpYmK0HN"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpzfqron": {
   "t": 1797701737.1139543,
   "size": 0,
-  "seen": 1797701737.1139543,
+  "seen": 1797788149.0395408,
   "what": "Temp item .tmpZFQroN"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpzdikuu": {
   "t": 1797701737.1139543,
   "size": 0,
-  "seen": 1797701737.1139543,
+  "seen": 1797788149.047079,
   "what": "Temp item .tmpZdiKUU"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpaaging": {
   "t": 1797701737.1213148,
   "size": 0,
-  "seen": 1797701737.1213148,
+  "seen": 1797788149.0550547,
   "what": "Temp item .tmpaAgIng"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpajijzk": {
   "t": 1797701737.1213148,
   "size": 0,
-  "seen": 1797701737.1213148,
+  "seen": 1797788149.0636725,
   "what": "Temp item .tmpaJIJzk"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpbdjdda": {
   "t": 1797701737.1213148,
   "size": 0,
-  "seen": 1797701737.1213148,
+  "seen": 1797788149.0710006,
   "what": "Temp item .tmpbDJDDa"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpbdt8xr": {
   "t": 1797701737.1213148,
   "size": 0,
-  "seen": 1797701737.1213148,
+  "seen": 1797788149.0790067,
   "what": "Temp item .tmpbdT8XR"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpbugpws": {
   "t": 1797701737.1287272,
   "size": 0,
-  "seen": 1797701737.1287272,
+  "seen": 1797788149.0876698,
   "what": "Temp item .tmpbuGPws"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpdkzwpn": {
   "t": 1797701737.142531,
   "size": 0,
-  "seen": 1797701737.142531,
+  "seen": 1797788149.096057,
   "what": "Temp item .tmpdKZWPn"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpdoxws4": {
   "t": 1797701737.149927,
   "size": 0,
-  "seen": 1797701737.149927,
+  "seen": 1797788149.102333,
   "what": "Temp item .tmpdoXWS4"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpdoctq9": {
   "t": 1797701737.149927,
   "size": 0,
-  "seen": 1797701737.149927,
+  "seen": 1797788149.1103728,
   "what": "Temp item .tmpdoctQ9"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpedietn": {
   "t": 1797701737.149927,
   "size": 0,
-  "seen": 1797701737.149927,
+  "seen": 1797788149.119732,
   "what": "Temp item .tmpeDiETN"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpefuawy": {
   "t": 1797701737.149927,
   "size": 0,
-  "seen": 1797701737.149927,
+  "seen": 1797788149.1271498,
   "what": "Temp item .tmpeFuaWy"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpel1cov": {
   "t": 1797701737.1512523,
   "size": 0,
-  "seen": 1797701737.1512523,
+  "seen": 1797788149.1401694,
   "what": "Temp item .tmpeL1COV"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpelnnjj": {
   "t": 1797701737.158371,
   "size": 0,
-  "seen": 1797701737.158371,
+  "seen": 1797788149.1474237,
   "what": "Temp item .tmpelnNJj"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpeuy6tt": {
   "t": 1797701737.158371,
   "size": 0,
-  "seen": 1797701737.158371,
+  "seen": 1797788149.155312,
   "what": "Temp item .tmpeuy6tT"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpfdlijz": {
   "t": 1797701737.1658757,
   "size": 0,
-  "seen": 1797701737.1658757,
+  "seen": 1797788149.161989,
   "what": "Temp item .tmpfdlIJz"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpg6zdzo": {
   "t": 1797701737.1658757,
   "size": 0,
-  "seen": 1797701737.1658757,
+  "seen": 1797788149.1697583,
   "what": "Temp item .tmpg6zDZO"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpgeoixp": {
   "t": 1797701737.1658757,
   "size": 0,
-  "seen": 1797701737.1658757,
+  "seen": 1797788149.1772337,
   "what": "Temp item .tmpgEoIxP"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpjopbaw": {
   "t": 1797701737.1729949,
   "size": 0,
-  "seen": 1797701737.1729949,
+  "seen": 1797788149.184468,
   "what": "Temp item .tmpjopbaW"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpkzvqd4": {
   "t": 1797701737.1729949,
   "size": 0,
-  "seen": 1797701737.1729949,
+  "seen": 1797788149.1926606,
   "what": "Temp item .tmpkZvqd4"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmplqtgct": {
   "t": 1797701737.173991,
   "size": 0,
-  "seen": 1797701737.173991,
+  "seen": 1797788149.200108,
   "what": "Temp item .tmplQTgcT"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpn9nawa": {
   "t": 1797701737.2019582,
   "size": 0,
-  "seen": 1797701737.2019582,
+  "seen": 1797788149.208341,
   "what": "Temp item .tmpn9nawa"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpocrr4k": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2167547,
   "what": "Temp item .tmpocrR4K"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpowlaeq": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2231076,
   "what": "Temp item .tmpowLAEq"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpp6lgch": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2312407,
   "what": "Temp item .tmpp6LgCH"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppzv7hd": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2407515,
   "what": "Temp item .tmppZv7hd"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpppzguz": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2489643,
   "what": "Temp item .tmpppzguZ"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppvbrqi": {
   "t": 1797701737.2179654,
   "size": 0,
-  "seen": 1797701737.2179654,
+  "seen": 1797788149.2553637,
   "what": "Temp item .tmppvBrqi"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmppymu7s": {
   "t": 1797701737.2191622,
   "size": 0,
-  "seen": 1797701737.2191622,
+  "seen": 1797788149.2648485,
   "what": "Temp item .tmppymu7s"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpqmnli9": {
   "t": 1797701737.226399,
   "size": 0,
-  "seen": 1797701737.226399,
+  "seen": 1797788149.2718503,
   "what": "Temp item .tmpqMnLI9"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprftanx": {
   "t": 1797701737.226399,
   "size": 0,
-  "seen": 1797701737.226399,
+  "seen": 1797788149.2772596,
   "what": "Temp item .tmprFtANx"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprqnm7o": {
   "t": 1797701737.226399,
   "size": 0,
-  "seen": 1797701737.226399,
+  "seen": 1797788149.2834709,
   "what": "Temp item .tmprQnM7O"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpryeez7": {
   "t": 1797701737.226399,
   "size": 0,
-  "seen": 1797701737.226399,
+  "seen": 1797788149.2908714,
   "what": "Temp item .tmprYeEz7"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprl42re": {
   "t": 1797701737.2274623,
   "size": 0,
-  "seen": 1797701737.2274623,
+  "seen": 1797788149.2981744,
   "what": "Temp item .tmprl42Re"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmprq1mwl": {
   "t": 1797701737.2274623,
   "size": 0,
-  "seen": 1797701737.2274623,
+  "seen": 1797788149.3051746,
   "what": "Temp item .tmprq1MWL"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpsdcjaa": {
   "t": 1797701737.2274623,
   "size": 0,
-  "seen": 1797701737.2274623,
+  "seen": 1797788149.3137004,
   "what": "Temp item .tmpsDcJaA"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpsfbdw6": {
   "t": 1797701737.2441673,
   "size": 0,
-  "seen": 1797701737.2441673,
+  "seen": 1797788149.3210034,
   "what": "Temp item .tmpsfBDw6"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmptb0c5a": {
   "t": 1797701737.2441673,
   "size": 0,
-  "seen": 1797701737.2441673,
+  "seen": 1797788149.3284092,
   "what": "Temp item .tmptb0c5a"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpttrvqv": {
   "t": 1797701737.2547398,
   "size": 0,
-  "seen": 1797701737.2547398,
+  "seen": 1797788149.3356707,
   "what": "Temp item .tmpttrVQV"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpuqy3sq": {
   "t": 1797701737.2631829,
   "size": 0,
-  "seen": 1797701737.2631829,
+  "seen": 1797788149.3431907,
   "what": "Temp item .tmpuQY3sq"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpurkz04": {
   "t": 1797701737.271652,
   "size": 0,
-  "seen": 1797701737.271652,
+  "seen": 1797788149.3508947,
   "what": "Temp item .tmpurKZ04"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpw6xpaq": {
   "t": 1797701737.279354,
   "size": 0,
-  "seen": 1797701737.279354,
+  "seen": 1797788149.3589454,
   "what": "Temp item .tmpw6XPaQ"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpxc9kkv": {
   "t": 1797701737.2948306,
   "size": 0,
-  "seen": 1797701737.2948306,
+  "seen": 1797788149.3667953,
   "what": "Temp item .tmpxC9kkV"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpxfggts": {
   "t": 1797701737.2959092,
   "size": 0,
-  "seen": 1797701737.2959092,
+  "seen": 1797788149.3747933,
   "what": "Temp item .tmpxFGGTs"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpymwlzs": {
   "t": 1797701737.3055942,
   "size": 0,
-  "seen": 1797701737.3055942,
+  "seen": 1797788149.3833115,
   "what": "Temp item .tmpyMwlzS"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpzgioaa": {
   "t": 1797701737.314195,
   "size": 0,
-  "seen": 1797701737.314195,
+  "seen": 1797788149.3922725,
   "what": "Temp item .tmpzGiOaa"
  },
  "R14:c:/users/lilli/appdata/local/temp/.tmpzjvcid": {
   "t": 1797701737.314195,
   "size": 0,
-  "seen": 1797701737.314195,
+  "seen": 1797788149.4001648,
   "what": "Temp item .tmpzJvCId"
  },
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-04/00_00_vex.wav": {
   "t": 1797701782.1277707,
   "size": 452622776,
-  "seen": 1797701782.1277707,
+  "seen": 1797788188.584032,
   "what": "News 2026-12-04: voices, wall pictures and phone cuts"
  },
  "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-18/.chrome": {
@@ -10280,7 +10280,7 @@
  "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261204": {
   "t": 1797701786.5145772,
   "size": 162317118,
-  "seen": 1797701786.5145772,
+  "seen": 1797788192.6131334,
   "what": "Unreal's copy of news day 2026-12-04 (E20261204 + its sequence)"
  },
  "R11:c:/users/lilli/scoop/apps/codex/0.172.0": {
@@ -10288,5 +10288,1259 @@
   "size": 635033888,
   "seen": 1797702340.467573,
   "what": "scoop: 1 old versions of codex (current 0.177.1)"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/kp": {
+  "t": 1797788146.16335,
+  "size": 4630093,
+  "seen": 1797874541.2576413,
+  "what": "Temp item kp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpreqmjt": {
+  "t": 1797788148.3657877,
+  "size": 264638,
+  "seen": 1797874543.7770224,
+  "what": "Temp item .tmprEQmJT"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261217-1831.log": {
+  "t": 1797788148.374187,
+  "size": 85912,
+  "seen": 1797874543.8204613,
+  "what": "Temp item MSI-20261217-1831.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261218-0646.log": {
+  "t": 1797788148.374187,
+  "size": 85894,
+  "seen": 1797874543.8255134,
+  "what": "Temp item MSI-20261218-0646.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261218-0413.log": {
+  "t": 1797788148.381188,
+  "size": 85872,
+  "seen": 1797874543.8297129,
+  "what": "Temp item MSI-20261218-0413.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261217-2301.log": {
+  "t": 1797788148.3876488,
+  "size": 85860,
+  "seen": 1797874543.8339617,
+  "what": "Temp item MSI-20261217-2301.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261217-1451.log": {
+  "t": 1797788148.3876488,
+  "size": 85856,
+  "seen": 1797874543.837152,
+  "what": "Temp item MSI-20261217-1451.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261217-1351.log": {
+  "t": 1797788148.3876488,
+  "size": 85848,
+  "seen": 1797874543.8421452,
+  "what": "Temp item MSI-20261217-1351.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp02z9qi": {
+  "t": 1797788148.399568,
+  "size": 0,
+  "seen": 1797874543.8461652,
+  "what": "Temp item .tmp02Z9QI"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp22lezl": {
+  "t": 1797788148.4551506,
+  "size": 0,
+  "seen": 1797874543.8526387,
+  "what": "Temp item .tmp22leZl"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp4y8fnr": {
+  "t": 1797788148.521638,
+  "size": 0,
+  "seen": 1797874543.8585777,
+  "what": "Temp item .tmp4y8FNR"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp4zyaze": {
+  "t": 1797788148.521638,
+  "size": 0,
+  "seen": 1797874543.8669584,
+  "what": "Temp item .tmp4zYaZe"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6hsno9": {
+  "t": 1797788148.5375245,
+  "size": 0,
+  "seen": 1797874543.8755047,
+  "what": "Temp item .tmp6hSno9"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6tcvn5": {
+  "t": 1797788148.5375245,
+  "size": 0,
+  "seen": 1797874543.882468,
+  "what": "Temp item .tmp6tcvn5"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp815cra": {
+  "t": 1797788148.5469482,
+  "size": 0,
+  "seen": 1797874543.8911183,
+  "what": "Temp item .tmp815Cra"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp87t273": {
+  "t": 1797788148.5469482,
+  "size": 0,
+  "seen": 1797874543.8975189,
+  "what": "Temp item .tmp87T273"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp8a8ckf": {
+  "t": 1797788148.5469482,
+  "size": 0,
+  "seen": 1797874543.9049788,
+  "what": "Temp item .tmp8A8ckf"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9mwiut": {
+  "t": 1797788148.5647886,
+  "size": 0,
+  "seen": 1797874543.9129949,
+  "what": "Temp item .tmp9mWIuT"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9otxdz": {
+  "t": 1797788148.5647886,
+  "size": 0,
+  "seen": 1797874543.919145,
+  "what": "Temp item .tmp9otXDz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9zv4jw": {
+  "t": 1797788148.573002,
+  "size": 0,
+  "seen": 1797874543.9308813,
+  "what": "Temp item .tmp9zv4Jw"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpalnqn5": {
+  "t": 1797788148.5814672,
+  "size": 0,
+  "seen": 1797874543.938307,
+  "what": "Temp item .tmpALNqN5"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbxqrif": {
+  "t": 1797788148.6071868,
+  "size": 0,
+  "seen": 1797874543.945598,
+  "what": "Temp item .tmpBXQrIF"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpcxyx1m": {
+  "t": 1797788148.615545,
+  "size": 0,
+  "seen": 1797874543.9572275,
+  "what": "Temp item .tmpCXyX1m"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpcnsxwf": {
+  "t": 1797788148.615545,
+  "size": 0,
+  "seen": 1797874543.9747567,
+  "what": "Temp item .tmpCnsXwf"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpcpycje": {
+  "t": 1797788148.615545,
+  "size": 0,
+  "seen": 1797874543.9819121,
+  "what": "Temp item .tmpCpYCJE"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpektp4x": {
+  "t": 1797788148.6385663,
+  "size": 0,
+  "seen": 1797874543.9971414,
+  "what": "Temp item .tmpEKtP4X"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpf5a0zm": {
+  "t": 1797788148.6461494,
+  "size": 0,
+  "seen": 1797874544.0140064,
+  "what": "Temp item .tmpF5a0ZM"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfhbrsb": {
+  "t": 1797788148.6461494,
+  "size": 0,
+  "seen": 1797874544.036674,
+  "what": "Temp item .tmpFHBrsB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfgr2su": {
+  "t": 1797788148.6481433,
+  "size": 0,
+  "seen": 1797874544.0586634,
+  "what": "Temp item .tmpFgr2sU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmph48lau": {
+  "t": 1797788148.6728785,
+  "size": 0,
+  "seen": 1797874544.0741124,
+  "what": "Temp item .tmpH48laU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmph4zjkx": {
+  "t": 1797788148.6728785,
+  "size": 0,
+  "seen": 1797874544.0926778,
+  "what": "Temp item .tmpH4zjKX"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphvbomz": {
+  "t": 1797788148.702261,
+  "size": 0,
+  "seen": 1797874544.115412,
+  "what": "Temp item .tmpHVBOmz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphhioso": {
+  "t": 1797788148.710804,
+  "size": 0,
+  "seen": 1797874544.126726,
+  "what": "Temp item .tmpHhIOsO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphklvov": {
+  "t": 1797788148.7265058,
+  "size": 0,
+  "seen": 1797874544.1333013,
+  "what": "Temp item .tmpHkLvoV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpikcxnl": {
+  "t": 1797788148.740814,
+  "size": 0,
+  "seen": 1797874544.142363,
+  "what": "Temp item .tmpIkCxnl"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpkarsgr": {
+  "t": 1797788148.7719917,
+  "size": 0,
+  "seen": 1797874544.1526144,
+  "what": "Temp item .tmpKArsgR"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmplpzhu4": {
+  "t": 1797788148.7993615,
+  "size": 0,
+  "seen": 1797874544.1659937,
+  "what": "Temp item .tmpLpzhU4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpm87eup": {
+  "t": 1797788148.807487,
+  "size": 0,
+  "seen": 1797874544.1766243,
+  "what": "Temp item .tmpM87Eup"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpnnfg1v": {
+  "t": 1797788148.8504727,
+  "size": 0,
+  "seen": 1797874544.1849875,
+  "what": "Temp item .tmpNNfg1V"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmppmzxjh": {
+  "t": 1797788148.937604,
+  "size": 0,
+  "seen": 1797874544.1955569,
+  "what": "Temp item .tmpPMZXJh"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpprixlk": {
+  "t": 1797788148.937604,
+  "size": 0,
+  "seen": 1797874544.2047575,
+  "what": "Temp item .tmpPRIxLk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmppz4fnr": {
+  "t": 1797788148.9385993,
+  "size": 0,
+  "seen": 1797874544.2118392,
+  "what": "Temp item .tmpPz4fNr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpqpo2pm": {
+  "t": 1797788148.9385993,
+  "size": 0,
+  "seen": 1797874544.2201283,
+  "what": "Temp item .tmpQpO2pM"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprpqzlr": {
+  "t": 1797788148.9467928,
+  "size": 0,
+  "seen": 1797874544.227712,
+  "what": "Temp item .tmpRPqZlr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpsebyzh": {
+  "t": 1797788148.9467928,
+  "size": 0,
+  "seen": 1797874544.2355473,
+  "what": "Temp item .tmpSEByzh"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpugrxgf": {
+  "t": 1797788148.9739423,
+  "size": 0,
+  "seen": 1797874544.252492,
+  "what": "Temp item .tmpUGrxgF"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpuwjdow": {
+  "t": 1797788148.991645,
+  "size": 0,
+  "seen": 1797874544.2599156,
+  "what": "Temp item .tmpUwjdOW"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpuy0dda": {
+  "t": 1797788148.991645,
+  "size": 0,
+  "seen": 1797874544.2670915,
+  "what": "Temp item .tmpUy0DdA"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpx8oc8f": {
+  "t": 1797788149.0231817,
+  "size": 0,
+  "seen": 1797874544.2783053,
+  "what": "Temp item .tmpX8oC8f"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxvkfuh": {
+  "t": 1797788149.0315397,
+  "size": 0,
+  "seen": 1797874544.2864492,
+  "what": "Temp item .tmpXvKFuh"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpz3vsqc": {
+  "t": 1797788149.0395408,
+  "size": 0,
+  "seen": 1797874544.2938654,
+  "what": "Temp item .tmpZ3vSQC"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzuxilu": {
+  "t": 1797788149.0460782,
+  "size": 0,
+  "seen": 1797874544.3004272,
+  "what": "Temp item .tmpZUXIlU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbkrpvx": {
+  "t": 1797788149.0876698,
+  "size": 0,
+  "seen": 1797874544.308006,
+  "what": "Temp item .tmpbkRpVx"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbndlbb": {
+  "t": 1797788149.0876698,
+  "size": 0,
+  "seen": 1797874544.3110917,
+  "what": "Temp item .tmpbnDlBB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbpermt": {
+  "t": 1797788149.0876698,
+  "size": 0,
+  "seen": 1797874544.3190515,
+  "what": "Temp item .tmpbpErMT"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbwfhnd": {
+  "t": 1797788149.096057,
+  "size": 0,
+  "seen": 1797874544.3294313,
+  "what": "Temp item .tmpbwFHND"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfmm53d": {
+  "t": 1797788149.161989,
+  "size": 0,
+  "seen": 1797874544.3362205,
+  "what": "Temp item .tmpfMm53d"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfcco3c": {
+  "t": 1797788149.161989,
+  "size": 0,
+  "seen": 1797874544.3432217,
+  "what": "Temp item .tmpfccO3C"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpi2rgqf": {
+  "t": 1797788149.184468,
+  "size": 0,
+  "seen": 1797874544.3523498,
+  "what": "Temp item .tmpi2RgQF"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpi5gxlw": {
+  "t": 1797788149.184468,
+  "size": 0,
+  "seen": 1797874544.359471,
+  "what": "Temp item .tmpi5GXLw"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpk9lsev": {
+  "t": 1797788149.1926606,
+  "size": 0,
+  "seen": 1797874544.3679607,
+  "what": "Temp item .tmpk9LseV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpkynuge": {
+  "t": 1797788149.1926606,
+  "size": 0,
+  "seen": 1797874544.3761456,
+  "what": "Temp item .tmpkYNUGE"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpmuu8sp": {
+  "t": 1797788149.208341,
+  "size": 0,
+  "seen": 1797874544.3874438,
+  "what": "Temp item .tmpmuU8Sp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpnhasz1": {
+  "t": 1797788149.2157383,
+  "size": 0,
+  "seen": 1797874544.3969028,
+  "what": "Temp item .tmpnHasZ1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpo61u0o": {
+  "t": 1797788149.2157383,
+  "size": 0,
+  "seen": 1797874544.4105153,
+  "what": "Temp item .tmpo61u0O"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpoajlh0": {
+  "t": 1797788149.2157383,
+  "size": 0,
+  "seen": 1797874544.4217398,
+  "what": "Temp item .tmpoAjlH0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpobiwxe": {
+  "t": 1797788149.2157383,
+  "size": 0,
+  "seen": 1797874544.4315453,
+  "what": "Temp item .tmpobIWXe"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpp2bhvc": {
+  "t": 1797788149.2301328,
+  "size": 0,
+  "seen": 1797874544.4471204,
+  "what": "Temp item .tmpp2bhvc"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmppyxcio": {
+  "t": 1797788149.2407515,
+  "size": 0,
+  "seen": 1797874544.4586089,
+  "what": "Temp item .tmppYXCiO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprsunrb": {
+  "t": 1797788149.2908714,
+  "size": 0,
+  "seen": 1797874544.4689412,
+  "what": "Temp item .tmprSUnrB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpt77yoc": {
+  "t": 1797788149.3284092,
+  "size": 0,
+  "seen": 1797874544.4860659,
+  "what": "Temp item .tmpt77YoC"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpv11hm7": {
+  "t": 1797788149.3589454,
+  "size": 0,
+  "seen": 1797874544.500315,
+  "what": "Temp item .tmpv11HM7"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpx2pbsz": {
+  "t": 1797788149.3667953,
+  "size": 0,
+  "seen": 1797874544.5180628,
+  "what": "Temp item .tmpx2PbSZ"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxdp0yf": {
+  "t": 1797788149.3823109,
+  "size": 0,
+  "seen": 1797874544.5293443,
+  "what": "Temp item .tmpxdP0Yf"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxgaqo4": {
+  "t": 1797788149.3823109,
+  "size": 0,
+  "seen": 1797874544.544126,
+  "what": "Temp item .tmpxgaqO4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpymiwsu": {
+  "t": 1797788149.3823109,
+  "size": 0,
+  "seen": 1797874544.5599022,
+  "what": "Temp item .tmpyMiWsU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpyo3hhv": {
+  "t": 1797788149.3907669,
+  "size": 0,
+  "seen": 1797874544.5775573,
+  "what": "Temp item .tmpyo3HHV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpyysmav": {
+  "t": 1797788149.3907669,
+  "size": 0,
+  "seen": 1797874544.5917604,
+  "what": "Temp item .tmpyysMaV"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-05/00_00_vex.wav": {
+  "t": 1797788190.9977736,
+  "size": 380193127,
+  "seen": 1797874600.1127357,
+  "what": "News 2026-12-05: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-19/.chrome": {
+  "t": 1797788190.9992309,
+  "size": 90386265,
+  "seen": 1797788190.9992309,
+  "what": "News 2026-12-19: throwaway Chrome profile (.chrome)"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261205": {
+  "t": 1797788192.7657392,
+  "size": 127018003,
+  "seen": 1797874603.5497088,
+  "what": "Unreal's copy of news day 2026-12-05 (E20261205 + its sequence)"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.172.0.exe": {
+  "t": 1797788817.3663702,
+  "size": 8867120,
+  "seen": 1797875687.867741,
+  "what": "Old Codex runner codex-command-runner-0.172.0.exe"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/577d3d4f-19f0-440c-8c42-337fb3189ff0.tmp": {
+  "t": 1797874543.7770224,
+  "size": 3125551,
+  "seen": 1797960933.9833238,
+  "what": "Temp item 577d3d4f-19f0-440c-8c42-337fb3189ff0.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/83ddffe4-a20c-49a7-b679-d6ca42e87d3f.tmp": {
+  "t": 1797874543.7770224,
+  "size": 1309110,
+  "seen": 1797960935.6962893,
+  "what": "Temp item 83ddffe4-a20c-49a7-b679-d6ca42e87d3f.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/13a6a74d-7aff-4988-a8f8-76dc19c908df.tmp": {
+  "t": 1797874543.7770224,
+  "size": 1114888,
+  "seen": 1797874543.7770224,
+  "what": "Temp item 13a6a74d-7aff-4988-a8f8-76dc19c908df.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxigdhy": {
+  "t": 1797874543.8204613,
+  "size": 264638,
+  "seen": 1797960935.6997948,
+  "what": "Temp item .tmpxIGDhY"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261218-1355.log": {
+  "t": 1797874543.8204613,
+  "size": 86022,
+  "seen": 1797960935.7169318,
+  "what": "Temp item MSI-20261218-1355.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261218-2202.log": {
+  "t": 1797874543.8204613,
+  "size": 85930,
+  "seen": 1797960935.7209218,
+  "what": "Temp item MSI-20261218-2202.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-0846.log": {
+  "t": 1797874543.8297129,
+  "size": 85892,
+  "seen": 1797960935.7249222,
+  "what": "Temp item MSI-20261219-0846.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-0156.log": {
+  "t": 1797874543.8339617,
+  "size": 85866,
+  "seen": 1797960935.72911,
+  "what": "Temp item MSI-20261219-0156.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261218-1745.log": {
+  "t": 1797874543.8339617,
+  "size": 85864,
+  "seen": 1797960935.7321198,
+  "what": "Temp item MSI-20261218-1745.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-0459.log": {
+  "t": 1797874543.8461652,
+  "size": 84866,
+  "seen": 1797960935.7357376,
+  "what": "Temp item MSI-20261219-0459.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/aa9fcaae-432e-40ee-aa1d-bafc9236240b.tmp": {
+  "t": 1797874543.8461652,
+  "size": 20360,
+  "seen": 1797960935.739753,
+  "what": "Temp item aa9fcaae-432e-40ee-aa1d-bafc9236240b.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp2tvzu0": {
+  "t": 1797874543.8585777,
+  "size": 0,
+  "seen": 1797960935.742752,
+  "what": "Temp item .tmp2TvZu0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp3bqvku": {
+  "t": 1797874543.8585777,
+  "size": 0,
+  "seen": 1797960935.748284,
+  "what": "Temp item .tmp3bQvKu"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp3ynpnj": {
+  "t": 1797874543.8585777,
+  "size": 0,
+  "seen": 1797960935.753779,
+  "what": "Temp item .tmp3yNPNJ"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp4cki4q": {
+  "t": 1797874543.8585777,
+  "size": 0,
+  "seen": 1797960935.7603173,
+  "what": "Temp item .tmp4CKi4Q"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6nm3cj": {
+  "t": 1797874543.8755047,
+  "size": 0,
+  "seen": 1797960935.7674255,
+  "what": "Temp item .tmp6Nm3cJ"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6pcufa": {
+  "t": 1797874543.8755047,
+  "size": 0,
+  "seen": 1797960935.773689,
+  "what": "Temp item .tmp6PCUFA"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp7gby0u": {
+  "t": 1797874543.8911183,
+  "size": 0,
+  "seen": 1797960935.7808142,
+  "what": "Temp item .tmp7GBY0u"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9smcqf": {
+  "t": 1797874543.9308813,
+  "size": 0,
+  "seen": 1797960935.784323,
+  "what": "Temp item .tmp9smcQF"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpakdjad": {
+  "t": 1797874543.938307,
+  "size": 0,
+  "seen": 1797960935.7893405,
+  "what": "Temp item .tmpAKDjAd"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbmctdn": {
+  "t": 1797874543.945598,
+  "size": 0,
+  "seen": 1797960935.7964056,
+  "what": "Temp item .tmpBMcTdn"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbw8tsi": {
+  "t": 1797874543.945598,
+  "size": 0,
+  "seen": 1797960935.8032749,
+  "what": "Temp item .tmpBW8Tsi"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdjgkzk": {
+  "t": 1797874543.9971414,
+  "size": 0,
+  "seen": 1797960935.8108225,
+  "what": "Temp item .tmpDJgKzK"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfv1eqg": {
+  "t": 1797874544.0586634,
+  "size": 0,
+  "seen": 1797960935.8173313,
+  "what": "Temp item .tmpFV1EqG"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpieqspb": {
+  "t": 1797874544.142363,
+  "size": 0,
+  "seen": 1797960935.824331,
+  "what": "Temp item .tmpIeQspB"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpkgcs0w": {
+  "t": 1797874544.1659937,
+  "size": 0,
+  "seen": 1797960935.8323417,
+  "what": "Temp item .tmpKgCS0w"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmplln2wx": {
+  "t": 1797874544.1659937,
+  "size": 0,
+  "seen": 1797960935.8378942,
+  "what": "Temp item .tmpLlN2wx"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmplt0jse": {
+  "t": 1797874544.1766243,
+  "size": 0,
+  "seen": 1797960935.8443186,
+  "what": "Temp item .tmpLt0JSE"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpm6mout": {
+  "t": 1797874544.1766243,
+  "size": 0,
+  "seen": 1797960935.8508375,
+  "what": "Temp item .tmpM6mOUt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpm7wcz2": {
+  "t": 1797874544.1766243,
+  "size": 0,
+  "seen": 1797960935.8571024,
+  "what": "Temp item .tmpM7WCZ2"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpniusg9": {
+  "t": 1797874544.1849875,
+  "size": 0,
+  "seen": 1797960935.8631094,
+  "what": "Temp item .tmpNIuSG9"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpogdfyq": {
+  "t": 1797874544.192338,
+  "size": 0,
+  "seen": 1797960935.8681777,
+  "what": "Temp item .tmpOgDfYQ"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpolppto": {
+  "t": 1797874544.192338,
+  "size": 0,
+  "seen": 1797960935.874696,
+  "what": "Temp item .tmpOlpptO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmporgmf1": {
+  "t": 1797874544.192338,
+  "size": 0,
+  "seen": 1797960935.8798327,
+  "what": "Temp item .tmpOrGMf1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmptsfahv": {
+  "t": 1797874544.252492,
+  "size": 0,
+  "seen": 1797960935.8868744,
+  "what": "Temp item .tmpTSFahv"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpubn71d": {
+  "t": 1797874544.252492,
+  "size": 0,
+  "seen": 1797960935.8938813,
+  "what": "Temp item .tmpUBN71D"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmputnrt1": {
+  "t": 1797874544.2599156,
+  "size": 0,
+  "seen": 1797960935.9004097,
+  "what": "Temp item .tmpUTNRt1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpb3kyi6": {
+  "t": 1797874544.308006,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpb3kyi6"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdixh6j": {
+  "t": 1797874544.3362205,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpdixH6j"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmperkhjl": {
+  "t": 1797874544.3362205,
+  "size": 0,
+  "seen": 1797960935.9221697,
+  "what": "Temp item .tmpeRKhjl"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfyvi5u": {
+  "t": 1797874544.351427,
+  "size": 0,
+  "seen": 1797960935.9302113,
+  "what": "Temp item .tmpfyVI5U"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpfzhjas": {
+  "t": 1797874544.351427,
+  "size": 0,
+  "seen": 1797960935.936782,
+  "what": "Temp item .tmpfzhJAS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpght5ls": {
+  "t": 1797874544.351427,
+  "size": 0,
+  "seen": 1797960935.9447873,
+  "what": "Temp item .tmpgHT5LS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgyrmtr": {
+  "t": 1797874544.3523498,
+  "size": 0,
+  "seen": 1797960935.9513757,
+  "what": "Temp item .tmpgYRmtr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpowhmxz": {
+  "t": 1797874544.4459262,
+  "size": 0,
+  "seen": 1797960935.960906,
+  "what": "Temp item .tmpowhMxz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprqavaf": {
+  "t": 1797874544.4689412,
+  "size": 0,
+  "seen": 1797960935.9689875,
+  "what": "Temp item .tmprQAVaf"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpwvcfbb": {
+  "t": 1797874544.5168622,
+  "size": 0,
+  "seen": 1797960935.9780726,
+  "what": "Temp item .tmpwVCFbb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpx11ezw": {
+  "t": 1797874544.5168622,
+  "size": 0,
+  "seen": 1797960935.9861073,
+  "what": "Temp item .tmpx11ezW"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxnanmm": {
+  "t": 1797874544.5587597,
+  "size": 0,
+  "seen": 1797960935.9925056,
+  "what": "Temp item .tmpxnAnMm"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpy4iwv6": {
+  "t": 1797874544.5587597,
+  "size": 0,
+  "seen": 1797960936.0005925,
+  "what": "Temp item .tmpy4iWV6"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpyarzxo": {
+  "t": 1797874544.5599022,
+  "size": 0,
+  "seen": 1797960936.0076182,
+  "what": "Temp item .tmpyArZxO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzfzbb1": {
+  "t": 1797874544.599043,
+  "size": 0,
+  "seen": 1797960936.014623,
+  "what": "Temp item .tmpzFzbb1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzbszn9": {
+  "t": 1797874544.599043,
+  "size": 0,
+  "seen": 1797960936.0222533,
+  "what": "Temp item .tmpzbszN9"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzkrjcp": {
+  "t": 1797874544.6007688,
+  "size": 0,
+  "seen": 1797960936.0292964,
+  "what": "Temp item .tmpzkrJcp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/ed737351-f87a-463e-9a7b-2190611aeb08.tmp": {
+  "t": 1797874544.6007688,
+  "size": 0,
+  "seen": 1797960936.0348322,
+  "what": "Temp item ed737351-f87a-463e-9a7b-2190611aeb08.tmp"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-06/00_00_vex.wav": {
+  "t": 1797874600.0983627,
+  "size": 520288334,
+  "seen": 1797960991.287248,
+  "what": "News 2026-12-06: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-20/.chrome": {
+  "t": 1797874602.3987484,
+  "size": 97402780,
+  "seen": 1797874602.3987484,
+  "what": "News 2026-12-20: throwaway Chrome profile (.chrome)"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261206": {
+  "t": 1797874603.5487075,
+  "size": 200701357,
+  "seen": 1797960994.459548,
+  "what": "Unreal's copy of news day 2026-12-06 (E20261206 + its sequence)"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/1c45e8d3-cc5b-42f8-8b54-5c77631cab8a.tmp": {
+  "t": 1797960933.9833238,
+  "size": 35781326,
+  "seen": 1797960933.9833238,
+  "what": "Temp item 1c45e8d3-cc5b-42f8-8b54-5c77631cab8a.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/385c55bb-2f93-4ac3-a89a-1948271e2bb6.tmp": {
+  "t": 1797960933.9833238,
+  "size": 14663168,
+  "seen": 1797960933.9833238,
+  "what": "Temp item 385c55bb-2f93-4ac3-a89a-1948271e2bb6.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/orig": {
+  "t": 1797960935.6997948,
+  "size": 618591,
+  "seen": 1797960935.6997948,
+  "what": "Temp item orig"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgnh5uh": {
+  "t": 1797960935.6997948,
+  "size": 264638,
+  "seen": 1797960935.6997948,
+  "what": "Temp item .tmpGnh5UH"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261220-0128.log": {
+  "t": 1797960935.7249222,
+  "size": 85912,
+  "seen": 1797960935.7249222,
+  "what": "Temp item MSI-20261220-0128.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261220-0422.log": {
+  "t": 1797960935.7249222,
+  "size": 85906,
+  "seen": 1797960935.7249222,
+  "what": "Temp item MSI-20261220-0422.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-1652.log": {
+  "t": 1797960935.7249222,
+  "size": 85894,
+  "seen": 1797960935.7249222,
+  "what": "Temp item MSI-20261219-1652.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-1351.log": {
+  "t": 1797960935.7281096,
+  "size": 85890,
+  "seen": 1797960935.7281096,
+  "what": "Temp item MSI-20261219-1351.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261220-1154.log": {
+  "t": 1797960935.72911,
+  "size": 85886,
+  "seen": 1797960935.72911,
+  "what": "Temp item MSI-20261220-1154.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261219-1900.log": {
+  "t": 1797960935.72911,
+  "size": 85872,
+  "seen": 1797960935.72911,
+  "what": "Temp item MSI-20261219-1900.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/msi-20261220-0919.log": {
+  "t": 1797960935.72911,
+  "size": 85872,
+  "seen": 1797960935.72911,
+  "what": "Temp item MSI-20261220-0919.log"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/349dab1a-b873-408e-9fd7-587af9dedf33.tmp": {
+  "t": 1797960935.739753,
+  "size": 43880,
+  "seen": 1797960935.739753,
+  "what": "Temp item 349dab1a-b873-408e-9fd7-587af9dedf33.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp0wygfj": {
+  "t": 1797960935.742752,
+  "size": 0,
+  "seen": 1797960935.742752,
+  "what": "Temp item .tmp0WyGFj"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp0jxksv": {
+  "t": 1797960935.742752,
+  "size": 0,
+  "seen": 1797960935.742752,
+  "what": "Temp item .tmp0jxksV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp4g9bgr": {
+  "t": 1797960935.7674255,
+  "size": 0,
+  "seen": 1797960935.7674255,
+  "what": "Temp item .tmp4g9BGr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp6ixgqo": {
+  "t": 1797960935.7674255,
+  "size": 0,
+  "seen": 1797960935.7674255,
+  "what": "Temp item .tmp6IXGqO"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp7ln3zt": {
+  "t": 1797960935.784323,
+  "size": 0,
+  "seen": 1797960935.784323,
+  "what": "Temp item .tmp7Ln3Zt"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp8fu5ge": {
+  "t": 1797960935.784323,
+  "size": 0,
+  "seen": 1797960935.784323,
+  "what": "Temp item .tmp8Fu5GE"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp8shvvk": {
+  "t": 1797960935.784323,
+  "size": 0,
+  "seen": 1797960935.784323,
+  "what": "Temp item .tmp8ShVvK"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmp9igthq": {
+  "t": 1797960935.784323,
+  "size": 0,
+  "seen": 1797960935.784323,
+  "what": "Temp item .tmp9IGTHq"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbbrpaz": {
+  "t": 1797960935.8108225,
+  "size": 0,
+  "seen": 1797960935.8108225,
+  "what": "Temp item .tmpBbRPaZ"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbmvoe4": {
+  "t": 1797960935.8108225,
+  "size": 0,
+  "seen": 1797960935.8108225,
+  "what": "Temp item .tmpBmvoE4"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpec4gak": {
+  "t": 1797960935.8173313,
+  "size": 0,
+  "seen": 1797960935.8173313,
+  "what": "Temp item .tmpEc4Gak"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpesmji0": {
+  "t": 1797960935.8173313,
+  "size": 0,
+  "seen": 1797960935.8173313,
+  "what": "Temp item .tmpEsMjI0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpgg4hr1": {
+  "t": 1797960935.824331,
+  "size": 0,
+  "seen": 1797960935.824331,
+  "what": "Temp item .tmpGg4hR1"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmph152zv": {
+  "t": 1797960935.824331,
+  "size": 0,
+  "seen": 1797960935.824331,
+  "what": "Temp item .tmpH152ZV"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphjtxfa": {
+  "t": 1797960935.824331,
+  "size": 0,
+  "seen": 1797960935.824331,
+  "what": "Temp item .tmpHJtxFa"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpiy3tli": {
+  "t": 1797960935.8308384,
+  "size": 0,
+  "seen": 1797960935.8308384,
+  "what": "Temp item .tmpIy3TlI"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpnhpq5g": {
+  "t": 1797960935.8681777,
+  "size": 0,
+  "seen": 1797960935.8681777,
+  "what": "Temp item .tmpNhPq5g"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpopnkzu": {
+  "t": 1797960935.8798327,
+  "size": 0,
+  "seen": 1797960935.8798327,
+  "what": "Temp item .tmpOpnKZU"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpq9drug": {
+  "t": 1797960935.8868744,
+  "size": 0,
+  "seen": 1797960935.8868744,
+  "what": "Temp item .tmpQ9dRUg"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpscaxkk": {
+  "t": 1797960935.8868744,
+  "size": 0,
+  "seen": 1797960935.8868744,
+  "what": "Temp item .tmpSCAxKK"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpthox51": {
+  "t": 1797960935.8938813,
+  "size": 0,
+  "seen": 1797960935.8938813,
+  "what": "Temp item .tmpThoX51"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmptpg4ea": {
+  "t": 1797960935.8938813,
+  "size": 0,
+  "seen": 1797960935.8938813,
+  "what": "Temp item .tmpTpg4eA"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpviuuxz": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpViuuXz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpvj4nbx": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpVj4NBx"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpxufoan": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpXuFoAN"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpyn0gr0": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpYN0Gr0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpytdobk": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpYtDOBk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpzy7bbx": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpZY7bbX"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpam3ldk": {
+  "t": 1797960935.9070203,
+  "size": 0,
+  "seen": 1797960935.9070203,
+  "what": "Temp item .tmpaM3lDK"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbggngs": {
+  "t": 1797960935.9151378,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpbGGngS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbjnwbb": {
+  "t": 1797960935.9151378,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpbJnWBb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpbtnylb": {
+  "t": 1797960935.9151378,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpbtnylb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpc5439b": {
+  "t": 1797960935.9151378,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpc5439b"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpdcbrjr": {
+  "t": 1797960935.9151378,
+  "size": 0,
+  "seen": 1797960935.9151378,
+  "what": "Temp item .tmpdCbRJr"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpedgobz": {
+  "t": 1797960935.9302113,
+  "size": 0,
+  "seen": 1797960935.9302113,
+  "what": "Temp item .tmpedGoBz"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpeffelb": {
+  "t": 1797960935.9302113,
+  "size": 0,
+  "seen": 1797960935.9302113,
+  "what": "Temp item .tmpefFELb"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpev6ibs": {
+  "t": 1797960935.9302113,
+  "size": 0,
+  "seen": 1797960935.9302113,
+  "what": "Temp item .tmpev6IBS"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphxg9d0": {
+  "t": 1797960935.9599128,
+  "size": 0,
+  "seen": 1797960935.9599128,
+  "what": "Temp item .tmphXg9d0"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmphxgjpi": {
+  "t": 1797960935.9599128,
+  "size": 0,
+  "seen": 1797960935.9599128,
+  "what": "Temp item .tmphxGJPi"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmplk3y2t": {
+  "t": 1797960935.9599128,
+  "size": 0,
+  "seen": 1797960935.9599128,
+  "what": "Temp item .tmplK3y2t"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpluqfyf": {
+  "t": 1797960935.9599128,
+  "size": 0,
+  "seen": 1797960935.9599128,
+  "what": "Temp item .tmplUqfyF"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpo3gyhc": {
+  "t": 1797960935.9599128,
+  "size": 0,
+  "seen": 1797960935.9599128,
+  "what": "Temp item .tmpo3GYhc"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpqlc4uy": {
+  "t": 1797960935.9689875,
+  "size": 0,
+  "seen": 1797960935.9689875,
+  "what": "Temp item .tmpqlc4UY"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpr3cxfw": {
+  "t": 1797960935.9689875,
+  "size": 0,
+  "seen": 1797960935.9689875,
+  "what": "Temp item .tmpr3cxFw"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprjdepw": {
+  "t": 1797960935.9689875,
+  "size": 0,
+  "seen": 1797960935.9689875,
+  "what": "Temp item .tmprJDEPw"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmprbvaig": {
+  "t": 1797960935.9780726,
+  "size": 0,
+  "seen": 1797960935.9780726,
+  "what": "Temp item .tmprbVAiG"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpsvtcpk": {
+  "t": 1797960935.9780726,
+  "size": 0,
+  "seen": 1797960935.9780726,
+  "what": "Temp item .tmpsVTcpk"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpsyrll2": {
+  "t": 1797960935.9780726,
+  "size": 0,
+  "seen": 1797960935.9780726,
+  "what": "Temp item .tmpsyRll2"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/.tmpt7kfbd": {
+  "t": 1797960935.9780726,
+  "size": 0,
+  "seen": 1797960935.9780726,
+  "what": "Temp item .tmpt7KfBd"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/00458de5-4108-47b3-a103-24e9b6fd4e74.tmp": {
+  "t": 1797960936.0338335,
+  "size": 0,
+  "seen": 1797960936.0338335,
+  "what": "Temp item 00458de5-4108-47b3-a103-24e9b6fd4e74.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/5791bef3-9fe6-4c66-b112-feab18901c04.tmp": {
+  "t": 1797960936.0338335,
+  "size": 0,
+  "seen": 1797960936.0338335,
+  "what": "Temp item 5791bef3-9fe6-4c66-b112-feab18901c04.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/8a641228-7c66-45e1-82e7-d29cc2ccbbf3.tmp": {
+  "t": 1797960936.0348322,
+  "size": 0,
+  "seen": 1797960936.0348322,
+  "what": "Temp item 8a641228-7c66-45e1-82e7-d29cc2ccbbf3.tmp"
+ },
+ "R14:c:/users/lilli/appdata/local/temp/d737fc68-91cf-475f-a2c8-eda360d4d0e3.tmp": {
+  "t": 1797960936.0348322,
+  "size": 0,
+  "seen": 1797960936.0348322,
+  "what": "Temp item d737fc68-91cf-475f-a2c8-eda360d4d0e3.tmp"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-07/00_00_vex.wav": {
+  "t": 1797960993.294142,
+  "size": 502890857,
+  "seen": 1797960993.294142,
+  "what": "News 2026-12-07: voices, wall pictures and phone cuts"
+ },
+ "R1:c:/users/lilli/projects/necklace-unreal/newsaudio/2026-12-21/.chrome": {
+  "t": 1797960993.294142,
+  "size": 98040519,
+  "seen": 1797960993.294142,
+  "what": "News 2026-12-21: throwaway Chrome profile (.chrome)"
+ },
+ "R2:c:/users/lilli/projects/necklace-unreal/content/newsaudio/e20261207": {
+  "t": 1797960994.7985258,
+  "size": 189140781,
+  "seen": 1797960994.7985258,
+  "what": "Unreal's copy of news day 2026-12-07 (E20261207 + its sequence)"
+ },
+ "R11:c:/users/lilli/.codex/.sandbox-bin/codex-command-runner-0.177.1.exe": {
+  "t": 1797961498.332161,
+  "size": 2278192,
+  "seen": 1797961498.332161,
+  "what": "Old Codex runner codex-command-runner-0.177.1.exe"
  }
 }

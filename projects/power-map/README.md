@@ -47,3 +47,18 @@ Status: **live** at powermap.heartbeatobservatory.com/map (site copy: powermap/i
 - Real, sourced: all seat counts (with dates on each), the 5 contradiction cards (4 verified, 1 possible), the 10 people rows. Overall control (56.6% R, equal-weight) is back at the top with the per-body bars under it.
 - Weak spots marked on the page: Senate count's newest dated source is Jul 21, 2026; governors/legislatures source dated Nov 2025 (trifectas Apr 2026); Colorado's 2026 repeal-and-reenact (SB 26-189) from one source only; Warren's final GENIUS Act vote not verified; Coinbase bill status after Jan 2026 not checked.
 - Placeholder: topic tabs for Privacy and Business are labelled "planned".
+
+## NEXT (Jaron 12/20/2026 1:45 PM): always on, not just elections
+His words: "I think this is something that should just be going 24 seven not even based on elections, but who is in office
+who's in Congress? What are things being said. Who are people wanting to fill those spots next what are their promises what's
+currently happening and we just continue to do it anytime the contradiction or promise or proof beforehand isn't there? We have it
+from not just times of presidency but times of the economy as a whole." Origin: "They want to see my track record and hold it
+against me. Why can't we do the same for them?" - judge officials by record, not promises.
+New layers on top of the three above (same neutrality + source rules):
+4. **Promise ledger** - dated promises by sitting officials AND declared candidates for the next seats; each one tracked to kept /
+   broken / pending / changed with the record that settles it.
+5. **Economy over time** - who held which seats during each stretch of the economy (jobs, inflation, gas, wages, debt), across
+   presidencies and Congresses, so outcomes line up with who was in power - shown as correlation with dates, never as blame.
+6. **Always-on feed** - the daily news desks and Satya already read the news; statements by officials get matched against their
+   votes and promises nightly (the 3-6 AM window), new contradiction candidates queue as "possible" until both sides are sourced.
+Status: logged, not started. The Kingdom is the front build; this becomes sweep pieces when it gets its turn.

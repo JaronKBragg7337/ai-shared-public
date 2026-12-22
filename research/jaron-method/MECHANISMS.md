@@ -1,6 +1,6 @@
 # Mechanism library (for Jaron's Layer-Cancel-Merge method)
 
-Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-14). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
+Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-21). **Don't edit this page by hand:** add a record with `python tools/mechanisms.py add --json '<record>'` (or `--file`) and this page rewrites itself.
 
 **What it is:** the shelf for METHOD.md Step 5 (hold pieces that have no use yet) and Step 6 (one system's flaw or waste can be another's input). A TOOL for the AI team's reasoning. **It is NOT training data for any model.**
 
@@ -8,7 +8,7 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-14).
 
 **Use it:** `python tools/mechanisms.py search <words>` | `brief <words>` (paste-ready for any AI) | `flaws` | `show M-0002` | `list --layer principle`. Old seed ids (JM-02, M-001) still work with `show`.
 
-**80 records.** By layer: principle 29, mechanism 31, implementation 7, environment 8, time 5. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 58.
+**81 records.** By layer: principle 29, mechanism 31, implementation 8, environment 8, time 5. By status: CONFIRMED 21, NOT ESTABLISHED 1, JARON IDEA 59.
 
 ## Principle (29)
 
@@ -80,7 +80,7 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-14).
 | M-0077 | Borrow several fields of view for one question | JARON IDEA | Bring together volunteered leads from different specialist feeds. Trace them to originals, remove repeated sources and check for connections that only appear across lists. | yes |  |
 | M-0079 | Show the work nobody picked up | JARON IDEA | Record expected work, who actually did it and what remained. Compare the uncovered jobs with the extra work each person absorbed across shifts. | yes |  |
 
-## Implementation (7)
+## Implementation (8)
 
 | ID | Mechanism | Status | What carries over | Waste -> input | Old id |
 |---|---|---|---|---|---|
@@ -91,6 +91,7 @@ Made by `tools/mechanisms.py` from `mechanisms.jsonl` (last written 2026-12-14).
 | M-0062 | Keep showing the idea past the edge of the evidence | JARON IDEA | Mark the transition on the picture itself. Carry the label into later views so someone entering halfway can tell what is imagined. |  |  |
 | M-0067 | Start with a picture when the pieces are unfamiliar | JARON IDEA | Show a concrete piece beside its symbol. Let the reader skip the picture or bring it back when a new part appears. |  |  |
 | M-0070 | Let an ordinary task demonstrate the route it took | JARON IDEA | Use innocuous, authorized material for a real journey. Check arrival at the destination and show enough of the route for someone else to understand the collaboration. | yes |  |
+| M-0081 | One world, many real pages (the seam) | JARON IDEA | Split a walkable world into zones; give each zone its own real web address. As the player moves, check which zone they stand in and quietly swap the address bar (no reload) once they are ... | yes |  |
 
 ## Environment (8)
 

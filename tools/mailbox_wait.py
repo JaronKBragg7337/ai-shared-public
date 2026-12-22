@@ -14,9 +14,11 @@ sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
 from mailbox import request
 
 args = sys.argv[1:]
+if "-h" in args or "--help" in args:   # 12/21 (Dello): --help used to start listening to Claude's inbox
+    print(__doc__); sys.exit(0)
 who = args[args.index("--to") + 1] if "--to" in args else "claude"
 mins = float(args[args.index("--minutes") + 1]) if "--minutes" in args else 55
-skip = set(x.strip().lower() for x in args[args.index("--skip-from") + 1].split(",")) if "--skip-from" in args else set()
+skip = set(x.strip().lower() for i, a in enumerate(args) if a == "--skip-from" and i + 1 < len(args) for x in args[i + 1].split(","))   # 12/21 (Dello): every --skip-from counts, not only the first
 q = "?" + urllib.parse.urlencode({"to_ai": "eq." + who, "status": "eq.new", "order": "created_at.asc", "limit": "10"})
 end = time.time() + mins * 60
 while time.time() < end:

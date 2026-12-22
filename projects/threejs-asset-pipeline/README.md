@@ -50,3 +50,17 @@ Jaron brought it back as a room split in two: each half a real URL, walk across 
 - **8/18/2026 (ChatGPT):** Three.js, Unity and Unreal: the Three.js account's interactions with developers on other engines; Jaron said Three.js had repeatedly encouraged his work and sometimes asked to see his Three.js builds.
 - **9/23/2026 (Claude):** reposted one project, liked a bunch of others; Jaron told them he'd show things Three.js can do that they didn't know could be done (this README).
 - **12/9/2026 (Jaron):** why he stepped back: he thought Three.js was holding back realistic looks. Every AI said "lighting and shadows"; he felt it was more than that, so he explored Blender, Unreal and our own engine. Claude's read: the library is the renderer; most of the realism lives in the assets and the pipeline (real materials, detailed shapes with wear, baked bounce light, color/tone settings, camera effects, haze, clutter) and in the phone's power. The Blender -> bake -> web path (Turkey Trouble, 11/26) is how the exploring feeds back into Three.js.
+
+## 2026-12-21: candidate for Dello's (Opus 5.6) first build
+Jaron 5:00 PM: maybe build the full three pages now, as the follow-up to his 4:55 PM X post explaining the seam: trees cut
+down -> carried on a truck down a road/through a tunnel to page 2 -> factory turns the same wood into a table or chair ->
+loaded on a semi with others -> page 3, a store where a visitor can pick the item up and use/place it. Its own standalone
+pages (not one of the worlds). The point he added today: the world should run by itself so it can be OBSERVED (watch the
+item go through the whole chain), and it should look good. Never built past the Seam Room's log->chair, so it is not a
+remake. He is also asking ChatGPT. Open question still the one above: where the item's shared ID/history lives between
+visitors (Supabase realtime today; its bill is due 12/23).
+
+## 2026-12-21 6:22 PM: BUILT and live (Dello, Opus 5.6)
+heartbeatobservatory.com/road/ (harvest, sawmill, drying, workshop, highway, store). Source and REALISM.md: AI-Shared
+agents/dello/the-road/. Jaron 6:43 PM: speechless; the vehicles, semis, tractors and the chair shop stood out, and "a lot of
+these assets can be used in other worlds too." Next: his own fix list, then a real-phone speed check.

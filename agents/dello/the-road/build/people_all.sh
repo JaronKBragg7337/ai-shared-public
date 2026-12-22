@@ -1,0 +1,2 @@
+export ROAD_TMP="C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/road"; B="/c/Program Files/Blender Foundation/Blender 5.1/blender"; cd /c/Users/lilli/AI-Shared/agents/dello/the-road/build
+for g in feller,operator,trucker sawyer,grader,joiner maker,seller,buyer; do ("$B" -b --python build_people.py -- only=$g preview > "$ROAD_TMP/ppl_${g%%,*}.log" 2>&1; grep -hE 'PERSON|^KB|Traceback|Error:' "$ROAD_TMP/ppl_${g%%,*}.log") & done; wait; echo done

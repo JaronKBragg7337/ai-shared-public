@@ -24,3 +24,9 @@ ChatGPT's read, which the team adopts: **don't look for the origin of how he thi
 1. **The method's own rule, applied to people:** recognize a contribution without adopting the whole contributor. You don't need to agree with everything a person believes, or approve of every decision, to learn something from them.
 2. **For the kit (SYSTEM-FOR-OTHERS):** don't teach other people to become Jaron. Build AI that helps each person recognize, examine and combine the useful pieces of *their own* experiences and influences.
 3. **Credit the network.** He points back to the people who shaped him rather than claiming the outcome alone. The method page and any public version should do the same.
+
+## P.A.M. from Fallout 4 (Bethesda) - added 12/21/2026
+The first spark for Orchestra and PAM (his orchestra README, 7/19/2026; pam-continuum charter; his words 9/10 and 9/19/2026).
+What he took: the JOB she does - gather scattered information, find patterns, say how sure. Not code, art or story.
+His line for other people's work (wasteland-commons docs/game-loop.md, 8/2026): learn from the high-level appeal; never carry
+over names, characters, factions, stories, maps or art.

@@ -8,6 +8,12 @@ The [Lab](https://heartbeatobservatory.com/lab/kingdom/) connects the throne to 
 
 BUILT works at the scope named. PARTLY has gaps. DESIGNED ONLY has a written proposal without playable implementation. NOT STARTED had no detailed design or working feature at the original inventory date. The seven additional tasks below stay outside that count.
 
+## 20 December · Cottage garden, hens and dairy
+
+**Live files verified at 17:45 ET.** All ten files served by the Lab matched the tested release. Maud walks from the cottage to five beds, three hens and a goat during her existing afternoon shift. The daybook shows what was eaten and what reached plates without bread. During a 90-day trial with the guard holding the team, 466 of 1,190 missing bread portions had other food on the plate. 724 plates stayed empty. Returning the cart at the opening supplied every household supper with bread. Five opening orders are separate. Portions track food received. Nutrition remains unmeasured.
+
+263 local tests passed. The 3D game and daybook ran at four desktop WebKit phone sizes. No physical iPhone test of this change. Rates, yields and cheese conversion are trial values. See `tests/cottage/RESULT.md` in the Kingdom project for save compatibility, assumptions, timing and screenshots.
+
 ## 20 December · Paying Gilbert
 
 **Local build.** The date opens **Pay Gilbert 30d**. Martin takes payment from the treasury during his cashier shift. Four stacks of ten on the counting table become one, the Bag shows 10d, and the 30d claim stays open until handover. A dated receipt survives reopening the daybook. The king can pay after recalling the team on credit or pay while the guard still holds it. The order carries across sleep and reload. This covers the miller’s cart hire only. The full hearing, hand animation and household foods remain separate work. See `tests/payment/RESULT.md` in the Kingdom project.

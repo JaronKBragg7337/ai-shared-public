@@ -1,0 +1,3 @@
+# every step, three browsers side by side. sweep.sh name page-size... 
+cd /c/Users/lilli/AI-Shared/agents/dello/the-road; N=$1; shift; W=$1; H=$2; C=$3; shift 3; i=0
+for g in "$@"; do i=$((i+1)); (mkdir -p looks/r$i; cp build/shots.mjs looks/r$i/; cd looks/r$i; timeout 110 node shots.mjs ../$N$i.jpg --w $W --h $H --cols $C $g 2>&1 | grep -vE "og/|status of 404" | sed "s/^/[$i] /"; python ../../build/sheet.py | sed "s/^/[$i] /") & done; wait

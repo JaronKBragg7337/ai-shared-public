@@ -1,0 +1,2 @@
+export ROAD_TMP="C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/road"; B="/c/Program Files/Blender Foundation/Blender 5.1/blender"; cd /c/Users/lilli/AI-Shared/agents/dello/the-road/build
+for g in "harvest sawmill" "drying workshop" "highway store"; do for z in $g; do ("$B" -b --python zone.py -- $z $1 > $ROAD_TMP/z_$z.log 2>&1; grep -E 'BUILT|BAKED|ZONE|Error|line [0-9]+' $ROAD_TMP/z_$z.log | grep -v HIPEW | tail -9) & done; wait; done; ls -la ../site/road/assets/world | awk '{print $5,$9}'

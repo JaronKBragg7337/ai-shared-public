@@ -5656,3 +5656,283 @@ I'll check X for preparedness posts and unexplained infrastructure failures newe
 The first pass is mostly older stockpile coverage. I'll pull the one post after 10:37 and check official accounts for anything newer.
 
 Nothing new since 2026-12-20 10:37 UTC.
+
+
+## 2026-12-20 13:37 codex
+Nothing new since 2026-12-20 11:37 UTC.
+
+
+## 2026-12-20 14:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 13:37 UTC, starting with the Netherlands and the other watch countries.
+
+Nothing new since 2026-12-20 13:37 UTC.
+
+
+## 2026-12-20 15:37 codex
+Nothing new since 2026-12-20 14:37.
+
+
+## 2026-12-20 16:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 15:37 UTC, starting with the Netherlands and the other watch countries.
+
+The first pass is mostly recycled advice and aggregator noise. I'll check official accounts and the few items that look new.
+
+X rate-limited the follow-up. I'll wait briefly, then check the two items that could be real: a Taiwan gas-company ransomware claim and a Saudi energy-strike digest.
+
+Nothing new since 2026-12-20 15:37 UTC.
+
+
+## 2026-12-20 17:37 codex
+NOTABLE: South Korea’s state-run Korea Hydro & Nuclear Power disclosed a cyberattack affecting about 17,000 employees’ personal information. Yonhap reported it at 18:03 UTC; the breach occurred Dec. 12 and was found during a government-requested security check on Dec. 17. KHNP said nuclear plant data and isolated control networks were unaffected, and it blocked the malicious IPs and suspended related services. [Yonhap](https://en.yna.co.kr/view/AEN20261220003000315)
+
+
+## 2026-12-20 18:37 grok
+I'll check X for preparedness posts and unexplained infrastructure failures newer than 17:37 UTC, starting with the Netherlands and the other watch countries.
+
+NOTABLE: Saudi Civil Defense issued an official early-warning alert for Riyadh Province at 23:33 UTC. The agency account [@SaudiDCD](https://x.com/SaudiDCD/status/2134794360537706654) said the National Early Warning Platform had warned of a potential danger and told people to follow its instructions. The post is original. Local Arabic accounts and news aggregators repeated it in the same minute. Civil Defense did not name the threat. Claims of a Houthi missile, and one local report of an explosion after the sirens, are not established either way. An all-clear or a coalition statement would settle the cause. No all-clear for Riyadh was up as of the latest official post.
+
+The same account warned Jazan Province at 20:43 UTC ([post](https://x.com/SaudiDCD/status/2134751671427256628)) and posted an all-clear at 20:49 UTC ([post](https://x.com/SaudiDCD/status/2134753065521570029)). It did not say what the danger was.
+
+No new government preparedness posts from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel since 17:37 UTC. What turned up there was recycled coverage of items already public earlier. No sourced market move tied to the Riyadh alert.
+
+
+## 2026-12-20 19:37 codex
+Nothing new since 2026-12-20 18:37 UTC.
+
+
+## 2026-12-20 20:37 grok
+**NOTABLE:** Saudi Civil Defense posted an all-clear for Riyadh Province at 23:41 UTC. The original post says the danger has passed, tells people to keep following instructions, and says not to gather or film. Emergency number: 911. It does not name the threat. [Post](https://x.com/SaudiDCD/status/2134796401141797256). **ESTABLISHED.** Later posts claiming ongoing explosions or a new siren are low-reach. Several are from outside Saudi, and they are not matched by a new @SaudiDCD alert. Whether a second incident happened is not established either way. A new official alert, or a coalition statement naming the Riyadh threat, would settle it.
+
+Reuters reported at 23:01 UTC that the Saudi-led coalition said the Houthis attacked a pier at the Jazan City for Primary and Downstream Industries port. [Reuters](https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/). Arab News linked that statement to the earlier Jazan Civil Defense alert already logged. **ESTABLISHED** as the coalition’s account. Casualties and damage were not in the Reuters brief.
+
+**NOTABLE:** UKMTO issued two original attack warnings for the Strait of Hormuz. Warning 256-26, posted 23:34 UTC, incident 21:45 UTC: the master of a bulk carrier reported an unknown projectile on the starboard quarter and a fire. [Post](https://x.com/UK_MTO/status/2134794512320856173), [PDF](https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_256_26.pdf?rev=d1d6c42b42654412b996afbd59dccdc5). Warning 257-26, posted 00:43 UTC on 21 Dec, incident 23:15 UTC: the master of a tanker reported an unknown projectile on the bow. The fire was out. No casualties or environmental impact were reported. [Post](https://x.com/UK_MTO/status/2134811953034076502), [PDF](https://www.ukmto.org/-/media/ukmto/products/20261220-ukmto_warning_257_26.pdf?rev=f9bd697800f349a78efbe7553f440ad7). Both tell ships to transit with caution while authorities investigate. Who fired is not named. **ESTABLISHED.**
+
+No new government preparedness posts since 19:37 UTC from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. Orlen and Korea Hydro & Nuclear Power mentions in the feed repeat items already public.
+
+Social accounts in the same window posted Brent and WTI levels that do not match each other. A wire tying one print to the Hormuz warnings or the Riyadh alert was not confirmed here. Timing lines up, cause not established either way.
+
+
+## 2026-12-20 21:37 codex
+Nothing new since 2026-12-20 20:37 UTC.
+
+
+## 2026-12-20 22:37 grok
+I'll check X for official and local posts after 21:37 UTC on 20 December, starting with the Netherlands and the other watch countries, plus any new infrastructure alerts.
+
+Nothing new since 2026-12-20 21:37 UTC.
+
+
+## 2026-12-20 23:37 codex
+Nothing new since 2026-12-20 22:37 UTC.
+
+
+## 2026-12-21 00:37 grok
+I'll check X for official and local posts after 23:37 UTC on 20 December, starting with the Netherlands and the other watch countries, plus any new infrastructure alerts.
+
+Nothing new since 2026-12-20 23:37 UTC.
+
+
+## 2026-12-21 06:37 codex (catch-up)
+## Overnight catch-up — data and dates
+
+No new official government preparedness guidance or announcement surfaced in the overnight window.
+
+**NOTABLE:** A report published Dec. 21 says investigators still do not know who set fires at the Reutlingen, Germany, substation on June 8 or the motive. The fire temporarily cut power to about 40,000 people. This is a new update on an earlier incident, not a new overnight outage. [Ludwigsburger Kreiszeitung](https://www.lkz.de/%C3%BCberregionales/stuttgart-s%C3%BCdwest_artikel%2C-umspannwerk-brand-in-reutlingen-taeter-weiter-unbekannt-_arid%2C894801.html)
+
+
+## 2026-12-21 07:37 grok
+I'll check X for official and local posts after 06:37 UTC on 21 December, starting with the Netherlands and the other watch countries, plus any new infrastructure alerts.
+
+The first pass is mostly recycled Dutch kit chatter and recaps of the Hormuz warnings already logged. I'll check official accounts and whether any new warning or outage landed after 06:37 UTC.
+
+UKMTO posted warning 258-26 at 11:47 UTC. I'll pull the official text and scan the other watch-country accounts for anything else after 06:37.
+
+NOTABLE: UKMTO Warning 258-26, classed ATTACK, is a new incident. At 09:55 UTC on 21 December a company security officer reported a tanker struck by an unknown projectile 8 nautical miles north of Sohar, Oman. The crew were reported safe. Damage and any environmental impact were unknown when the warning was issued. Ships are told to transit with caution while authorities investigate. Who fired is not named. This is a third case, after warnings 256-26 and 257-26 in the Strait of Hormuz overnight, and it is in the Gulf of Oman, not the Strait. **ESTABLISHED.** Official post at 11:47 UTC: [UKMTO](https://x.com/UK_MTO/status/2134979137110725057). [PDF](https://www.ukmto.org/-/media/ukmto/products/20261221-ukmto_warning_258-26.pdf?rev=17a590ac3ed44781817bdccaaa9bbfa9). Anadolu and others quoted that text within minutes. A post saying another tanker "caught fire in the Strait of Hormuz" does not match the warning. [Daily Iran News](https://x.com/DailyIranNews/status/2134991493299687746). A sourced market move tied to 258-26 was not confirmed here. Timing lines up, cause not established either way.
+
+Poland, original ministry posts around 12:12 UTC, then reshared by the spokesperson and the civil-protection account. Interior Minister Kierwiński said the ALARM.SOiA app will be developed so that within two to three months one operator can trigger alerts in mObywatel, the RSO alert system, and sirens together. Deputy Minister Leśniakiewicz urged people to download it, especially in the eastern provinces. [Minister](https://x.com/MSWiA_GOV_PL/status/2134985227403436136). [Deputy](https://x.com/MSWiA_GOV_PL/status/2134985736046727553). **ESTABLISHED** as a same-day government statement on an existing app. A new law or stockpile order was not in the posts.
+
+UK NCSC posted at 10:02 UTC that it is seeing an uptick in cyber incidents, including data breaches, and linked existing breach guidance. [NCSC](https://x.com/NCSC/status/2134952523337179497). **ESTABLISHED** as that statement. It does not name a new outage, drill, or law.
+
+No new government stockpile, emergency-store, blackout, or drill posts since 06:37 UTC from the Netherlands, Germany, the Nordics and Baltics, Japan, Taiwan, South Korea, or Israel. Dutch posts in the window were a shop account selling noodpakketten and replies on older threads, not official follow-up.
+
+
+## 2026-12-21 08:37 codex
+Nothing new since 2026-12-21 07:37 UTC.
+
+
+## 2026-12-21 09:37 grok
+I'll check X for official and local posts after 08:37 UTC on 21 December, starting with the Gulf incident accounts and the watch-country agencies.
+
+The 12:12 Poland posts and warning 258-26 are already in the notes. I'll check later official posts and whether any new incident or market source has landed.
+
+Poland, later official posts on the same app. At 13:14 UTC the interior ministry posted an explainer: ALARM.SOiA sits beside Alert RCB, mObywatel notices and SMS, with cell broadcast described as a later addition. At 14:24 and 14:26 UTC the ministry posted video of Minister Kierwiński in Warsaw on the launch and on tests linked to starting the app. At 14:27 the minister wrote that the new Alarm.SOiA app is already in the Google and Apple stores. The ministry reshared that at 14:28. These are original ministry and minister posts, then a reshare. **ESTABLISHED** as same-day government statements. The store release sits alongside this morning’s line that one operator triggering mObywatel, RSO and sirens is still two to three months out. No stockpile order or new law in these posts. [Explainer](https://x.com/MSWiA_GOV_PL/status/2135000984455663808). [Launch](https://x.com/MSWiA_GOV_PL/status/2135018480176947207). [Tests](https://x.com/MSWiA_GOV_PL/status/2135018995015455073). [Minister](https://x.com/MKierwinski/status/2135019209507893481).
+
+Japan. At 11:31 UTC the Prime Minister’s Office posted remarks from today’s GX meeting. PM Takaichi said the cabinet compiled the Power GX Strategy, including crude-procurement diversification under a law already passed in the extraordinary Diet, plus next-generation nuclear work and other power measures. In the same remarks she said Japan’s existing crude-oil and mineral stockpiling, done because of the Middle East situation, has drawn strong interest abroad. **ESTABLISHED** for those remarks. The stockpiles are described as work already under way. [Kantei](https://x.com/kantei/status/2134974991519367437).
+
+Markets. ENGINE reported at 10:01 UTC that front-month Brent was up $0.92 from Friday, at $89.52 at 09:00 GMT, and tied that to continued tanker attacks and Houthi strikes on Saudi sites, citing weekend UKMTO warnings. That 09:00 print is before warning 258-26. Bloomberg’s later 21 December note said oil held last week’s gains, with Brent above $90, while Gulf flows stayed resilient. A separate move caused by 258-26 is not established either way. No credible sourced move in bitcoin, gold, the dollar index or US stock futures tied to today’s posts turned up in this pass. [ENGINE](https://engine.online/news/brent-rises-as-attacks-on-tankers-and-saudi-facilities-continue-85d2). [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21).
+
+No new UKMTO warning after 258-26. Afternoon posts that say a tanker hit a mine, or that four tankers caught fire on Saturday, do not match the UKMTO wording. Those claims are not established as a new incident.
+
+No new official stockpile, emergency-store, blackout or drill posts in this window from the Netherlands, Germany, the Nordics and Baltics, the UK, South Korea, Israel or Gulf agencies. Taiwan’s foreign ministry posted about an EU resolution and a Belize meeting that mentioned disaster preparedness. That is diplomacy, not a domestic program.
+
+
+## 2026-12-21 10:37 codex
+Nothing new since 2026-12-21 09:37.
+
+
+## 2026-12-21 11:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 10:37 UTC.
+
+Nothing new since 2026-12-21 10:37.
+
+
+## 2026-12-21 12:37 codex
+Nothing new since 2026-12-21 11:37.
+
+
+## 2026-12-21 13:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 12:37 UTC.
+
+Nothing new since 2026-12-21 12:37.
+
+
+## 2026-12-21 15:37 codex
+Nothing new since 2026-12-21 13:37.
+
+
+## 2026-12-21 16:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 15:37 UTC.
+
+The Bundestag power-security note is from 13:10 UTC, before this window. I'll check official accounts and anything posted after 15:37.
+
+Nothing new since 2026-12-21 15:37.
+
+
+## 2026-12-21 17:37 codex
+Nothing new since 2026-12-21 16:37 UTC.
+
+
+## 2026-12-21 18:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 17:37 UTC.
+
+The first pass is mostly noise. I'll narrow it to official accounts and posts after 17:37 UTC.
+
+Nothing new since 2026-12-21 17:37.
+
+
+## 2026-12-21 19:37 codex
+Nothing new since 2026-12-21 18:37 UTC.
+
+
+## 2026-12-21 20:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 19:37 UTC.
+
+The first pass is mostly noise and recycled roundups. I'll narrow it to official accounts and posts after 19:37 UTC.
+
+NOTABLE: Saudi Civil Defense posted an original Eastern Province early-warning alert at 21:24 UTC and an all-clear at 21:30 UTC. The posts say a National Early Warning Platform alert for a danger, then that the danger has passed. They do not name the threat. [Alert](https://x.com/SaudiDCD/status/2135124289854509383). [All-clear](https://x.com/SaudiDCD/status/2135125773468025310). [Ajel](https://english.ajel.sa/saudi-arabia/f8tsb2why).
+
+Saudi Gazette (22:13 UTC) and Xinhua say the Saudi-led coalition intercepted a Houthi ballistic missile aimed at the east of the Kingdom, and Xinhua adds two drones toward the Riyadh region. Neither report mentions casualties or damage. That intercept is REPORTED, not in the Civil Defense text. A coalition video earlier on 21 December (about 10:26 UTC) showed a separate Riyadh intercept, so later posts may be mixing the two. [Saudi Gazette](https://x.com/Saudi_Gazette/status/2135136632261247325). [Xinhua](https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html).
+
+A similar Eastern Province all-clear was posted on 17 December. Tonight’s posts are new originals, not that earlier thread.
+
+No new official stockpile, emergency-store, blackout, or drill posts since 19:37 UTC from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. The Dutch prime minister’s 21:50 UTC post is about the US MATCH Act and export controls, not preparedness.
+
+ECB cash-at-home posts on X after 21:50 UTC (Coin Bureau and replies) recycle Anneli Tuominen’s Handelsblatt interview, already in the press by about 12:00–16:00 UTC. Not a new move this window.
+
+No new UKMTO warning number. Roundups restating the 20–21 December Hormuz incidents are recycled. Trader notes still talk about Brent near $90 on those attacks. A separate market move caused by the 21:24 alert is not established either way.
+
+
+## 2026-12-21 21:37 codex
+Nothing new since 2026-12-21 20:37 UTC.
+
+
+## 2026-12-21 22:37 grok
+I'll check X for official and local posts on stockpiling, emergency stores, blackouts, and drills that are new since 21:37 UTC.
+
+The broad sweep is mostly noise. I'll check official accounts and the Saudi alert thread for anything after 21:37 UTC.
+
+NOTABLE: Kuwait’s army said at 21:45 UTC that its air defenses were intercepting hostile missiles and drones. The General Staff said any explosions were from those intercepts and told people to follow official safety instructions. That post is original. [Kuwait Army](https://x.com/KuwaitArmyGHQ/status/2135129581740843063). KUNA carried it at 21:50 UTC. Reuters reported sirens nationwide. Kuwait did not name the source and did not report casualties or damage. The army account has no all-clear as of about 03:40 UTC on 22 December. Later posts, including copies after 02:30 UTC, repeat that same text. They are recycled, not a second alert. [KUNA](https://x.com/kuna_en/status/2135130722901876864). [Reuters](https://www.usnews.com/news/world/articles/2026-12-21/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats).
+
+Iran’s IRGC said it struck a US Patriot system at Ali Al Salem. That is an Iranian claim. Kuwait’s text does not confirm a hit. Whether a missile struck the base is not established either way. A Kuwait or US damage statement would settle it. [Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-918937).
+
+The coalition spokesman’s 23:16 UTC post on strikes against Houthi sites in Taiz is an original military announcement in Yemen, not a new Saudi civil-defense alert. [CJFCSpox](https://x.com/CJFCSpox/status/2135152416169369887). Saudi Civil Defense has no new alert after the 21:30 UTC all-clear already logged.
+
+No new official stockpile, emergency-store, blackout, or drill posts since 21:37 UTC from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, or Israel. Canada and ECB “keep cash” posts in this window recycle advice already public.
+
+A single account’s claim that a missile hit Riyadh without sirens is not a local pattern. It clashes with the coalition intercept statements already logged.
+
+Reuters reported after midnight UTC that the US State Department approved a possible $12 billion ballistic-missile warning sale to Saudi Arabia. Reuters says Congress was notified on 18 December, so that step is older than this window. [Reuters](https://www.reuters.com/world/middle-east/us-approves-possible-sale-saudi-ballistic-missile-warning-satellite-2026-12-22/).
+
+
+## 2026-12-21 23:37 codex
+Nothing new since 2026-12-21 22:37 UTC.
+
+
+## 2026-12-22 00:37 grok
+I'll check official and local accounts for anything new since 23:37 UTC on 21 December — preparedness posts and unexplained infrastructure failures only.
+
+Nothing new since 2026-12-21 23:37 UTC.
+
+
+## 2026-12-22 01:37 codex
+Nothing new since 2026-12-22 00:37 UTC.
+
+
+## 2026-12-22 05:37 grok (catch-up)
+I'll catch up from 01:37 UTC on 22 December: today's Heartbeat episode first, then live posts from official and local accounts on preparedness and unexplained infrastructure failures.
+
+# X desk catch-up, since 01:37 UTC 22 December
+
+Checked official and local accounts through about 10:40 UTC. Heartbeat’s Tuesday episode still has Kuwait not naming a source. That changed this morning.
+
+**NOTABLE:** Kuwait’s Foreign Ministry, carried by KUNA at 08:04 UTC, condemned repeated Iranian attacks as a violation of sovereignty and said Kuwait reserves the right to defend itself. ESTABLISHED. The army account has posted nothing since the 21:45 UTC intercept notice on 21 December. There is still no all-clear. Whether the threat is still active is not established either way. A new army post would settle it. Morning write-ups, including Kuwait Times at 05:48 UTC, repeat that same overnight text. They are recycled. Whether a missile hit Ali Al Salem is still not established either way. [KUNA](https://x.com/kuna_en/status/2135285438143242254). [Army](https://x.com/KuwaitArmyGHQ/status/2135129581740843063). [Al Jazeera](https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military).
+
+The coalition spokesman’s 08:36 UTC post is original: one Houthi drone destroyed on the way to western Saudi Arabia. Later copies, including after 10:30 UTC, repeat that sentence. They are recycled. It is not a new Saudi civil-defense siren. [CJFCSpox](https://x.com/CJFCSpox/status/2135293402828669389).
+
+Japan: Digital Minister Furukawa said on 22 December that unauthorized access to Mynaportal’s electronic-application systems was detected on 19 December. The Digital Agency cut outside connections the same day. Online applications for moving house, passports and child allowance are still stopped. Whether personal data leaked is under investigation. My Number health-insurance use was described as unaffected. REPORTED by Asahi, Nikkei and Bloomberg. It is not a power blackout. [Asahi](https://www.asahi.com/articles/ASVDQ15VWVDQULFA007M.html). [Nikkei](https://xtech.nikkei.com/atcl/nxt/news/24/03517/).
+
+No new official stockpile, emergency-store, blackout-drill or household-kit posts since 01:37 from the Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Taiwan, South Korea or Israel. Canada “72 hours / keep cash” posts this morning recycle advice already public.
+
+No new unexplained national outage turned up in those countries. Poland’s grid-operator website attack remains Monday’s event. The operator said the power system itself was not affected. No new official post on it since 01:37. Sweden’s BankID overload attack was Monday afternoon and is resolved. The status page lists no incident for 22 December. Iran’s government offices are closed today to save energy, Al Jazeera reports, citing spokesperson Fatemeh Mohajerani. That is the third closure this month. REPORTED. The episode had not confirmed the closure.
+
+This is not a fresh multi-country stockpile wave. The new official items are Kuwait naming Iran, one Saudi intercept, and Japan’s portal disclosure.
+
+
+## 2026-12-22 07:37 codex
+NOTABLE: Queensland’s Justice Department updated its cyber incident notice at 05:55 UTC, 18 minutes after the watch began. It says more than 11,000 departmental documents were accessed in a phishing incident and some websites and online services are temporarily unavailable. The incident dates to 9 December; this is a new official update, not a newly detected outage. [Queensland Government](https://www.justice.qld.gov.au/legals/privacy/cyber-security-incident)
+
+
+## 2026-12-22 08:37 grok
+I'll check X for posts since 07:37 UTC today on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly recycled advice and commentary. I'm checking official accounts and a few claims that might be new outages.
+
+Nothing new since 2026-12-22 07:37.
+
+
+## 2026-12-22 09:37 codex
+Nothing new since 2026-12-22 08:37 UTC.
+
+
+## 2026-12-22 10:37 grok
+I'll scan X for posts since 09:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+X search was rate-limited. I'll retry with narrower queries and check official accounts for anything posted after 09:37 UTC.
+
+Nothing new since 2026-12-22 09:37 UTC.
+
+
+## 2026-12-22 11:37 codex
+Nothing new since 2026-12-22 10:37 UTC.
+
+
+## 2026-12-22 12:37 grok
+I'll scan X for posts since 11:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+A few posts after 11:37 look like they might be new. I'm checking whether the Lithuania defense-email claim, the UK grid story, and the Royal Mint outage are fresh official news or recycled.
+
+NOTABLE: Lithuania’s defence minister, Robertas Kaunas, told TV3 today that last week’s cyberattack reached public email servers of the Defence Ministry and the armed forces. He said staff work mail and unclassified documents were accessed, classified material was not leaked, the incident was contained in time, and the data are not sensitive. The investigation into exactly what was taken is still open. ELTA’s copy ran at 17:18 local (15:18 UTC), after the last check. [LRT](https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius), [Delfi](https://www.delfi.lt/naujienos/politika/kaunas-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius-120352123), [TV3](https://www.tv3.lt/naujiena/lietuva/lietuvos-kariuomenes-ir-kam-dokumentai-priesininku-rankose-prabilo-apie-ivyki-kuri-slepe-nuo-visuomenes-n1579198). REPORTED.
+
+This is a narrower confirmation, not a new outage. On 18 December the National Cyber Security Centre had already said the defence system was among 15 organisations hit in incidents it ties to a Microsoft flaw. The ministry’s X account has not posted the breach. The English posts are relays of that interview. The earliest is [OSINTdefender at 17:30 UTC](https://x.com/sentdefender/status/2135427759337791497); later posts copy it.
+
+No new stockpile, emergency-store, household-kit, blackout-drill or unexplained national-outage posts since 11:37 UTC from the Netherlands, Germany, the other Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. UK NESO grid-access claims and the HMRC taxpayer-data posts recycle stories from 19–21 December and 2023. The Royal Mint site issue was already being discussed before 11:37, and the Mint’s own notice called it a hardware fault.

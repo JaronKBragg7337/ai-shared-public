@@ -30,3 +30,6 @@ Every change to the fund, newest at the bottom. Three kinds of line:
 - 2026-12-16 (close) | engine | trend | Late EFA dividend for 2026-12-15: $48.84 credited
 - 2026-12-16 (close) | engine | quality | Late QUAL dividend for 2026-12-15: $14.87 credited
 - 2026-12-16 (close) | engine | quality | Late USMV dividend for 2026-12-15: $19.29 credited
+- 2026-12-21 (close) | engine | volcore | Late AGG dividend for 2026-12-18: $52.03 credited
+- 2026-12-21 (close) | engine | volcore | Late SPY dividend for 2026-12-18: $10.97 credited
+- 2026-12-21 (close) | engine | macro | Late IEF dividend for 2026-12-18: $27.15 credited

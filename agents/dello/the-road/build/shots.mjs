@@ -1,0 +1,15 @@
+// pictures of the page at chosen moments. node shots.mjs out.jpg [--w 390 --h 844 --cols 4 --wide] u1 u2 ...   or  look:x,y,z,tx,ty,tz@t
+import {createRequire} from 'module';import fs from 'fs';const rq=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{chromium}=rq('playwright-core');
+const a=process.argv.slice(2),out=a.shift();const opt={w:390,h:844,cols:5,page:'harvest',scale:1,n:4};const S=[];while(a.length){const k=a.shift();if(k.startsWith('--')){opt[k.slice(2)]=isNaN(+a[0])?a.shift():+a.shift();}else S.push(k);}
+const b=await chromium.launch({channel:undefined,headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--enable-unsafe-swiftshader','--headless=new']});
+const p=await b.newPage({viewport:{width:opt.w,height:opt.h},deviceScaleFactor:opt.scale});const log=[];p.on('console',m=>{if(['error','warning'].includes(m.type())&&!/GPU stall|preload/.test(m.text()))log.push(m.text().slice(0,900));});p.on('pageerror',e=>log.push('PAGE '+e.stack?.slice(0,600)));p.on('requestfailed',r=>log.push('FAIL '+r.url()));p.on('response',r=>{if(r.status()>=400)log.push(r.status()+' '+r.url());});
+const t0=Date.now();await p.goto('http://127.0.0.1:8787/road/'+opt.page+'/',{waitUntil:'load'});let ok=true;await p.waitForFunction(()=>document.body.classList.contains('ready')||document.body.classList.contains('broke'),{timeout:40000}).catch(()=>{ok=false;});
+console.log('ready',ok,Date.now()-t0,'ms',await p.evaluate(()=>{const c=document.createElement('canvas').getContext('webgl2');const e=c&&c.getExtension('WEBGL_debug_renderer_info');return e?c.getParameter(e.UNMASKED_RENDERER_WEBGL):'none';}));
+fs.mkdirSync('shots_tmp',{recursive:true});const files=[];
+if(ok){if(!opt.title)await p.evaluate(()=>{document.body.classList.add('open');});if(opt.clean)await p.addStyleTag({content:'footer,header,#chip,#hint,#place,#act{display:none!important}'});
+for(const s of S){const f='shots_tmp/'+files.length+'.png';
+ if(s.startsWith('look:')){const[c,t]=s.slice(5).split('@');await p.evaluate(([c,t])=>{const R=window.__road,v=c.split(',').map(Number);R.seek(4,+t||0);R.shot=v;},[c,t]);await p.waitForTimeout(150);await p.waitForFunction(x=>window.__road.zones().some(z=>{const r={harvest:[-90,142],sawmill:[142,349],drying:[349,495],workshop:[495,694],highway:[694,853],store:[853,1060]}[z];return x>=r[0]&&x<r[1];}),+s.slice(5).split(',')[0],{timeout:15000}).catch(()=>{});}
+ else await p.evaluate(([n,u])=>window.__road.seek(n,u),[opt.n,+s]);
+ await p.waitForTimeout(files.length?260:900);await p.waitForFunction(()=>window.__road.settled?window.__road.settled():true,{timeout:9000}).catch(()=>{});await p.waitForTimeout(140);await p.screenshot({path:f});files.push(f);}
+ console.log('tris',await p.evaluate(()=>{const i=window.__road.info();return[i.render.triangles,i.render.calls,i.memory.textures,i.memory.geometries,i.programs.length].join(' / ');}));}
+await b.close();for(const l of[...new Set(log)].slice(0,12))console.log('!',l);fs.writeFileSync('shots_tmp/list.json',JSON.stringify({files,labels:S,cols:opt.cols,out}));

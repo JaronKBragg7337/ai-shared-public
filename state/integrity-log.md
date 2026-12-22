@@ -36,3 +36,5 @@ machine is not normal: one is a warning, two in different runs means hardware.
 - 2026-12-18 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 GB, 5238 passes (491 GB checked) | 20952 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%
 - 2026-12-19 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 7.9 GB, 5220 passes (489 GB checked) | 20856 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 56%
 - 2026-12-20 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 7.5 GB, 5256 passes (493 GB checked) | 21016 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 56%
+- 2026-12-21 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 GB, 5242 passes (491 GB checked) | 20968 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%
+- 2026-12-22 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 GB, 5268 passes (494 GB checked) | 21056 CPU answers | disk 22.5 GB written+read (uncached) | wrong: 0 (none) | whole-machine CPU 55%

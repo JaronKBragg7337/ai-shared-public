@@ -81,6 +81,13 @@ typically design things by looping things together."
 From 11/30: "I naturally do these things for even normal day to day things and idek why ... it's definitely my brains
 favorite thing to do."
 
+From 9/13/2026 (5:39 PM), the earliest telling in Claude's logs (found again 12/21; he says it had "been in memory before"):
+"you can always take those pieces in that same layer and swap it for other pieces well, you can also strip pieces away and get
+the layers before it and also has pieces are added on. There's layers that go above it like as technology expands... If there's
+something in that layer that can't be swapped then I go to another layer." Two things the later notes lost: **versions are
+layers too** (strip a piece = the earlier version, add one = the next upgrade), and **the stuck piece is the signal** to change
+layers.
+
 From 12/10/2026 (8:52 AM), the fullest telling so far, with two parts the earlier ones didn't have: (1) he swaps in
 look-alikes from anywhere in the world "just to know what's possible even if it wasn't useful"; (2) the TEAM'S failure
 mode: "I'd even use things that would be close to that that would resemble that about other things in the world that

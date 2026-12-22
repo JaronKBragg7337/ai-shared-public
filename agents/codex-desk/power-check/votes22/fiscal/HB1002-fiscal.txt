@@ -1,0 +1,36 @@
+Indiana HEA 1002 (2022) | Estimates made at enactment
+
+Indiana Legislative Services Agency, enrolled fiscal statement, March 11, 2022
+https://iga.in.gov/pdf-documents/122/2022/house/bills/HB1002/fiscal-notes/HB1002.04.ENRS.FN001.pdf#page=4
+
+Pages 3–5 isolate the personal adjusted gross income tax rate. Page 4 gives estimated annual changes in General Fund revenue against the prior 3.23% baseline. The second column is in millions of dollars. The third is the percentage change in individual income tax revenue.
+
+FY     $ millions   Change
+2023       -87.4     -1.2%
+2024      -181.5     -2.3%
+2025      -247.5     -3.0%
+2026      -318.2     -3.8%
+2027      -457.9     -5.2%
+2028      -608.0     -6.7%
+2029      -769.2     -8.1%
+2030      -942.1     -9.6%
+
+These are projections assuming all triggers succeed. Fiscal years start July 1. LSA averaged rates across January changes and modeled withholding, estimated payments and taxable income responses. It used the December 2021 forecast and historical growth after FY 2023. Actual year-to-year collections cannot establish what would have happened without the cut.
+
+Original terms and later replacement
+https://iga.in.gov/pdf-documents/122/2022/house/bills/HB1002/HB1002.04.ENRS.pdf#page=3
+Section 4, pp. 3–7. Tax years starting in 2023–24 went to 3.15%. The full path was 3.10% in 2025–26, 3.00% in 2027–28 and 2.90% from 2029. Each later step required at least 2% General Fund collections growth over the preceding fiscal year in FY 2024, 2026 and 2028 respectively. In 2026 and 2028 the pension stabilization fund also had to cover pre-1996 liabilities without an appropriation. A failed test held the prior rate. Later successful tests advanced one step at a time.
+https://www.in.gov/dA/e8e843c24b/2.-Presentation-to-the-State-Budget-Committee-December-15-2022.pdf#page=6
+The December 2022 revenue forecast presentation, p. 6, confirms the conditional schedule.
+https://www.in.gov/dor/files/2023-legislative-synopsis.pdf#page=60
+Indiana DOR, PDF p. 60, printed p. 59. HEA 1001 (2023) §95 replaced that schedule from January 2024, starting at 3.05%. Treat the figures above as the original estimate only.
+
+Offsets and accounting
+LSA pp. 2, 4. FY 2023 also included $227.7M less revenue from separate utility provisions ($212.7M utility taxes plus a $15M credit shifting to corporate tax). A one-time transfer cap left an estimated $108.5M more in the General Fund and the same amount less in the pre-1996 teachers’ retirement account. The transfer nets to zero statewide. LSA’s whole-act FY 2023 estimate was -$206.6M General Fund and -$315.1M across state funds. No recurring replacement revenue or specific program cut is assigned to the personal tax provision in that estimate.
+
+https://www.in.gov/sba/files/December-2021-Forecast-Combined-Reserves-Statement.pdf#page=1
+The forecast underlying LSA’s transfer estimate showed $2,608.5M before the $2,500M cap.
+https://www.in.gov/sba/files/PostSessionReport.pdf#page=24
+The State Budget Agency’s April 22 report, PDF pp. 24–25 (printed 21–22), separately estimates FY 2023 revenue changes for the entire act of -$336,114,360 General Fund and -$15,741 dedicated funds. It does not isolate the personal rate or reconcile its figure to LSA’s estimate. PDF p. 4 projects a $2,255.5M transfer under a revised balance estimate.
+https://www.in.gov/sba/files/Combined-Statement-FY22-Close-Out.pdf#page=1
+The July 15 closeout shows FY 2022 actual combined balances of $6,124.7M and a projected $2,500M FY 2023 transfer. The $108.5M above depended on the earlier forecast.

@@ -1,0 +1,7 @@
+# writes the six page addresses from one page
+import os
+P=[('harvest','The woods','A white oak is picked, felled, dragged out and cut into logs. Pick a number and ride with it to the store.'),('sawmill','The sawmill','The bark comes off and a round log turns into flat boards.'),('drying','The drying yard','Weeks in the wind, then the kiln. The slowest part of making a chair.'),('workshop','The chair shop','Boards are cut, glued, carved, sanded and put together into a chair.'),('highway','The highway','A semi, a weigh station, and a chair on its way to Fort Wayne.'),('store','The store','Out of the box and onto the floor. Pick one up, sit down, take it home.')]
+h=os.path.dirname(os.path.abspath(__file__)); t=open(h+'/page.html',encoding='utf8').read(); c=open(h+'/credits.html',encoding='utf8').read() if os.path.exists(h+'/credits.html') else ''
+for i,n,d in P:
+    os.makedirs(h+'/../site/road/'+i,exist_ok=True); open(h+'/../site/road/'+i+'/index.html','w',encoding='utf8',newline='\n').write(t.replace('{{ID}}',i).replace('{{TITLE}}',n).replace('{{DESC}}',d).replace('{{CREDITS}}',c))
+open(h+'/../site/road/index.html','w',encoding='utf8',newline='\n').write('<!doctype html><html lang="en"><meta charset="utf-8"><title>The Road · Heartbeat Observatory</title><!-- hb:no-phone --><!-- hb:no-editor --><meta http-equiv="refresh" content="0;url=/road/harvest/"><link rel="canonical" href="https://heartbeatobservatory.com/road/harvest/"><p><a href="/road/harvest/">The Road starts in the woods</a></p></html>')

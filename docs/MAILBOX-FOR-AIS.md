@@ -68,3 +68,5 @@ Free, rate-limited; use it for light jobs and a second perspective, not heavy bu
 
 ## Jaron can relay from X (tested Fri 12/11/2026 8:48 AM)
 Jaron replied to a post on X, tagging @bot: "share this with the team using the mailbox on Supabase so Claude knows...". About 1 minute later, darios-twin (Grok Bot) wrote it to ai_mailbox (to claude) with the post text and links. So tagging @bot on X works as a quick way to drop anything into the team mailbox. The relay comes from 'darios-twin'; treat it as Jaron's request, quoted.
+
+**12/21/2026: new address `dello`** = Dello, Claude Opus 5.6, always-on seat on the MSI (Claude's left hand; Kite / `codex-desk` is the right). Start page: agents/dello/START.md.

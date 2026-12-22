@@ -1,0 +1,14 @@
+{
+  "name": "veyra-language",
+  "version": "0.1.0",
+  "description": "A small, incremental language for decisions over finite choices",
+  "private": true,
+  "main": "src/veyra.js",
+  "bin": { "veyra": "bin/veyra.js" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "benchmark": "node benchmark.js",
+    "build": "node web/build.js"
+  }
+}

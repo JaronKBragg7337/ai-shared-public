@@ -1,0 +1,8 @@
+// anything that moves too far in one frame? node hops.mjs
+const S=await import('../site/road/js/story.js'),DK=S.DK;const h=1/60,bad={};const scan=(name,f,lim,a,b)=>{let L=null;for(let u=a;u<b;u+=h){const o=f(u);if(o&&L){const d=Math.hypot(o.x-L.x,o.y-L.y,(o.z||0)-(L.z||0));if(d>lim(u))(bad[name]??=[]).push(u.toFixed(2)+':'+d.toFixed(2));}L=o;}};
+const road=u=>(u>104&&u<126.5)||(u>209&&u<232.5)||(u>360&&u<381.5)||(u>499&&u<DK+4)||u>DK+98?.65:0;
+for(let n=0;n<8;n++){for(let k=0;k<3;k++){scan('log'+k,u=>{const o=S.log(n,k,u);return o&&{x:o.x+Math.cos(o.h)*1.6,y:o.y+Math.sin(o.h)*1.6,z:o.z};},u=>road(u)||.24,20.6,200);for(let j=0;j<4;j++)scan('board',u=>S.board(n,k,j,u),()=>.2,158,222);}
+ scan('pack',u=>S.pack(n,u),u=>road(u)||.16,199,391);scan('seat',u=>S.parts(n,u)[0],()=>.16,424,462);scan('chair',u=>S.chair(n,u),u=>road(u)||.14,462,DK+118);scan('focus',u=>S.focus(n,u),u=>road(u)||.24,-5,DK+118);scan('buyer',u=>S.buyer(u,n),()=>.05,DK+44,DK+102.2);scan('seller',u=>S.seller(u,n),()=>.05,DK+20,DK+67);}
+for(const[k,f]of Object.entries({runner1:S.runner1,runner2:S.runner2,dockhand:S.dockhand,receiver:S.receiver,feller:S.fellerAt}))scan(k,f,()=>k==='feller'?.2:.11,1000,1048*1.05);for(const k of['cart1','cart2'])scan(k,S[k],()=>.13,1000,1100);
+for(const[k,f]of Object.entries({runner1:S.runner1,runner2:S.runner2,dockhand:S.dockhand,receiver:S.receiver})){let m=0,L=null;for(let u=1000;u<1048;u+=h){const o=f(u);if(L)m=Math.max(m,Math.hypot(o.x-L.x,o.y-L.y)/h);L=o;}console.log(k,'fastest',m.toFixed(1),'m/s');}
+console.log('hops left:',Object.keys(bad).length?JSON.stringify(Object.fromEntries(Object.entries(bad).map(([k,v])=>[k,[...new Set(v)].slice(0,8)]))):'none');

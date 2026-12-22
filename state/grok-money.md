@@ -101,6 +101,13 @@ Log lines = routine passes + trades written that day; usage = Jaron's reading of
 | Sat 12-12 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
 | Sun 12-13 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
 | Mon 12-14 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Tue 12-15 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Wed 12-16 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Thu 12-17 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Fri 12-18 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Sat 12-19 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Sun 12-20 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
+| Mon 12-21 | 0 | 0 | $0.00 | 0 | +$0.00 |  |
 
 | week of (Mon) | settled profit | active days / days | profit per active day |
 |---|---|---|---|
@@ -118,14 +125,15 @@ Log lines = routine passes + trades written that day; usage = Jaron's reading of
 | 11-23 | +$0.00 | 0 / 7 | - |
 | 11-30 | +$0.00 | 0 / 7 | - |
 | 12-07 | +$0.00 | 0 / 7 | - |
-| 12-14 | +$0.00 | 0 / 1 | - |
+| 12-14 | +$0.00 | 0 / 7 | - |
+| 12-21 | +$0.00 | 0 / 1 | - |
 
 | month | settled profit | active days / days | profit per active day |
 |---|---|---|---|
 | 2026-09 | +$244.82 | 19 / 20 | +$12.89 |
 | 2026-10 | -$32.65 | 16 / 31 | -$2.04 |
 | 2026-11 | +$0.00 | 0 / 30 | - |
-| 2026-12 | +$0.00 | 0 / 14 | - |
+| 2026-12 | +$0.00 | 0 / 21 | - |
 
 | system | settled profit | fills | settled trades | days it traded | profit per trading day |
 |---|---|---|---|---|---|
