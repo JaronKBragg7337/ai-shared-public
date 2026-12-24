@@ -1,0 +1,10 @@
+# before and after, side by side. blender -b --python ab.py -- out.jpg a.glb b.glb a2.glb b2.glb ...
+import bpy,sys,math,subprocess; from mathutils import Vector
+a=sys.argv[sys.argv.index('--')+1:]; P=[]
+for i,f in enumerate(a[1:]):
+    bpy.ops.wm.read_factory_settings(use_empty=True); s=bpy.context.scene; bpy.ops.import_scene.gltf(filepath=f); bpy.context.view_layer.update(); V=[q.matrix_world@Vector(c) for q in s.objects if q.type=='MESH' for c in q.bound_box]; lo=Vector([min(v[k] for v in V) for k in range(3)]); hi=Vector([max(v[k] for v in V) for k in range(3)]); c=(lo+hi)/2; D=(hi-lo).length
+    w=bpy.data.worlds.new('w'); s.world=w; w.use_nodes=True; w.node_tree.nodes['Background'].inputs[0].default_value=(.75,.8,.9,1); w.node_tree.nodes['Background'].inputs[1].default_value=.5
+    l=bpy.data.objects.new('l',bpy.data.lights.new('l','AREA')); l.data.energy=22*D*D; l.data.size=D*.8; l.location=c+Vector((-.8,-1.1,1.3))*D; l.rotation_euler=(c-l.location).to_track_quat('-Z','Y').to_euler(); s.collection.objects.link(l)
+    k=bpy.data.objects.new('k',bpy.data.cameras.new('k')); k.location=c+Vector((-.75,-1.35,.55)).normalized()*D*1.45; k.rotation_euler=(c-k.location).to_track_quat('-Z','Y').to_euler(); k.data.lens=45; k.data.clip_end=1000; k.data.clip_start=.001; s.collection.objects.link(k); s.camera=k
+    s.render.engine='BLENDER_EEVEE' if 'BLENDER_EEVEE' in [e.identifier for e in s.render.bl_rna.properties['engine'].enum_items] else 'BLENDER_EEVEE_NEXT'; s.render.resolution_x=s.render.resolution_y=420; s.view_settings.view_transform='Standard'; o=a[0]+'_%d.png'%i; s.render.filepath=o; bpy.ops.render.render(write_still=True); P.append(o)
+subprocess.run(['python','-c',"import sys,os;from PIL import Image\nf=sys.argv[2:];n=len(f)//2;C=min(n,5);R=-(-n//C);S=Image.new('RGB',(C*424,R*2*424+R*8),(30,30,30))\nfor i,p in enumerate(f):\n k=i//2;S.paste(Image.open(p).convert('RGB'),(k%C*424,k//C*856+(i%2)*424));os.remove(p)\nS.save(sys.argv[1],quality=88)",a[0]]+P,check=True); print('AB done')

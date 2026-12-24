@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8>
+<script type="importmap">{"imports":{"three":"/mall/vendor/three/build/three.module.min.js","three/addons/":"/mall/vendor/three/jsm/"}}</script>
+<script type=module>
+import {THREE,U,pictures} from './js/stage.js';import * as O from './js/outside.js';
+// flat pictures of our own trees, for the ones too far away to walk to
+const W=256,H=512,r=new THREE.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});r.setSize(W*2,H*2,false);r.setClearColor(0,0);r.toneMapping=0;const S=await O.shapes(),m=O.plantMat();U.sky.value.set(.62,.66,.74);U.sun.value.set(.62,.58,.52);U.hor.value.setRGB(0,0,0);m.alphaToCoverage=false;m.fragmentShader=m.fragmentShader.replace('vec4(haze(al*li,distance(cameraPosition,vW)),a)','vec4(al*li,a>.5?1.:0.)');
+await new Promise(q=>setTimeout(q,300));const out=[];for(const[n,a]of[['spruce_a',.4],['spruce_c',2.1],['bare_a',1.2],['bare_b',.2]]){const s=new THREE.Scene(),o=O.many(S[n],m,[[0,0,0,a,1]]);s.add(o);const b=new THREE.Box3().setFromBufferAttribute(S[n].attributes.position),w=Math.max(b.max.y/2,1.04*Math.max(b.max.x,-b.min.x,b.max.z,-b.min.z)*2),h=w*2,c=new THREE.OrthographicCamera(-w/2,w/2,h,0,.1,60);c.position.set(-6,0,20);c.lookAt(0,0,0);r.render(s,c);await pictures();r.render(s,c);out.push(r.domElement.toDataURL('image/png'));}window.done=out;
+</script>

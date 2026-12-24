@@ -1,0 +1,8 @@
+import fs from 'fs';const D='C:/Users/lilli/AI-Shared/agents/dello/the-mall-stock/streets/src/',R=D+'raw/';const J={},W=(b)=>`const w=await use('${D}tw.js');return ${b}`;
+const F={bed:{big:1},nightstand:{},dresser:{},sofa:{v:2},coffeeTable:{},mediaUnit:{},counterRun:{len:2.4},upperCabs:{len:2.4},sink:{},range:{},fridge:{},diningTable:{w:1.6,d:.9},chair:{},toilet:{},vanity:{},mirror:{},tub:{},bookshelf:{len:1.1},washer:{},shopShelf:{len:2},shopCounter:{len:1.8},pew:{len:2.4},pulpit:{},classDesk:{},board:{len:2.4},stackShelf:{len:2},fireEngine:{}};
+for(const k in F)J['a-'+k]=W(`w.furn('${k}',${JSON.stringify(F[k])})`);
+J['a-hydrant']=W(`w.prop('hydrant',0,0)`);J['a-bench']=W(`w.prop('bench',0,0,0)`);J['a-mailbox']=W(`w.prop('mailbox',0,0,0)`);J['a-swing']=W(`w.prop('playSet',0,0)`);J['a-bin']=W(`w.prop('bin',0,0)`);J['a-lamp']=W(`w.prop('lamp',0,0,0)`);J['a-car']=W(`w.prop('car',0,0,0,()=>.2)`);
+for(const id of ['B01','B02','B03','B04','B09','B12','B26','B31','B43','B08'])J['h-'+id]=W(`(()=>{const a=w.near('${id}').box,m=1.4;const B=TOWN.World.buildings.find(b=>b.id==='${id}').outer;return w.chunk([Math.min(a[0],B[0])-.3,.03,Math.min(a[2],B[2])-.3,Math.max(a[3],B[3])+.3,60,Math.max(a[5],B[5])+.3]);})()`);
+for(const id of ['ARCADE','GAZETTE','TV','STUDIO','SPARKS','PROJECTS'])J['s-'+id]=W(`(()=>{const a=w.near('ASH-${id}').box;return w.chunk([a[0]-.4,.03,a[2]-.4,a[3]+.4,60,a[5]+.4]);})()`);
+J['cinema']=W(`(()=>{const a=w.near('GRANDPALACE').box;return w.chunk([a[0]-.5,.03,a[2]-.5,a[3]+.5,60,a[5]+.5]);})()`);
+fs.writeFileSync(D+'ash.json',JSON.stringify(Object.fromEntries(Object.entries(J).map(([k,v])=>[R+k+'.glb',v]))));

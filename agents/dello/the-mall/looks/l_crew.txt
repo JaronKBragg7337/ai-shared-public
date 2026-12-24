@@ -1,0 +1,6 @@
+ok   ten crew, ten posts Ada seller, Bram mechanic, Cleo gardener, Dov cashier, Esme keeper_triangle, Finn keeper_shift, Goldie info, Hank guard, Iris cleaner, Juno cook
+ok   posts change on the hour 
+ok   crew are out walking 
+ok   you can be somebody else 
+ok   and be yourself again 
+crew all good 0 errors

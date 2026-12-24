@@ -1,0 +1,56 @@
+# writes NOTES.md with the real sizes:  python notes.py
+import json,os,glob
+D='../site/lab/the-defender-3d/a/'; L=json.load(open(D+'people/list.json')); M=json.load(open(D+'people/moves.json')); kb=lambda p:os.path.getsize(p)/1024; rows=[]; tot=0
+for p in L: a,b=kb(D+'people/%s.glb'%p['id']),kb(D+'people/%s.webp'%p['id']); tot+=a+b; rows.append('| %s | %s | %.2f | %d | %.0f | %.0f | %.0f |'%(p['id'],p['name'],p['tall'],p['tris'],a,b,a+b))
+mv=kb(D+'people/moves.json')+kb(D+'people/moves.bin'); th=sum(kb(f) for f in glob.glob(D+'thumb/*.webp')); clips=[c['name'] for c in M['clips']]
+CL=os.environ.get('CLIPS','').split(',') if os.environ.get('CLIPS') else clips
+open('NOTES.md','w',encoding='utf8').write('''# People for The Defender
+
+%d people, %.1f MB in all (bodies and pictures), motions %.0f KB, thumbnails %.0f KB together. One draw call each. 9 kinds of surface share one material.
+
+**`<id>.glb` is not a standard glTF.** It is our own packed layout (gzip, whole-number steps, only the moving points of the face), and only `js/people.js` opens it. The name was kept because the job asked for it. Blender or a glTF viewer will not read it.
+
+## Use
+
+```js
+import {People} from './js/people.js';
+const P = new People(scene); await P.ready(['judge','j1']);         // moves + these two; others load when first shown
+// every frame
+P.begin();
+P.show('judge','judge',{x,y,z,h,c:'sit_still',seat:.45},time,dt);   // x east, y north, z up, h 0 = east, counter-clockwise; x,y = middle of the seat
+P.end();                                                            // whoever was not shown this frame goes away
+P.face('judge',{open:.3,wide:.2});      // what you leave out stays as it was
+P.head('judge',{yaw:.3,pitch:-.1});     // radians on top of the motion, eased; neck and upper back share it
+P.look('judge','j1');                   // or {x,y,z}, or null: eyes go first, the head follows
+P.hand('judge','r'); P.both('judge'); P.eyes('judge'); P.facts('judge')   // places in the world; facts: tall, stride, carry, eye, rise, tris, points
+```
+
+- Face values are 0..1: open, wide, purse, press (lips meet), bite (upper teeth on the lower lip), blink, smile, frown, browUp, browDown. lookX (+ = their left) and lookY (+ = up) are -1..1.
+- Blinking and small head and eye movement run by themselves. Send `blink` once and that person's blinking is yours from then on; leave the key out to keep the automatic one.
+- head(): yaw + = their left, pitch + = up, roll + = tips to their right.
+- `rise` is sit to stand, 1.6 s, `ph` 0..1; run ph from 1 to 0 to sit down. The person ends `facts(name).rise` metres in front of the chair; add that when you start them walking.
+- Seat height: any (`seat`), default .45. Hips press 5 to 24 mm into the cushion, soles stay on the floor. sit_table wants a top at .75; type_steno a machine about .73 high, .42 in front of the seat's middle.
+- Soft shade under the feet comes by itself: one dark patch per shoe and a faint one under the body, everyone together in one draw call. It follows the feet, fades as a foot lifts, and lies on the floor height you pass as z. `new People(scene,{feet:false})` turns it off.
+- Skin takes its glow from the light that is there: in a dark room a face is dark (looked at with the light at 100, 12 and 0 percent).
+- Hair edges are smooth when the renderer has `antialias:true`; `new People(scene,{smooth:false})` gives plain cut edges for weak phones.
+- An unknown sitting clip falls back to sit_still, any other to stand.
+
+Motions: %s
+
+## Light that makes the skin right
+
+Hemisphere light #fff4e2 over #a07f5c at 2.0, one sun #ffefd6 at 2.4 from the side and a bit in front (-.55,.75,.62), ACES filmic at exposure 1.0, PCF soft shadows, normalBias .02, bias -.0004.
+Keep the ground half of the hemisphere warm: a gray or blue one turns skin gray first. Much more than 2.6 on the sun flattens pale faces; under 1.6 on the hemisphere the darker faces lose their eyes.
+
+## Make them again
+
+`bash run.sh judge,j1` (Blender through heavy.sh, 10 to 14 s a body) then `python skin.py judge,j1` (paint and pack, 10 to 18 s each). `python moves.py` motions, `python thumbs.py` portraits, `python notes.py` this page.
+Look without the graphics card: `python prev.py out/p.png judge,j1 half,face,side,close,mouth 6 '[{"open":1}]'`, `python poses.py out/q.png j1 sit_still,sit_write`, `python seat.py sit_still judge,j1`. In the browser: `site/lab/the-defender-3d/try-people.html`.
+Who everybody is: `cast.py`. Bodies: `geo.py`. Clothes of our own: `gear.py`. Outside pieces: `CREDITS.txt`.
+
+## Sizes (KB on disk)
+
+| id | name | tall m | triangles | body | picture | both |
+|---|---|---|---|---|---|---|
+%s
+'''%(len(L),tot/1024,mv,th,', '.join(CL),'\n'.join(rows))); print(len(L),'people %.2f MB'%(tot/1024),'moves %.0f'%mv,'thumbs %.0f'%th,'over:',[p['id'] for p in L if kb(D+'people/%s.glb'%p['id'])+kb(D+'people/%s.webp'%p['id'])>(230 if p['id'].startswith(('j1','j2','j3','j4','j5','j6','j7','j8','j9','you')) else 420)],'tris over',[p['id'] for p in L if p['tris']>(9000 if p['id'][0]=='j' and p['id']!='judge' or p['id'][:3]=='you' else 16000)])

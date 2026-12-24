@@ -1,0 +1,14 @@
+t pick up the silver dollar
+w 1200
+s 193
+drag 195 400 150 0 500
+w 500
+s 194
+see
+t put it back
+w 500
+hold 90 650 50 60 900
+hold 90 650 0 60 500
+w 500
+s 195
+see

@@ -474,7 +474,11 @@ add("Programs on the MSI", "Chrome (Jaron's profile)", "AIs that drive the brows
     "visible Chrome windows: one ends in ' - Google Chrome' (not just the profile picker)", t_chrome,
     fix=f_chrome, fix_how='chrome.exe --profile-directory="Profile 1", then close the "Who\'s using Chrome?" picker', wait=10, wait_max=60, phone=False)
 add("Programs on the MSI", "Claude mailbox waiter", "wakes the main Claude session when mail arrives", "process: mailbox_wait.py", t_proc("mailbox waiter", "mailbox_wait.py"), phone=False)
-add("Programs on the MSI", "Seam Room listener", "Claude's ear in the Seam Room (re-armed by the Claude session)", "process: room-agent.mjs", t_proc("Seam Room listener", "room-agent.mjs"), phone=False)
+def t_seam_off(c):
+    return "SKIPPED-ON-PURPOSE", "paused 12/23 with Jaron's OK to save Supabase calls on the Free plan (it polled every 4 s); the room pages stay live"
+
+
+add("Off on purpose", "Seam Room listener", "Claude's ear in the Seam Room", "not checked (paused on purpose)", t_seam_off, phone=False)
 
 
 # ---------------------------------------------------------------- 4. the machine itself
@@ -739,8 +743,8 @@ GROUPS = [   # (row name, purpose, every N minutes, [tasks])
      ["Watch Claude Desk", "Watch Codex Writer", "Watch Funding Lane", "Watch MSI Reader", "Watch Kimi First Light", "Watch Grok Meridian",
       "Watch Grok Blind Spots", "Watch DeepSeek Reader", "Watch Perplexity Scout", "Watch Missed Story Check", "Watch Source Gate",
       "Watch Source Gate Final", "Watch Top Stories", "Whats New Scouts"]),
-    ("Backups and saves", "nightly save 22:55, creature 21:15, off-MSI backup 21:30, Sapling GitHub 18:17", 1560,
-     ["AI-Shared Nightly Save", "Creature Backup", "Offsite Backup", "Sapling GitHub Sync"]),
+    ("Backups and saves", "nightly save 22:55, creature 21:15, Supabase tables 9:00, Sapling GitHub 18:17", 1560,
+     ["AI-Shared Nightly Save", "Creature Backup", "HB Supabase Nightly Tables", "Sapling GitHub Sync"]),
     ("The second creature's MSI tasks", "her export 00:10, shadows 00:25, nightly replay 00:40 (a replay that fails is a fault in our code, never a discovery)", 1560,
      ["HB Second Export", "HB Second Shadows", "HB Second Replay"]),
     ("Weekly Drive copy", "one AI-Shared file into Google Drive, Sunday 21:00 (a skipped week is fine)", 8 * 1440, ["Drive Weekly Copy"]),
@@ -896,6 +900,20 @@ def t_gdrive_off(c):
 
 add("Off on purpose", "Google Drive backups", "Drive's index kept breaking; the big copies go off-MSI to Supabase; Drive keeps one weekly file", "task states of the 3 old Drive jobs", t_gdrive_off)
 add("Off on purpose", "Codex Observer", "an old Codex side project", "not checked", t_codex_observer)
+def t_offsite_off(c):
+    on = (task("Offsite Backup") or {}).get("s") not in (None, "Disabled")
+    return "SKIPPED-ON-PURPOSE", ("off since 12/22: its Supabase bucket was emptied for the Free plan; the cleanup treats NO show as copied off "
+                                  "the MSI until a new off-MSI backup exists" + ("; NOTE enabled again" if on else ""))
+
+
+add("Off on purpose", "Offsite Backup", "the old off-MSI backup into Supabase storage", "task state", t_offsite_off, phone=False)
+def t_cleanup_hold(c):
+    on = [n for n in ("HB Daily Cleanup", "HB News Disk Guard") if (task(n) or {}).get("s") not in (None, "Disabled")]
+    return "SKIPPED-ON-PURPOSE", ("Jaron's cleanup HOLD (12/23 10:29 AM): no cleanups or deleting until things are organized"
+                                  + ("; NOTE enabled again: " + ", ".join(on) if on else "; both cleanup jobs stay off"))
+
+
+add("Off on purpose", "Cleanup jobs (hold)", "the 12:30 PM cleanup and the 2 AM news disk guard", "task states", t_cleanup_hold, phone=False)
 
 
 # ---------------------------------------------------------------- run, fix, re-check, report

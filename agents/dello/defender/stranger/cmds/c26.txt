@@ -1,0 +1,14 @@
+t objection time
+w 400
+see
+t objection time
+w 300
+see
+t go on
+w 400
+goto 12
+w 600
+s 73
+adv 12 74-
+s 75
+see

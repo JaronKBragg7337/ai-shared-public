@@ -1,0 +1,7 @@
+hold 90 650 0 -60 1500
+s 09
+see
+t from above
+w 2500
+s 10
+see

@@ -1,0 +1,8 @@
+goto 14
+w 700
+s 93
+see
+goto 8
+w 600
+s 94
+see

@@ -7,6 +7,7 @@ from contextlib import closing, contextmanager
 from datetime import date, datetime, time as wall_time, timedelta, timezone
 from functools import cache
 import hashlib
+import http.client
 import importlib.util
 import json
 import math
@@ -19,6 +20,7 @@ import subprocess
 import sys
 import time
 from urllib.parse import unquote_plus
+import urllib.request
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from transcript_text import MAIN, SKIP_PREFIXES
@@ -972,6 +974,288 @@ def day(args):
             print(f"{prefix(row)} | {label}{display_body(row)}")
 
 
+# ---------------------------------------------------------------------------
+# find: search by idea, not exact words.
+# Why it exists (Jaron, 12/23): `search` only matches exact words, so a real
+# decision (why the daily news got longer) came back empty. His voice-to-text
+# wording is not our wording. AN EMPTY SEARCH MUST NEVER BE READ AS "IT ISN'T
+# THERE" - it only means "not found yet".
+# How: the local Ollama model rewords the idea many ways (nothing leaves this
+# machine), every wording is run against the FTS index, and days are ranked by
+# how many different wordings land on them, with his own lines counting extra.
+# ---------------------------------------------------------------------------
+OLLAMA = "http://localhost:11434/api/generate"
+FIND_MODELS = ("qwen3.5:9b", "qwen3.5:4b")
+STOPWORDS = frozenset(
+    "a about after again all also am an and any are as at be because been before being but by can could "
+    "did do does doing done for from get got had has have having he her here him his how i if in into is it "
+    "its just know like me more much my no not now of off on one only or our out over really said say she so "
+    "some such than that the their them then there these they thing this those to too up us very was way we "
+    "were what when where which while who why will with would yeah you your gonna wanna kinda im ive dont".split()
+)
+# Fallback when the model is not reachable, and a small floor when it is.
+SYNONYMS = (
+    ("long longer length lengthy", "longer show", "more stories", "runs too long", "minutes long"),
+    ("news show episode broadcast", "daily show", "episode", "news video"),
+    ("missed missing left skipped", "stories left out", "missed stories", "did not cover"),
+    ("pick picked choose chose decide decided why", "we went with", "the reason", "i recommend", "upgrade to"),
+    ("video clip episode reel", "episode idea", "video idea"),
+    ("idea concept plan", "what if we", "that could be"),
+    ("cost price pay money", "per month", "subscription", "how much"),
+    ("broke broken bug error", "not working", "failed", "crashed"),
+    ("phone mobile iphone", "on my phone", "phone width"),
+    ("game world", "walk around", "build the world"),
+)
+GREW = frozenset("long longer big bigger more slow slower longest huge larger".split())
+WHO_WEIGHT = {"jaron": 1.6, "jaron (chatgpt)": 1.6, "claude": 1.0, "chatgpt": 1.0, "screenshot": 0.6, "system": 0.25}
+
+
+def ask_local_model(prompt, model, timeout):
+    body = json.dumps({"model": model, "prompt": prompt, "stream": False, "format": "json", "think": False,
+                       "keep_alive": "5m", "options": {"temperature": 0, "seed": 7, "num_predict": 900}})
+    request = urllib.request.Request(OLLAMA, body.encode("utf-8"), {"Content-Type": "application/json"})
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    with opener.open(request, timeout=timeout) as response:
+        data = json.loads(json.loads(response.read())["response"])
+    phrases = [item.strip().replace("_", " ") for group in data.values() if isinstance(group, list)
+               for item in group if isinstance(item, str) and item.strip()]
+    if not phrases:
+        raise ValueError("model returned no phrases")
+    return phrases
+
+
+def model_prompt(idea):
+    return (
+        "You help search one man's private chat history with his AI assistants. He talks by voice-to-text, "
+        "casually and loosely; the assistants write in plainer technical wording. He and the AIs build and run "
+        "their own things (a daily AI-made news show, games, websites, a TV channel, trading, computers, "
+        'subscriptions), so "why is it like this now" nearly always traces back to a change he asked for or a '
+        "fix to his own thing, not to outside industry reasons.\n"
+        f"He is looking for this: {idea!r}\n"
+        "Write search phrases of 1 to 4 words each that would really appear in those old messages. "
+        "Return only JSON with these keys, each a list of strings:\n"
+        '"owner": 10 ways HE might have said it out loud\n'
+        '"assistant": 10 ways an AI would have written it\n'
+        '"causes": 10 phrases about what might have LED to it (the complaint, problem, choice or fix that came '
+        "before; a result is often discussed under the name of its cause, for example something growing bigger "
+        "because someone complained things were missing)\n"
+        '"words": 10 single key words or synonyms\n'
+    )
+
+
+def expand_idea(idea, use_model=True):
+    words = set(re.findall(r"[a-z0-9]+", idea.lower()))
+    built_in = [phrase for triggers, *phrases in SYNONYMS if words & set(triggers.split()) for phrase in phrases]
+    if use_model:
+        for model in FIND_MODELS:
+            try:
+                return ask_local_model(model_prompt(idea), model, 120), built_in, model
+            except (OSError, http.client.HTTPException, ValueError, KeyError, TypeError, AttributeError):
+                continue
+    return [], built_in, "built-in synonyms only (local model not used)"
+
+
+def stem(word):
+    if len(word) > 4 and not word.isdigit():
+        for ending in ("ing", "ies", "ed", "es", "er", "ly", "s", "y"):
+            if word.endswith(ending) and len(word) - len(ending) >= 4:
+                return word[:-len(ending)]
+    return word
+
+
+def terms_of(phrase):
+    found = re.findall(r"[a-z0-9]+", phrase.lower().replace("'", "").replace("\u2019", ""))
+    return tuple(dict.fromkeys(stem(w) for w in found if len(w) > 1 and w not in STOPWORDS))
+
+
+def term_query(term):
+    return f'"{term}"*' if len(term) >= 4 else f'"{term}" OR "{term}s"'
+
+
+def rank_turns(db, probes):
+    """probes: {terms tuple: weight}. Returns ({rowid: (phrase score, wordings hit)},
+    {term: rowids}, {term: rarity}). Rare words are worth more than common ones."""
+    total = db.execute("SELECT count(*) FROM turns").fetchone()[0]
+    rows, idf = {}, {}
+    for term in {t for terms in probes for t in terms}:
+        rows[term] = {r[0] for r in db.execute("SELECT rowid FROM turn_search WHERE turn_search MATCH ?",
+                                                (term_query(term),))}
+        idf[term] = math.log((total + 1) / (len(rows[term]) + 1))
+    hits = {}
+    for terms, weight in probes.items():
+        full = sum(idf[t] for t in terms)
+        if not full:
+            continue
+        got = {}
+        for term in terms:
+            for rowid in rows[term]:
+                got.setdefault(rowid, []).append(idf[term])
+        for rowid, values in got.items():
+            share = sum(values) / full
+            # Most of a phrase must be there; one stray common word is not a hit.
+            if share < 0.6 or (len(terms) > 1 and len(values) < 2):
+                continue
+            score, seen = hits.setdefault(rowid, [[], set()])
+            score.append(weight * share * share * min(sum(values), 14))
+            seen.add(terms)
+    # Near-duplicate wordings pile up, so each further one counts for less.
+    hits = {rowid: (sum(v / (1 + 0.7 * i) for i, v in enumerate(sorted(score, reverse=True))), seen)
+            for rowid, (score, seen) in hits.items()}
+    return hits, rows, idf
+
+
+def best_moments(turns, term_weight):
+    """turns: (score, moment, rowid, seen, terms, who weight) for one day. An idea lives in one stretch
+    of talk, so each 30 minute stretch is scored by how many DIFFERENT words of the idea
+    meet there; a chatty day gets nothing for being long."""
+    turns = sorted(turns, key=lambda t: t[1])
+    found, low, high = [], 0, 0
+    for turn in sorted(turns, key=lambda t: t[0], reverse=True)[:40]:
+        moment = turn[1]
+        near = [t for t in turns if abs(t[1] - moment) <= 900]
+        best = {}
+        for _, _, _, _, terms, who in near:
+            for term in terms:
+                best[term] = max(who, best.get(term, 0))
+        value = sum(term_weight[t] * who for t, who in best.items())
+        value += sum(v / (1 + 0.5 * i) for i, v in enumerate(sorted((t[0] for t in near), reverse=True)[:5]))
+        found.append((value, turn[0], moment, turn[2]))
+    anchors = []
+    for value, _, moment, rowid in sorted(found, reverse=True):
+        if all(abs(moment - a[1]) > 1800 for a in anchors):
+            anchors.append((value, moment, rowid))
+        if len(anchors) == 2:
+            break
+    return anchors
+
+
+def lead_up(db, idea, before):
+    """When the idea is that something GREW ("why is X so long"), what led to it was often talk that
+    something was MISSING, in words the idea never uses. Returns [(day, [moments])] where his
+    subject and "missing" words share a message."""
+    words = set(re.findall(r"[a-z0-9]+", idea.lower()))
+    subjects = [t for t in terms_of(idea) if t not in {stem(g) for g in GREW}]
+    if not words & GREW or not subjects:
+        return []
+    query = (f"({' OR '.join(term_query(t) for t in subjects)}) AND "
+             '("miss"* OR "left out" OR "not covered" OR "gap" OR "gaps")')
+    days = {}
+    for row in db.execute("SELECT turns.id, who, stamp, moment, length(turns.body) AS size FROM turn_search "
+                          "JOIN turns ON turns.id=turn_search.rowid WHERE turn_search MATCH ? AND stamp < ?",
+                          (query, before)):
+        if row["who"] in ("system", "screenshot"):
+            continue
+        weight = WHO_WEIGHT.get(row["who"], 0.5) / (1 + 0.35 * max(0.0, math.log(max(row["size"], 1) / 600)))
+        days.setdefault(row["stamp"][:10], []).append((weight, row["moment"], row["id"]))
+    found = []
+    for date_text, turns in sorted(days.items(), key=lambda d: sum(t[0] for t in d[1]), reverse=True):
+        anchors = []
+        for turn in sorted(turns, reverse=True):
+            if all(abs(turn[1] - a[1]) > 1800 for a in anchors):
+                anchors.append(turn)
+        found.append((date_text, anchors[:2]))
+    return found
+
+
+def clip(row, size=200):
+    flat = " ".join(display_body(row).split())
+    return flat if len(flat) <= size else flat[:size - 3].rstrip() + "..."
+
+
+def find(args):
+    started = time.monotonic()
+    model_phrases, built_in, model = expand_idea(args.idea, not args.no_model)
+    probes = {}
+    for phrases, weight in ((built_in, 0.6), (model_phrases, 1.0)):
+        for phrase in phrases:
+            terms = terms_of(phrase)
+            if terms:
+                probes[terms] = max(weight, probes.get(terms, 0))
+    own = terms_of(args.idea)
+    if own:
+        probes[own] = 3.0
+        for term in own:   # his own key words each count on their own too
+            probes[(term,)] = max(1.0, probes.get((term,), 0))
+    if not probes:
+        raise SystemExit("find needs a few real words to work with.")
+    # Today's chat is usually the question itself echoing back, so it is left out unless asked for.
+    today = datetime.now(FORT_WAYNE).date().isoformat()
+    days = {}
+    with read_db() as db:
+        hits, rows, idf = rank_turns(db, probes)
+        # A word's worth: how rare it is, and how central (his own words first, then
+        # words many wordings share; one-off guesses by the model count for little).
+        term_weight = {}
+        for term in idf:
+            uses = [weight for terms, weight in probes.items() if term in terms]
+            central = 0.6 * idf[term] if term in own else min(1.0, 0.15 * len(uses)) * min(1.0, max(uses))
+            term_weight[term] = central * idf[term]
+        turn_terms = {}
+        for term, ids in rows.items():
+            for rowid in ids:
+                turn_terms.setdefault(rowid, []).append(term)
+        ids = list(turn_terms)
+        for start in range(0, len(ids), 900):
+            chunk = ids[start:start + 900]
+            for row in db.execute("SELECT id, who, stamp, moment, length(body) AS size FROM turns WHERE id IN "
+                                  f"({','.join('?' * len(chunk))})", chunk):
+                date_text = row["stamp"][:10]
+                if date_text >= today and not args.today:
+                    continue
+                score, seen = hits.get(row["id"], (0, set()))
+                # Long pastes contain every word by accident, so they are marked down.
+                who = WHO_WEIGHT.get(row["who"], 0.5) / (1 + 0.35 * max(0.0, math.log(max(row["size"], 1) / 600)))
+                days.setdefault(date_text, []).append(
+                    (score * who, row["moment"], row["id"], seen, turn_terms[row["id"]], who))
+        scored = []
+        for date_text, turns in days.items():
+            anchors = best_moments(turns, term_weight)
+            value = anchors[0][0] + sum(0.25 * a[0] for a in anchors[1:])
+            covered = set().union(*(t[3] for t in turns))
+            scored.append((value, date_text, len(covered), anchors))
+        scored.sort(reverse=True)
+        direct = [(date_text, f"{ways} of {len(probes)} wordings", anchors)
+                  for _, date_text, ways, anchors in scored]
+        earlier = [(date_text, "what may have led to it: talk of something missing", anchors)
+                   for date_text, anchors in lead_up(db, args.idea, "9999" if args.today else today)]
+        # Take turns between the two lists so neither kind of answer buries the other.
+        ranked, listed = [], set()
+        for place in range(max(len(direct), len(earlier))):
+            for lane in (direct, earlier):
+                if place < len(lane) and lane[place][0] not in listed:
+                    listed.add(lane[place][0])
+                    ranked.append(lane[place])
+        print(f'Idea: "{args.idea}"')
+        for place, (date_text, note, anchors) in enumerate(ranked[:args.days], 1):
+            print(f"\n{place}. {date_text}  ({note})")
+            shown = set()
+            for _, moment, rowid in sorted(anchors, key=lambda a: a[1]):
+                best = db.execute("SELECT * FROM turns WHERE id=?", (rowid,)).fetchone()
+                near = db.execute("SELECT * FROM turns WHERE who LIKE 'jaron%' AND moment BETWEEN ? AND ? "
+                                  "AND body NOT LIKE '<%' AND body NOT LIKE 'Reply with just:%'",
+                                  (moment - 1200, moment + 1200)).fetchall()
+                # His lines that use the idea's own words first, then whatever was said closest.
+                near = sorted(near, key=lambda r: (-len(set(own) & set(turn_terms.get(r["id"], ()))),
+                                                   abs(r["moment"] - moment)))[:args.lines]
+                for row in sorted([*near, best], key=lambda r: (r["moment"], r["id"])):
+                    if row["id"] not in shown:
+                        shown.add(row["id"])
+                        mark = "*" if row["id"] == rowid else " "
+                        print(f"  {mark} {row['stamp'][11:16]} {redact(row['who'])}: {clip(row)}")
+        newest = db.execute("SELECT stamp FROM turns ORDER BY moment DESC LIMIT 1").fetchone()
+        sources = ", ".join(r[0] for r in db.execute("SELECT DISTINCT source FROM turns ORDER BY 1"))
+        count = db.execute("SELECT count(*) FROM turns").fetchone()[0]
+    enough = math.ceil(len(own) * 2 / 3)
+    strong = ranked and own and any(len(set(own) & set(found)) >= enough for found in turn_terms.values())
+    weak = "" if strong else "Weak match - not found yet, try other words. "
+    print(f"\n{weak}Searched {count:,} indexed turns ({sources}; up to {newest[0][:16].replace('T', ' ') if newest else 'none'}) "
+          f"with {len(probes)} wordings from {model}, {time.monotonic() - started:.0f}s. "
+          f"{'' if args.today else 'Left out today (--today adds it). '}"
+          "Not searched: chats not imported into this index (other AI apps), X posts, repo files "
+          "(use search --repo), and screenshots not read yet. A miss here means not found yet. "
+          "Full day: recall.py day <date>.")
+
+
 def image_counts(db):
     counts = dict(db.execute("SELECT done, count(*) FROM images GROUP BY done"))
     return tuple(counts.get(status, 0) for status in range(4))
@@ -1035,6 +1319,13 @@ def main():
     command.add_argument("--limit", type=positive, default=20)
     command.add_argument("--repo", action="store_true")
     command.set_defaults(run=search)
+    command = commands.add_parser("find", help="search by idea; an empty result never means it isn't there")
+    command.add_argument("idea")
+    command.add_argument("--days", type=positive, default=5)
+    command.add_argument("--lines", type=positive, default=3, help="his lines shown around each moment")
+    command.add_argument("--today", action="store_true", help="include today's chat")
+    command.add_argument("--no-model", action="store_true", help="built-in synonyms only")
+    command.set_defaults(run=find)
     command = commands.add_parser("day")
     command.add_argument("date", type=iso_date)
     command.set_defaults(run=day)

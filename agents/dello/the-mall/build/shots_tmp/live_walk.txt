@@ -1,0 +1,8 @@
+ok   front page opens 3377 ms
+ok   walks 10.9 m
+ok   address changes at a shop door /mall/home/
+ok   and changes back outside /mall/
+ok   escalator goes up height 5.5
+ok   map opens 23 places
+     frames a second here: 26.5
+walk all good 0 errors

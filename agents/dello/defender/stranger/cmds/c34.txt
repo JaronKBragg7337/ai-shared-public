@@ -1,0 +1,7 @@
+goto 15
+w 1200
+s 90
+see
+adv 8 91- 900
+s 92
+see

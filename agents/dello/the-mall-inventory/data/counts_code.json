@@ -1,0 +1,2012 @@
+{
+ "ship:meridian": {
+  "tris": 20112,
+  "meshes": 55,
+  "size": [
+   24.52,
+   17.86,
+   54.65
+  ],
+  "name": "MSV Meridian",
+  "cls": "MSV Meridian"
+ },
+ "interior:meridian": {
+  "tris": 74352,
+  "meshes": 139,
+  "size": [
+   13.06,
+   10.35,
+   40.44
+  ]
+ },
+ "ship:raider": {
+  "tris": 16365,
+  "meshes": 53,
+  "size": [
+   18.28,
+   12.34,
+   41.75
+  ],
+  "name": "Shrike raider",
+  "cls": "Shrike-class raider"
+ },
+ "interior:raider": {
+  "tris": 40374,
+  "meshes": 78,
+  "size": [
+   9.74,
+   5.85,
+   28.94
+  ]
+ },
+ "ship:courier": {
+  "tris": 6558,
+  "meshes": 33,
+  "size": [
+   11.65,
+   8.31,
+   26
+  ],
+  "name": "Wayfarer",
+  "cls": "Wayfarer-class courier"
+ },
+ "interior:courier": {
+  "tris": 21990,
+  "meshes": 54,
+  "size": [
+   7.05,
+   3.02,
+   19.6
+  ]
+ },
+ "ship:hauler": {
+  "tris": 9954,
+  "meshes": 50,
+  "size": [
+   17.36,
+   10.42,
+   56.7
+  ],
+  "name": "Drayman",
+  "cls": "Drayman-class hauler"
+ },
+ "interior:hauler": {
+  "tris": 58538,
+  "meshes": 73,
+  "size": [
+   11.25,
+   4.76,
+   48.14
+  ]
+ },
+ "ship:lifeboat": {
+  "tris": 6428,
+  "meshes": 46,
+  "size": [
+   5.4,
+   7.17,
+   14.16
+  ],
+  "name": "Skiff",
+  "cls": "Skiff-class lifeboat"
+ },
+ "interior:lifeboat": {
+  "tris": 15094,
+  "meshes": 39,
+  "size": [
+   4.84,
+   2.57,
+   10.6
+  ]
+ },
+ "ship:transport": {
+  "tris": 18888,
+  "meshes": 51,
+  "size": [
+   30.58,
+   18.85,
+   129.86
+  ],
+  "name": "Ares",
+  "cls": "Ares-class passenger transport"
+ },
+ "interior:transport": {
+  "tris": 243912,
+  "meshes": 154,
+  "size": [
+   26.73,
+   4.52,
+   107.65
+  ]
+ },
+ "ship:descender": {
+  "tris": 10272,
+  "meshes": 50,
+  "size": [
+   31.1,
+   18.24,
+   74.66
+  ],
+  "name": "Kestrel",
+  "cls": "Kestrel-class descent transport"
+ },
+ "interior:descender": {
+  "tris": 124240,
+  "meshes": 80,
+  "size": [
+   21.53,
+   4.39,
+   57.65
+  ]
+ },
+ "ship:bulker": {
+  "tris": 26912,
+  "meshes": 54,
+  "size": [
+   31.36,
+   20.48,
+   256.98
+  ],
+  "name": "Long Haul",
+  "cls": "Long Haul-class bulk carrier"
+ },
+ "interior:bulker": {
+  "tris": 33688,
+  "meshes": 73,
+  "size": [
+   16.71,
+   4.56,
+   37.14
+  ]
+ },
+ "ship:escort": {
+  "tris": 6496,
+  "meshes": 42,
+  "size": [
+   30.3,
+   11.42,
+   51.14
+  ],
+  "name": "Line Marshal",
+  "cls": "Line Marshal-class escort cutter"
+ },
+ "interior:escort": {
+  "tris": 32548,
+  "meshes": 80,
+  "size": [
+   7.44,
+   3.16,
+   38.55
+  ]
+ },
+ "rover": {
+  "tris": 11424,
+  "meshes": 41,
+  "size": [
+   2.56,
+   2.94,
+   13.51
+  ]
+ },
+ "beacon": {
+  "tris": 570,
+  "meshes": 12,
+  "size": [
+   2.9,
+   3.35,
+   2.9
+  ]
+ },
+ "cargo-module": {
+  "tris": 1006,
+  "meshes": 12,
+  "size": [
+   7.14,
+   4.4,
+   5.44
+  ]
+ },
+ "lane-gate": {
+  "error": "Cannot read properties of undefined (reading 'id')"
+ },
+ "job-board": {
+  "tris": 130,
+  "meshes": 6,
+  "size": [
+   3.5,
+   3.32,
+   0.55
+  ]
+ },
+ "passenger-cabin": {
+  "tris": 101140,
+  "meshes": 24,
+  "size": [
+   8.02,
+   5.34,
+   32.48
+  ]
+ },
+ "rescue-rover": {
+  "tris": 3180,
+  "meshes": 18,
+  "size": [
+   3.67,
+   3.58,
+   5.68
+  ]
+ },
+ "supply-crate": {
+  "tris": 1770,
+  "meshes": 3,
+  "size": [
+   0.77,
+   0.84,
+   0.64
+  ]
+ },
+ "cafe:equip:fryer_basic:fryer": {
+  "tris": 5268,
+  "meshes": 25,
+  "size": [
+   1.5,
+   1.4,
+   1.2
+  ]
+ },
+ "cafe:equip:fryer_twin:fryer": {
+  "tris": 5998,
+  "meshes": 24,
+  "size": [
+   1.5,
+   1.4,
+   1.2
+  ]
+ },
+ "cafe:equip:fryer_pro:fryer": {
+  "tris": 6682,
+  "meshes": 26,
+  "size": [
+   1.5,
+   1.5,
+   1.2
+  ]
+ },
+ "cafe:equip:grill_flat:grill": {
+  "tris": 5890,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.27,
+   1.2
+  ]
+ },
+ "cafe:equip:grill_char:grill": {
+  "tris": 6244,
+  "meshes": 30,
+  "size": [
+   1.5,
+   1.27,
+   1.2
+  ]
+ },
+ "cafe:equip:grill_pro:grill": {
+  "tris": 7238,
+  "meshes": 22,
+  "size": [
+   1.5,
+   1.67,
+   1.2
+  ]
+ },
+ "cafe:equip:stove_2:stove": {
+  "tris": 5610,
+  "meshes": 22,
+  "size": [
+   1.5,
+   1.14,
+   1.2
+  ]
+ },
+ "cafe:equip:stove_6:stove": {
+  "tris": 6850,
+  "meshes": 32,
+  "size": [
+   1.5,
+   1.14,
+   1.2
+  ]
+ },
+ "cafe:equip:oven_conv:oven": {
+  "tris": 2498,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.11,
+   1.2
+  ]
+ },
+ "cafe:equip:oven_deck:oven": {
+  "tris": 3130,
+  "meshes": 19,
+  "size": [
+   1.5,
+   1.42,
+   1.2
+  ]
+ },
+ "cafe:equip:coffee_drip:coffee": {
+  "tris": 5430,
+  "meshes": 16,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:coffee_esp:coffee": {
+  "tris": 7558,
+  "meshes": 23,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:coffee_dual:coffee": {
+  "tris": 8250,
+  "meshes": 26,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:blender_basic:blender": {
+  "tris": 4534,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.56,
+   1.2
+  ]
+ },
+ "cafe:equip:blender_pro:blender": {
+  "tris": 5530,
+  "meshes": 22,
+  "size": [
+   1.5,
+   1.56,
+   1.2
+  ]
+ },
+ "cafe:equip:prep_basic:prep": {
+  "tris": 2980,
+  "meshes": 11,
+  "size": [
+   1.5,
+   1.03,
+   1.2
+  ]
+ },
+ "cafe:equip:prep_pro:prep": {
+  "tris": 3568,
+  "meshes": 12,
+  "size": [
+   1.5,
+   1.03,
+   1.2
+  ]
+ },
+ "cafe:equip:reg_drawer:register": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:reg_pos:register": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:reg_kiosk:register": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:sink_basic:sink": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:sink_dw:sink": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:can_small:can": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:can_big:can": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:can_press:can": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:table_2:table": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:table_4:table": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:table_round:table": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:table_vip:table": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:chair_wood:chair": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:chair_pad:chair": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:counter_basic:counter": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:counter_marble:counter": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:decor_plant:decor": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:decor_board:decor": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:decor_clock:decor": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:decor_lamp:decor": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:decor_sofa:decor": {
+  "tris": 3022,
+  "meshes": 8,
+  "size": [
+   1.5,
+   0.92,
+   1.2
+  ]
+ },
+ "cafe:equip:drip:coffee": {
+  "tris": 5430,
+  "meshes": 16,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:tea:coffee": {
+  "tris": 5430,
+  "meshes": 16,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:latte:coffee": {
+  "tris": 5430,
+  "meshes": 16,
+  "size": [
+   1.5,
+   1.34,
+   1.2
+  ]
+ },
+ "cafe:equip:shake:blender": {
+  "tris": 4534,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.56,
+   1.2
+  ]
+ },
+ "cafe:equip:smoothie:blender": {
+  "tris": 4534,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.56,
+   1.2
+  ]
+ },
+ "cafe:equip:fries:fryer": {
+  "tris": 5268,
+  "meshes": 25,
+  "size": [
+   1.5,
+   1.4,
+   1.2
+  ]
+ },
+ "cafe:equip:chicken:fryer": {
+  "tris": 5268,
+  "meshes": 25,
+  "size": [
+   1.5,
+   1.4,
+   1.2
+  ]
+ },
+ "cafe:equip:burger:grill": {
+  "tris": 5890,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.27,
+   1.2
+  ]
+ },
+ "cafe:equip:pancakes:grill": {
+  "tris": 5890,
+  "meshes": 18,
+  "size": [
+   1.5,
+   1.27,
+   1.2
+  ]
+ },
+ "cafe:equip:soup:stove": {
+  "tris": 5610,
+  "meshes": 22,
+  "size": [
+   1.5,
+   1.14,
+   1.2
+  ]
+ },
+ "cafe:equip:pasta:stove": {
+  "tris": 5610,
+  "meshes": 22,
+  "size": [
+   1.5,
+   1.14,
+   1.2
+  ]
+ },
+ "cafe:equip:muffin:oven": {
+  "tris": 2498,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.11,
+   1.2
+  ]
+ },
+ "cafe:equip:cake:oven": {
+  "tris": 2498,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.11,
+   1.2
+  ]
+ },
+ "cafe:equip:pizza:oven": {
+  "tris": 2498,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.11,
+   1.2
+  ]
+ },
+ "cafe:buildPantry": {
+  "tris": 11258,
+  "meshes": 31,
+  "size": [
+   1.4,
+   2,
+   1
+  ]
+ },
+ "cafe:buildDumpster": {
+  "tris": 4342,
+  "meshes": 12,
+  "size": [
+   2.4,
+   1.45,
+   1.8
+  ]
+ },
+ "cafe:buildExtinguisher": {
+  "tris": 796,
+  "meshes": 4,
+  "size": [
+   0.14,
+   0.47,
+   0.14
+  ]
+ },
+ "cafe:buildTray": {
+  "tris": 300,
+  "meshes": 1,
+  "size": [
+   0.42,
+   0.02,
+   0.32
+  ]
+ },
+ "cafe:buildCar": {
+  "tris": 5988,
+  "meshes": 48,
+  "size": [
+   2.6,
+   1.58,
+   5.4
+  ]
+ },
+ "cafe:sink": {
+  "tris": 5086,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.3,
+   1.2
+  ]
+ },
+ "cafe:dishwasher": {
+  "tris": 5086,
+  "meshes": 15,
+  "size": [
+   1.5,
+   1.3,
+   1.2
+  ]
+ },
+ "cafe:table:table_2": {
+  "tris": 1330,
+  "meshes": 5,
+  "size": [
+   1.2,
+   0.76,
+   1.2
+  ]
+ },
+ "cafe:table:table_4": {
+  "tris": 4118,
+  "meshes": 8,
+  "size": [
+   1.6,
+   0.77,
+   1.6
+  ]
+ },
+ "cafe:table:table_round": {
+  "tris": 130,
+  "meshes": 2,
+  "size": [
+   1.5,
+   0.75,
+   1.5
+  ]
+ },
+ "cafe:table:table_vip": {
+  "tris": 354,
+  "meshes": 4,
+  "size": [
+   2.4,
+   0.67,
+   1.8
+  ]
+ },
+ "cafe:table:round": {
+  "tris": 0,
+  "meshes": 0,
+  "size": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cafe:table:vip": {
+  "tris": 0,
+  "meshes": 0,
+  "size": [
+   0,
+   0,
+   0
+  ]
+ },
+ "cafe:bin:small": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:bin:big": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:bin:press": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:bin:bin_small": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:bin:bin_big": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:bin:bin_press": {
+  "tris": 1886,
+  "meshes": 6,
+  "size": [
+   0.9,
+   0.94,
+   0.9
+  ]
+ },
+ "cafe:food:chicken": {
+  "tris": 1072,
+  "meshes": 5,
+  "size": [
+   0.28,
+   0.1,
+   0.28
+  ]
+ },
+ "cafe:food:drip": {
+  "tris": 772,
+  "meshes": 4,
+  "size": [
+   0.17,
+   0.07,
+   0.16
+  ]
+ },
+ "cafe:food:burger": {
+  "tris": 1826,
+  "meshes": 16,
+  "size": [
+   0.26,
+   0.18,
+   0.26
+  ]
+ },
+ "cafe:food:fries": {
+  "tris": 840,
+  "meshes": 28,
+  "size": [
+   0.28,
+   0.22,
+   0.28
+  ]
+ },
+ "cafe:food:pancakes": {
+  "tris": 1164,
+  "meshes": 7,
+  "size": [
+   0.28,
+   0.12,
+   0.28
+  ]
+ },
+ "cafe:food:soup": {
+  "tris": 926,
+  "meshes": 4,
+  "size": [
+   0.28,
+   0.09,
+   0.28
+  ]
+ },
+ "cafe:food:pasta": {
+  "tris": 2588,
+  "meshes": 12,
+  "size": [
+   0.3,
+   0.16,
+   0.3
+  ]
+ },
+ "cafe:food:muffin": {
+  "tris": 1264,
+  "meshes": 9,
+  "size": [
+   0.24,
+   0.11,
+   0.24
+  ]
+ },
+ "cafe:food:cake": {
+  "tris": 584,
+  "meshes": 2,
+  "size": [
+   0.3,
+   0.08,
+   0.3
+  ]
+ },
+ "cafe:food:pizza": {
+  "tris": 736,
+  "meshes": 11,
+  "size": [
+   0.32,
+   0.03,
+   0.32
+  ]
+ },
+ "cafe:food:drip_coffee": {
+  "tris": 48,
+  "meshes": 1,
+  "size": [
+   0.12,
+   0.05,
+   0.12
+  ]
+ },
+ "cafe:food:tea": {
+  "tris": 772,
+  "meshes": 4,
+  "size": [
+   0.17,
+   0.07,
+   0.16
+  ]
+ },
+ "cafe:food:latte": {
+  "tris": 596,
+  "meshes": 4,
+  "size": [
+   0.17,
+   0.1,
+   0.17
+  ]
+ },
+ "cafe:food:shake": {
+  "tris": 710,
+  "meshes": 5,
+  "size": [
+   0.1,
+   0.26,
+   0.1
+  ]
+ },
+ "cafe:food:smoothie": {
+  "tris": 440,
+  "meshes": 4,
+  "size": [
+   0.1,
+   0.28,
+   0.1
+  ]
+ },
+ "cafe:food:coffee": {
+  "tris": 48,
+  "meshes": 1,
+  "size": [
+   0.12,
+   0.05,
+   0.12
+  ]
+ },
+ "cafe:food:milkshake": {
+  "tris": 48,
+  "meshes": 1,
+  "size": [
+   0.12,
+   0.05,
+   0.12
+  ]
+ },
+ "park:createBurgerKiosk": {
+  "tris": 11654,
+  "meshes": 50,
+  "size": [
+   4.8,
+   3.98,
+   4.31
+  ]
+ },
+ "park:createLemonadeStand": {
+  "tris": 7314,
+  "meshes": 46,
+  "size": [
+   2.95,
+   3.3,
+   2.65
+  ]
+ },
+ "park:createIceCreamCart": {
+  "tris": 7522,
+  "meshes": 37,
+  "size": [
+   2.75,
+   3.55,
+   2.7
+  ]
+ },
+ "park:createPizzaKitchen": {
+  "tris": 12822,
+  "meshes": 75,
+  "size": [
+   5.95,
+   4.77,
+   4.9
+  ]
+ },
+ "park:createCarousel": {
+  "tris": 8032,
+  "meshes": 35,
+  "size": [
+   9.05,
+   6.41,
+   9.05
+  ]
+ },
+ "park:createSkyWheel": {
+  "tris": 19870,
+  "meshes": 150,
+  "size": [
+   10.9,
+   10.36,
+   5.8
+  ]
+ },
+ "park:createBumperCars": {
+  "tris": 34906,
+  "meshes": 180,
+  "size": [
+   10.7,
+   5.15,
+   8.8
+  ]
+ },
+ "park:createDropTower": {
+  "tris": 23190,
+  "meshes": 139,
+  "size": [
+   7.65,
+   13.65,
+   7.65
+  ]
+ },
+ "park:createPirateShip": {
+  "tris": 23706,
+  "meshes": 133,
+  "size": [
+   11.55,
+   8.15,
+   7.55
+  ]
+ },
+ "park:createMiniRailway": {
+  "tris": 35290,
+  "meshes": 138,
+  "size": [
+   11.8,
+   2.82,
+   9.08
+  ]
+ },
+ "park:createMeteorCoaster": {
+  "tris": 58596,
+  "meshes": 189,
+  "size": [
+   15.12,
+   10.24,
+   13.35
+  ]
+ },
+ "park:createRestroom": {
+  "tris": 11438,
+  "meshes": 44,
+  "size": [
+   5.86,
+   3.76,
+   4.22
+  ]
+ },
+ "park:createFirstAid": {
+  "tris": 14226,
+  "meshes": 57,
+  "size": [
+   4.85,
+   3.41,
+   4.78
+  ]
+ },
+ "park:createInformationBooth": {
+  "tris": 14250,
+  "meshes": 55,
+  "size": [
+   3.82,
+   3.64,
+   3.07
+  ]
+ },
+ "park:createCashMachine": {
+  "tris": 11606,
+  "meshes": 50,
+  "size": [
+   1.85,
+   2.25,
+   1.7
+  ]
+ },
+ "park:createMaintenanceHut": {
+  "tris": 18194,
+  "meshes": 85,
+  "size": [
+   3.9,
+   3.09,
+   2.97
+  ]
+ },
+ "park:createTrashBin": {
+  "tris": 2586,
+  "meshes": 14,
+  "size": [
+   0.92,
+   1.13,
+   0.82
+  ]
+ },
+ "park:createBench": {
+  "tris": 5720,
+  "meshes": 28,
+  "size": [
+   2.25,
+   1.42,
+   0.99
+  ]
+ },
+ "park:createParkLamp": {
+  "tris": 918,
+  "meshes": 17,
+  "size": [
+   6.4,
+   3.81,
+   6.4
+  ]
+ },
+ "park:createShadeTree": {
+  "tris": 2084,
+  "meshes": 16,
+  "size": [
+   4.73,
+   5.62,
+   4.84
+  ]
+ },
+ "park:createTieredFountain": {
+  "tris": 6868,
+  "meshes": 55,
+  "size": [
+   4.84,
+   4.02,
+   4.84
+  ]
+ },
+ "park:createBlossomPlanter": {
+  "tris": 8996,
+  "meshes": 60,
+  "size": [
+   1.74,
+   1.48,
+   1.74
+  ]
+ },
+ "park:createParkGate": {
+  "tris": 8266,
+  "meshes": 51,
+  "size": [
+   12.65,
+   5.12,
+   2.3
+  ]
+ },
+ "park:createPlayer": {
+  "tris": 5044,
+  "meshes": 26,
+  "size": [
+   0.97,
+   2.19,
+   0.62
+  ]
+ },
+ "park:createGuest": {
+  "tris": 3512,
+  "meshes": 20,
+  "size": [
+   0.97,
+   2.18,
+   0.49
+  ]
+ },
+ "park:createJanitor": {
+  "tris": 6688,
+  "meshes": 32,
+  "size": [
+   0.97,
+   2.18,
+   0.56
+  ]
+ },
+ "park:createLitter": {
+  "tris": 600,
+  "meshes": 2,
+  "size": [
+   0.36,
+   0.07,
+   0.3
+  ]
+ },
+ "park:buildRailwayLocomotive": {
+  "tris": 5284,
+  "meshes": 42,
+  "size": [
+   1.35,
+   1.38,
+   2.82
+  ]
+ },
+ "park:buildRailwayCarriage": {
+  "tris": 4616,
+  "meshes": 25,
+  "size": [
+   1.34,
+   0.96,
+   2.09
+  ]
+ },
+ "rift:ironclad": {
+  "tris": 1266,
+  "meshes": 13,
+  "size": [
+   134.8,
+   207.68,
+   124
+  ]
+ },
+ "rift:emberlash": {
+  "tris": 1254,
+  "meshes": 13,
+  "size": [
+   124,
+   186,
+   124
+  ]
+ },
+ "rift:stonewarden": {
+  "tris": 732,
+  "meshes": 9,
+  "size": [
+   139.24,
+   237.25,
+   124
+  ]
+ },
+ "rift:thornheart": {
+  "tris": 993,
+  "meshes": 8,
+  "size": [
+   156.4,
+   134.55,
+   218.43
+  ]
+ },
+ "rift:nocturneblade": {
+  "tris": 1242,
+  "meshes": 12,
+  "size": [
+   124,
+   181.22,
+   124
+  ]
+ },
+ "rift:gravelord": {
+  "tris": 732,
+  "meshes": 9,
+  "size": [
+   144.81,
+   246.9,
+   124.4
+  ]
+ },
+ "rift:arcanist": {
+  "tris": 1274,
+  "meshes": 13,
+  "size": [
+   124,
+   214.6,
+   124
+  ]
+ },
+ "rift:stormcaller": {
+  "tris": 756,
+  "meshes": 8,
+  "size": [
+   124,
+   221.06,
+   124
+  ]
+ },
+ "rift:bloodrune": {
+  "tris": 712,
+  "meshes": 6,
+  "size": [
+   124,
+   188.6,
+   124
+  ]
+ },
+ "rift:mirrorblade": {
+  "tris": 1254,
+  "meshes": 13,
+  "size": [
+   124,
+   186,
+   124
+  ]
+ },
+ "rift:frostfletch": {
+  "tris": 1422,
+  "meshes": 12,
+  "size": [
+   124,
+   177.44,
+   124
+  ]
+ },
+ "rift:gunslinger": {
+  "tris": 1242,
+  "meshes": 12,
+  "size": [
+   124,
+   181.22,
+   124
+  ]
+ },
+ "rift:voidcaller": {
+  "tris": 712,
+  "meshes": 6,
+  "size": [
+   124,
+   198.23,
+   124
+  ]
+ },
+ "rift:chainwarden": {
+  "tris": 1242,
+  "meshes": 12,
+  "size": [
+   124,
+   222.8,
+   124
+  ]
+ },
+ "rift:dawnpriest": {
+  "tris": 1274,
+  "meshes": 13,
+  "size": [
+   124,
+   214.6,
+   124
+  ]
+ },
+ "rift:hexwarden": {
+  "tris": 1064,
+  "meshes": 9,
+  "size": [
+   124,
+   119.25,
+   124
+  ]
+ },
+ "rift:structure:tower": {
+  "tris": 176,
+  "meshes": 4,
+  "size": [
+   280,
+   508,
+   280
+  ]
+ },
+ "rift:structure:inhibitor": {
+  "tris": 20,
+  "meshes": 2,
+  "size": [
+   210,
+   245,
+   210
+  ]
+ },
+ "rift:structure:nexus": {
+  "tris": 152,
+  "meshes": 3,
+  "size": [
+   646.72,
+   430,
+   680
+  ]
+ },
+ "rift:minion:melee": {
+  "tris": 188,
+  "meshes": 3,
+  "size": [
+   38.72,
+   74.91,
+   34
+  ]
+ },
+ "rift:minion:caster": {
+  "tris": 118,
+  "meshes": 3,
+  "size": [
+   42.45,
+   71.91,
+   38
+  ]
+ },
+ "rift:minion:siege": {
+  "tris": 64,
+  "meshes": 3,
+  "size": [
+   48,
+   81.46,
+   78
+  ]
+ },
+ "rift:minion:cannon": {
+  "tris": 188,
+  "meshes": 3,
+  "size": [
+   38.72,
+   74.91,
+   34
+  ]
+ },
+ "rift:monster:dragon": {
+  "tris": 360,
+  "meshes": 6,
+  "size": [
+   347.24,
+   192.82,
+   366.7
+  ]
+ },
+ "rift:monster:baron": {
+  "tris": 360,
+  "meshes": 6,
+  "size": [
+   468.78,
+   306.61,
+   495.04
+  ]
+ },
+ "rift:monster:wolves": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "rift:monster:raptors": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "rift:monster:krugs": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "rift:monster:gromp": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "rift:monster:blue": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "rift:monster:red": {
+  "tris": 120,
+  "meshes": 6,
+  "size": [
+   74.86,
+   106.12,
+   81.55
+  ]
+ },
+ "robot:MEC01": {
+  "tris": 35738,
+  "meshes": 545,
+  "size": [
+   0.86,
+   1.83,
+   0.31
+  ]
+ },
+ "robot:Atlas": {
+  "tris": 115674,
+  "meshes": 283,
+  "size": [
+   0.92,
+   1.94,
+   0.55
+  ]
+ },
+ "jet": {
+  "tris": 145552,
+  "meshes": 344,
+  "size": [
+   10.76,
+   3.94,
+   19.26
+  ]
+ },
+ "pirate:ship": {
+  "tris": 1288,
+  "meshes": 14,
+  "size": [
+   3,
+   3.25,
+   1.6
+  ]
+ },
+ "rust:worker-robot": {
+  "tris": 3788,
+  "meshes": 67,
+  "size": [
+   2.46,
+   2.26,
+   1.84
+  ]
+ },
+ "rust:hostile-robot": {
+  "tris": 3940,
+  "meshes": 66,
+  "size": [
+   2.46,
+   2.26,
+   1.42
+  ]
+ },
+ "rust:StalkerBot": {
+  "tris": 2452,
+  "meshes": 42,
+  "size": [
+   2.32,
+   1.59,
+   2.03
+  ]
+ },
+ "rust:Shambler": {
+  "tris": 324,
+  "meshes": 27,
+  "size": [
+   0.56,
+   1.86,
+   0.29
+  ]
+ },
+ "rust:RunnerShambler": {
+  "tris": 324,
+  "meshes": 27,
+  "size": [
+   0.49,
+   1.97,
+   0.3
+  ]
+ },
+ "rust:SporeBoar": {
+  "tris": 2716,
+  "meshes": 30,
+  "size": [
+   1.21,
+   1.79,
+   3.01
+  ]
+ },
+ "rust:Boss": {
+  "tris": 9088,
+  "meshes": 128,
+  "size": [
+   7.14,
+   11.39,
+   3.75
+  ]
+ },
+ "rust:Buggy": {
+  "tris": 5876,
+  "meshes": 130,
+  "size": [
+   2.25,
+   2.05,
+   4.19
+  ]
+ },
+ "rust:Truck": {
+  "tris": 7600,
+  "meshes": 146,
+  "size": [
+   5.11,
+   3.32,
+   6.87
+  ]
+ },
+ "rust:Mech": {
+  "tris": 4900,
+  "meshes": 85,
+  "size": [
+   3.66,
+   5.06,
+   1.98
+  ]
+ },
+ "rust:figure:PLAYER": {
+  "tris": 432,
+  "meshes": 36,
+  "size": [
+   0.66,
+   1.95,
+   0.87
+  ]
+ },
+ "rust:figure:FARMER": {
+  "tris": 324,
+  "meshes": 27,
+  "size": [
+   0.59,
+   1.84,
+   0.3
+  ]
+ },
+ "rust:figure:SCRAPPER": {
+  "tris": 348,
+  "meshes": 29,
+  "size": [
+   0.6,
+   1.87,
+   0.5
+  ]
+ },
+ "rust:figure:GUARD": {
+  "tris": 408,
+  "meshes": 34,
+  "size": [
+   0.73,
+   2,
+   0.89
+  ]
+ },
+ "rust:figure:SHAMBLER": {
+  "tris": 324,
+  "meshes": 27,
+  "size": [
+   0.56,
+   1.86,
+   0.29
+  ]
+ },
+ "rust:rifle": {
+  "tris": 488,
+  "meshes": 8,
+  "size": [
+   0.13,
+   0.22,
+   1.19
+  ]
+ },
+ "rust:shotgun": {
+  "tris": 496,
+  "meshes": 8,
+  "size": [
+   0.12,
+   0.15,
+   0.94
+  ]
+ },
+ "mind:fabricator": {
+  "tris": 85830,
+  "meshes": 361,
+  "size": [
+   2.66,
+   2.38,
+   1.86
+  ]
+ },
+ "mind:robot": {
+  "tris": 7240,
+  "meshes": 34,
+  "size": [
+   0.58,
+   1.09,
+   0.31
+  ]
+ },
+ "mind:micro": {
+  "tris": 36076,
+  "meshes": 146,
+  "size": [
+   0.67,
+   1.01,
+   0.71
+  ]
+ },
+ "mind:portal": {
+  "tris": 11270,
+  "meshes": 43,
+  "size": [
+   3.89,
+   3.44,
+   0.42
+  ]
+ },
+ "origin:buildTruck": {
+  "tris": 1988,
+  "meshes": 42,
+  "size": [
+   7.05,
+   2.76,
+   2.7
+  ]
+ },
+ "origin:buildForklift": {
+  "tris": 820,
+  "meshes": 26,
+  "size": [
+   2.84,
+   2.21,
+   1.07
+  ]
+ },
+ "origin:buildPallet": {
+  "tris": 1188,
+  "meshes": 27,
+  "size": [
+   1.22,
+   0.12,
+   1.02
+  ]
+ },
+ "origin:buildArm": {
+  "tris": 1936,
+  "meshes": 19,
+  "size": [
+   1.02,
+   0.3,
+   0.42
+  ]
+ },
+ "origin:buildSaw": {
+  "tris": 2152,
+  "meshes": 59,
+  "size": [
+   3.65,
+   1.7,
+   1.54
+  ]
+ },
+ "syl:makeGabledBuilding": {
+  "tris": 42,
+  "meshes": 4,
+  "size": [
+   9.96,
+   7.46,
+   11
+  ]
+ },
+ "syl:makeQuonsetHut": {
+  "tris": 96,
+  "meshes": 5,
+  "size": [
+   14,
+   8,
+   14.6
+  ]
+ },
+ "syl:makeBlockTower": {
+  "tris": 184,
+  "meshes": 9,
+  "size": [
+   8.8,
+   28.83,
+   8.8
+  ]
+ },
+ "syl:makeStorageTank": {
+  "tris": 314,
+  "meshes": 5,
+  "size": [
+   6.8,
+   9.8,
+   6.8
+  ]
+ },
+ "syl:makeLatticeMast": {
+  "tris": 176,
+  "meshes": 8,
+  "size": [
+   12.92,
+   20.8,
+   14.75
+  ]
+ },
+ "syl:makeDish": {
+  "tris": 296,
+  "meshes": 3,
+  "size": [
+   6,
+   6.19,
+   3.92
+  ]
+ },
+ "syl:makeLandingPad": {
+  "tris": 496,
+  "meshes": 9,
+  "size": [
+   55,
+   1.59,
+   55
+  ]
+ },
+ "syl:makeContainer": {
+  "tris": 36,
+  "meshes": 3,
+  "size": [
+   4.2,
+   2.55,
+   2.2
+  ]
+ },
+ "syl:makeSolarArray": {
+  "tris": 32,
+  "meshes": 2,
+  "size": [
+   4.4,
+   2.18,
+   2.34
+  ]
+ },
+ "syl:makeCanopy": {
+  "tris": 192,
+  "meshes": 5,
+  "size": [
+   6,
+   4.6,
+   6
+  ]
+ },
+ "syl:makeBanner": {
+  "tris": 56,
+  "meshes": 2,
+  "size": [
+   2.06,
+   5.2,
+   0.28
+  ]
+ },
+ "syl:makeAstronaut": {
+  "tris": 2120,
+  "meshes": 15,
+  "size": [
+   0.8,
+   1.69,
+   0.55
+  ]
+ },
+ "syl:makeRock": {
+  "tris": 80,
+  "meshes": 1,
+  "size": [
+   5.25,
+   2.9,
+   4.3
+  ]
+ },
+ "syl:makeTree": {
+  "tris": 264,
+  "meshes": 4,
+  "size": [
+   4.21,
+   9.75,
+   4.71
+  ]
+ },
+ "syl:makePine": {
+  "tris": 87,
+  "meshes": 4,
+  "size": [
+   4.07,
+   7.33,
+   3.93
+  ]
+ },
+ "syl:makeIceSpire": {
+  "tris": 18,
+  "meshes": 1,
+  "size": [
+   2.57,
+   7.17,
+   2.76
+  ]
+ },
+ "syl:makeCrystalCluster": {
+  "tris": 112,
+  "meshes": 5,
+  "size": [
+   7.35,
+   4.64,
+   6.02
+  ]
+ },
+ "syl:makeVent": {
+  "tris": 107,
+  "meshes": 2,
+  "size": [
+   7.63,
+   5.52,
+   7.39
+  ]
+ }
+}

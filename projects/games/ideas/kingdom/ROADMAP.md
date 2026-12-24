@@ -186,3 +186,5 @@ The rows sum to 144–206 builds. Fable’s broader planning range is about 150�
 **Cut order if capacity falls.** First defer playable overseas land but retain scheduled voyages. Then defer detailed jungle and desert destinations, deeper research branches and finally shared court. Keep those in the full design. A cut changes the launch list explicitly and needs a recorded scope decision before it removes an exit test. Never cut reliable saving, the ability to follow a consequence, visible and captioned information, offline solo play or the finish of places retained.
 
 **Next production step.** Bring the four early choices to Jaron. In milestone 0, compare the two lighting layers on the existing hall and reload a single transfer in progress. Use those results to reset the art and usage budgets before committing to 1A.
+
+- Vex idea 12/23 (untested, from Jaron's 'Understanding Supabase' chat): clone the Kingdom at day 37 (a database branch), change only the taxes, run both 100 days, compare what happens. A what-if machine for the town.

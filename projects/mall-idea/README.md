@@ -144,3 +144,16 @@ Every game, world or episode we make that has assets gets a shop in the mall whe
 - Assets from every world go in, ours and the open-source ones we used, small and big.
 - Downloads: whatever is easiest for the user that the license allows. Shareable licenses = download straight from us; only
   the ones we can't share link out to the maker's page. ALWAYS credit the maker, even when the license doesn't require it.
+
+## Next (Jaron 12/22/2026 4:47 PM): carry things out of the mall into the worlds
+"Eventually I wanted to make it so if you are carrying something in the mall and walk to the other world. You will still have it.
+A chair, shapeshifter ride or scooter etc. since I noticed that didn't work for me." Today the three world doors only open the
+worlds' own pages; the worlds don't know what you're holding. Doable: everything is on one site, so the browser's own storage is
+shared; each world (Town Square, World 2, Ashgrove are separate builds) needs a small "you're carrying X" piece that loads the item's
+real file and lets you hold it, set it down, or ride it (Shift included). Not started; after the playtest rounds.
+Homepage: The Mall now sits in the middle of the worlds loop (site 936472d0), glass roof seen from above.
+
+## Standing direction (Jaron 12/22/2026 7:45 PM): finish it, then it only grows with new builds
+Keep working the mall until there's nothing left to add (playtest rounds until a fresh visitor finds nothing new; every asset from
+every world and game on the shelves with credits). After that the mall only changes when a new build makes assets that aren't in
+it yet. Every build's checklist now ends with "add the new assets to the mall" (projects/games/README.md).

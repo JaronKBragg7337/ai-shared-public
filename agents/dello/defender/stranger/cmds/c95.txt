@@ -1,0 +1,5 @@
+t see what happened in the jury
+w 2500
+s 233
+play 40 234- 3
+s 235

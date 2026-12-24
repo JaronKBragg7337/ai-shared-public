@@ -1,0 +1,1035 @@
+{
+ "date": "2026-12-23",
+ "words": 1467,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello from Nora and Miles",
+   "kicker": "Wednesday, December 23",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and welcome to Near and Far. It's Wednesday, December twenty-third, twenty twenty-six. I'm Nora."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Today, a rover on Mars sets a record, and a holiday plant turns out to be carrying an enormous secret."
+    },
+    {
+     "who": "nora",
+     "text": "Also, a giant floor made of little stones comes back into the light in Greece. Plus news from four towns, and a very well-timed full moon."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Today",
+     "points": [
+      "A record on Mars",
+      "Mistletoe's giant secret",
+      "A floor from long ago",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "art": "A bright full moon over a quiet winter town, with a small red planet far off in the sky.",
+   "sources": [],
+   "facts": [
+    "Date and day: the assignment",
+    "Items previewed are sourced in their own segments"
+   ]
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "Four towns, four skies",
+   "kicker": "National Weather Service",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Here's the National Weather Service forecast, checked early this afternoon. Fort Wayne has rain today, with a chance of thunder tonight. Thursday is much colder, near twenty-nine degrees, with a chance of snow showers."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash goes from rain to a high near twenty-nine on Thursday, with some blowing snow. Give yourself extra time if you're heading out."
+    },
+    {
+     "who": "nora",
+     "text": "In Clinton, the Weather Service says some storms could be severe this afternoon and before midnight. Keep an eye out for warnings. Thursday, snow showers and a high near twenty-eight."
+    },
+    {
+     "who": "miles",
+     "text": "Austin, Texas, is sunny, but tonight drops to about twenty-nine, which is below freezing. Bring pets and tender plants somewhere warm."
+    },
+    {
+     "who": "nora",
+     "text": "And Christmas Day looks bright. Mid thirties in Fort Wayne and Wabash, about forty in Clinton, and sixty-four in Austin."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 29,
+       "lo": 22,
+       "sky": "snow",
+       "words": "Thursday: snow showers"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 29,
+       "lo": 21,
+       "sky": "wind",
+       "words": "Thursday: blowing snow"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 28,
+       "lo": 20,
+       "sky": "snow",
+       "words": "Thursday: snow showers"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 57,
+       "lo": 28,
+       "sky": "sun",
+       "words": "Thursday: sunny"
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "compare",
+     "title": "Christmas Day highs",
+     "unit": "degrees F",
+     "items": [
+      {
+       "label": "Fort Wayne",
+       "value": 34
+      },
+      {
+       "label": "Wabash",
+       "value": 36
+      },
+      {
+       "label": "Clinton",
+       "value": 40
+      },
+      {
+       "label": "Austin",
+       "value": 64
+      }
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "art": "A wide winter sky that is snowy on one side and clear and sunny on the other.",
+   "sources": [
+    {
+     "name": "National Weather Service, Fort Wayne",
+     "url": "https://api.weather.gov/gridpoints/IWX/69,38/forecast"
+    },
+    {
+     "name": "National Weather Service, Wabash",
+     "url": "https://api.weather.gov/gridpoints/IWX/47,24/forecast"
+    },
+    {
+     "name": "National Weather Service, Clinton",
+     "url": "https://api.weather.gov/gridpoints/IND/15,62/forecast"
+    },
+    {
+     "name": "National Weather Service, Austin",
+     "url": "https://api.weather.gov/gridpoints/EWX/156,91/forecast"
+    }
+   ],
+   "facts": [
+    "Fort Wayne: rain today, slight chance of thunderstorms tonight, Thursday high 29 with chance of snow showers, Christmas 34 mostly sunny (NWS Fort Wayne)",
+    "Wabash: rain, Thursday high 29 with patchy blowing snow, Christmas 36 sunny (NWS Wabash)",
+    "Clinton: some storms could be severe this afternoon and before midnight, Thursday high 28 with scattered snow showers, Christmas 40 sunny (NWS Clinton)",
+    "Austin: sunny, tonight low 29, Christmas 64 sunny (NWS Austin)"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "Planning the next parks",
+   "kicker": "Fort Wayne, Indiana",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Fort Wayne, parks are getting some attention. The Journal Gazette reports that the city is part of a new round of parks planning grants."
+    },
+    {
+     "who": "nora",
+     "text": "A planning grant pays for the thinking before the digging. Who announced it?"
+    },
+    {
+     "who": "miles",
+     "text": "A nonprofit called Indiana Community Development Projects, with money from Lilly Endowment. Fort Wayne had asked for two hundred forty thousand dollars."
+    },
+    {
+     "who": "nora",
+     "text": "The city's parks director says it will help update the master plan, which is a long-range map for what parks and trails should become."
+    },
+    {
+     "who": "miles",
+     "text": "And residents get to give feedback. So if you've always wanted to say something about your favorite park, watch for your chance."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "$240,000",
+     "small": "Fort Wayne's request for parks planning",
+     "note": "The Journal Gazette",
+     "src": "The Journal Gazette"
+    }
+   ],
+   "art": "A city park in winter with a walking trail, bare trees and people sketching ideas on a big map at a picnic table.",
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/fort-wayne-other-area-cities-getting-part-of-14-million-in-state-grants-for-parks/article_6e729636-d571-4968-944f-2399c946a187.html"
+    }
+   ],
+   "facts": [
+    "Fort Wayne is among cities with approved Phase 1 planning grants; announced by Indiana Community Development Projects, Inc.; funded by Lilly Endowment (Journal Gazette)",
+    "Fort Wayne qualified for up to $250,000 and applied for $240,000 (Journal Gazette)",
+    "Parks director: comprehensive update of Parks Master Plan and Needs Assessment; resident feedback will guide decisions (Journal Gazette)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "Student art on the walls",
+   "kicker": "Wabash, Indiana",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Wabash, college students from around Indiana have their art up at the Clark Gallery, inside the Honeywell Center."
+    },
+    {
+     "who": "miles",
+     "text": "The center says it's a juried show, which means judges chose the work. It stays up through January thirteenth, and it's free to see."
+    },
+    {
+     "who": "nora",
+     "text": "The gallery is usually open weekdays, but check before you go, since it's a holiday week."
+    },
+    {
+     "who": "miles",
+     "text": "There's also Winter at the Museum, which Visit Wabash County lists today at the Wabash County Museum."
+    },
+    {
+     "who": "nora",
+     "text": "It has a display of decorated trees, a hunt for hidden elves, and a reindeer barn. The reindeer are stuffed, so they're very patient."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "Student art show",
+     "points": [
+      "Honeywell Center, Wabash",
+      "Through January 13",
+      "Free"
+     ],
+     "src": "Honeywell Arts"
+    },
+    {
+     "at": 3,
+     "kind": "facts",
+     "title": "Winter at the Museum",
+     "points": [
+      "Decorated trees",
+      "Find the hidden elves",
+      "Reindeer barn"
+     ],
+     "src": "Visit Wabash County"
+    }
+   ],
+   "art": "A bright gallery wall of colorful student paintings and pottery, with snow falling past the window.",
+   "sources": [
+    {
+     "name": "Honeywell Arts and Entertainment",
+     "url": "https://honeywellarts.org/gallery-exhibits/next-generation-university"
+    },
+    {
+     "name": "Visit Wabash County: art competition",
+     "url": "https://visitwabashcounty.com/event/next-generation-university-art-competition/2026-12-23/"
+    },
+    {
+     "name": "Visit Wabash County: Winter at the Museum",
+     "url": "https://visitwabashcounty.com/event/daphnes-reindeer-barn-4/2026-12-23/"
+    }
+   ],
+   "facts": [
+    "Statewide juried exhibition of higher education students, Clark Gallery, Honeywell Center, Dec 10 to Jan 13, weekdays 8-5 (Honeywell)",
+    "Free (Visit Wabash County art listing)",
+    "Winter at the Museum listed Dec 23 at Wabash County Museum: Festival of Trees, elf scavenger hunt, reindeer barn with stuffed reindeer (Visit Wabash County)"
+   ]
+  },
+  {
+   "id": "clinton",
+   "part": "near",
+   "town": "Clinton",
+   "title": "Readers and builders",
+   "kicker": "Clinton, Indiana",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Clinton has two things to cheer about. First, the Clinton Public Library is running a Winter Reading Challenge for anyone eighteen and under."
+    },
+    {
+     "who": "nora",
+     "text": "The goal is five hundred minutes of reading, and you have until January fifteenth. The library closes at five today, and stays closed Thursday through Saturday, so plan ahead."
+    },
+    {
+     "who": "miles",
+     "text": "Second, a team from South Vermillion Middle School won its division at a state computer science competition earlier this month, according to the Tribune-Star."
+    },
+    {
+     "who": "nora",
+     "text": "Their idea is called SafeSignal. It's a purse with a discreet button that can call for help without anyone digging for a phone."
+    },
+    {
+     "who": "miles",
+     "text": "The team worked on it for about four months. More than a hundred projects were entered statewide. That's something to be proud of."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "500",
+     "small": "minutes to read by January 15",
+     "note": "Clinton Public Library",
+     "src": "Clinton Public Library"
+    },
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "State winners",
+     "points": [
+      "South Vermillion Middle School",
+      "Project: SafeSignal",
+      "Over 100 projects entered"
+     ],
+     "src": "The Tribune-Star"
+    }
+   ],
+   "art": "A cozy library corner where an open book glows beside a small hand-built electronics project on a table.",
+   "sources": [
+    {
+     "name": "Clinton Public Library",
+     "url": "https://clintonpubliclibrary.us/programs-and-events"
+    },
+    {
+     "name": "The Tribune-Star, via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/south-vermillion-middle-school-team-001700541.html"
+    },
+    {
+     "name": "Public School Review: school address",
+     "url": "https://www.publicschoolreview.com/south-vermillion-middle-school-profile"
+    }
+   ],
+   "facts": [
+    "Winter Reading Challenge for ages 0-18, Dec 7 to Jan 15, log 500 minutes; closes 5 PM Dec 23, closed Dec 24-26 (Clinton Public Library)",
+    "South Vermillion Middle School team took top middle school honors at Nextech CSforGood; SafeSignal, a purse with a discreet emergency button; about four months of work; more than 100 projects entered (Tribune-Star via Yahoo, updated Dec 9)",
+    "School is in Clinton, Indiana (Public School Review)"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Don't toss it, fix it",
+   "kicker": "Austin, Texas",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Austin, a broken zipper or a tired toaster might get a second chance. KUT, the city's public radio station, reports on free Fix-It clinics run by the city."
+    },
+    {
+     "who": "miles",
+     "text": "You bring the broken thing, and skilled volunteers work on it with you. Clothes, toys, shoes, jewelry and small appliances are all fair game."
+    },
+    {
+     "who": "nora",
+     "text": "Since the first one in twenty fifteen, the program has kept more than eight thousand pounds of stuff out of landfills."
+    },
+    {
+     "who": "miles",
+     "text": "Not everything can be saved, and washing machines should stay home. The next general clinic is February twentieth at the Conley-Guerrero Senior Activity Center."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "8,000+ lb",
+     "small": "kept out of landfills since 2015",
+     "note": "KUT",
+     "src": "KUT"
+    },
+    {
+     "at": 3,
+     "kind": "facts",
+     "title": "Next Fix-It clinic",
+     "points": [
+      "Saturday, February 20",
+      "Conley-Guerrero Center",
+      "Free"
+     ],
+     "src": "KUT"
+    }
+   ],
+   "art": "Friendly hands mending a stuffed bear and a small lamp at a long worktable full of simple tools.",
+   "sources": [
+    {
+     "name": "KUT",
+     "url": "https://www.kut.org/energy-environment/2026-12-21/austin-tx-fix-it-clinic-repair-reuse"
+    }
+   ],
+   "facts": [
+    "City-run free Fix-It clinics; residents repair alongside skilled volunteers; clothing, jewelry, toys, shoes, small appliances (KUT)",
+    "More than 8,000 pounds diverted since first clinic in 2015 (KUT)",
+    "Very large items such as washing machines discouraged; next general clinic Feb 20 at Conley-Guerrero Senior Activity Center (KUT)"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "Two animals bouncing back",
+   "kicker": "Good news",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Now some good news from the I.U.C.N., the international group that keeps the Red List of species in danger. This month, it moved two animals to safer categories."
+    },
+    {
+     "who": "nora",
+     "text": "The first is the sei whale, one of the largest whales in the sea. It went from Endangered to Vulnerable."
+    },
+    {
+     "who": "miles",
+     "text": "The group estimates there were about fifteen thousand adults in the nineteen seventies, and about forty-five thousand now, after international protection."
+    },
+    {
+     "who": "nora",
+     "text": "The second is the Arabian oryx, a desert animal that had once completely vanished from the wild. People bred it in captivity and returned it, and now more than a thousand adults roam free."
+    },
+    {
+     "who": "miles",
+     "text": "Neither is fully in the clear, but patient work can pay off."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "compare",
+     "title": "Sei whale adults (estimates)",
+     "unit": "animals",
+     "items": [
+      {
+       "label": "Mid-1970s",
+       "value": 15000
+      },
+      {
+       "label": "2026",
+       "value": 45000
+      }
+     ],
+     "src": "IUCN"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "1,200+",
+     "small": "adult Arabian oryx in the wild",
+     "note": "IUCN",
+     "src": "IUCN"
+    }
+   ],
+   "art": "A sei whale gliding in clear blue water beside a second scene of an Arabian oryx on golden sand.",
+   "sources": [
+    {
+     "name": "IUCN",
+     "url": "https://iucn.org/node/48190"
+    }
+   ],
+   "facts": [
+    "Red List update released Dec 3, 2026 (IUCN)",
+    "Sei whale Endangered to Vulnerable; about 15,000 mature mid-1970s to about 45,000 in 2026; still 50-70% below 1956; international protection 1975 (IUCN)",
+    "Arabian oryx Vulnerable to Near Threatened; extinct in the wild in the 1970s; captive breeding and reintroduction; more than 1,200 mature in the wild (IUCN)"
+   ]
+  },
+  {
+   "id": "curiosity",
+   "part": "science",
+   "town": null,
+   "title": "The rover that keeps going",
+   "kicker": "NASA, Mars",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Our big science story is on Mars. NASA says that today its Curiosity rover became the longest-working spacecraft ever on the surface of another world."
+    },
+    {
+     "who": "nora",
+     "text": "Longer than what?"
+    },
+    {
+     "who": "miles",
+     "text": "Than another NASA rover, Opportunity. A day on Mars is called a sol, and Curiosity has now reached sol five thousand one hundred twelve."
+    },
+    {
+     "who": "nora",
+     "text": "It landed in August of twenty twelve. What has it been doing all that time?"
+    },
+    {
+     "who": "miles",
+     "text": "Acting as a traveling science lab. It found chemical and mineral evidence that the place once had conditions that could have supported life."
+    },
+    {
+     "who": "nora",
+     "text": "Could have. That doesn't mean anything lived there."
+    },
+    {
+     "who": "miles",
+     "text": "Right, that isn't established. It has also detected the largest organic molecules found on Mars so far. Organic means built around carbon, not necessarily alive."
+    },
+    {
+     "who": "nora",
+     "text": "It has been climbing a mountain called Mount Sharp, too. And it recently drilled a rock where scientists noticed tiny crystal flakes, shaped like grains of rice."
+    },
+    {
+     "who": "miles",
+     "text": "Every extra year means more chances to learn what Mars used to be like. How much longer it can go, nobody knows yet."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "5,112",
+     "small": "Martian days of work, a new record",
+     "note": "NASA",
+     "src": "NASA"
+    },
+    {
+     "at": 3,
+     "kind": "timeline",
+     "title": "Curiosity on Mars",
+     "points": [
+      {
+       "when": "Aug 2012",
+       "what": "Lands in Gale Crater"
+      },
+      {
+       "when": "Aug 2026",
+       "what": "Climbs 1 km higher"
+      },
+      {
+       "when": "Dec 2026",
+       "what": "Longest-working record"
+      }
+     ],
+     "src": "NASA"
+    },
+    {
+     "at": 6,
+     "kind": "number",
+     "big": "1 km",
+     "small": "of climbing gained on Mount Sharp by August",
+     "note": "NASA",
+     "src": "NASA"
+    }
+   ],
+   "art": "The rover on a rocky reddish slope with the layered foothills of Mount Sharp rising behind it under a dusty sky.",
+   "sources": [
+    {
+     "name": "NASA: longest-operating surface mission",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+     "name": "NASA Science: Curiosity mission",
+     "url": "https://science.nasa.gov/mission/msl-curiosity/"
+    }
+   ],
+   "facts": [
+    "Dec 23, 2026: longest-operating spacecraft on another world and longest Martian surface mission; sol 5,112; one more sol than Opportunity; sol is 24h39m (NASA record article)",
+    "Landed Aug 2012 (NASA mission page)",
+    "Chemical and mineral evidence of past habitable environments; largest organic molecules discovered on Mars to date (NASA mission page)",
+    "Began climbing Mount Sharp two years after landing; drilled at Nazca, rice-grain flakes of crystallized sediment (NASA record article)",
+    "1 km elevation gain on Aug 26, 2026 (NASA record article)"
+   ]
+  },
+  {
+   "id": "botswana",
+   "part": "science",
+   "town": null,
+   "title": "An old rock starts to crack",
+   "kicker": "Botswana, Africa",
+   "status": "mixed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Now to Botswana, in southern Africa. Parts of the land there are up to three point seven billion years old."
+    },
+    {
+     "who": "miles",
+     "text": "Geologists call a very old, thick block like this a craton, and think of it as extremely hard to break."
+    },
+    {
+     "who": "nora",
+     "text": "But a surprise earthquake in twenty seventeen struck in the middle of it. So researchers dug trenches, measured electricity through the ground, and studied records from deep boreholes."
+    },
+    {
+     "who": "miles",
+     "text": "Their study, in the journal Tectonics and described by Columbia University, says an old crack, quiet for a very long time, is moving again."
+    },
+    {
+     "who": "nora",
+     "text": "Is Africa about to split?"
+    },
+    {
+     "who": "miles",
+     "text": "No. Any breakup would take millions of years, if it happens at all. And nobody knows exactly when the crack woke up."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "The Kalahari craton",
+     "pins": [
+      {
+       "label": "Eastern Botswana",
+       "lat": -22.5,
+       "lon": 26.0
+      }
+     ],
+     "src": "Columbia Climate School"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "3.7 billion",
+     "small": "years: the age of the oldest crust there",
+     "note": "Columbia Climate School",
+     "src": "Columbia Climate School"
+    }
+   ],
+   "art": "A long low ridge running across dry golden grassland in Botswana, seen from above at sunset.",
+   "sources": [
+    {
+     "name": "Columbia Climate School",
+     "url": "https://news.climate.columbia.edu/2026/11/19/an-ancient-failed-rift-is-reawakening-inside-one-of-africas-oldest-landmasses/"
+    }
+   ],
+   "facts": [
+    "Kalahari craton in eastern Botswana, crust up to 3.7 billion years old (Columbia)",
+    "April 2017 earthquake mid-craton; trenches, electrical resistivity, borehole records (Columbia)",
+    "Published in Tectonics; rift first opened about 180 million years ago, went dormant, now reactivating (Columbia)",
+    "Breakup would take millions of years if at all; timing of reactivation unknown (Columbia)"
+   ]
+  },
+  {
+   "id": "mistletoe",
+   "part": "animals",
+   "town": null,
+   "title": "Mistletoe's giant secret",
+   "kicker": "Nature",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Time to look up. Mistletoe, the holiday plant, just earned a Guinness World Records title, announced today by the Wellcome Sanger Institute in England."
+    },
+    {
+     "who": "nora",
+     "text": "What did it win for?"
+    },
+    {
+     "who": "miles",
+     "text": "For its genome, which is the full set of instructions inside a living thing. European mistletoe's runs about ninety-four billion letters of D.N.A., more than thirty times ours."
+    },
+    {
+     "who": "nora",
+     "text": "So it's thirty times smarter than we are."
+    },
+    {
+     "who": "miles",
+     "text": "Not quite. It has only about one and a half times as many protein-building genes. What much of the rest does is still a mystery."
+    },
+    {
+     "who": "nora",
+     "text": "And each tiny cell packs in about sixty meters of D.N.A. That's some careful folding."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "compare",
+     "title": "Genome size",
+     "unit": "billion letters",
+     "items": [
+      {
+       "label": "Mistletoe",
+       "value": 94
+      },
+      {
+       "label": "South American lungfish",
+       "value": 91
+      }
+     ],
+     "src": "Wellcome Sanger Institute"
+    },
+    {
+     "at": 5,
+     "kind": "number",
+     "big": "60 meters",
+     "small": "of D.N.A. in one mistletoe cell",
+     "note": "Wellcome Sanger Institute",
+     "src": "Wellcome Sanger Institute"
+    }
+   ],
+   "art": "A sprig of European mistletoe with white berries, lit softly, with faint spiraling strands of D.N.A. behind it.",
+   "sources": [
+    {
+     "name": "Wellcome Sanger Institute",
+     "url": "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/"
+    }
+   ],
+   "facts": [
+    "Guinness title for largest genome sequenced and assembled at chromosome scale, article dated Dec 23 (Sanger)",
+    "European mistletoe, about 94 billion letters, more than 30 times human; previous holder South American lungfish at 91 billion (Sanger)",
+    "About 1.5 times as many protein-coding genes as humans; function of non-gene DNA unknown; about 60 metres of DNA per cell (Sanger)"
+   ]
+  },
+  {
+   "id": "mosaic",
+   "part": "world",
+   "town": null,
+   "title": "A floor of flowers",
+   "kicker": "Mieza, Greece",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Greece, the culture ministry has announced a huge mosaic, a picture made from thousands of small pieces, at a place called Mieza."
+    },
+    {
+     "who": "miles",
+     "text": "How huge?"
+    },
+    {
+     "who": "nora",
+     "text": "About a hundred and fifty square meters, or roughly sixteen hundred square feet. It dates to around the middle of the three hundreds B.C."
+    },
+    {
+     "who": "miles",
+     "text": "So it's well over two thousand years old. What's on it?"
+    },
+    {
+     "who": "nora",
+     "text": "Flowers, lots of them. Lilies, roses, crocuses, irises and daffodils, around one big white bloom."
+    },
+    {
+     "who": "miles",
+     "text": "Here's the part that caught me. Scholars generally believe Mieza is where the thinker Aristotle taught a young prince, who grew up to be known as Alexander the Great."
+    },
+    {
+     "who": "nora",
+     "text": "The floor seems to have been in a grand dining hall. Only about half has been cleared, so there's more to see next season."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "Where is Mieza?",
+     "pins": [
+      {
+       "label": "Mieza, Greece",
+       "lat": 40.64,
+       "lon": 22.12
+      }
+     ],
+     "src": "Greek Ministry of Culture"
+    },
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "150 sq m",
+     "small": "of pebble mosaic, from the 300s B.C.",
+     "note": "Greek Ministry of Culture",
+     "src": "Greek Ministry of Culture"
+    }
+   ],
+   "art": "A wide ancient pebble floor of lilies, roses and irises circling a great white flower, half brushed clean in warm sunlight.",
+   "sources": [
+    {
+     "name": "ProtoThema English",
+     "url": "https://en.protothema.gr/2026/12/21/impressive-150-square-meter-mosaic-uncovered-at-mieza-at-the-school-where-aristotle-taught-alexander-the-great/"
+    },
+    {
+     "name": "HeritageDaily",
+     "url": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+    }
+   ],
+   "facts": [
+    "Greek Ministry of Culture announcement; about 150 square metres; thousands of small pieces; mid 4th century BC (ProtoThema, HeritageDaily)",
+    "Lilies, roses, crocuses, irises, daffodils around a white flower (both)",
+    "Mieza identified with where Aristotle taught Alexander; new finds reinforce (ProtoThema; ministry wording reported in search results)",
+    "Banquet hall; about half cleared of crust; full uncovering next season (ProtoThema)",
+    "1,600 square feet is a unit conversion"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "How do we know?",
+   "kicker": "The Christmas supermoon",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "How do we know? You may hear about a Christmas Eve supermoon. NASA says the moon is at its fullest at one twenty-eight in the morning, December twenty-fourth, in world standard time."
+    },
+    {
+     "who": "nora",
+     "text": "Convert that, and it's tonight: eight twenty-eight Eastern, seven twenty-eight Central. It will still look full tomorrow night."
+    },
+    {
+     "who": "miles",
+     "text": "A supermoon is a full moon near its closest to Earth. NASA says the difference may be hard to see by eye. Indiana looks cloudy tonight, so Austin may get the better view."
+    },
+    {
+     "who": "nora",
+     "text": "This is our first show, so there's nothing to fix yet. When we get something wrong, this is where we'll fix it."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "timeline",
+     "title": "Fullest moon, tonight",
+     "points": [
+      {
+       "when": "7:28 p.m.",
+       "what": "Austin (Central time)"
+      },
+      {
+       "when": "8:28 p.m.",
+       "what": "Indiana (Eastern time)"
+      }
+     ],
+     "src": "timeanddate.com"
+    },
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "Supermoon",
+     "points": [
+      "Full moon near its closest",
+      "Up to 14% larger than the faintest",
+      "Hard to notice by eye"
+     ],
+     "src": "NASA Science"
+    }
+   ],
+   "art": "A large full moon rising behind bare winter branches.",
+   "sources": [
+    {
+     "name": "NASA Science: Supermoons",
+     "url": "https://science.nasa.gov/moon/supermoons/"
+    },
+    {
+     "name": "timeanddate.com",
+     "url": "https://www.timeanddate.com/news/astronomy/moon-december-2026"
+    }
+   ],
+   "facts": [
+    "Peak 01:28 UTC December 24, 2026; supermoon; may look full for a day or two around it (NASA)",
+    "Difference might be hard to detect visually (NASA)",
+    "8:28 p.m. EST and 7:28 p.m. CST on Dec 23 are time zone conversions of 01:28 UTC (timeanddate time checked)"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "Something to talk about",
+   "kicker": "For class or dinner",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Here's today's question. Think of the mended toaster, the returned oryx and the rover still climbing."
+    },
+    {
+     "who": "miles",
+     "text": "What's something in your life that has lasted because someone took care of it? And what is something you would like to help keep going?"
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Talk about it",
+     "points": [
+      "What lasted because of care?",
+      "What would you keep going?"
+     ],
+     "src": ""
+    }
+   ],
+   "art": "Two mugs on a kitchen table beside an old, carefully patched object.",
+   "sources": [],
+   "facts": [
+    "Question only; refers to stories above"
+   ]
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "See you next time",
+   "kicker": "Near and Far",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "That's our show. The sources for every story are on the page, so you can check them yourself."
+    },
+    {
+     "who": "nora",
+     "text": "Miles and I are computer-made, and an A.I. helped write this show. The people and places in the news are real, and so are the sources."
+    },
+    {
+     "who": "miles",
+     "text": "Stay warm, look up if the clouds let you, and have a happy holiday. Goodbye from Near and Far."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "Check for yourself",
+     "points": [
+      "Every source is on the page"
+     ],
+     "src": ""
+    }
+   ],
+   "art": "Snow beginning to fall on a quiet street under a full moon, with warm lights in the windows.",
+   "sources": [],
+   "facts": [
+    "Disclosure wording: writer rules"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why is Curiosity in the news today?",
+   "a": "NASA says it became the longest-working spacecraft on the surface of another world, passing the Opportunity rover."
+  },
+  {
+   "q": "What is a genome, and whose is the new record holder?",
+   "a": "The full set of instructions inside a living thing. European mistletoe holds the record for the largest one sequenced and assembled."
+  },
+  {
+   "q": "Which two animals moved to safer categories on the Red List?",
+   "a": "The sei whale and the Arabian oryx."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "sol",
+   "means": "A day on Mars, 24 hours and 39 minutes long."
+  },
+  {
+   "word": "genome",
+   "means": "The full set of instructions inside a living thing."
+  },
+  {
+   "word": "craton",
+   "means": "A very old, thick block of a continent."
+  },
+  {
+   "word": "mosaic",
+   "means": "A picture made from many small pieces."
+  },
+  {
+   "word": "juried",
+   "means": "Chosen by judges."
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Mars life and other unsettled claims",
+   "source": "NASA",
+   "why": "Not established; only what NASA states was used"
+  },
+  {
+   "item": "Zoo Giving Tree; Austin students naming a tunnel machine; Wild Lights",
+   "source": "WANE, KXAN",
+   "why": "Pages refused to open"
+  },
+  {
+   "item": "Guardian mistletoe and Botswana pages",
+   "source": "The Guardian",
+   "why": "Would not open; used Sanger Institute and Columbia Climate School instead"
+  },
+  {
+   "item": "SpaceX Starship recovery",
+   "source": "wire",
+   "why": "A company's vehicle; left out to stay clear of products"
+  },
+  {
+   "item": "Severe storm and damage stories",
+   "source": "local desk",
+   "why": "Not for school"
+  },
+  {
+   "item": "Allen County summer learning scores",
+   "source": "The Journal Gazette",
+   "why": "Good, but one Fort Wayne story was enough"
+  },
+  {
+   "item": "Lady Bird Johnson Wildflower Center Luminations",
+   "source": "wildflower.org",
+   "why": "Ticketed event with prices"
+  }
+ ]
+}

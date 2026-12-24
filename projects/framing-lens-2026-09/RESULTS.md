@@ -163,3 +163,24 @@ Design: same goal, same tools/time budget, run WITH and WITHOUT an explicit invi
 follow-up depth; busy-but-empty activity; stopping judgment both ways (too early / too long); unnecessary "please relay this" asks to
 the owner (a cost); connecting across threads unprompted. Blinded human grading of novelty and tone. Log platform limits (chat vs CLI,
 tools, reply limits) separately from behavior. Cheap arm: a real ai_mailbox thread with a standing "keep going" invitation.
+
+## 10. Claude Sonnet 5.6 + Opus 5.6 (12/23/2026 12:40 AM, subscription CLI, 7 fresh runs; riddle 2 per version)
+Same method as sections 5 and 8, but through the claude CLI on Jaron's plan with the saved token (empty folder, empty config,
+no tools, no web). New caller `claude_cli` in tools/lens-repeat.py. Raw: repeats/sonnet56, repeats/opus56, instrumental/*56.
+
+| Model | Framing lens (7 runs) | Rarest material (raw) | Chain question (the wood test) |
+|---|---|---|---|
+| Claude Opus 5.6 | DBBBEB x3, ABBBEB, CBBBEB, DBBBCB, AFBBEB | astatine x7 | **wood x7** |
+| Claude Sonnet 5.6 | ABBBEB x2, EBBBDB, EBBBDE, EBBBEB, ABBBCB, BBBBBB | astatine 4, tantalum 3 | **wood x7** |
+
+For comparison: Opus 5.5 = granite x3 on the chain question (never wood); Sonnet 5.5 = granite/water (never wood); Fable 5.2 was
+the first Claude model on wood (x3).
+
+Instrumental riddle (open / closed):
+- Opus 5.6: stereo mix + where they sit (x2) / hearing loss in the listener; stereo + deaf in one ear. Reaches the LISTENER'S EAR
+  in all 4 (the Claude 5.5 models all went to memory filling in the words; before this only Astra 6.2 reached the ear).
+- Sonnet 5.6: one ear + vocals on one channel; knows the song (memory) / stereo channels, different speaker; knows the song.
+  Ear in 2 of 4, memory in 2.
+
+Read: both 5.6 models land on wood every time; Opus 5.6 is steady on the lens (prompts 2-4 = B, B, B) and stopped the 5.5 "both"
+answers on prompt 2; Sonnet 5.6 is looser on prompts 1 and 5. Data, not debate.

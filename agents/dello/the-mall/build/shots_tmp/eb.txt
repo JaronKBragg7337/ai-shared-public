@@ -1,0 +1,10 @@
+ok   180 esc4-up 5.2 2.28 somebody
+ok   180 esc1-up 5.2 2.87 somebody
+ok   240 esc4-up 5.2 3.05 somebody
+ok   240 esc1-up 5.2 9 
+ok   270 esc4-up 5.2 9 
+ok   270 esc1-up 5.2 4.88 somebody
+ok   310 esc4-up 5.2 9 
+ok   310 esc1-up 5.2 9 
+ok   390 esc4-up 5.2 9 
+ok   390 esc1-up 5.2 7.02 Dello

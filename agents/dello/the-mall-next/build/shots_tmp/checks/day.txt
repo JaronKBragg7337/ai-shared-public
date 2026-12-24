@@ -1,0 +1,11 @@
+hour 13.337910277777778
+fair -82.1 28.8 The Back Lot
+wheel -106.8 18.9 The Back Lot
+castle -51.0 16.7 The Warehouse
+inside -38.4 12.4 The Warehouse
+streets -52.3 16.9 The Warehouse
+motors -78.7 25.7 The Warehouse
+street 6.9 40.<address>
+across 6.0 52.<address>
+hedges -20.0 40.<address>
+exit 0

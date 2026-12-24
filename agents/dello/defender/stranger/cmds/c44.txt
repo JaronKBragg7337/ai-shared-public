@@ -1,0 +1,10 @@
+drag 195 650 0 -450 500
+w 500
+s 121
+see
+t Gloria Reed
+w 400
+t Luis Montero
+w 400
+s 122
+see

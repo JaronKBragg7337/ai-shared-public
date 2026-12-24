@@ -1,0 +1,6 @@
+import {createRequire} from 'module';import fs from 'fs';const rq=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{webkit}=rq('playwright-core');const O='C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/g_';
+const b=await webkit.launch(),c=await b.newContext({viewport:{width:390,height:664},deviceScaleFactor:2,isMobile:true,hasTouch:true}),p=await c.newPage();p.on('pageerror',e=>console.log('!',String(e).slice(0,200)));
+await p.goto('http://127.0.0.1:8788/mall/home/');await p.waitForFunction(()=>window.__mall?.all);await p.evaluate(()=>document.querySelector('#title button')?.click());await p.waitForTimeout(3000);
+const L=(process.argv[2]||'open,kingdom,holiday,surfaces,arcade,garden').split(',');let n=0;
+for(const id of L)for(const[f,a]of[[.4,0],[3.2,0],[4.2,2.2]]){await p.evaluate(([id,f,a])=>{const M=__mall,s=M.info.spots[id],h=s[3]*Math.PI/180;const[x,y]=M.place.free(s[0]+Math.cos(h)*f,s[1]+Math.sin(h)*f,s[2]);M.put(x,y,s[2],h+a);M.me.pitch=-.04;},[id,f,a]);await p.waitForTimeout(2300);console.log(id,f,JSON.stringify(await p.evaluate(()=>[...document.querySelectorAll('#act button')].map(q=>q.textContent))));await p.screenshot({path:O+String(n++).padStart(2,'0')+'.png'});}
+await b.close();

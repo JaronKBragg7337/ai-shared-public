@@ -1,0 +1,4 @@
+t ask the judge to end
+w 800
+play 45 215- 3
+s 216

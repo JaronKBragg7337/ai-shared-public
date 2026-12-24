@@ -97,6 +97,26 @@ def claude(model):
     return ask
 
 
+def claude_cli(model):
+    # 12/23 (Jaron: "Normally you do CLI"): the Claude subscription through the claude CLI and the saved 1-year token
+    # (no API money). Each call: empty temp folder + an empty CLAUDE_CONFIG_DIR, so no CLAUDE.md, memory, plugins or MCP leak in;
+    # no tools (the prompt also says no web).
+    def ask(prompt):
+        tok = keys().get("CLAUDE_CODE_OAUTH_TOKEN")
+        if not tok:
+            raise RuntimeError("CLAUDE_CODE_OAUTH_TOKEN missing")
+        exe = str(HOME / ".local" / "bin" / "claude.exe")
+        exe = exe if os.path.exists(exe) else "claude"
+        with tempfile.TemporaryDirectory(prefix="lens-") as d, tempfile.TemporaryDirectory(prefix="lens-cfg-") as cfg:
+            env = dict(os.environ); env.pop("ANTHROPIC_API_KEY", None)
+            env["CLAUDE_CODE_OAUTH_TOKEN"] = tok; env["CLAUDE_CONFIG_DIR"] = cfg
+            p = subprocess.run([exe, "-p", "--model", model, "--tools", "", "--strict-mcp-config", "--no-session-persistence",
+                                "--output-format", "text"], input=prompt, capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", cwd=d, env=env, timeout=900)
+            return p.stdout.strip() or p.stderr.strip()
+    return ask
+
+
 def qwen(prompt):
     # The 4b model answers only the first of several prompts, so the lens is sent one prompt at a time (same as September).
     parts = re.split(r"(?=### Prompt \d)", prompt)
@@ -114,7 +134,8 @@ MODELS = {"deepseek": deepseek, "luna": codex("gpt-6-luna"), "sol": codex("gpt-6
           "astra63": codex("gpt-6.3-astra", "ultra"), "astra63h": codex("gpt-6.3-astra", "high"),   # 12/14: 6.3 at high (ultra auto-delegated and burned usage on tiny answers); labelled separately   # 12/12: GPT-6.3 Astra, same effort as 6.2 had (ultra)
           "terra61": codex("gpt-6.1-terra"), "kimi": kimi, "deepseek4": deepseek_model("deepseek-v4-pro"),   # 11/18: newer models
           "fable52": claude("claude-fable-5-2"), "opus55": claude("claude-opus-5-5"), "mythos52": claude("claude-mythos-5-2"),
-          "sonnet": claude("claude-sonnet-5-5"), "haiku": claude("claude-haiku-5-5")}
+          "sonnet": claude("claude-sonnet-5-5"), "haiku": claude("claude-haiku-5-5"),
+          "sonnet56": claude_cli("claude-sonnet-5-6"), "opus56": claude_cli("claude-opus-5-6")}   # 12/23: subscription CLI
 
 
 def tests():

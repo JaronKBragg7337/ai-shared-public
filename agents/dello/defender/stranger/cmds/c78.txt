@@ -1,0 +1,12 @@
+t pick up the jacket
+w 1200
+s 188
+see
+drag 195 400 140 0 500
+w 500
+s 189
+see
+drag 195 400 140 0 500
+w 500
+s 190
+see

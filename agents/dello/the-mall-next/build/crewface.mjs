@@ -1,0 +1,5 @@
+import {createRequire} from 'module';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{chromium}=require('playwright-core');
+const b=await chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:390,height:600},deviceScaleFactor:2});await p.goto('http://127.0.0.1:8788/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.body.classList.contains('ready')&&window.__mall.all_,{timeout:90000});await p.click('[data-door]');await p.addStyleTag({content:'header,footer,#hint,#place,#act,#tag{display:none!important}'});await p.waitForTimeout(1500);
+const L=['cashier','cleaner','cook','gardener','guard','info','keeper_shift','keeper_triangle','mechanic','seller'];await p.evaluate(()=>{const M=__mall;M.NOPERF=1;M.extraPeople=(t,dt)=>{if(M.xb)M.person('xb',M.xb,{x:3.2,y:19.5,z:0,h:0.15,c:'stand',i:0},t,dt);};});
+for(const n of L){await p.evaluate(n=>{const M=__mall;M.xb='crew_'+n;M.put(5.2,19.5,0,0);M.shot=[4.35,19.62,1.6,3.2,19.5,1.42];},n);await p.waitForTimeout(1300);await p.screenshot({path:'build/shots_tmp/cw_'+n+'.png'});}
+await b.close();

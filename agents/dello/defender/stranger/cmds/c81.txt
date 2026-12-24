@@ -1,0 +1,10 @@
+t your eyes
+w 800
+t ask ines
+w 1000
+see
+go 2 330 745 900
+hold 90 650 60 0 500
+w 500
+s 196
+see

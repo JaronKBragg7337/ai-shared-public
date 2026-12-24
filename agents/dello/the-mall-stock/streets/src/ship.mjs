@@ -1,0 +1,3 @@
+import fs from 'fs';const D='C:/Users/lilli/AI-Shared/agents/dello/the-mall-stock/streets/src/raw/',W='C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/worldbuilding-lab/assets/spaceship/';
+const f=(mode)=>`const s=await use('${W}ship.js'),m=await use('${W}materials.js');const h=s.buildHeroShip(m.buildShipMaterials());h.setDisplayMode('${mode}');${mode==='cutaway'?"h.exterior.root.visible=true;h.secondary.root.visible=true;h.details.root.visible=true;":"h.crewFigure.visible=false;"}const kill=[];h.root.traverse(o=>{if(!o.visible||/APERTURE-MASK/.test(o.name))kill.push(o);});for(const o of kill)o.parent&&o.parent.remove(o);return h.root`;
+fs.writeFileSync(D+'../ship.json',JSON.stringify({[D+'ship-out.glb']:f('exterior'),[D+'ship-cut.glb']:f('cutaway')}));

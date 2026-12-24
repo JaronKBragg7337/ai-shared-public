@@ -1,0 +1,6 @@
+t ask ines
+w 1200
+see
+go 1 300 745 900
+s 181
+see

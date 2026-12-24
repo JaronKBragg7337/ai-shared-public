@@ -1,0 +1,5 @@
+// looks at the picture wall in the passage. node build/wall.mjs [address]
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');const H=process.argv[2]||'http://127.0.0.1:8789';const b=await PW.chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--headless=new']}),p=await b.newPage({viewport:{width:900,height:700}});p.on('pageerror',e=>console.log('PAGE',e.message));
+await p.goto(H+'/mall/castle/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__mall?.all,null,{timeout:120000});await p.evaluate(()=>document.querySelector('#title button')?.click());await p.waitForTimeout(3000);
+const Y=(x,y)=>{const a=72*Math.PI/180;return[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)];},A=72*Math.PI/180;let n=0;
+for(const[x,y,h,pi]of[[0,27,A+Math.PI/2,0],[1.5,31,A+Math.PI,0],[-1.5,31,A,0],[-1.5,36,A,0]]){await p.evaluate(([x,y,h,pi])=>{const M=__mall;M.put(x,y,0,h);M.me.pitch=pi;},[...Y(x,y),h,pi]);await p.waitForTimeout(3500);await p.screenshot({path:`build/shots_tmp/wall_${n++}.png`});}await b.close();

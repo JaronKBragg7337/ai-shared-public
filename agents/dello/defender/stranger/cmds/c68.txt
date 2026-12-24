@@ -1,0 +1,8 @@
+t Object
+w 500
+t leading
+w 800
+s 166
+adv 9 167- 900
+see
+s 168

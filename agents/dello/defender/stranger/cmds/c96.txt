@@ -1,0 +1,7 @@
+t open the sealed envelope
+w 2000
+s 236
+play 45 237- 3
+w 500
+s 238
+see

@@ -1,0 +1,4 @@
+w 1500
+go 7 <phone>
+s 155
+quit

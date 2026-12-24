@@ -95,3 +95,12 @@ Every build carries its makers wherever it ends up (our site, Netlify, a store, 
 - The end/results screen or pause menu links home: heartbeatobservatory.com.
 - Store/listing text and every promo clip name Heartbeat Observatory and link home.
 A build without these is not done. It must not cover controls on a phone.
+
+## After every big build: the object-by-object pass (Jaron 12/22, P-0236)
+The one-shot run gets the world standing. Then look at EACH thing up close at phone size, from where a player stands
+(railings, steps, signs, shelves, people): flat, floating, gaps, clipping, blurry or plain gets fixed to look real. Tests that
+check "can you use it" are not enough; also check "what do you see while using it" (the mall escalators shipped as a flat slab).
+**And when one asset gets better (P-0237):** check every other world that uses it and decide, world by world, whether the
+improvement belongs there too. Each asset should list the worlds it lives in (the mall's item pages are the natural home for that list).
+**Every build ends by stocking the mall (Jaron 12/22):** when a build makes assets that aren't in The Mall yet, add them to its
+shelves (credits, license rules, "lives in" list). The mall is the master shelf of everything we've made.

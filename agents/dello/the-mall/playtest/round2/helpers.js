@@ -1,0 +1,10 @@
+globalThis.walk=async(s=1,dir=0,power=70)=>{const a=dir*Math.PI/180;return drag(85,640,85+Math.sin(a)*power,640-Math.cos(a)*power,150,s*1000)};
+globalThis.look=async(dx,dy=0,ms=400)=>{const x0=dx<0?370:230,y0=dy<0?600:380;return drag(x0,y0,x0+dx,y0+dy,ms,0)};
+globalThis.btns=async()=>(await text()).split('\n').filter(l=>!/#home|#more|#mapbtn|#bagbtn/.test(l)).join('\n');
+globalThis.S=async(n)=>{await sleep(250);await shot(n);return await btns()};
+globalThis.press=async(re,i=0)=>{const l=(await text()).split('\n').filter(l=>re.test(l.replace(/^\S+ \[.*?\] /,'')));if(!l.length)return 'no '+re;const m=l[Math.min(i,l.length-1)].match(/\[(-?\d+),(-?\d+)/);await tap(+m[1],+m[2]);return 'pressed '+l[0]};
+globalThis.openMap=async()=>{const l=(await text()).split('\n').find(l=>/#mapbtn/.test(l));const m=l.match(/\[(\d+),(\d+)/);await tap(+m[1],+m[2]);await sleep(900)};
+globalThis.openBag=async()=>{const l=(await text()).split('\n').find(l=>/#bagbtn/.test(l));const m=l.match(/\[(\d+),(\d+)/);await tap(+m[1],+m[2]);await sleep(900)};
+globalThis.go=async(name)=>{await openMap(); await page.evaluate(n=>{const e=[...document.querySelectorAll('b')].find(e=>e.textContent.trim()===n);e&&e.scrollIntoView({block:'center'})},name);await sleep(400);return await press(new RegExp('^'+name.replace(/[.&']/g,'.')))};
+globalThis.door=async(re)=>{await tap(332,804); await sleep(900); const r=await press(re); await sleep(900); await press(/^Shoot/); await sleep(2200);return r};
+await sleep(3000); say(page.url()); await shot('222a'); say((await text()).slice(0,800));

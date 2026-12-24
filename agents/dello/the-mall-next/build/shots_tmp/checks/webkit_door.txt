@@ -1,0 +1,10 @@
+ok   the doorway shows shelves, cars and people too 
+FAIL walks through the Triangle into a shop /mall/
+FAIL   standing in it 0.0,20.6,0.0,-1.6
+ok   and back out through it /mall/
+FAIL works for upstairs shops /mall/
+FAIL world door: town /mall/
+FAIL door ran to the end Error: page.evaluate: ReferenceError: Can't find variable: __mall
+! WebGL: context lost.
+door 5 FAILED 1 errors
+exit 0

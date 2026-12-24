@@ -1,0 +1,1633 @@
+[
+ {
+  "id": "seed-home-model",
+  "field": "maker, source, note",
+  "now": {
+   "maker": "Open Building Institute",
+   "link to the maker": null,
+   "note": "Seed Home design by the Open Building Institute, CC BY-SA 4.0. Changed by us: remodeled small, some details simplified. Share it under the same license.",
+   "note shown to visitors": false
+  },
+  "should_be": {
+   "maker": "Open Building Institute (design: Catarina Mota); this small model rebuilt and simplified by Heartbeat Observatory",
+   "source": "https://www.openbuildinginstitute.org/portfolio/seed-home-300-sf/",
+   "notice (must be shown on the card and the look page)": "Seed Home by the Open Building Institute, design by Catarina Mota, CC BY-SA 4.0. Remodeled small by Heartbeat Observatory, some details simplified. If you share it or a changed copy, use the same license.",
+   "inside get/seed-home-model.glb": "the same line in asset.copyright"
+  },
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/The-Free-Online-Neighborhood-/references/blueprints/open-building-institute/PROVENANCE.md",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/look/seed-home-model/index.html",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "must fix before live",
+  "problem": "seed-home",
+  "basis": "verified"
+ },
+ {
+  "id": "_credits-page",
+  "field": "credits",
+  "now": "Open Building Institute is not named anywhere on the credits sheet",
+  "should_be": "Add: \"Seed Home: <a href=https://www.openbuildinginstitute.org/portfolio/seed-home-300-sf/>Open Building Institute</a>, design by Catarina Mota, CC BY-SA 4.0 (link https://creativecommons.org/licenses/by-sa/4.0/). We rebuilt it small and simplified some details.\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/credits.html",
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/The-Free-Online-Neighborhood-/README.md line 44"
+  ],
+  "severity": "must fix before live",
+  "problem": "seed-home",
+  "basis": "verified"
+ },
+ {
+  "id": "space-jupiter-globe",
+  "field": "source",
+  "now": {
+   "source": "games/the-cosmos/assets/callisto/jupiter-1k.jpg",
+   "link to the maker on its card and page": null
+  },
+  "should_be": {
+   "source": "https://www.solarsystemscope.com/textures/",
+   "notice (shown on the card and the look page)": "Jupiter map by Solar System Scope, CC BY 4.0, made smaller. Globe and stand by Heartbeat Observatory (CC0).",
+   "inside get/space-jupiter-globe.glb and .usdz": "the same line (GLB: asset.copyright)"
+  },
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/credits.json entry 8",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/look/space-jupiter-globe/index.html",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/credits.html (the link is only there)"
+  ],
+  "severity": "must fix before live",
+  "problem": "jupiter",
+  "basis": "verified"
+ },
+ {
+  "id": "_world-picture:real-city",
+  "field": "credits",
+  "now": "The picture wall in the warehouse shows Real City, which is drawn from OpenStreetMap data. Nothing in The Mall says so.",
+  "should_be": "Add to the credits sheet: \"Map in the Real City picture: © OpenStreetMap contributors\" linking https://www.openstreetmap.org/copyright. Best also on the Real City card in the gallery.",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/realcity/README.md line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/worlds.json (id real-city)",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/worlds.webp",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/racks.js lines 9-13",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/credits.html"
+  ],
+  "severity": "must fix before live",
+  "problem": "openstreetmap",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-astronaut",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-astronaut-blue",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-civil-transport",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-outpost",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-container",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-canopy",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-dish",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-banner",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-crystals",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-ice-spire",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-steam-vent",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-tree",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-pine",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "syl-rock",
+  "field": "note",
+  "now": {
+   "note": null,
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K. Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-market-stall",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-water-works",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-timber-yard",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-stone-depot",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-generator",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-farm-stand",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-cargo-cart",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-street-lamp",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "current-bench",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 The Current contributors, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 The Current contributors. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "world-printer-model",
+  "field": "note",
+  "now": {
+   "note": "Keep this line with it: Copyright (c) 2026 Jaron K Bragg, MIT license.",
+   "shown to visitors": false,
+   "in the file": false
+  },
+  "should_be": "Copyright (c) 2026 Jaron K Bragg. MIT License. Show it on the card and page, and put it in the GLB asset.copyright. (Or the owner makes his own piece CC0, then change license and license_url.)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/World-Printer-Lab-For-3D-Worlds/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/pages.mjs line 72",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/js/stock.js line 71"
+  ],
+  "severity": "should fix",
+  "problem": "mit-notice",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-king",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-chancellor",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-marshal",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-royal-clerk",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-miller",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-goodwife",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "kingdom-labourer",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community base, dressed and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/CREDITS.md",
+   "the-mall-stock/castle/stock/castle.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-crew-kneel",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-crew-fuel",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-crew-walk",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-crew-crossed",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-marshal-stand",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-marshal-kneel",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-spectator-rail",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "lastlight-spectator",
+  "field": "maker",
+  "now": "Heartbeat Observatory",
+  "should_be": "MakeHuman community (bodies and clothes), painted and posed by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/CREDITS.md",
+   "the-mall-stock/motors/stock/motors.json"
+  ],
+  "severity": "should fix",
+  "problem": "makehuman-people",
+  "basis": "verified"
+ },
+ {
+  "id": "_credits-page",
+  "field": "Poly Haven artists",
+  "now": "12 artists named; nine others whose work is on our shelves are missing",
+  "should_be": "Add: PierreB3D, Jenelle van Heerden, Sergej Majboroda, Amal Kumar, Rahul Chaudhary, Josh Dean, Benny Weimer, MP, Rico Cilliers",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json",
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json",
+   "C:/Users/lilli/Projects/heartbeat-observatory/render/catalog.json"
+  ],
+  "severity": "should fix",
+  "problem": "polyhaven-artists",
+  "basis": "verified"
+ },
+ {
+  "id": "_credits-page",
+  "field": "Made with",
+  "now": "Names Blender and three.js without a license. fflate (inside the USDZ exporter) and Draco (Google) are not named.",
+  "should_be": "\"three.js and its loaders and USDZ exporter (MIT), fflate by Arjun Barrett (MIT, https://github.com/101arrowz/fflate), Draco by Google (Apache 2.0, https://github.com/google/draco), Blender.\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/vendor/three/jsm/libs/fflate.module.js lines 1-6",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/vendor/draco/LICENSE",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/vendor/three/build/three.module.min.js lines 1-5"
+  ],
+  "severity": "should fix",
+  "problem": "libraries",
+  "basis": "verified"
+ },
+ {
+  "id": "_vendor:three",
+  "field": "license file",
+  "now": "vendor/three has no LICENSE file (vendor/draco has one)",
+  "should_be": "Add vendor/three/LICENSE with the three.js MIT text and the fflate MIT text",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/vendor/three/"
+  ],
+  "severity": "should fix",
+  "problem": "libraries",
+  "basis": "verified"
+ },
+ {
+  "id": "_fonts:barlow",
+  "field": "license file",
+  "now": "fonts/ holds barlow.woff2 and barlow-condensed.woff2 only",
+  "should_be": "Add fonts/OFL.txt (SIL Open Font License 1.1 with the Barlow copyright line); the license asks that it travels with the font files",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/fonts/"
+  ],
+  "severity": "should fix",
+  "problem": "font",
+  "basis": "verified that the file is missing; the rule is from general knowledge of the OFL"
+ },
+ {
+  "id": "_credits-page",
+  "field": "last line",
+  "now": "\"Everything we made for The Mall is CC0.\"",
+  "should_be": "\"Most of what we made for The Mall is CC0. 24 pieces are MIT and 14 are look only. Each item's page names its own license.\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/build/credits.html"
+  ],
+  "severity": "should fix",
+  "problem": "wording",
+  "basis": "verified"
+ },
+ {
+  "id": "_credits-page",
+  "field": "Town Square surfaces",
+  "now": "ambientCG is not named, but the Town Square door and gallery pictures show Town Square, whose surfaces are ambientCG (CC0)",
+  "should_be": "Add: \"Surfaces in the Town Square pictures: ambientCG, CC0\" (https://ambientcg.com)",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/assets/README.md lines 41-69",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/doors/town.webp"
+  ],
+  "severity": "should fix",
+  "problem": "ambientcg",
+  "basis": "license and source verified; that the pictures show those surfaces is inferred"
+ },
+ {
+  "id": "rustfall-*",
+  "field": "source project license",
+  "now": "30 things say CC0. The rustfall project has no LICENSE file and its README has no license line. The shelf pieces themselves are fine: our shapes, none of the game's picture sheets.",
+  "should_be": "Add licenses/LICENSE-OURS.md to the rustfall project as LICENSE.md, with a line that the picture sheets are NOT covered (their maker is unknown)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-stock/motors/build/m_rust.py lines 1-5"
+  ],
+  "severity": "should fix",
+  "problem": "source-license",
+  "basis": "verified",
+  "ids": [
+   "rustfall-mech",
+   "rustfall-truck",
+   "rustfall-buggy",
+   "rustfall-worker-robot",
+   "rustfall-hostile-robot",
+   "rustfall-stalker-bot",
+   "rustfall-spore-boar",
+   "rustfall-turret",
+   "rustfall-spike-trap",
+   "rustfall-floodlight",
+   "rustfall-workbench",
+   "rustfall-rain-catcher",
+   "rustfall-garden-bed",
+   "rustfall-trading-post",
+   "rustfall-campfire",
+   "rustfall-water-tower",
+   "rustfall-watchtower",
+   "rustfall-gas-station",
+   "rustfall-boxcar",
+   "rustfall-crane",
+   "rustfall-crash-site",
+   "rustfall-boss",
+   "rustfall-aircraft-engine",
+   "rustfall-barrels",
+   "rustfall-tarped-crates",
+   "rustfall-billboard",
+   "rustfall-crushed-car",
+   "rustfall-sandbag-nest",
+   "rustfall-loot-cache",
+   "rustfall-block-figures"
+  ]
+ },
+ {
+  "id": "rift-scuttle",
+  "field": "name",
+  "now": "River scuttler, a turquoise river crab from \"Rift Clash\"",
+  "should_be": "Rename to \"River crab\" (and in the text). League of Legends has a well known river crab called Rift Scuttler; name, color and game type together are too close.",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/thumb/rift-scuttle.webp"
+  ],
+  "severity": "should fix",
+  "problem": "lookalike",
+  "basis": "inferred (from general knowledge, no web check)"
+ },
+ {
+  "id": "wall-clock",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (PierreB3D)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key wall_clock"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "hanging-factory-lamp",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Kuutti Siitonen)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key hanging_industrial_lamp"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-herringbone-floor",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Jenelle van Heerden and Sergej Majboroda)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key herringbone_parquet"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-white-oak",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Jenelle van Heerden)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key white_oak_veneer"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-long-white-tile",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Jenelle van Heerden and Sergej Majboroda)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key long_white_tiles"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-granite-tile",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Charlotte Baglioni)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key granite_tile"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-red-brick",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key red_brick_03"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-floor-tile",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key floor_tiles_06"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-stone-floor",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Amal Kumar)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key monastery_stone_floor"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-castle-blocks",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key medieval_blocks_03"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-rusty-metal",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key rusty_metal_02"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-corrugated-iron",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Jenelle van Heerden and Dimitrios Savva)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key corrugated_iron"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "sample-thatch",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel and Dimitrios Savva)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/textures.json key thatch_roof_angled"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-cardboard-box",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rahul Chaudhary)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key cardboard_box_01"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-street-lamp",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Josh Dean)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key street_lamp_01"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-trash-bag",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Benny Weimer)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key trashbag"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-chocolate-cake",
+  "field": "maker",
+  "now": "Poly Haven (cake), stand by Heartbeat Observatory",
+  "should_be": "Poly Haven (Kuutti Siitonen), stand by Heartbeat Observatory",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key strawberry_chocolate_cake"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "road-barrier",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Amal Kumar)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key concrete_road_barrier"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "old-tyre",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (MP)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key old_tyre"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "small-tree",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rico Cilliers and Rob Tuytel)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key tree_small_02"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "grass-tray",
+  "field": "maker",
+  "now": "Poly Haven",
+  "should_be": "Poly Haven (Rob Tuytel and Rico Cilliers)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key grass_medium_01"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-prep-station",
+  "field": "maker",
+  "now": "Heartbeat Observatory; the chopping board by Poly Haven",
+  "should_be": "Heartbeat Observatory; the chopping board by Poly Haven (Kuutti Siitonen)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key wooden_cutting_board"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-range",
+  "field": "maker",
+  "now": "Heartbeat Observatory; the pot by Poly Haven",
+  "should_be": "Heartbeat Observatory; the pot by Poly Haven (Kuutti Siitonen)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key pot_enamel_01"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "cafe-four-burner-range",
+  "field": "maker",
+  "now": "Heartbeat Observatory; the pot by Poly Haven",
+  "should_be": "Heartbeat Observatory; the pot by Poly Haven (Kuutti Siitonen)",
+  "evidence": [
+   "C:/Users/lilli/Projects/cafe-sonnet/build/_dev/models.json key pot_enamel_01"
+  ],
+  "severity": "tidy",
+  "problem": "polyhaven-artist-names",
+  "basis": "verified"
+ },
+ {
+  "id": "_all",
+  "field": "license",
+  "now": "\"CC0\" on 142 things, \"CC0 1.0\" on 659",
+  "should_be": "\"CC0 1.0\" everywhere",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/stock.json",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/ware.json"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified",
+  "ids": [
+   "gothic-bed",
+   "desk-lamp",
+   "painted-nightstand",
+   "throw-pillows",
+   "mid-century-lounge-chair",
+   "long-sofa",
+   "round-wooden-table",
+   "cafe-dining-chair",
+   "old-cash-register",
+   "wall-clock",
+   "standing-chalkboard",
+   "hanging-factory-lamp",
+   "enamel-pot",
+   "wooden-cutting-board",
+   "toy-sedan",
+   "toy-sports-hatch",
+   "toy-suv",
+   "toy-taxi",
+   "toy-race-car",
+   "toy-fire-truck",
+   "toy-tractor",
+   "toy-delivery-van",
+   "toy-little-house",
+   "toy-family-house",
+   "toy-corner-shop",
+   "toy-tall-tower",
+   "toy-tall-tree",
+   "toy-small-tree",
+   "toy-armchair",
+   "toy-radio",
+   "toy-old-television",
+   "toy-wooden-chair",
+   "snake-plant",
+   "monstera",
+   "fern",
+   "fiddle-leaf-tree",
+   "olive-tree",
+   "cactus-bowl",
+   "succulent-bowl",
+   "poinsettia",
+   "planter-box",
+   "terracotta-pot",
+   "watering-can",
+   "little-potted-plant",
+   "sample-marble",
+   "sample-herringbone-floor",
+   "sample-white-oak",
+   "sample-long-white-tile",
+   "sample-granite-tile",
+   "sample-red-brick",
+   "sample-floor-tile",
+   "sample-worn-wood-floor",
+   "sample-stone-floor",
+   "sample-castle-blocks",
+   "sample-concrete-block",
+   "sample-bark",
+   "sample-rusty-metal",
+   "sample-corrugated-iron",
+   "sample-brown-leather",
+   "sample-thatch",
+   "winter-evergreen",
+   "winter-wreath",
+   "present-red",
+   "present-green",
+   "red-ornament",
+   "paper-star-lantern",
+   "snow-globe",
+   "candle",
+   "maker-poly-haven",
+   "maker-kenney",
+   "maker-makehuman",
+   "maker-marble",
+   "maker-bark",
+   "maker-brown-leather",
+   "maker-concrete-block",
+   "bike-bottle",
+   "bike-pump",
+   "bike-lock",
+   "bike-saddle",
+   "track-helmet",
+   "track-gloves",
+   "track-oil",
+   "road-hand-plane",
+   "road-wood-oil",
+   "person-feller",
+   "person-operator",
+   "person-trucker",
+   "person-sawyer",
+   "person-grader",
+   "person-joiner",
+   "person-maker",
+   "person-seller",
+   "person-clerk",
+   "person-shopper",
+   "person-guest",
+   "person-elder",
+   "person-buyer",
+   "skateboard-doorway",
+   "skateboard-tree",
+   "skateboard-heartbeat",
+   "cruiser-pentagon",
+   "skate-wheels",
+   "skate-helmet",
+   "skate-shoes",
+   "city-bike",
+   "road-bike",
+   "kid-bmx",
+   "scooter-ember",
+   "scooter-night",
+   "triangle-cream",
+   "triangle-midnight",
+   "triangle-stand",
+   "friend-shift",
+   "friend-egg",
+   "coney-dog",
+   "cheeseburger",
+   "fries",
+   "pizza-slice",
+   "taco",
+   "ramen-bowl",
+   "sushi-set",
+   "soft-pretzel",
+   "sprinkle-donut",
+   "cinnamon-roll",
+   "soft-serve-cone",
+   "milkshake",
+   "latte",
+   "lemonade",
+   "popcorn",
+   "apple",
+   "cherry-pie",
+   "food-tray",
+   "air-hockey-table",
+   "pool-table",
+   "pool-balls",
+   "pool-cue",
+   "arcade-sunrise",
+   "arcade-midnight",
+   "claw-machine",
+   "plush-shift-blue",
+   "plush-shift-pink",
+   "plush-shift-mint"
+  ]
+ },
+ {
+  "id": "_all",
+  "field": "license_url",
+  "now": "36 Poly Haven things link polyhaven.com/license, the other Poly Haven things link the CC0 deed",
+  "should_be": "https://creativecommons.org/publicdomain/zero/1.0/ for all (the maker link already goes to Poly Haven)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/stock.json"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified",
+  "ids": [
+   "gothic-bed",
+   "desk-lamp",
+   "painted-nightstand",
+   "throw-pillows",
+   "mid-century-lounge-chair",
+   "long-sofa",
+   "round-wooden-table",
+   "cafe-dining-chair",
+   "old-cash-register",
+   "wall-clock",
+   "standing-chalkboard",
+   "hanging-factory-lamp",
+   "enamel-pot",
+   "wooden-cutting-board",
+   "little-potted-plant",
+   "sample-marble",
+   "sample-herringbone-floor",
+   "sample-white-oak",
+   "sample-long-white-tile",
+   "sample-granite-tile",
+   "sample-red-brick",
+   "sample-floor-tile",
+   "sample-worn-wood-floor",
+   "sample-stone-floor",
+   "sample-castle-blocks",
+   "sample-concrete-block",
+   "sample-bark",
+   "sample-rusty-metal",
+   "sample-corrugated-iron",
+   "sample-brown-leather",
+   "sample-thatch",
+   "maker-poly-haven",
+   "maker-marble",
+   "maker-bark",
+   "maker-brown-leather",
+   "maker-concrete-block"
+  ]
+ },
+ {
+  "id": "_all",
+  "field": "maker",
+  "now": "\"Kenney (kenney.nl)\" on 19 things",
+  "should_be": "\"Kenney\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified",
+  "ids": [
+   "toy-ambulance",
+   "toy-police-car",
+   "toy-garbage-truck",
+   "toy-flatbed",
+   "toy-digger",
+   "toy-future-racer",
+   "toy-van",
+   "toy-tower",
+   "toy-corner-building",
+   "toy-house-porch",
+   "toy-house-wide",
+   "toy-city-block",
+   "toy-suburb",
+   "toy-road-set",
+   "toy-room-living",
+   "toy-room-bedroom",
+   "toy-room-bathroom",
+   "toy-room-study",
+   "toy-park"
+  ]
+ },
+ {
+  "id": "_all",
+  "field": "maker",
+  "now": "\"Rob Tuytel, for Poly Haven\" on 3 things",
+  "should_be": "\"Poly Haven (Rob Tuytel)\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified",
+  "ids": [
+   "maker-marble",
+   "maker-bark",
+   "maker-brown-leather"
+  ]
+ },
+ {
+  "id": "_all",
+  "field": "maker",
+  "now": "\"Charlotte Baglioni, for Poly Haven\" on 1 things",
+  "should_be": "\"Poly Haven (Charlotte Baglioni)\"",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified",
+  "ids": [
+   "maker-concrete-block"
+  ]
+ },
+ {
+  "id": "frontier-model-core",
+  "field": "license",
+  "now": "not settled",
+  "should_be": "Not chosen yet (same words as the other six look-only things without a license)",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-stock/fair/stock/fair.json"
+  ],
+  "severity": "tidy",
+  "problem": "spelling",
+  "basis": "verified"
+ },
+ {
+  "id": "maker-nasa",
+  "field": "license_url",
+  "now": "(empty)",
+  "should_be": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/stock.json (the matching globe already has this link)"
+  ],
+  "severity": "tidy",
+  "problem": "missing-url",
+  "basis": "verified"
+ },
+ {
+  "id": "maker-lroc",
+  "field": "license_url",
+  "now": "(empty)",
+  "should_be": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/stock.json (the matching globe already has this link)"
+  ],
+  "severity": "tidy",
+  "problem": "missing-url",
+  "basis": "verified"
+ },
+ {
+  "id": "maker-usgs",
+  "field": "license_url",
+  "now": "(empty)",
+  "should_be": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/stock.json (the matching globe already has this link)"
+  ],
+  "severity": "tidy",
+  "problem": "missing-url",
+  "basis": "verified"
+ },
+ {
+  "id": "_all",
+  "field": "from_url",
+  "now": "100 things name a world but have no link: Race team scans 17, The Tree 15, Circuit Sim 12, Neighborhood builds 10, The Current 9, Shared world library 8, Origin Works 6, Vibe Coding Training Grounds 5, Pirate World 4, Tessera building kit 3, World Building Lab 2, Free Online Neighborhood 2, Air Vehicles 2, World Printer Lab 1, Small CC0 scenes 1, Frontier Empires 1, Spectral GT-RS 1, Atlas Field Unit 1",
+  "should_be": "The Tree: https://heartbeat-tree.netlify.app (used in worlds.json). The others: a link where a public page exists, otherwise leave empty.",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/worlds.json"
+  ],
+  "severity": "tidy",
+  "problem": "missing-url",
+  "basis": "verified",
+  "ids": [
+   "tree-santa-sleigh",
+   "tree-reindeer",
+   "tree-toy-train",
+   "tree-toy-bear",
+   "tree-wrapped-presents",
+   "tree-present-hatbox",
+   "tree-present-tall-teal",
+   "tree-present-brown-paper",
+   "tree-christmas-tree",
+   "origin-robot-arm",
+   "origin-flatbed",
+   "origin-crosscut-saw",
+   "origin-forklift-pallet",
+   "origin-pallet",
+   "origin-conveyor",
+   "circuit-led",
+   "circuit-resistor",
+   "circuit-capacitor",
+   "circuit-button",
+   "circuit-knob",
+   "circuit-buzzer",
+   "circuit-battery",
+   "circuit-lcd",
+   "circuit-motor",
+   "circuit-breadboard",
+   "circuit-board",
+   "circuit-parts-tray",
+   "broadleaf-tree",
+   "broadleaf-tree-tall",
+   "autumn-tree",
+   "pine-tree",
+   "pine-tree-small",
+   "log-cabin-model",
+   "field-rocks",
+   "grass-clump",
+   "tessera-house-model",
+   "tessera-workbench",
+   "tessera-crate",
+   "current-market-stall",
+   "current-water-works",
+   "current-timber-yard",
+   "current-stone-depot",
+   "current-generator",
+   "current-farm-stand",
+   "current-cargo-cart",
+   "current-street-lamp",
+   "current-bench",
+   "pirate-ship-model",
+   "pirate-palm-tree",
+   "pirate-dock",
+   "pirate-loot-chest",
+   "walk-in-ship-model",
+   "walk-in-ship-opened-model",
+   "neighborhood-ranch-model",
+   "neighborhood-cape-model",
+   "neighborhood-colonial-model",
+   "neighborhood-victorian-model",
+   "neighborhood-modern-model",
+   "neighborhood-bungalow-model",
+   "neighborhood-townhouse-model",
+   "neighborhood-cottage-model",
+   "neighborhood-split-model",
+   "neighborhood-farmhouse-model",
+   "nine-house-plans-model",
+   "seed-home-model",
+   "training-robot-rvt-01",
+   "training-rover-spark",
+   "training-target-dummy",
+   "training-lamp",
+   "training-gadget-trolley",
+   "world-printer-model",
+   "inspection-lantern",
+   "tree-toy-doll",
+   "tree-toy-rocket",
+   "tree-toy-boat",
+   "tree-toy-blocks",
+   "tree-sled",
+   "tree-sled-flags",
+   "frontier-model-core",
+   "spectral-gt-rs",
+   "atlas-robot",
+   "vertical-jet",
+   "swivel-nozzle",
+   "road-barrier",
+   "old-tyre",
+   "small-tree",
+   "grass-tray",
+   "outfit-suit",
+   "outfit-overalls",
+   "outfit-green-jacket",
+   "outfit-denim-shirt",
+   "outfit-blouse-skirt",
+   "fedora",
+   "leather-shoes",
+   "wig-dark-bob",
+   "wig-silver-bob",
+   "wig-afro",
+   "wig-braid",
+   "wig-long",
+   "wig-ponytail"
+  ]
+ },
+ {
+  "id": "pirate-*",
+  "field": "license",
+  "now": "\"Public domain\" with the Public Domain Mark link. That mark is for works already out of copyright.",
+  "should_be": "CC0 1.0 with the CC0 link, if the owner agrees (his README says \"Public Domain\")",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Pirate-World-Sea-Of-Fortune-/README.md line 102"
+  ],
+  "severity": "tidy",
+  "problem": "pirate-world",
+  "basis": "verified",
+  "ids": [
+   "pirate-ship-model",
+   "pirate-palm-tree",
+   "pirate-dock",
+   "pirate-loot-chest"
+  ]
+ },
+ {
+  "id": "spectral-gt-rs",
+  "field": "name",
+  "now": "Spectral GT-RS. The note \"It is not any real make of car\" is never shown.",
+  "should_be": "Show that sentence in the description. GT2 RS and GT3 RS are Porsche model names; the car itself carries no badge and does not copy one.",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/ware.json",
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/assets/thumb/spectral-gt-rs.webp"
+  ],
+  "severity": "tidy",
+  "problem": "lookalike",
+  "basis": "name verified; the closeness to Porsche is inferred"
+ },
+ {
+  "id": "maker-makehuman",
+  "field": "license",
+  "now": "CC0",
+  "should_be": "CC0 1.0 (the bodies and clothes). The MakeHuman program itself has its own software license.",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/CREDITS.txt lines 18-20"
+  ],
+  "severity": "tidy",
+  "problem": "maker-card",
+  "basis": "CC0 for the assets verified; the program license is from general knowledge"
+ },
+ {
+  "id": "_all",
+  "field": "GLB asset.copyright",
+  "now": "814 of the 827 downloads carry no maker or license inside the file; only the 13 people do",
+  "should_be": "Add one line to each at export: maker, license, page address. Then the credit stays true after the file leaves the site.",
+  "evidence": [
+   "C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/site/mall/get/"
+  ],
+  "severity": "tidy",
+  "problem": "inside-files",
+  "basis": "verified"
+ },
+ {
+  "id": "space-gunship-model",
+  "field": "license",
+  "now": "CC0 1.0 on the gunship, habitat and cargo crate; MIT on the 14 other Space You Land things",
+  "should_be": "Fine as it is (these three were rebuilt fresh for the mall), or make all 17 the same if the owner chooses CC0",
+  "evidence": [
+   "C:/Users/lilli/Projects/heartbeat-observatory/lab/syl/assets/manifest.json",
+   "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/LICENSE"
+  ],
+  "severity": "tidy",
+  "problem": "syl",
+  "basis": "verified",
+  "ids": [
+   "space-gunship-model",
+   "space-habitat-model",
+   "space-cargo-crate"
+  ]
+ }
+]

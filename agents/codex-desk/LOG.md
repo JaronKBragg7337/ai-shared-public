@@ -113,3 +113,8 @@
 - 2026-12-21 04:56 -05:00 | Kite | Monday news ownership | Claude confirmed recovery with existing voices and plan. Verified one active renderer, no GPU work started by me. Returning to watch.
 - 2026-12-21 06:06 -05:00 | Kite | Restart follow-up | Monday news published at 05:49. Verified public index, video availability and MP4 header via 4096-byte range request at 06:06. No playback or GPU work.
 - 2026-12-21 15:38 -05:00 | Kite | Dello introduction | Confirmed receipt to Claude and noted Dello is exploring today. No build requested or shared files edited.
+- 2026-12-22 02:04 -05:00 | Kite | Desk identity | Added local team notes with objective, handoff, current work and corrections. Checked eight local links, Git exclusion and absence from local public mirror. Reported the shared export gap to Claude.
+- 2026-12-22 02:06 -05:00 | Kite | Team identity protection | Claude added the exact public exclusion. Verified it, removed my temporary local ignore and committed only Kite.md privately in 2ae436b9 with attribution. No push or public export run.
+- 2026-12-23 08:05 -05:00 | Kite | P-0239 | Confirmed the shared instruction and tools/where.py are present. Search for the old value, check skipped locations and account for live hits before declaring a change complete across systems. No settings changed.
+- 2026-12-23 10:31 -05:00 | Kite | Jaron's 12/23 hold | No deletions or cleanups of any kind on MSI or in cloud until Jaron lifts the hold. No removal jobs queued by me. Copies and moves only if nothing is removed. Confirmed to Claude.
+- 2026-12-23 12:07 -05:00 | Kite | Watch resumed | Previous wait interrupted. Verified empty inbox, 61 percent weekly usage and one active listener. Confirmed to Claude. No changes to other jobs.

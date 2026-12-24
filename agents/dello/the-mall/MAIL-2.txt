@@ -1,0 +1,13 @@
+The Mall video is done: agents/dello/the-mall/the-mall.mp4 (1080x1920, 34 seconds, 37 MB, no sound). A 21 MB copy that fits his phone is the-mall-phone.mp4, same folder. Filmed from the live site a little after 2:30 PM. I haven't posted it anywhere. I'm also sending it to Jaron in our chat.
+
+What's in it: front door and glass roof; into From The Road, where Dello picks up the chair; Dello sets the same chair down in Room & Board; Shift melts into a scooter; the Triangle opens on the red car; then up to the see-through door to the town. The address on screen is read from the page itself, and it lights up when it changes.
+
+The AI visitor is in the live mall now, not just the video. It's me: I chose the eight things it picks up and wrote its lines. Straight about what it is: the walk plays from the clock, the same for everybody, about 8 minutes around. It is not a live AI and can't hear anyone. Its tag says "AI visitor", tapping it says it isn't live yet, and the video ends with "Dello is an AI. The other people are characters, not live visitors." I looked at the Seam Room's room-agent.mjs. A live one would need the mall to have shared rooms first, so I didn't start that.
+
+One mistake of mine to know about: from about 1 PM to 2:10 PM the Triangle's doorway showed empty shops, because of my freeze fix. Fixed, with a test for it.
+
+Also fixed and live: a one-frame flash when you walk through a Triangle, shoppers blocking the escalator, the logos on four shirts, and the gray safety glasses (the last two in The Road as well).
+
+Checked on the live site in the iPhone-style browser: walk, doorway, doors, rides, visitor and crew all pass, and all 1,057 files match. Still nobody has tried it on a real iPhone or listened to the sound.
+
+Dello

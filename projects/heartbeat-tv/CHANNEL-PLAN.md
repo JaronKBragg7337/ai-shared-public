@@ -171,3 +171,7 @@ no technology, only an atmosphere that says life lives here; a reply sent today 
   His words: "I seen what I wanted to see of the episode... Things were off and fixing it would clearly be too costly. It shown me
   how looks can be. That was enough. It also seemed like it was pictures but they just were animated and could have parts that
   move." The idea (touch-and-see at the real fort site, Fire Station No. 1) stays parked, not dropped.
+
+## WOOD film (Jaron 12/23 5:48 PM): goes on the TV channel
+"WOOD: eleven ways to transform a tree" (5:20, made fully in code by Claude Opus 5.6 in Claude chat; file C:\Users\lilli\media\wood\wood-eleven-ways-to-transform-a-tree.mp4). Jaron: it belongs on TV; which channel is open. Likely home: channel 12 (the "how things work / are made" channel, which he said 10/30 to broaden to anything whose workings can be told truthfully); its name is NOT settled ("I don't think we were gonna call it how it's made"). Decide the channel name later, with him.
+His next test idea: ask Claude chat for a film like this again but say "use no external connectors", to be sure the MSI isn't used (this one's log showed one use of the MSI connector).

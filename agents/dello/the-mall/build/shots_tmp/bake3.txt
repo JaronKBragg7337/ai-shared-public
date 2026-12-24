@@ -1,0 +1,206 @@
+00:02.687  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+<string>:13: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:19: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+BUILT {'hall': 29220, 'roof': 4555, 'low': 14070, 'up': 27224, 'out': 45124} slots 495 seats 89 solids 521 signs 78 lamps 330 2.0 s
+UNWRAP hall max 0.999 used 0.34 cm per dot 7.4 3.0 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED hall sky mean [0.116 0.114 0.107] p99 0.8 10.2 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED hall sun mean [0.068 0.067 0.062] p99 0.74 15.4 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED hall lamp mean [0.267 0.216 0.155] p99 1.39 35.3 s
+UNWRAP roof max 0.999 used 0.525 cm per dot 5.4 36.1 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED roof sky mean [0.345 0.345 0.329] p99 0.99 38.5 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED roof sun mean [0.213 0.212 0.201] p99 0.89 40.2 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED roof lamp mean [0.28  0.217 0.146] p99 3.2 47.2 s
+UNWRAP low max 0.999 used 0.793 cm per dot 3.6 48.0 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED low sky mean [0.069 0.069 0.066] p99 0.8 59.5 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED low sun mean [0.006 0.006 0.005] p99 0.04 67.6 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED low lamp mean [1.1   0.94  0.746] p99 3.65 112.2 s
+UNWRAP up max 0.999 used 0.663 cm per dot 4.1 113.1 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED up sky mean [0.028 0.027 0.024] p99 0.49 124.0 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED up sun mean [0.013 0.012 0.011] p99 0.42 131.8 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED up lamp mean [0.676 0.534 0.403] p99 2.0 168.4 s
+UNWRAP out max 0.999 used 0.525 cm per dot 11.2 169.6 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED out sky mean [0.504 0.499 0.497] p99 1.0 174.4 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED out sun mean [0.346 0.344 0.342] p99 0.94 178.7 s
+Info: Baking map saved to internal image, save it externally or pack it
+BAKED out lamp mean [0.08  0.065 0.048] p99 1.05 191.6 s
+<string>:66: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+PROBES 2548 of them shelves 495 mean [np.float64(131.0), np.float64(94.4), np.float64(83.8)] 196.9 s
+15 light pictures cleaned
+LIGHT hall (2048, 2048) [285, 273, 232] KB
+LIGHT roof (1024, 1024) [102, 93, 77] KB
+LIGHT low (2048, 2048) [144, 92, 201] KB
+LIGHT up (2048, 2048) [171, 117, 224] KB
+LIGHT out (2048, 2048) [381, 362, 144] KB
+INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 5.1\5.1\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+15:25:06 | INFO: Starting glTF 2.0 export
+15:25:06 | INFO: Extracting primitive: hall
+15:25:06 | INFO: Primitives created: 11
+15:25:06 | INFO: Draco encoder: Encoding mesh hall.
+15:25:06 | INFO: Finished glTF 2.0 export in 0.0856938362121582 s
+
+WROTE C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/mall_out3/hall.glb 355 KB
+15:25:06 | INFO: Starting glTF 2.0 export
+15:25:06 | INFO: Extracting primitive: roof
+15:25:06 | INFO: Primitives created: 4
+15:25:06 | INFO: Draco encoder: Encoding mesh roof.
+15:25:06 | INFO: Finished glTF 2.0 export in 0.021102428436279297 s
+
+WROTE C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/mall_out3/roof.glb 61 KB
+15:25:06 | INFO: Starting glTF 2.0 export
+15:25:06 | INFO: Extracting primitive: low
+15:25:06 | INFO: Primitives created: 17
+15:25:06 | INFO: Draco encoder: Encoding mesh low.
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+Warning: Call `save()` to make sure that changes persist in all cases.
+Warning: Call `save()` to make sure that changes persist in all cases.
+Warning: Call `save()` to make sure that changes persist in all cases.
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 172 vertices, 258 indices, raw size: 8484, encoded size: 2046, compression ratio: 4.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 41751 vertices, 73902 indices, raw size: 2145996, encoded size: 290991, compression ratio: 7.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12 vertices, 18 indices, raw size: 612, encoded size: 379, compression ratio: 1.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 376 vertices, 564 indices, raw size: 19176, encoded size: 3366, compression ratio: 5.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5428 vertices, 7806 indices, raw size: 276156, encoded size: 34489, compression ratio: 8.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 896 vertices, 1344 indices, raw size: 45696, encoded size: 6867, compression ratio: 6.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 444 vertices, 954 indices, raw size: 23220, encoded size: 3635, compression ratio: 6.39
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1421 vertices, 2652 indices, raw size: 60120, encoded size: 9521, compression ratio: 6.31
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 64 vertices, 90 indices, raw size: 3012, encoded size: 951, compression ratio: 3.17
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 1224, encoded size: 473, compression ratio: 2.59
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 1224, encoded size: 522, compression ratio: 2.34
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6552 vertices, 11880 indices, raw size: 338256, encoded size: 51786, compression ratio: 6.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 720 vertices, 1440 indices, raw size: 37440, encoded size: 4230, compression ratio: 8.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 120 vertices, 180 indices, raw size: 6120, encoded size: 1176, compression ratio: 5.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 115 vertices, 165 indices, raw size: 5850, encoded size: 1401, compression ratio: 4.18
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1640 vertices, 2268 indices, raw size: 83256, encoded size: 11767, compression ratio: 7.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 14012 vertices, 24972 indices, raw size: 700248, encoded size: 107357, compression ratio: 6.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 692 vertices, 990 indices, raw size: 35196, encoded size: 5953, compression ratio: 5.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3430 vertices, 8820 indices, raw size: 182280, encoded size: 14337, compression ratio: 12.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 176 vertices, 408 indices, raw size: 9264, encoded size: 2099, compression ratio: 4.41
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 400 vertices, 588 indices, raw size: 20088, encoded size: 3435, compression ratio: 5.85
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1010 vertices, 1656 indices, raw size: 51792, encoded size: 5442, compression ratio: 9.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 96 vertices, 216 indices, raw size: 5040, encoded size: 1148, compression ratio: 4.39
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 72 vertices, 180 indices, raw size: 3816, encoded size: 988, compression ratio: 3.86
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4 vertices, 6 indices, raw size: 204, encoded siz15:25:06 | INFO: Finished glTF 2.0 export in 0.06431174278259277 s
+
+WROTE C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/mall_out3/low.glb 172 KB
+15:25:06 | INFO: Starting glTF 2.0 export
+15:25:06 | INFO: Extracting primitive: up
+15:25:06 | INFO: Primitives created: 14
+15:25:06 | INFO: Draco encoder: Encoding mesh up.
+15:25:06 | INFO: Finished glTF 2.0 export in 0.08843851089477539 s
+
+WROTE C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/mall_out3/up.glb 334 KB
+15:25:06 | INFO: Starting glTF 2.0 export
+15:25:06 | INFO: Extracting primitive: out
+15:25:06 | INFO: Primitives created: 10
+15:25:06 | INFO: Draco encoder: Encoding mesh out.
+e: 293, compression ratio: 0.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 16 vertices, 24 indices, raw size: 816, encoded size: 380, compression ratio: 2.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 196 vertices, 270 indices, raw size: 9948, encoded size: 1888, compression ratio: 5.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 112 vertices, 156 indices, raw size: 5688, encoded size: 1394, compression ratio: 4.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 462 vertices, 1344 indices, raw size: 24864, encoded size: 2091, compression ratio: 11.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4 vertices, 6 indices, raw size: 204, encoded size: 290, compression ratio: 0.70
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 12 vertices, 18 indices, raw size: 612, encoded size: 373, compression ratio: 1.64
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 112 vertices, 288 indices, raw size: 5952, encoded size: 819, compression ratio: 7.27
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8 vertices, 12 indices, raw size: 408, encoded size: 324, compression ratio: 1.26
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 39782 vertices, 64674 indices, raw size: 2000100, encoded size: 271432, compression ratio: 7.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 3044 vertices, 7806 indices, raw size: 161724, encoded size: 12686, compression ratio: 12.75
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4424 vertices, 6120 indices, raw size: 224592, encoded size: 31296, compression ratio: 7.18
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 792 vertices, 1188 indices, raw size: 40392, encoded size: 4467, compression ratio: 9.04
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4 vertices, 6 indices, raw size: 204, encoded size: 280, compression ratio: 0.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 92 vertices, 210 indices, raw size: 4836, encoded size: 1241, compression ratio: 3.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 42 vertices, 108 indices, raw size: 2232, encoded size: 543, compression ratio: 4.11
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 42 vertices, 108 indices, raw size: 2232, encoded size: 543, compression ratio: 4.11
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 4 vertices, 6 indices, raw size: 204, encoded size: 296, compression ratio: 0.69
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 56 vertices, 144 indices, raw size: 2976, encoded size: 554, compression ratio: 5.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 1224, encoded size: 516, compression ratio: 2.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 480 vertices, 660 indices, raw size: 24360, encoded size: 3648, compression ratio: 6.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 219 vertices, 594 indices, raw size: 11700, encoded size: 1549, compression ratio: 7.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 278 vertices, 666 indices, raw size: 14676, encoded size: 2415, compression ratio: 6.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1047 vertices, 2712 indices, raw size: 54288, encoded size: 5649, compression ratio: 9.61
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 72257 vertices, 109230 indices, raw size: 3867864, encoded size: 514132, compression ratio: 7.52
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 896 vertices, 2934 indices, raw size: 48876, encoded size: 4632, compression ratio: 10.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 5777 vertices, 10242 indices, raw size: 292932, encoded size: 35999, compression ratio: 8.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 8 vertices, 15:25:06 | INFO: Finished glTF 2.0 export in 0.1272287368774414 s
+
+WROTE C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/mall_out3/out.glb 603 KB
+MALL done 230.3 s
+12 indices, raw size: 408, encoded size: 340, compression ratio: 1.20
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 128 vertices, 180 indices, raw size: 6504, encoded size: 1299, compression ratio: 5.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 6384 vertices, 9000 indices, raw size: 324432, encoded size: 41466, compression ratio: 7.82
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 102 vertices, 216 indices, raw size: 5328, encoded size: 1359, compression ratio: 3.92
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 72 vertices, 180 indices, raw size: 3816, encoded size: 936, compression ratio: 4.08
+
+Blender quit

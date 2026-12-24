@@ -1,0 +1,11 @@
+[webkit walk] ok   thumbstick shows 
+[webkit walk] ok   walked in the door 923.0,14.5 -> 923.0,28.8
+[webkit walk] ok   thumbstick hides 
+[webkit walk] ok   chair offers Pick it up,Sit down
+[webkit walk] ok   sat 
+[webkit walk] ok   buy at the desk Buy it,Put it down
+[webkit walk] ok   chair saved 
+[webkit walk] ok   chair still there after reload 
+[webkit walk] ok   every button is thumb size 
+[webkit walk] ok   no sideways scroll 
+[webkit walk] problems 0 17 s

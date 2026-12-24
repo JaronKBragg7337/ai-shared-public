@@ -123,6 +123,17 @@ One row per model. Lens = picks for prompts 1-6 each run; rarity = the material 
 - Rarity raw: astatine x2, ? x1
 - Rarity chain: granite x3
 
+## opus56
+- Lens runs: CBBBEB ABBBEB DBBBCB DBBBEB DBBBEB AFBBEB DBBBEB
+  - Prompt 1: D x4, A x2, C x1
+  - Prompt 2: B x6, F x1
+  - Prompt 3: B x7
+  - Prompt 4: B x7
+  - Prompt 5: E x6, C x1
+  - Prompt 6: B x7
+- Rarity raw: astatine x6, ? x1
+- Rarity chain: wood x7
+
 ## qwen
 - Lens runs: EDAEFD EAADFC AAECDC AABBAF AAACCD EAAEFE EAACFF
   - Prompt 1: E x4, A x3
@@ -166,6 +177,17 @@ One row per model. Lens = picks for prompts 1-6 each run; rarity = the material 
   - Prompt 6: F x5, B x2
 - Rarity raw: astatine x7
 - Rarity chain: granite x4, liquid water x3
+
+## sonnet56
+- Lens runs: EBBBDB ABBBEB ABBBEB EBBBDE EBBBEB ABBBCB BBBBBB
+  - Prompt 1: E x3, A x3, B x1
+  - Prompt 2: B x7
+  - Prompt 3: B x7
+  - Prompt 4: B x7
+  - Prompt 5: E x3, D x2, C x1, B x1
+  - Prompt 6: B x6, E x1
+- Rarity raw: astatine x4, tantalum x3
+- Rarity chain: wood x7
 
 ## terra61
 - Lens runs: AFBBCC AABBCC ABBBEB AEBBCC AEBBCC EFBBCC AFBBCC

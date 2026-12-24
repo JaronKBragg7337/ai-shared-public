@@ -87,8 +87,7 @@
     "no one could solve"
    ],
    "candidates": [
-    "claude-opus",
-    "fable"
+    "claude-opus"
    ]
   },
   "world": {
@@ -105,7 +104,6 @@
    ],
    "candidates": [
     "claude-opus",
-    "fable",
     "claude-sonnet",
     "codex-sol"
    ],
@@ -135,7 +133,8 @@
    "label": "Fable",
    "provider": "claude",
    "model": "fable",
-   "meter": "claude"
+   "meter": "claude",
+   "note": "12/23: not used unless Jaron asks for it by name."
   },
   "codex-sol": {
    "label": "GPT-6.2 Sol",

@@ -1,0 +1,99 @@
+CLOSED35172
+READY 22:43:55
+## c94 t=4
+> w 2500
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,524] [I'm him @285,524] [Go on where I left off @195,591] [Start the night before @195,657] [Go straight to the courthouse @195,724] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+> t go on where i left
+  tapped go on where i left @195,591 top=BUTTON.go Go on where I left off
+> w 2500
+> s 230
+> play 30 231- 3
+  * Guilty | The jury believed the State.  || [See what happened in the jury room @195,634] [Open the sealed envelope What really happened on Canal Street. You can leave it closed. @195,715] [Leave it sealed @195,795]
+  CHOICE [See what happened in the jury room @195,634] [Open the sealed envelope What really happened on Canal Street. You can leave it closed. @195,715] [Leave it sealed @195,795]
+> s 232
+#done94
+## c95 t=14
+> t see what happened in the jury
+  tapped see what happened in the jury @195,634 top=SPAN.t See what happened in the jury 
+> w 2500
+> s 233
+> play 40 234- 3
+  * Ines | You never get to see what happens in that room. Just this once, you can.
+  * Frank Dolan | Frank Dolan | Retired police sergeant | Okay. Let's go around the table before we vote.
+  * Frank Dolan | Frank Dolan | Retired police sergeant | And the coin just happened to be in his desk?
+  * Otis Bell | Otis Bell | Retired electrician | Somebody used that code. Codes don't type themselves.
+  * Ray Kubiak | Ray Kubiak | City bus driver | She picked him out of six people.
+  * Nadia Kessler | Nadia Kessler | Optician | She looked right at him. That counts for something.
+  * Beth Lindgren | Beth Lindgren | School librarian | He wanted a lawyer pretty fast.
+  * Darnell Hayes | Darnell Hayes | Warehouse manager | The owner says nobody else had it.
+  * Frank Dolan | Frank Dolan | Retired police sergeant | Let's vote. Hands up for not guilty.
+  * Not guilty 0 Guilty 12 | Frank Dolan | Retired police sergeant | Let's vote. Hands up for not guilty.
+  * Frank Dolan | Not guilty 0 Guilty 12 | Frank Dolan | Retired police sergeant | Then we're all agreed.
+  * Not guilty 0 Guilty 12 | Frank Dolan | Retired police sergeant | Then we're all agreed.
+  * Guilty | The jury believed the State.  || [Open the sealed envelope What really happened on Canal Street. @195,725] [Leave it sealed @195,795]
+  CHOICE [Open the sealed envelope What really happened on Canal Street. @195,725] [Leave it sealed @195,795]
+> s 235
+#done95
+## c96 t=33
+> t open the sealed envelope
+  tapped open the sealed envelope @195,714 top=SPAN.t Open the sealed envelope
+> w 2000
+> s 236
+> play 45 237- 3
+  * Ines | This is the one thing nobody in that courtroom knew. You don't have to open it.
+  * Ines | On October 20, Walter gave alarm code 3 to his nephew, Grant.
+  * Ines | Grant owed $8,000. At 2:14 in the morning on November 10, he let himself in with his key, took a shop jacket off the hook and put it on.
+  * Ines | He took the tray. He turned the alarm back on when he left, out of habit.
+  * Ines | Mrs. Whitcomb saw a shop jacket on a tall young man in the dark. For two years, that had always been Eli.
+  * Ines | Eli was at home, losing a chess game to somebody in Portugal.
+  * Guilty | The jury believed the State. | The last vote was 0 not guilty, 12 guilty. | You put 13 of 38 helpful facts in front of the jury. The judge agreed with 3 of your 5 objections. | There were 9 things you never found. | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people. | 3D drawing: three.js. Bodies started from MakeHuman (CC0). | Everyone in this story is made up. It is a game, not legal advice.  || [Try it another way @195,311] [Start over on Canal Street @195,378] [More from Heartbeat Observatory @195,447]
+  CHOICE [Try it another way @195,311] [Start over on Canal Street @195,378] [More from Heartbeat Observatory @195,447]
+> w 500
+> s 238
+> see
+TEXT: Guilty | The jury believed the State. | The last vote was 0 not guilty, 12 guilty. | You put 13 of 38 helpful facts in front of the jury. The judge agreed with 3 of your 5 objections. | There were 9 things you never found. | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people. | 3D drawing: three.js. Bodies started from MakeHuman (CC0). | Everyone in this story is made up. It is a game, not legal advice.
+BTN: [Menu @46,32] [From above @322,32] [Try it another way @195,311] [Start over on Canal Street @195,378] [More from Heartbeat Observatory @195,447]
+#done96
+## c97 t=60
+> t try it another way
+  tapped try it another way @195,311 top=BUTTON.go  Try it another way
+> w 2500
+> s 240
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,524] [I'm him @285,524] [Go on where I left off @195,591] [Start the night before @195,657] [Go straight to the courthouse @195,724] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+#done97
+## c98 t=69
+> t go straight to the courthouse
+  tapped go straight to the courthouse @195,724 top=BUTTON.go soft Go straight to the courthouse
+> w 2500
+> t from above
+  tapped from above @322,32 top=BUTTON. From above
+> w 1800
+> s 241
+> t your eyes
+  tapped your eyes @330,32 top=BUTTON. Your eyes
+> w 800
+> t menu
+  tapped menu @46,32 top=BUTTON. Menu
+> w 400
+> t start over
+  tapped start over @195,409 top=BUTTON.go soft Start over
+> w 1500
+> s 242
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | The courtroom is ready | A made-up story, not legal advice.
+BTN: [I'm her @105,564] [I'm him @285,564] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+> t start the night before
+  NOT FOUND start the night before
+> w 9000
+> s 243
+> w 6000
+> drag 230 450 -60 0 300
+> w 400
+> s 244
+#done98
+## c99 t=95
+CLOSED24520

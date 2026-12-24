@@ -1,0 +1,7 @@
+t your eyes
+w 1500
+s 11
+drag 300 450 -90 0 500
+w 500
+s 12
+see

@@ -1,0 +1,31 @@
+00:03.719  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+STAND-INS 160
+BUILT {'hall': 28548, 'roof': 4555, 'low': 15458, 'up': 27342, 'out': 39361} slots 495 seats 89 solids 622 signs 82 lamps 347 3.2 s
+SLIVERS 5885 of 7329
+SLIVERS 5885 of 7329
+UNWRAP hall max 0.998 used 0.329 cm per dot 7.5 5.3 s
+SLIVERS 703 of 1323
+SLIVERS 52 of 1323
+UNWRAP roof max 0.999 used 0.572 cm per dot 5.3 43.1 s
+SLIVERS 1168 of 2219
+SLIVERS 1168 of 2219
+UNWRAP low max 0.999 used 0.771 cm per dot 3.7 59.7 s
+SLIVERS 3658 of 5083
+SLIVERS 3844 of 5083
+UNWRAP up max 0.999 used 0.63 cm per dot 4.2 131.2 s
+SLIVERS 6479 of 7777
+SLIVERS 62 of 7777
+UNWRAP out max 0.999 used 0.557 cm per dot 8.6 192.9 s
+PROBES 2877 of them shelves 495 mean [np.float64(142.6), np.float64(106.4), np.float64(86.6)] 233.6 s
+LIGHT out (2048, 2048) [403, 424, 260] KB
+YARD {'cars': 62, 'plants': 130, 'fill': 242, 'town': 19, 'poles': 8, 'lamps': 13, 'lant': 7} 23 KB
+WROTE C:/Users/lilli/AI-Shared/agents/dello/the-mall-outside/work/out1/hall.glb 342 KB
+WROTE C:/Users/lilli/AI-Shared/agents/dello/the-mall-outside/work/out1/roof.glb 61 KB
+WROTE C:/Users/lilli/AI-Shared/agents/dello/the-mall-outside/work/out1/low.glb 188 KB
+WROTE C:/Users/lilli/AI-Shared/agents/dello/the-mall-outside/work/out1/up.glb 340 KB
+PART out_lot 11171 triangles 7 materials
+PART out_main 16626 triangles 9 materials
+PART out_trail 11564 triangles 11 materials
+WROTE C:/Users/lilli/AI-Shared/agents/dello/the-mall-outside/work/out1/out.glb 422 KB
+MALL done 274.9 s
+DONE

@@ -131,3 +131,15 @@ python C:\Users\lilli\AI-Shared\tools\desk-trade.py --by <your-id> --slug <slug>
 ```
 Read with the first, act with the second. Never polymarket.com — our venue is **Polymarket US**, and the
 key stays on the MSI behind the local MCP. Neither command needs it.
+
+## Every seat gets an identity file (Jaron 12/22/2026 2:00 AM: "whole team wide")
+Model: `agents/chatgpt-chat/Vex-37/Vex-37.md` (Vex built it at Jaron's ask, 12/22). Each AI seat, and each separate long chat of
+the same AI, gets its own folder and a file named after its nickname, `agents/<seat>/<Nickname>.md`:
+1. **Main objective at the very top** (one or two lines: what this seat is for).
+2. Which seat/chat it is (model, app, mailbox name, started when), so two chats of the same AI never mix.
+3. **Start here:** where its memory lives (a short notes file it appends to; big logs can be `.jsonl`, which git ignores so
+   they stay team-only, never in the public copy), its latest handoff, and its open threads.
+4. Corrections get written down the next turn, not lost (the Vex 37 next-turn repair).
+Team-visible by design (Jaron: "If it's our messages it's not private to the team. It's for the team to see too"), never public. HOW: commit the file to the private repo (so every seat can read it), and add its path as a `leave:` line in projects/life/public-export-hide.txt so tools/public_export.py leaves it out of the public copy. Kite found this gap 12/22 2:04 AM.
+Existing seats that already have the parts: Claude main (claude-code/FROM-ME.md + handoffs/), Kite (codex-desk/START.md + LOG.md),
+Dello (dello/START.md + README.md), Fable (fable/notes/). Missing as of 12/22: each Grok twin (only Jarons Twin has state/twin-log.md).

@@ -1,0 +1,7 @@
+w 2500
+see
+t go on where i left
+w 2500
+s 230
+play 30 231- 3
+s 232

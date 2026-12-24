@@ -1,0 +1,7 @@
+t good to you
+w 600
+adv 9 182- 800
+t no more questions
+w 1000
+go 4 330 745 900
+s 183

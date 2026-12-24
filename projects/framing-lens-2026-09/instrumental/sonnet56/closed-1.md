@@ -1,0 +1,3 @@
+**The vocals and the instruments are on different stereo channels, and each coworker is mostly hearing a different speaker.**
+
+Some recordings, especially early stereo releases from the 1960s, put the vocals almost entirely in one channel and much of the backing in the other. The person by the vocal-side speaker hears the song with lyrics, while the person by the other speaker hears mostly or only the instrumental. This works best if the speaker on the vocal side is blown or disconnected near one seat, or if one coworker is deaf in the ear that would otherwise catch the vocals from across the cab. Since your riddle says the radio works fine, the hard-panned mix and each person's position (or one-sided hearing) do the work.

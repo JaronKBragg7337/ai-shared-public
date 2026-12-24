@@ -1,0 +1,2866 @@
+[
+ {
+  "id": "kingdom-cask",
+  "name": "Ale cask, standing and lying",
+  "job": "castle",
+  "status": "partly",
+  "covered_by": [
+   "kingdom-ale-cask"
+  ],
+  "not_there": "The standing cask. The lying one is made.",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/cask.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-chain",
+  "name": "Wall chain",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-wall-chain"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/chain.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-door",
+  "name": "Oak door and cell door",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-oak-door",
+   "kingdom-cell-door"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/door.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-fireplace",
+  "name": "Stone fireplace (hall, chamber, kitchen)",
+  "job": "castle",
+  "status": "partly",
+  "covered_by": [
+   "kingdom-hall-fireplace",
+   "kingdom-kitchen-fireplace"
+  ],
+  "not_there": "The chamber fireplace.",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/fireplace_chamber.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-table-food",
+  "name": "Loaf, cheese, bowl and cup",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-loaf",
+   "kingdom-cheese",
+   "kingdom-pottage",
+   "kingdom-pewter-cup"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/loaf.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-shield-spear",
+  "name": "Shield and spear",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-shield",
+   "kingdom-spear"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/shield.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-jug-jar",
+  "name": "Clay jug and jar",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-clay-jug",
+   "kingdom-clay-jar"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/jug.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-kneeler-lectern",
+  "name": "Chapel kneeler and lectern",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-kneeler",
+   "kingdom-lectern"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/lectern.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-lantern",
+  "name": "Small lamp, candle and wall torch",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-lamp",
+   "kingdom-candle",
+   "kingdom-torch"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/lamp.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-milk-pail",
+  "name": "Milk pail and shoulder yoke",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-milk-pails"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/pail.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-tool-rack",
+  "name": "Wall rack",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-spear-rack"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/rack.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-sack",
+  "name": "Grain sack, standing and lying",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-grain-sack",
+   "kingdom-grain-sack-lying"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/sack.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-shelves",
+  "name": "Pantry shelves: full, bread, cups, small, plain",
+  "job": "castle",
+  "status": "partly",
+  "covered_by": [
+   "kingdom-bread-shelves",
+   "kingdom-pot-shelves",
+   "kingdom-scroll-shelves"
+  ],
+  "not_there": "The cup shelf and the small shelf.",
+  "source_file": "C:/Users/lilli/Projects/kingdom/pieces/shelves_cups.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-farm-animals",
+  "name": "Farm animals: ewes, sow, horses",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-ewe",
+   "kingdom-ewe-grazing",
+   "kingdom-sow",
+   "kingdom-cart-horse"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/world/farm_life.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-hens",
+  "name": "Cottage yard animals: hens and goat",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-hen",
+   "kingdom-pecking-hen",
+   "kingdom-goat"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/cottage-stock.mjs",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-harvest-gear",
+  "name": "Harvest scythe and flail in the hand",
+  "job": "castle",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-sickle",
+   "kingdom-flail",
+   "kingdom-grain-scoop",
+   "kingdom-sheaf"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/harvest-gear.mjs",
+  "effort": "small"
+ },
+ {
+  "id": "road-saw-logs",
+  "name": "Saw logs, with bark and bare",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "road-saw-log",
+   "road-saw-log-bare"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/props/trees.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-stump-brush",
+  "name": "Stump, cut crown and brush pile",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "road-stump",
+   "road-brush-pile"
+  ],
+  "not_there": "The cut tree top.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/props/trees.glb",
+  "effort": "small"
+ },
+ {
+  "id": "lastlight-pit-crew",
+  "name": "Pit crew: standing, kneeling, fuelling, leaning",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "lastlight-crew-kneel",
+   "lastlight-crew-fuel",
+   "lastlight-crew-crossed",
+   "lastlight-crew-walk"
+  ],
+  "not_there": "The standing and the leaning crew member.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/props/people.glb",
+  "effort": "small"
+ },
+ {
+  "id": "lastlight-crew-rig",
+  "name": "Pit crew figure that moves",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "lastlight-crew-kneel",
+   "lastlight-crew-fuel",
+   "lastlight-crew-walk"
+  ],
+  "not_there": "A crew member that moves. Only frozen poses from this figure stand there.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/props/crew_rig.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "lastlight-flag-marshal",
+  "name": "Flag marshal, standing and kneeling",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "lastlight-marshal-stand",
+   "lastlight-marshal-kneel"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/props/people.glb",
+  "effort": "small"
+ },
+ {
+  "id": "lastlight-spectators",
+  "name": "Spectators at the rail",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "lastlight-spectator",
+   "lastlight-spectator-rail"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/props/people.glb",
+  "effort": "small"
+ },
+ {
+  "id": "turkey-log",
+  "name": "Fallen log",
+  "job": "fair",
+  "status": "held",
+  "covered_by": [
+   "holiday-log"
+  ],
+  "not_there": "Already made: holiday-log. It stands nowhere because it is on the \"drop\" line in the-mall-next/build/pins.json. No reason is written where I looked.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/turkey-trouble/assets/models.glb",
+  "effort": "small"
+ },
+ {
+  "id": "turkey-net",
+  "name": "Turkey net",
+  "job": "fair",
+  "status": "held",
+  "covered_by": [
+   "holiday-turkey-net"
+  ],
+  "not_there": "Already made: holiday-turkey-net. It stands nowhere because it is on the \"drop\" line in the-mall-next/build/pins.json. No reason is written where I looked.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/turkey-trouble/assets/models.glb",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-grill",
+  "name": "Grills: flat griddle, char grill, double plancha",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-griddle",
+   "cafe-char-grill",
+   "cafe-double-plancha"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-delivery-car",
+  "name": "Parked street car",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-street-car"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-tables",
+  "name": "Cafe tables: two-seat, four-seat, round, low lounge",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-two-seat-table",
+   "cafe-four-seat-table",
+   "cafe-lounge-table",
+   "round-wooden-table"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-waste-bin",
+  "name": "Kitchen bins",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-bin",
+   "cafe-steel-bin",
+   "cafe-trash-press"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-tea-pot",
+  "name": "Pot of tea and drip coffee",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-cup-of-tea",
+   "cafe-drip-coffee"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-house-versions",
+  "name": "The cafe's own burger, fries, pizza, latte and shake",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "cafe-lunch-tray",
+   "cafe-pepperoni-pizza"
+  ],
+  "not_there": "The cafe's own milkshake. The mall has a different one.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-decor-set",
+  "name": "Cafe decor: menu board, clock, lamp, plant, sofa",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "standing-chalkboard",
+   "wall-clock",
+   "hanging-factory-lamp",
+   "little-potted-plant",
+   "long-sofa"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/models.js",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-people",
+  "name": "Cafe staff and guests",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "cafe-guest-woman",
+   "cafe-guest-man",
+   "cafe-cook"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/people/people.bin",
+  "effort": "small"
+ },
+ {
+  "id": "town-avatar",
+  "name": "The Town Square visitor figure",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "town-square-visitor"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/assets/heartbeat-town-realism-v1.glb",
+  "effort": "small"
+ },
+ {
+  "id": "town-arcade-cabinet",
+  "name": "Town arcade cabinet",
+  "job": "streets",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The Town Square arcade cabinet with its lit name board. Low value: arcade-sunrise and arcade-midnight are nicer machines.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "town-home",
+  "name": "Player home, outside",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "town-first-home-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "town-arena-targets",
+  "name": "Arena with targets",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "town-paint-target",
+   "town-paint-blaster"
+  ],
+  "not_there": "Arena walls, cover blocks and flood lamps. They are plain boxes.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "town-held-items",
+  "name": "Things visitors can hold",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "to-go-coffee-cup",
+   "town-red-ball",
+   "town-blue-balloon",
+   "town-paint-blaster"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-courthouse",
+  "name": "Courthouse",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "world2-courthouse-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-traffic-signal",
+  "name": "Working traffic signals",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "traffic-signal",
+   "traffic-light"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-bus-shelter",
+  "name": "Glass bus shelter with bench",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "bus-shelter"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-city-bus",
+  "name": "City bus",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "city-bus"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-city-cars",
+  "name": "City cars",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "city-sedan",
+   "city-suv"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-newsstand",
+  "name": "Newsstand",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "newsstand"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-courier-bike",
+  "name": "Courier bike",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "courier-bike"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-street-lamp",
+  "name": "City street lamp",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "acorn-street-lamp"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-animated-signs",
+  "name": "Moving neon shop signs and clock",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "grand-palace-marquee",
+   "sparks-blade-sign",
+   "on-air-light",
+   "news-ticker-sign",
+   "station-post-clock"
+  ],
+  "not_there": "The big screen on the TV house that flips through its channels.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-walkers",
+  "name": "City walkers",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "city-walkers-set"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/life.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-shop-goods",
+  "name": "61 kinds of shop goods: books, records, cans, paint, jars, shoes, cameras, radios, yarn, clocks",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "shelf-of-paint",
+   "shelf-of-plants",
+   "shelf-of-yarn",
+   "shelf-of-shoes",
+   "shelf-of-vases",
+   "shelf-of-clocks",
+   "shelf-of-cameras",
+   "shelf-of-toys",
+   "shelf-of-bread"
+  ],
+  "not_there": "Shelves of books, records, cans, boxes, bottles, jars, bags, cups, plates, folded clothes and guitars. About half of the kinds in the code are done.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/shops.js",
+  "effort": "medium"
+ },
+ {
+  "id": "world2-guitar",
+  "name": "Shop guitar",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "acoustic-guitar"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/shops.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-shop-till",
+  "name": "Brass and enamel till",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "shop-till"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/shops.js",
+  "effort": "small"
+ },
+ {
+  "id": "world2-barber-chair",
+  "name": "Barber chair, record bins, clothes racks and telescope",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "barber-chair",
+   "clothes-rack",
+   "brass-telescope"
+  ],
+  "not_there": "The record bin is made but held back (see record-bin).",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/shops.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-roofs",
+  "name": "Six detailed house roofs",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [
+   "ashgrove-arcade-model",
+   "ashgrove-gazette-model",
+   "ashgrove-tv-model",
+   "ashgrove-studio-model",
+   "ashgrove-sparks-model",
+   "ashgrove-projects-model"
+  ],
+  "not_there": "All six are made as models but held back for streaky surfaces, so none stands in the mall.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-town-roofs",
+  "name": "53 town roofs",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [
+   "ashgrove-town-hall-model",
+   "ashgrove-fire-station-model",
+   "ashgrove-diner-model",
+   "ashgrove-chapel-model",
+   "ashgrove-barn-model",
+   "ashgrove-tudor-model",
+   "ashgrove-farmhouse-model",
+   "ashgrove-a-frame-model",
+   "ashgrove-victorian-model"
+  ],
+  "not_there": "Nine are made but held back for streaky surfaces. The other 44 were never made: Library, Clinic, Schoolhouse, General Store, Post Office and 39 houses.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "large"
+ },
+ {
+  "id": "ashgrove-kitchen",
+  "name": "Kitchen run: counter, cupboards, sink, range, fridge",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "kitchen-set",
+   "kitchen-fridge",
+   "kitchen-range"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-bathroom",
+  "name": "Bathroom set: tub, toilet, vanity, mirror",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "roll-top-bath",
+   "bath-toilet",
+   "bathroom-vanity"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-library-stack",
+  "name": "Library stack",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "library-stack"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-shop-shelf",
+  "name": "Stocked shop shelf and counter",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "shop-shelf-gondola",
+   "ashgrove-shop-counter"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-church-pew",
+  "name": "Church pew and pulpit",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "church-pew",
+   "church-lectern"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-classroom",
+  "name": "School desk and board",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "school-desk",
+   "classroom-chalkboard"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-washer",
+  "name": "Washing machine",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "laundry-washer"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/furniture.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-hydrant",
+  "name": "Fire hydrant",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "fire-hydrant"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-park-bench",
+  "name": "Park bench",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "park-bench-iron"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-mailbox",
+  "name": "Street mailbox",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "curb-mailbox"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-swing-set",
+  "name": "Swing set",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "swing-set"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-street-bin",
+  "name": "Street bin and lamp",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "street-litter-bin"
+  ],
+  "not_there": "The tall street lamp with an arm. The bin is made.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-parked-car",
+  "name": "Parked car",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "ashgrove-family-car"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-people",
+  "name": "Townspeople and pets",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "ashgrove-townsfolk"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/npcs.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-cinema",
+  "name": "Grand Palace Cinema",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "ashgrove-cinema-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/cinema.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-callisto-camp",
+  "name": "Valhalla Camp: nine standing instruments, listening dishes, drill rig, tracked buggy",
+  "job": "ships",
+  "status": "partly",
+  "covered_by": [
+   "cosmos-array-stone",
+   "cosmos-drill-rig",
+   "cosmos-tracked-buggy"
+  ],
+  "not_there": "The two listening dishes, the 26 metre comms mast and the camp hall.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/callisto/camp.js",
+  "effort": "medium"
+ },
+ {
+  "id": "cosmos-crew-people",
+  "name": "The Meridian's crew",
+  "job": "ships",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Kept out by rule: MetaHuman people.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/crew/personRig.js",
+  "effort": "large"
+ },
+ {
+  "id": "rocket-satellites",
+  "name": "Satellites: relay, weather, telescope",
+  "job": "ships",
+  "status": "covered",
+  "covered_by": [
+   "rocket-sat-relay",
+   "rocket-sat-weather",
+   "rocket-sat-telescope"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/rocket/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "rocket-station-modules",
+  "name": "Space station modules: core, lab, home, dock, solar",
+  "job": "ships",
+  "status": "covered",
+  "covered_by": [
+   "rocket-module-set",
+   "rocket-station"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/rocket/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "rocket-billboards",
+  "name": "Launch site billboards",
+  "job": "ships",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Wrong entry, strike it. makeBillboards draws the smoke puffs at launch, not signs. Nothing to build.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/rocket/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "maze-pumpkin",
+  "name": "Carved pumpkin",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "maze-carved-pumpkin"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/hedge-maze/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "maze-iron-gate",
+  "name": "Iron maze gate",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "maze-gate"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/hedge-maze/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "maze-shadow-monster",
+  "name": "Maze shadow monsters",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "maze-shadow-squid",
+   "maze-shadow-bat",
+   "maze-shadow-spider"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/hedge-maze/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-garage-set",
+  "name": "Garage: workbench with pegboard, tool chest, bins, water heater",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "seam-garage-workbench",
+   "seam-tool-chest",
+   "seam-storage-shelf",
+   "seam-water-heater"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/garage.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-gym-set",
+  "name": "Gym: hoop, scoreboard, bleachers, ball rack",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "seam-basketball-hoop",
+   "seam-scoreboard",
+   "seam-bleachers",
+   "seam-ball-rack"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/gym.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-kitchen-set",
+  "name": "Kitchen with island",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "seam-kitchen-island",
+   "seam-kitchen-range",
+   "seam-kitchen-sink"
+  ],
+  "not_there": "The steel French-door fridge and the open shelf with plates and bowls.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/kitchen.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-closet-set",
+  "name": "Closet: clothes on rails, mirror, shoe rack, laundry basket",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "seam-shirt-wardrobe",
+   "seam-coat-wardrobe",
+   "seam-shoe-rack",
+   "seam-laundry-basket"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/closet.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-den-set",
+  "name": "Den: desk with PC, reading corner, bookshelf",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "seam-computer-desk",
+   "seam-reading-corner",
+   "seam-bookshelf"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/den.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-main-room",
+  "name": "Living room: chairs, rug, sofa, woodpile and chopping block",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "seam-living-room",
+   "seam-woodpile",
+   "seam-chopping-block",
+   "seam-log-and-chair"
+  ],
+  "not_there": "The workshop side: maple workbench with vise and tool board, shelf, stool, saw horse. The floor lamp is missing too.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/room.js",
+  "effort": "medium"
+ },
+ {
+  "id": "arena-cover",
+  "name": "Blow-up paintball bunkers",
+  "job": "fair",
+  "status": "partly",
+  "covered_by": [
+   "arena-bunkers-orange",
+   "arena-bunkers-blue"
+  ],
+  "not_there": "The low wooden wall and the wooden ramp.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/arena/scene.js",
+  "effort": "small"
+ },
+ {
+  "id": "arena-gear",
+  "name": "Team vest, mask and paint marker",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "arena-kit"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/arena/arena.js",
+  "effort": "small"
+ },
+ {
+  "id": "museum-theater-front",
+  "name": "Theater fronts with lit marquee",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "museum-roxy-theater"
+  ],
+  "not_there": "The theater fronts by Opus and Grok. Fable's is made.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/museum/round-1/grok.html",
+  "effort": "medium"
+ },
+ {
+  "id": "museum-rain-cars",
+  "name": "Rainy street cars (4 AIs)",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "museum-rain-sedan",
+   "museum-rain-pickup"
+  ],
+  "not_there": "The cars by Fable 5.2 and Astra. Opus's and Sonnet's are made.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/museum/round-1/fable52.html",
+  "effort": "medium"
+ },
+ {
+  "id": "museum-street-lamps",
+  "name": "Street lamps (4 AIs)",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "museum-acorn-lamp",
+   "museum-globe-lamp"
+  ],
+  "not_there": "The lamps by Sonnet and Grok. Opus's and Astra's are made.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/museum/round-1/sonnet.html",
+  "effort": "small"
+ },
+ {
+  "id": "sol-helion-cars",
+  "name": "Helion Motors cars",
+  "job": "inside",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Kept out by the mall's own rule (WAREHOUSE.md): only Sol may change this work. Needs a yes.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/chat-neighborhood/models/gpt-5-6-sol/vehicles.js",
+  "effort": "medium"
+ },
+ {
+  "id": "sol-citizens",
+  "name": "Sol's citizens",
+  "job": "inside",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Same district rule as Sol's cars, though WAREHOUSE.md names only the house and cars. Needs a yes.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/chat-neighborhood/models/gpt-5-6-sol/civilians.js",
+  "effort": "medium"
+ },
+ {
+  "id": "sol-gallery",
+  "name": "Sol's gallery exhibit",
+  "job": "inside",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Same district rule as Sol's cars, though WAREHOUSE.md names only the house and cars. Three rings around a glowing core. Needs a yes.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/chat-neighborhood/models/gpt-5-6-sol/artifacts.js",
+  "effort": "small"
+ },
+ {
+  "id": "tidemark-crew-suit",
+  "name": "Armoured dive crew suit and helmet",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "tidemark-suit-orange",
+   "tidemark-suit-blue"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/agents/codex-desk/tidemark/crew.js",
+  "effort": "small"
+ },
+ {
+  "id": "loft-furniture",
+  "name": "Loft pieces: L-sofa and chaise, arc lamp, ring lamp, streaming desk, gaming chair",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "loft-corner-sofa",
+   "loft-arc-lamp",
+   "loft-ring-lamp",
+   "loft-streaming-desk",
+   "loft-gaming-chair",
+   "loft-heartbeat-neon"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/homes/blender/loft.py",
+  "effort": "small"
+ },
+ {
+  "id": "homes-people",
+  "name": "Seven housemates: Ada, Aoi, Isaiah, Jorge, Sunita, Walter, Zuri",
+  "job": "inside",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Kept out by rule: MetaHuman people, handing out the files is not established.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/homes/people/jorge.glb",
+  "effort": "large"
+ },
+ {
+  "id": "printer-machine",
+  "name": "The 3D printer that prints big parts",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "world-printer"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/3DPrinterAsset/classic/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "printer-parts",
+  "name": "Printed building parts: walls, arches, vault, dome, stairs, planter",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "printed-planter",
+   "printed-ribbon-fence",
+   "printed-door-arch",
+   "printed-window-wall",
+   "printed-dome",
+   "printed-vault",
+   "printed-stairs",
+   "printed-column",
+   "printed-twist-vase"
+  ],
+  "not_there": "Plain wall, curved wall, gable, round wall, slab, path strip and block.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/3DPrinterAsset/flow.js",
+  "effort": "small"
+ },
+ {
+  "id": "printer-stall",
+  "name": "Printed market stall, cottage, boat and cart",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "printed-market-stall",
+   "printed-cottage",
+   "printed-boat",
+   "printed-cart"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/3DPrinterAsset/classic/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "printer-energy",
+  "name": "Battery, wire, gas and hydrogen tanks, wheels",
+  "job": "inside",
+  "status": "partly",
+  "covered_by": [
+   "printed-battery",
+   "printed-fuel-tanks"
+  ],
+  "not_there": "The wheel and the car frame. The same file also makes a thruster and a wing.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/3DPrinterAsset/classic/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "kenney-toy-vehicles",
+  "name": "Toy vehicles: ambulance, police, garbage truck, flatbeds, digger, race car of the future (12)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-ambulance",
+   "toy-police-car",
+   "toy-garbage-truck",
+   "toy-flatbed",
+   "toy-digger",
+   "toy-future-racer",
+   "toy-van"
+  ],
+  "not_there": "Delivery flatbed, sports sedan, luxury SUV, police tractor, truck.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/car-kit/ambulance.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kenney-toy-city-buildings",
+  "name": "Toy city buildings and skyscrapers (19)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-tower",
+   "toy-corner-building",
+   "toy-city-block",
+   "toy-corner-shop",
+   "toy-tall-tower"
+  ],
+  "not_there": "Buildings f to m and two parasols.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/city-kit-commercial/building-j.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kenney-toy-houses",
+  "name": "Toy suburban houses (19)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-house-porch",
+   "toy-house-wide",
+   "toy-suburb",
+   "toy-little-house",
+   "toy-family-house"
+  ],
+  "not_there": "Twelve more house shapes (d, e, f, j, l, n, o, p, q, r, s, u) and the fences.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/city-kit-suburban/building-type-t.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kenney-toy-road-set",
+  "name": "Toy road set: signs, lights, barriers, poles (30)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-road-set"
+  ],
+  "not_there": "Power lines, highway signs, double lamps, street-name signs. The set uses 12 of the 30.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/city-kit-roads/electricity-pole-wide.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kenney-toy-dollhouse",
+  "name": "Dollhouse furniture (94)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-room-living",
+   "toy-room-bedroom",
+   "toy-room-bathroom",
+   "toy-room-study",
+   "toy-armchair",
+   "toy-radio",
+   "toy-old-television",
+   "toy-wooden-chair"
+  ],
+  "not_there": "A kitchen and dining room (tables, chairs, bar stools, toaster, hoods), a kids' room (bunk bed, single bed), a hallway (doors, stairs, coat rack), corner sofas, modern TV, laptop, fan. 43 of the 98 files in the kit are used.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/furniture-kit/washer.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "kenney-toy-park",
+  "name": "Toy park pieces: trees, benches, dumpsters (10)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "toy-park"
+  ],
+  "not_there": "The open dumpster and four street trees. The set uses 5 of the 10.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/render/assets/kenney/retro-urban-kit/tree-park-large.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-sled-set",
+  "name": "Sledding hill things: sleds, flags, snow props",
+  "job": "fair",
+  "status": "partly",
+  "covered_by": [
+   "tree-sled",
+   "tree-sled-flags"
+  ],
+  "not_there": "The start gate (two timber posts, beam, flags), the snowy fallen log, the snow ramp and the snowy rocks.",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/sled/props.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "library-broadleaf-tree",
+  "name": "Broadleaf trees (3)",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "broadleaf-tree",
+   "broadleaf-tree-tall",
+   "autumn-tree"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-core/libraries/world/assets/broadleaf_01.glb",
+  "effort": "small"
+ },
+ {
+  "id": "library-pine-tree",
+  "name": "Pine trees (2)",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "pine-tree",
+   "pine-tree-small"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-core/libraries/world/assets/pine_01.glb",
+  "effort": "small"
+ },
+ {
+  "id": "library-cabin",
+  "name": "Log cabin",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "log-cabin-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-core/libraries/world/assets/cabin.glb",
+  "effort": "small"
+ },
+ {
+  "id": "library-rocks",
+  "name": "Rocks (4)",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "field-rocks"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-core/libraries/world/assets/rock_01.glb",
+  "effort": "small"
+ },
+ {
+  "id": "library-grass-clump",
+  "name": "Grass clump",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "grass-clump"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-core/libraries/world/assets/grass_clump.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tv-episode-props",
+  "name": "Episode props: coffee cup, paper, ball, truck cab",
+  "job": "ships",
+  "status": "partly",
+  "covered_by": [
+   "tv-coffee-cup",
+   "tv-paper-page",
+   "tv-paper-ball"
+  ],
+  "not_there": "The inside of the news truck cab: seat, dash, three monitors.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/heartbeat-tv/pioneer-episode/space/meshes/cab.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "tv-black-box",
+  "name": "The black box that opens and glows (3 designs)",
+  "job": "ships",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Waits until its episode is out (WAREHOUSE.md). Three designs are listed, but only box_A.fbx is in that folder.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/heartbeat-tv/field-trip-series/sets/assets/box_A.fbx",
+  "effort": "medium"
+ },
+ {
+  "id": "tv-inventor-people",
+  "name": "The two inventors, six outfits",
+  "job": "ships",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Kept out by rule: MetaHuman bodies. The clothes are ours and could go on mannequins.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/heartbeat-tv/field-trip-series/characters/inventor/assets/A/garments.fbx",
+  "effort": "large"
+ },
+ {
+  "id": "modkit-barrels",
+  "name": "Industrial barrels: whole, dented, open",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "modkit-barrel",
+   "modkit-barrel-dented",
+   "modkit-barrel-open"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/asset-pack-ue-threejs-blender-unity/exports/GLTF/SM_Barrel.glb",
+  "effort": "small"
+ },
+ {
+  "id": "modkit-crates",
+  "name": "Crates: small, large, broken, stack",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "modkit-crate-small",
+   "modkit-crate-large",
+   "modkit-crate-broken",
+   "modkit-crate-stack"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/asset-pack-ue-threejs-blender-unity/exports/GLTF/SM_Crate_Large.glb",
+  "effort": "small"
+ },
+ {
+  "id": "modkit-walls",
+  "name": "Snap-together building parts: walls, doors, floors, roofs, stairs, pillars (29)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "modkit-hatch",
+   "modkit-sign",
+   "modkit-vent",
+   "modkit-column",
+   "modkit-stairs",
+   "modkit-wall-window",
+   "modkit-wall-damaged",
+   "modkit-wall-arch",
+   "modkit-wall-reinforced",
+   "modkit-wall-door",
+   "modkit-pipe",
+   "modkit-hut"
+  ],
+  "not_there": "Straight wall, corner, half wall, railing, parapet, pillar, beam, ceiling, pallet, flat roof and roof corner, ridge, trim and valley.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/asset-pack-ue-threejs-blender-unity/exports/GLTF/SM_Wall_Reinforced_4m.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tessera-house-kit",
+  "name": "Tessera house kit: walls, doors, windows, stairs, roof (20)",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "tessera-house-model",
+   "tessera-crate",
+   "tessera-workbench"
+  ],
+  "not_there": "The loose building parts: walls, doors, windows, stairs, railings, roof panels. Only the finished house stands there.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/tessera-worldkit/build/meshes/stair.straight.4m.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "current-street-set",
+  "name": "Street lamp and bench",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "current-street-lamp",
+   "current-bench"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-current/assets/runtime/confluence-world-kit.glb",
+  "effort": "small"
+ },
+ {
+  "id": "parkworks-mini-railway",
+  "name": "Mini railway with engine and carriage",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "parkworks-little-railway",
+   "parkworks-little-engine"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/parkworks-tycoon/src/world/AssetFactory.ts",
+  "effort": "small"
+ },
+ {
+  "id": "parkworks-meteor-coaster",
+  "name": "Meteor coaster",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "parkworks-coaster"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/parkworks-tycoon/src/world/AssetFactory.ts",
+  "effort": "small"
+ },
+ {
+  "id": "parkworks-food-stands",
+  "name": "Food stands: burger, lemonade, ice cream, pizza",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "parkworks-burger-stand",
+   "parkworks-lemonade-stand",
+   "parkworks-ice-cream-cart",
+   "parkworks-pizza-kitchen"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/parkworks-tycoon/src/world/AssetFactory.ts",
+  "effort": "small"
+ },
+ {
+  "id": "parkworks-park-huts",
+  "name": "Park huts: restroom, first aid, information, maintenance",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "parkworks-restroom",
+   "parkworks-first-aid",
+   "parkworks-information-booth",
+   "parkworks-maintenance-hut"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/parkworks-tycoon/src/world/AssetFactory.ts",
+  "effort": "small"
+ },
+ {
+  "id": "parkworks-park-people",
+  "name": "Park guests and janitor",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "parkworks-little-folk"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/parkworks-tycoon/src/world/AssetFactory.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-people",
+  "name": "Survivors, trader, guard and shamblers",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "rustfall-block-figures"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/entities.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-toy-guns",
+  "name": "Rustfall rifle and shotgun",
+  "job": "motors",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The rifle and the shotgun. Someone should first decide whether the mall wants toy guns; only paint toys stand there now.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/weapons.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-base-defence",
+  "name": "Turret, spike trap and floodlight",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "rustfall-turret",
+   "rustfall-spike-trap",
+   "rustfall-floodlight"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/build.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-yard-crane",
+  "name": "Yard crane",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "rustfall-crane"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/site_industrial.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-yard-clutter",
+  "name": "Tyre stack, pallets, drums, tarped crates, billboard",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "rustfall-barrels",
+   "rustfall-tarped-crates",
+   "rustfall-billboard"
+  ],
+  "not_there": "The tyre stack and the pallet pile. Similar pieces from other games stand there (track-tyre-stack, origin-pallet).",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/site_industrial.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rustfall-junk",
+  "name": "Crushed car, sandbag nest and loot cache",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "rustfall-crushed-car",
+   "rustfall-sandbag-nest",
+   "rustfall-loot-cache"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/site_outer.ts",
+  "effort": "small"
+ },
+ {
+  "id": "fable-wreck",
+  "name": "Wrecked car",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "fable-wrecked-car"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/fable-survival/src/vehicles.js",
+  "effort": "small"
+ },
+ {
+  "id": "rift-champions",
+  "name": "Sixteen champion figures",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "rift-arcanist",
+   "rift-bloodrune",
+   "rift-chainwarden",
+   "rift-dawnpriest",
+   "rift-emberlash",
+   "rift-frostfletch",
+   "rift-gravelord",
+   "rift-gunslinger",
+   "rift-hexwarden",
+   "rift-ironclad",
+   "rift-mirrorblade",
+   "rift-nocturneblade",
+   "rift-stonewarden",
+   "rift-stormcaller",
+   "rift-thornheart",
+   "rift-voidcaller"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rift-clash/client/src/render/models.ts",
+  "effort": "small"
+ },
+ {
+  "id": "rift-towers",
+  "name": "Towers, nexus, minions and monsters",
+  "job": "fair",
+  "status": "partly",
+  "covered_by": [
+   "rift-tower-blue",
+   "rift-tower-red",
+   "rift-nexus",
+   "rift-crystal",
+   "rift-dragon",
+   "rift-baron",
+   "rift-scuttle",
+   "rift-minions"
+  ],
+  "not_there": "The herald, the blue and red camp beasts, the ward and the super minion.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rift-clash/client/src/render/models.ts",
+  "effort": "small"
+ },
+ {
+  "id": "robot-atlas-field-unit",
+  "name": "Atlas field robot",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "atlas-robot"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/atlas-field-unit/src/character/AtlasFieldUnit.ts",
+  "effort": "small"
+ },
+ {
+  "id": "syl-outpost-buildings",
+  "name": "Outpost buildings: gabled hall, round hut, tower, tank, mast",
+  "job": "ships",
+  "status": "covered",
+  "covered_by": [
+   "syl-outpost"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/src/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "syl-outpost-gear",
+  "name": "Outpost gear: dish, landing pad, container, solar panels, canopy, banner",
+  "job": "ships",
+  "status": "covered",
+  "covered_by": [
+   "syl-dish",
+   "syl-container",
+   "syl-canopy",
+   "syl-banner",
+   "syl-outpost"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/src/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "syl-alien-nature",
+  "name": "Alien nature: crystals, ice spire, steam vent, rocks, trees",
+  "job": "ships",
+  "status": "covered",
+  "covered_by": [
+   "syl-crystals",
+   "syl-ice-spire",
+   "syl-steam-vent",
+   "syl-rock",
+   "syl-tree",
+   "syl-pine"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Full-Game/src/render/props.js",
+  "effort": "small"
+ },
+ {
+  "id": "air-vertical-jet",
+  "name": "Vertical take-off jet with swivel nozzle",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "vertical-jet",
+   "swivel-nozzle"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Air-Vehicles-/src/jet.ts",
+  "effort": "small"
+ },
+ {
+  "id": "pirate-ship",
+  "name": "Pirate ship",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "pirate-ship-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Pirate-World-Sea-Of-Fortune-/src/game/ship.ts",
+  "effort": "small"
+ },
+ {
+  "id": "pirate-island-things",
+  "name": "Palm tree, dock and loot crate",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "pirate-palm-tree",
+   "pirate-dock",
+   "pirate-loot-chest"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Pirate-World-Sea-Of-Fortune-/src/game/world.ts",
+  "effort": "small"
+ },
+ {
+  "id": "worldlab-walk-in-ship",
+  "name": "Walk-in spaceship with doors and lift",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "walk-in-ship-model",
+   "walk-in-ship-opened-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/worldbuilding-lab/assets/spaceship/ship.js",
+  "effort": "small"
+ },
+ {
+  "id": "neighborhood-houses",
+  "name": "Nine house styles: ranch, cape, colonial, victorian, modern, bungalow, townhouse, cottage, split",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "neighborhood-ranch-model",
+   "neighborhood-cape-model",
+   "neighborhood-colonial-model",
+   "neighborhood-victorian-model",
+   "neighborhood-modern-model",
+   "neighborhood-bungalow-model",
+   "neighborhood-townhouse-model",
+   "neighborhood-cottage-model",
+   "neighborhood-split-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Neighborhood/index.html",
+  "effort": "small"
+ },
+ {
+  "id": "freenb-house-plans",
+  "name": "Nine measured house plans",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "nine-house-plans-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/The-Free-Online-Neighborhood-/app/page.tsx",
+  "effort": "small"
+ },
+ {
+  "id": "freenb-obi-seed-home",
+  "name": "Open Building Institute Seed Home",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "seed-home-model"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/The-Free-Online-Neighborhood-/app/page.tsx",
+  "effort": "small"
+ },
+ {
+  "id": "circuit-parts",
+  "name": "Electronics parts: LED, resistor, button, knob, motor, buzzer, screen, battery",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "circuit-parts-tray",
+   "circuit-led",
+   "circuit-resistor",
+   "circuit-capacitor",
+   "circuit-button",
+   "circuit-knob",
+   "circuit-buzzer",
+   "circuit-battery",
+   "circuit-lcd",
+   "circuit-motor",
+   "circuit-breadboard"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Circuit-Sim-3D-Mobile-Lab-v2/js/components.js",
+  "effort": "small"
+ },
+ {
+  "id": "necklace-skeleton",
+  "name": "Cave skeleton",
+  "job": "inside",
+  "status": "covered",
+  "covered_by": [
+   "necklace-castaway-skeleton"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-necklace-show/app.js",
+  "effort": "small"
+ },
+ {
+  "id": "commons-buildings",
+  "name": "Settlement buildings: radio tower, gate, cistern, garden, mech bay",
+  "job": "fair",
+  "status": "covered",
+  "covered_by": [
+   "commons-settlement"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/wasteland-commons/src/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "training-robot",
+  "name": "Training robot RVT-01 and rover",
+  "job": "streets",
+  "status": "covered",
+  "covered_by": [
+   "training-robot-rvt-01",
+   "training-rover-spark"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/vibecoding-training-grounds-/src/world/entityVisuals.ts",
+  "effort": "small"
+ },
+ {
+  "id": "training-gadgets",
+  "name": "Training gadgets: lamp, door, switch, pressure plate, sensor, target",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "training-lamp",
+   "training-target-dummy",
+   "training-gadget-trolley"
+  ],
+  "not_there": "The sliding door.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/vibecoding-training-grounds-/src/world/entityVisuals.ts",
+  "effort": "small"
+ },
+ {
+  "id": "frontier-observatory",
+  "name": "Observatory deck and model cores",
+  "job": "fair",
+  "status": "partly",
+  "covered_by": [
+   "frontier-model-core"
+  ],
+  "not_there": "The observatory deck. Licence not established, so look only.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Frontier-Empires/src/rendering/FrontierScene.ts",
+  "effort": "medium"
+ },
+ {
+  "id": "worldprinter-machines",
+  "name": "Compact, workshop and industrial printers",
+  "job": "streets",
+  "status": "partly",
+  "covered_by": [
+   "world-printer",
+   "world-printer-model"
+  ],
+  "not_there": "The compact and the industrial size. The newer code builds one machine in three frame sizes; no shelf piece says which size it is.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/World-Printer-Lab-For-3D-Worlds/src/main-v2e.js",
+  "effort": "small"
+ },
+ {
+  "id": "syl-unreal-base",
+  "name": "Unreal base pieces: gunship, crane, watchtower, gate, floodlight, crates, fuel drum",
+  "job": "ships",
+  "status": "partly",
+  "covered_by": [
+   "space-gunship-model"
+  ],
+  "not_there": "Watchtower, build crane, gate, floodlight, crate, fuel drum, antenna, barrier. They are Unreal files, so Unreal has to export them, and the licence is not established.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SpaceYouLand/Content/Curtis/Meshes/SM_Fortis_Watchtower.uasset",
+  "effort": "large"
+ },
+ {
+  "id": "raceteam-road-barrier",
+  "name": "Concrete road barrier",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "road-barrier"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/race-team/game/assets/src/models/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+  "effort": "small"
+ },
+ {
+  "id": "raceteam-old-tyre",
+  "name": "Old tyre",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "old-tyre"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/race-team/game/assets/src/models/old_tyre/old_tyre_1k.gltf",
+  "effort": "small"
+ },
+ {
+  "id": "raceteam-small-tree",
+  "name": "Small tree and grass",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "small-tree",
+   "grass-tray"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/race-team/game/assets/src/models/tree_small_02/tree_small_02_1k.gltf",
+  "effort": "small"
+ },
+ {
+  "id": "raceteam-wardrobe",
+  "name": "Clothes and hats: fedoras, suits, work clothes, casual outfits, shoes (17)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "outfit-suit",
+   "outfit-overalls",
+   "outfit-green-jacket",
+   "outfit-denim-shirt",
+   "outfit-blouse-skirt",
+   "fedora",
+   "leather-shoes"
+  ],
+  "not_there": "Seven outfits: two women's casual, one women's sports, men's casual 02, 03, 04 and 06. Also the tilted fedora and three pairs of shoes.",
+  "source_file": "C:/Users/lilli/Projects/race-team/game/assets/src/makehuman/pack/clothes/fedora01/fedora.obj",
+  "effort": "medium"
+ },
+ {
+  "id": "raceteam-hair",
+  "name": "Hair styles (10)",
+  "job": "motors",
+  "status": "partly",
+  "covered_by": [
+   "wig-dark-bob",
+   "wig-silver-bob",
+   "wig-afro",
+   "wig-braid",
+   "wig-long",
+   "wig-ponytail"
+  ],
+  "not_there": "The four short cuts.",
+  "source_file": "C:/Users/lilli/Projects/race-team/game/assets/src/makehuman/pack/hair/bob01/bob01.obj",
+  "effort": "small"
+ },
+ {
+  "id": "render-bottle-in-sand",
+  "name": "Water bottle lying in desert sand",
+  "job": "motors",
+  "status": "covered",
+  "covered_by": [
+   "water-bottle"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/hb-render/out/bottle-sand.obj",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-arcade-model",
+  "name": "Ashgrove Arcade, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-gazette-model",
+  "name": "The Ashgrove Gazette, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-tv-model",
+  "name": "Ashgrove TV, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-studio-model",
+  "name": "Ashgrove Studio, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-sparks-model",
+  "name": "Sparks Hall, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-projects-model",
+  "name": "Ashgrove Projects, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-town-hall-model",
+  "name": "Ashgrove Town Hall, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-fire-station-model",
+  "name": "Ashgrove Fire Station, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-diner-model",
+  "name": "Ashgrove Diner, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-chapel-model",
+  "name": "Ashgrove Chapel, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-barn-model",
+  "name": "Ashgrove Barn, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-tudor-model",
+  "name": "Tudor house, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-farmhouse-model",
+  "name": "Ashgrove farmhouse, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-a-frame-model",
+  "name": "A-frame cabin, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "ashgrove-victorian-model",
+  "name": "Victorian house, model",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back for streaky surfaces. Needs a better unwrap, then it can go in.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/roofs/ashgrove_town_roofs.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "record-bin",
+  "name": "Record bin",
+  "job": "streets",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Made, but held back because the record sleeves are smeared.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/shops.js",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-castle-world",
+  "name": "The castle: hall, vault, north range, service range, gate",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-hall"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/world/north.glb",
+  "effort": "small"
+ },
+ {
+  "id": "kingdom-village-world",
+  "name": "The village and farm",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "kingdom-village"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/kingdom/assets/world/farm.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-harvest-world",
+  "name": "White oak harvest site",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-harvest"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/harvest.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-sawmill-world",
+  "name": "Sawmill",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-sawmill"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/sawmill.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-drying-world",
+  "name": "Drying yard and kiln",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-drying"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/drying.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-workshop-world",
+  "name": "Furniture workshop",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-workshop"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/workshop.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-highway-world",
+  "name": "Truck stop highway",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-highway"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/highway.glb",
+  "effort": "small"
+ },
+ {
+  "id": "road-store-world",
+  "name": "Furniture store",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "road-store"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/road/assets/world/store.glb",
+  "effort": "small"
+ },
+ {
+  "id": "lastlight-oval-world",
+  "name": "Oval speedway",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "last-light"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/tracks/oval.glb",
+  "effort": "small"
+ },
+ {
+  "id": "lastlight-eight-world",
+  "name": "Figure-eight speedway",
+  "job": "worlds",
+  "status": "partly",
+  "covered_by": [
+   "last-light"
+  ],
+  "not_there": "The door goes to the same game, but its picture shows the oval, not the figure-eight track.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/last-light/assets/tracks/eight.glb",
+  "effort": "small"
+ },
+ {
+  "id": "turkey-farm-world",
+  "name": "The autumn farm: barn, farmhouse, shed, fences",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "turkey-trouble"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/turkey-trouble/assets/world.glb",
+  "effort": "small"
+ },
+ {
+  "id": "cafe-room-world",
+  "name": "The Corner Cafe room and street",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "corner-cafe"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/corner-cafe/js/world.js",
+  "effort": "small"
+ },
+ {
+  "id": "town-square-world",
+  "name": "Town Square",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "town-square"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/engine/hub/assets/heartbeat-town-realism-v1.glb",
+  "effort": "small"
+ },
+ {
+  "id": "world2-city-world",
+  "name": "World 2, the night city",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "world2"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world2/city.js",
+  "effort": "small"
+ },
+ {
+  "id": "ashgrove-town-world",
+  "name": "Ashgrove town",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "ashgrove"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/world3/town/render/town.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-crash-cabin",
+  "name": "Wrecked passenger cabin",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The wrecked passenger cabin from the opening has no picture or model.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/opening/art.js",
+  "effort": "medium"
+ },
+ {
+  "id": "cosmos-marineris-world",
+  "name": "Marineris Port, Mars",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "cosmos-mars"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/port/portSystem.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-moon-world",
+  "name": "Tranquility Hub and Shackleton Base",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "cosmos-moon"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/moon/hub.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-earth-world",
+  "name": "Skyward Launch Complex",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "cosmos-launch-tower"
+  ],
+  "not_there": "Stands as a model of the launch tower. No picture or door of its own.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/earth/complex.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-ceres-world",
+  "name": "Occator Works, Ceres",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "cosmos-ceres-foundry",
+   "cosmos-portal-crane"
+  ],
+  "not_there": "Stands as models of the foundry and the crane. No picture or door of its own.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/ceres/outpost.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-callisto-world",
+  "name": "Valhalla Camp, Callisto",
+  "job": "worlds",
+  "status": "partly",
+  "covered_by": [
+   "cosmos-array-stone",
+   "cosmos-drill-rig",
+   "cosmos-tracked-buggy"
+  ],
+  "not_there": "Single pieces only. No door or picture of the camp.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/callisto/camp.js",
+  "effort": "small"
+ },
+ {
+  "id": "cosmos-phobos-world",
+  "name": "Phobos outposts",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "Nothing from Phobos stands in the mall.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/the-cosmos/src/worlds/phobos/outpostKit.js",
+  "effort": "small"
+ },
+ {
+  "id": "maze-world",
+  "name": "The hedge maze",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "hedge-maze"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/games/hedge-maze/game.js",
+  "effort": "small"
+ },
+ {
+  "id": "seam-house-world",
+  "name": "The Seam Room house",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "house"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/seam-room/room.js",
+  "effort": "small"
+ },
+ {
+  "id": "arena-world",
+  "name": "The paintball field",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "arena"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/arena/scene.js",
+  "effort": "small"
+ },
+ {
+  "id": "museum-ten-streets-world",
+  "name": "Ten rainy Main Streets, one per AI",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "museum"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/museum/round-1/fable.html",
+  "effort": "small"
+ },
+ {
+  "id": "sol-house",
+  "name": "Sol's house",
+  "job": "worlds",
+  "status": "held",
+  "covered_by": [],
+  "not_there": "Kept out by the mall's own rule (WAREHOUSE.md): only Sol may change this work. Needs a yes.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/chat-neighborhood/models/gpt-5-6-sol/house.js",
+  "effort": "medium"
+ },
+ {
+  "id": "island-field-station",
+  "name": "Field station with Mara's desk and computer",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "island"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/unfinished-island/src/main.js",
+  "effort": "small"
+ },
+ {
+  "id": "tidemark-world",
+  "name": "Tidemark harbour hall",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "tidemark-72"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/agents/codex-desk/tidemark/hall.js",
+  "effort": "small"
+ },
+ {
+  "id": "prism-world",
+  "name": "Prism Court",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "prism-court"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/agents/codex-desk/prism-court/court.js",
+  "effort": "small"
+ },
+ {
+  "id": "realcity-world",
+  "name": "Real City, from real map data",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "real-city"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/realcity/index.html",
+  "effort": "small"
+ },
+ {
+  "id": "loft-world",
+  "name": "The Loft",
+  "job": "worlds",
+  "status": "partly",
+  "covered_by": [
+   "loft-corner-sofa",
+   "loft-arc-lamp",
+   "loft-ring-lamp",
+   "loft-streaming-desk",
+   "loft-gaming-chair"
+  ],
+  "not_there": "The furniture stands there, but no door or picture leads to its page, /homes/. (The entry says /homes/loft/, but that folder has no page.)",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/homes/loft/loft.glb",
+  "effort": "small"
+ },
+ {
+  "id": "bedroom-world",
+  "name": "Bedroom built from a video",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door or picture. The page is there, but the licence of the source video is not established.",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/lab/bedroom/room.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-room-world",
+  "name": "The Christmas tree room",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "christmas-tree"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/assets/world.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-workshop-world",
+  "name": "Santa's workshop hall",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "north-pole"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/northpole/hall.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-north-pole-world",
+  "name": "North Pole village",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "north-pole"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/northpole/pole.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-park-world",
+  "name": "Skating park at night",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The skating park at night has no door, picture or model.",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/park/park.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tree-snow-town-world",
+  "name": "Snow town under the sleigh",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The snow town under the sleigh has no door, picture or model.",
+  "source_file": "C:/Users/lilli/Projects/netlify-unwrapped/tree/public/santa/town.glb",
+  "effort": "small"
+ },
+ {
+  "id": "tv-rusty-anchor-world",
+  "name": "The Rusty Anchor bar, fully stocked",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "The bar has no door, picture or model. Its bottles, stools and taps could fill a shelf.",
+  "source_file": "C:/Users/lilli/Projects/necklace-unreal/SetSource/RustyAnchor/rusty_anchor.glb",
+  "effort": "large"
+ },
+ {
+  "id": "news-studio-set",
+  "name": "3D newsroom: anchor desk, chairs, video wall, lighting truss",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "news"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/Projects/heartbeat-observatory/news/studio3d.js",
+  "effort": "small"
+ },
+ {
+  "id": "modkit-outpost-world",
+  "name": "Industrial outpost built from the kit",
+  "job": "worlds",
+  "status": "partly",
+  "covered_by": [
+   "modkit-hut"
+  ],
+  "not_there": "One hut from the kit stands there, not the outpost. The Northstar door shows a different place (city blocks).",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/asset-pack-ue-threejs-blender-unity/examples/industrial_outpost/ModKit_Industrial_Outpost.glb",
+  "effort": "medium"
+ },
+ {
+  "id": "rustfall-world",
+  "name": "The Rustfall wasteland",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "rustfall"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/rustfall/src/game/site_outer.ts",
+  "effort": "small"
+ },
+ {
+  "id": "fable-world",
+  "name": "The survival valley",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door, picture or model of the valley. The page is live.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/fable-survival/src/world.js",
+  "effort": "small"
+ },
+ {
+  "id": "theater-world",
+  "name": "The movie theater with lobby",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "movie-theater"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/Movie-Theater-Three.js-Asset-/src/theater.js",
+  "effort": "small"
+ },
+ {
+  "id": "necklace-world",
+  "name": "The fifteen story scenes",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "the-necklace"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-necklace-show/app.js",
+  "effort": "small"
+ },
+ {
+  "id": "president-office",
+  "name": "The office: desk, chairs, flags",
+  "job": "worlds",
+  "status": "covered",
+  "covered_by": [
+   "the-presidents-office"
+  ],
+  "not_there": "",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/President-Sim/src/scene.js",
+  "effort": "small"
+ },
+ {
+  "id": "aetherforge-courtyard-world",
+  "name": "Rainy ruin courtyard",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door, picture or model. It has a GitHub page, not one on our site.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/aetherforge-threejs-mod-studio/src",
+  "effort": "small"
+ },
+ {
+  "id": "showcase-city-world",
+  "name": "Showcase city blocks",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door, picture or model. It has a GitHub page, not one on our site.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/showcase-world/src",
+  "effort": "small"
+ },
+ {
+  "id": "syl-pvp-arena-world",
+  "name": "Practice arena with paint marker",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door, picture or model. It has no page and no licence.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/SYL-Testing-pvp",
+  "effort": "medium"
+ },
+ {
+  "id": "shifting-maze-world",
+  "name": "The shifting maze",
+  "job": "worlds",
+  "status": "missing",
+  "covered_by": [],
+  "not_there": "No door, picture or model. It has no page and no licence.",
+  "source_file": "C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/THE-SHIFTING/src",
+  "effort": "medium"
+ },
+ {
+  "id": "touch-scenes-world",
+  "name": "Seven small film scenes: barn, field, park, yard, rivers, watch, earth",
+  "job": "worlds",
+  "status": "partly",
+  "covered_by": [
+   "touch-oak-pail"
+  ],
+  "not_there": "Only the oak pail from these seven film scenes stands there; none of the scenes has a door, picture or model.",
+  "source_file": "C:/Users/lilli/Projects/astra-touch-episode/work/scene/barn.blend",
+  "effort": "medium"
+ }
+]

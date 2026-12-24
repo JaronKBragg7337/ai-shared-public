@@ -1,0 +1,8 @@
+w 3500
+see
+s 99
+t sit down
+w 1500
+s 100
+see
+adv 12 101- 900

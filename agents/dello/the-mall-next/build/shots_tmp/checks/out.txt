@@ -1,0 +1,5 @@
+ok   graphics wiped outside: ground 131.5 > 130.2
+ok   yard.glb missing (dropped 8), page loads 1, ground 149.7, {"ready":true,"down":false,"yard":false,"txt":"Heartbeat Observatory | Menu |  | Left thumb walks, right thumb looks. Walk up to anything and tap it. |  | Ride Shift | The Parking Lot | Map | Bag |  |  |  |  |  |  |  |  |  |  |  |  | "}
+ok   cars.webp missing (dropped 5), page loads 1, ground 138.9, {"ready":true,"down":false,"yard":true,"txt":"Heartbeat Observatory | Menu |  | Left thumb walks, right thumb looks. Walk up to anything and tap it. |  | Ride Shift | The Parking Lot | Map | Bag |  |  |  |  |  |  |  |  |  |  |  |  | "}
+all good
+exit 0

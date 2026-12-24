@@ -1,0 +1,5 @@
+t sit down and go on
+w 1200
+go 5 <phone>
+s 200
+quit

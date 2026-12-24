@@ -1,0 +1,7 @@
+The most likely answer is that **the difference is in the listener, not the radio: the second coworker has partial hearing loss.**
+
+Hearing loss often affects some frequencies more than others. If theirs is in the mid-to-high range, where much of the detail in vocals sits (especially consonants), the bass, drums, and other instruments still come through while the singing fades or blends into the music. The same sound reaches both people, but only one of them can pick out the voice.
+
+A stereo mix could also do it, or add to the effect. Some songs, especially older 1960s stereo recordings, put the vocals almost entirely in one channel and the instruments in the other. Someone who is deaf in the ear facing the vocal speaker, or who sits right beside the instrumental one, could mostly miss the lyrics. In a small cab, though, some of the vocals would normally still reach them.
+
+If this is a riddle with a set answer, I'd guess it's one of those two. If it's actually happening to you or a coworker, try swapping seats and shifting the balance control left and right. If the vocals appear, it's the speakers or the mix. If the same person still can't hear them, a hearing test is worthwhile, particularly if they work around loud equipment.

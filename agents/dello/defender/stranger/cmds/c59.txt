@@ -1,0 +1,8 @@
+tap 300 745
+w 900
+see
+t no more questions
+w 700
+adv 14 151- 1000
+s 152
+see

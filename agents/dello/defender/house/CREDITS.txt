@@ -1,0 +1,10 @@
+The courthouse (house/): shapes, light, signs, the county seal, the county flag and most surfaces are our own work, made by the scripts in house/build.
+
+Pieces from outside, all free to use:
+- Oak grain: "White Oak Veneer", Poly Haven, CC0 (already on this PC). Stained and changed in tex.py.
+- Asphalt: "Asphalt 02", Poly Haven, CC0 (already on this PC). Made grey and smaller.
+- Grass: Grass005, ambientCG, CC0 (already on this PC). Color changed.
+- Concrete: Concrete034, ambientCG, CC0 (already on this PC). Color changed.
+- Lettering on signs and the building: EB Garamond (SIL Open Font License), Barlow and Barlow Condensed (SIL Open Font License). Only the finished letters are in the game, not the font files.
+- three.js and the Draco decoder (MIT, Apache 2.0) come from the Mall's vendor folder.
+The United States flag is drawn by our own code in the standard proportions.

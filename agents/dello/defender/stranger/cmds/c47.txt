@@ -1,0 +1,5 @@
+t She is honest
+w 700
+adv 24 129- 900
+s 130
+see

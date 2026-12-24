@@ -1,0 +1,7 @@
+This is a puzzle about hearing or perception rather than the radio. The likeliest answer is that **one coworker knows the song and the other doesn't**, but that alone wouldn't make the lyrics vanish. The radio, volume and sound waves are the same for both, so the difference has to be in the listeners.
+
+The cleanest explanation is that **one coworker is deaf in one ear, and the song is mixed in stereo with the vocals on only one channel.** Some recordings, especially early stereo mixes from the 1960s, put the vocals almost entirely in one speaker and the instruments in the other.
+
+In a truck, the left and right speakers sit on opposite sides of the cab. Someone with hearing loss in the ear facing the vocal speaker, or seated right next to the instrumental speaker, would get mostly the backing track, while the other person hears the whole thing. In a small cab some vocal sound would still reach both people, so the effect is strongest with real hearing loss, such as a cochlear or nerve problem affecting the frequencies where voices sit.
+
+If your version has a different intended twist, such as the balance knob being turned to one side so each seat gets a different channel, that works on the same principle.

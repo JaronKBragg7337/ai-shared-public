@@ -1,0 +1,2 @@
+{"rocket":{"url":"/games/rocket/","wait":9000,"do":[["eval","(()=>{const c=document.querySelector('canvas');const g=c.getContext('webgl2');return [c.id,c.width,c.height,!!g,g&&g.isContextLost(),g&&g.getError(),document.querySelector('#loading')&&getComputedStyle(document.querySelector('#loading')).display,getComputedStyle(c).zIndex,getComputedStyle(c).display]})()"],["shot","8"]]},
+"home":{"url":"/homes/","wait":14000,"do":[["eval","(()=>{const c=document.querySelector('canvas');const g=c.getContext('webgl2');return [c.width,!!g,g&&g.isContextLost()]})()"]]}}

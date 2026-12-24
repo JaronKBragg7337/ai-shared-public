@@ -1,0 +1,8 @@
+t Object
+w 700
+see
+t hearsay
+w 900
+s 142
+go 6 <phone>
+s 143

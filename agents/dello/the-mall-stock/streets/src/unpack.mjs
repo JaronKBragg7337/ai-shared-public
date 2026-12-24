@@ -1,0 +1,7 @@
+// opens up the squeezed model file of The Current so Blender can read it
+import fs from 'fs';import {MeshoptDecoder as M} from 'file:///C:/Users/lilli/AI-Shared/agents/codex-desk/tidemark/node_modules/three/examples/jsm/libs/meshopt_decoder.module.js';
+await M.ready;const b=fs.readFileSync(process.argv[2]),n=b.readUInt32LE(12),j=JSON.parse(b.subarray(20,20+n)),bin=b.subarray(28+n);const out=[];let o=0;
+j.bufferViews=j.bufferViews.map(v=>{const x=v.extensions?.EXT_meshopt_compression;let d;if(x){d=new Uint8Array(x.count*x.byteStride);M.decodeGltfBuffer(d,x.count,x.byteStride,bin.subarray(x.byteOffset||0,(x.byteOffset||0)+x.byteLength),x.mode,x.filter);}else d=bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength);
+const r={buffer:0,byteOffset:o,byteLength:d.length};if(v.byteStride)r.byteStride=v.byteStride;if(v.target)r.target=v.target;out.push(Buffer.from(d));o+=d.length;const p=(4-o%4)%4;out.push(Buffer.alloc(p));o+=p;return r;});
+j.buffers=[{byteLength:o}];for(const k of['extensionsUsed','extensionsRequired'])if(j[k])j[k]=j[k].filter(q=>q!=='EXT_meshopt_compression');let s=Buffer.from(JSON.stringify(j));s=Buffer.concat([s,Buffer.alloc((4-s.length%4)%4,32)]);
+const h=Buffer.alloc(20);h.write('glTF');h.writeUInt32LE(2,4);h.writeUInt32LE(28+s.length+o,8);h.writeUInt32LE(s.length,12);h.write('JSON',16);const c=Buffer.alloc(8);c.writeUInt32LE(o,0);c.write('BIN\0',4);fs.writeFileSync(process.argv[3],Buffer.concat([h,s,c,...out]));console.log('ok',o);

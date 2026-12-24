@@ -1,0 +1,16 @@
+[webkit ride] ok   page ready 4007 ms
+[webkit ride] ok   title gone 
+[webkit ride] ok   frames move 
+[webkit ride] frames a second 21
+[webkit ride] ok   tap opens a card Tree #9072
+[webkit ride] ok   card closes 
+[webkit ride] ok   credits 
+[webkit ride] ok   sound label 
+[webkit ride] ok   an old number replays #7000 | Replay | Still standing | Day 1 of about 104 | Back to live | 4× | Walk
+[webkit ride] ok   Live comes back 
+[webkit ride] ok   fast forward 
+[webkit ride] ok   address changes on the road /road/harvest/ -> /road/sawmill/
+[webkit ride] ok   Back button /road/harvest/ #7342
+[webkit ride] ok   every button is thumb size 
+[webkit ride] ok   no sideways scroll 
+[webkit ride] problems 0 34 s

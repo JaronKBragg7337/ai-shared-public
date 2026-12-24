@@ -1,0 +1,11 @@
+t put it back
+w 600
+drag 230 450 50 0 300
+hold 90 650 0 -60 500
+w 400
+s 191
+see
+t from above
+w 1500
+s 192
+see

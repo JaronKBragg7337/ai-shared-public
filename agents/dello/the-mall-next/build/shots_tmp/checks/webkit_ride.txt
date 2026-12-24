@@ -1,0 +1,31 @@
+FAIL rides skateboard-doorway 0.0 m, 0.0,12.0,0.0,-2.5 to -0.0,12.0,0.0,-2.5
+ok     gets off 
+FAIL ride ran to the end Error: page.evaluate: ReferenceError: Can't find variable: __mall
+! WebGL: context lost.
+! PAGE Fetch API cannot load blob:http://127.0.0.1:8789/a112fcd1-8048-4a27-b961-6b51c4b8875d due to access control checks.
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:11:150)
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:10:77)
+    at load (http://127.0.0.1:8789/mall/js/stage.js:18:122)
+    at unknown (http://127.0.0.1:8789/mall/vendor/three/jsm/loaders/GLTFLoader.js:3309:16)
+    at P
+! PAGE Fetch API cannot load blob:http://127.0.0.1:8789/4c866b92-e9a4-411c-94cb-c333b4cf8435 due to access control checks.
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:11:150)
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:10:77)
+    at load (http://127.0.0.1:8789/mall/js/stage.js:18:122)
+    at unknown (http://127.0.0.1:8789/mall/vendor/three/jsm/loaders/GLTFLoader.js:3309:16)
+    at P
+! PAGE Fetch API cannot load blob:http://127.0.0.1:8789/cb1b9a34-4976-4e8c-b7ba-2f69064311b1 due to access control checks.
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:11:150)
+    at unknown (http://127.0.0.1:8789/mall/js/stage.js:10:77)
+    at load (http://127.0.0.1:8789/mall/js/stage.js:18:122)
+    at unknown (http://127.0.0.1:8789/mall/vendor/three/jsm/loaders/GLTFLoader.js:3309:16)
+    at P
+! PAGE Unhandled Promise Rejection: ReferenceError: Can't find variable: __mall
+    at unknown (undefined:1:11)
+    at predicate (:7:34)
+    at next (:29:42)
+    at unknown (:42:17)
+    at evaluate (:313:22)
+    at unknown (:1:52)
+ride 2 FAILED 5 errors
+exit 0

@@ -1,0 +1,4 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from folk import *
+bpy.ops.wm.open_mainfile(filepath=ROOT + '/out/miles_dressed.blend'); sc = bpy.context.scene; sc.frame_set(sc.frame_end); body = next(o for o in bpy.data.objects if o.type == 'MESH' and len(o.data.vertices) > 19000)
+z = np.load(ROOT + '/out/miles_hair.npz'); E = Vector(z['E']); dress(body, mat('s', rough=.5, image=tex(ROOT + '/out/miles_skin.png'))); print('MODS', [(m.name, m.type, m.show_render) for m in body.modifiers], 'UV', [u.name for u in body.data.uv_layers])
+w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (1, 1, 1, 1); c = E + Vector((0, 0, -.05)); shoot(ROOT + '/out/z1.png', c + Vector((-1.2, -.9, .06)), c + Vector((-.03, .03, .05)), 200, 560, 480, 24)

@@ -1,0 +1,15 @@
+ok   the walk is planned 511 s around
+ok   Dello is holding the chair and talking This chair used to be a tree. I followed it the whole way.
+ok   the chair is gone from its stand meanwhile 
+ok   it says it is an AI, and not live 
+ok   the chair was set down in the next shop 
+ok   and there is a chair on the stand again {"away":false,"seen":true}
+ok     summit-semi-tractor Summit Motors
+ok     toy-little-house The Toy Shelf
+ok     watering-can The Greenhouse
+ok     space-moon-globe Liftoff
+ok     snow-globe Seasons
+ok     milkshake Food Court
+ok     kingdom-crown The King's Chest
+ok     road-hard-hat From The Road
+visitor all good 0 errors

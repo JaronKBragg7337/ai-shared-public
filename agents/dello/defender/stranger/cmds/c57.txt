@@ -1,0 +1,7 @@
+t nine clear fingerprints
+w 700
+adv 10 146- 1000
+t flashlight out
+w 700
+adv 10 147- 1000
+s 148

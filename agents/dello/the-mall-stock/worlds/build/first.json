@@ -1,0 +1,102 @@
+{
+ "fable": {
+  "url": "/games/fable-survival/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "homes": {
+  "url": "/homes/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "rocket": {
+  "url": "/games/rocket/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "wasteland": {
+  "url": "/games/wasteland-commons/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "deephaven": {
+  "url": "/games/deephaven/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "rift": {
+  "url": "/lab/rift-clash/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "mindgames": {
+  "url": "/lab/mindgames/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "orbit": {
+  "url": "/lab/orbit-salvage/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "defender": {
+  "url": "/lab/the-defender-3d/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ },
+ "fw1913": {
+  "url": "/lab/fort-wayne-1913/",
+  "wait": 12000,
+  "do": [
+   [
+    "shot",
+    "1"
+   ]
+  ]
+ }
+}

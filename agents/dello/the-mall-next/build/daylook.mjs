@@ -1,0 +1,10 @@
+// the warehouse, the back lot and Main Street in daylight: the page's clock is moved. node build/daylook.mjs [address]
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');const H=process.argv[2]||'http://127.0.0.1:8789';const b=await PW.chromium.launch(),p=await b.newPage({viewport:{width:390,height:700}});p.on('pageerror',e=>console.log('PAGE',e.message));
+await p.addInitScript(()=>{const D=Date.now.bind(Date),t=new Date();t.setHours(13,20,0,0);const k=t.getTime()-D();Date.now=()=>D()+k;const O=Date;window.Date=class extends O{constructor(...a){super(...(a.length?a:[D()+k]));}static now(){return D()+k;}};});
+const V=[['backlot',null],['castle',null],['motors',null],['streets',null]];let n=0;
+await p.goto(H+'/mall/backlot/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__mall?.st,null,{timeout:90000});await p.waitForTimeout(500);await p.evaluate(()=>document.querySelector('#title button')?.click());await p.waitForFunction(()=>window.__mall?.all,null,{timeout:120000});console.log('hour',await p.evaluate(()=>__mall.hour?.()));
+const Y=(x,y)=>{const a=72*Math.PI/180;return[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)];};
+const L=[['fair',...Y(2,87),Math.atan2(...[Y(-8,112)[1]-Y(2,87)[1],Y(-8,112)[0]-Y(2,87)[0]])],['wheel',...Y(-15,107.4),Math.atan2(Y(-4,121)[1]-Y(-15,107.4)[1],Y(-4,121)[0]-Y(-15,107.4)[0])]];
+for(const s of['castle','inside','streets','motors'])L.push([s]);for(const[k,x,y,h]of[['street',8,40.5,Math.PI/2+.5],['across',6,52.4,-Math.PI/2+.4],['hedges',-20,40,Math.PI*.5]])L.push([k,x,y,h]);
+for(const q of L){await p.evaluate(q=>{const M=__mall;if(q.length>1)M.put(q[1],q[2],M.place.floor?0:0,q[3]);else{const s=M.info.spots[q[0]];M.put(s[0],s[1],s[2],s[3]*Math.PI/180);}M.me.pitch=.02;},q);await p.waitForTimeout(6500);await p.screenshot({path:`build/shots_tmp/day_${n++}.png`});console.log(q[0],await p.evaluate(()=>[__mall.me.x.toFixed(1),__mall.me.y.toFixed(1),document.getElementById('where').textContent].join(' ')));}
+await b.close();

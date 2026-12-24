@@ -1,0 +1,60 @@
+day
+lot_start    14.252 ms
+lot_door     9.412 ms
+lot_stop     9.848 ms
+lot_look     11.502 ms
+yard         8.767 ms
+trail_gate   7.223 ms
+trail_end    6.083 ms
+trail_back   10.445 ms
+main_left    8.227 ms
+hall         13.24 ms
+hall_lot     10.278 ms
+night
+lot_start    15.022 ms
+lot_door     11.13 ms
+lot_stop     11.928 ms
+lot_look     12.527 ms
+yard         9.357 ms
+trail_gate   7.138 ms
+trail_end    5.935 ms
+trail_back   10.007 ms
+main_left    9.257 ms
+hall         13.993 ms
+hall_lot     9.837 ms
+draws
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+ERR Failed to load resource: the server responded with a status of 404 (Not Found)
+lot_start      {"tri":174401,"calls":104,"ms":16.4,"geo":164,"tex":171}
+lot_door       {"tri":112661,"calls":36,"ms":16.4,"geo":148,"tex":137}
+lot_stop       {"tri":112195,"calls":33,"ms":16.7,"geo":148,"tex":137}
+lot_look       {"tri":152381,"calls":121,"ms":17.5,"geo":186,"tex":147}
+yard           {"tri":78479,"calls":26,"ms":16.4,"geo":172,"tex":122}
+trail_gate     {"tri":89814,"calls":35,"ms":16.4,"geo":172,"tex":177}
+trail_end      {"tri":47906,"calls":23,"ms":16.4,"geo":148,"tex":142}
+trail_back     {"tri":172932,"calls":115,"ms":16.4,"geo":151,"tex":144}
+main_left      {"tri":134745,"calls":44,"ms":16.4,"geo":160,"tex":142}
+hall           {"tri":171847,"calls":96,"ms":16.4,"geo":183,"tex":206}
+hall_lot       {"tri":133123,"calls":59,"ms":16.4,"geo":177,"tex":222}
+MB fetched 8.33
+--
+lot_start      {"tri":180906,"calls":133,"ms":16.4,"geo":221,"tex":187}
+lot_door       {"tri":110641,"calls":61,"ms":16.4,"geo":221,"tex":197}
+lot_stop       {"tri":116909,"calls":68,"ms":16.4,"geo":224,"tex":197}
+lot_look       {"tri":184467,"calls":164,"ms":16.4,"geo":237,"tex":206}
+yard           {"tri":69926,"calls":53,"ms":16.4,"geo":237,"tex":208}
+trail_gate     {"tri":69046,"calls":47,"ms":16.4,"geo":240,"tex":266}
+trail_end      {"tri":31665,"calls":43,"ms":16.4,"geo":232,"tex":250}
+trail_back     {"tri":197495,"calls":156,"ms":16.4,"geo":236,"tex":254}
+main_left      {"tri":112898,"calls":62,"ms":16.4,"geo":230,"tex":253}
+hall           {"tri":146067,"calls":102,"ms":16.4,"geo":237,"tex":261}
+hall_lot       {"tri":129521,"calls":82,"ms":16.4,"geo":238,"tex":289}
+MB fetched 7.02
+finished

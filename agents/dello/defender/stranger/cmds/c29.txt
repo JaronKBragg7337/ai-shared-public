@@ -1,0 +1,5 @@
+t did you do it
+w 1200
+s 82
+adv 20
+s 83

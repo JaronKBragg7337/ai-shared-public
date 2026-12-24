@@ -1,0 +1,8 @@
+ok   air hockey starts 
+ok     puck stays on the table 1YouIris0
+ok   pool starts 
+ok     the break settles 
+ok     no ball leaves the table 1ball down1 shot
+ok   eats coney-dog 
+ok   arcade screens are on 
+court all good 0 errors

@@ -1,0 +1,20 @@
+r_court.py make pool-balls air-hockey-table : 0 made
+00:06.516  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+RuntimeError: Error: Cannot read 'C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/smear/art/balls.png': No such file or directory
+RuntimeError: Error: Cannot read 'C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/smear/art/hockey.png': No such file or directory
+FAILED ['pool-balls', 'air-hockey-table']
+w_space.py space-moon-globe space-jupiter-globe space-callisto-globe : 3 made
+00:03.266  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+w_kingdom.py kingdom-banner : 1 made
+00:02.719  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+c3_rooms.py kingdom-shield : 1 made
+00:03.454  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+i_seam.py make seam-scoreboard : 1 made
+00:02.781  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+i_print.py make printed-dome printed-door-arch printed-ribbon-fence printed-stairs printed-vault printed-window-wall : 6 made
+00:02.922  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+s_10.py town-planter : 1 made
+00:04.750  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+s_news.py news-mug : 1 made
+00:06.594  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+09:10

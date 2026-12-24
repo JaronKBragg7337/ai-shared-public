@@ -1,0 +1,26 @@
+webkit_upright first picture after 7.2 s; bytes {"127.0.0.1:8791":0,"fonts.googleapis.com":0,"fonts.gstatic.com":90664,"esm.sh":1612,"ygjpnvrwhkrowkrskftk.supabase.co":0,"":467914}
+ok   joins the show where the clock says 133.3 / 133.3
+ok   muted and running 
+ok   no sideways scroll 390
+ok   picture not black 
+ok   sound on: the voices are the clock clock 142.47 voice 142.46 started after 509 ms
+ok   pause holds still 142.47
+ok   plays on from there 144.00, 1.52 s of show in 1.53 s
+ok   title card up 4.24
+ok   open t 8.99 (story 1) voice 8.99 shot joe wall 0 walls held 0 light 55 box false "It's Tuesday, December twenty-second." L3 "" 7,9,8,8,9
+ok   breaking slam up 36.47
+ok   kuwait t 41.12 (story 35.583) voice 41.12 shot two wall 1 walls held 1 light 57 box false "Kuwait says its air defenses were respon" L3 "IRAN CLAIMS STRIKE ON U.S. P" 9,9,8,8,8
+ok   ad-tv t 160.42 (story 156.667) voice 160.42 shot wide wall 4 walls held 4,5 light 49 box false "Except you pick the episode and nobody m" L3 "HEARTBEAT TV · SPACE, EARTH," 8,10,9,6,7
+ok   ukraine t 372.34 (story 368.625) voice 372.34 shot two wall 11 walls held 11 light 58 box false "The Kerch Bridge, which links Russia to " L3 "KERCH BRIDGE RAIL RESUMES; R" 6,8,7,7,6
+ok   weather t 1086.58 (story 1082.875) voice 1086.58 shot wide wall 29 walls held 29 light 48 box false "Heavy snow and rain in the Pacific North" L3 "NW SNOW CUTS POWER TO 500,00" 6,6,14,14,14
+ok   wire t 1265.91 (story 1262.208) voice 1265.91 shot two wall 34 walls held 34 light 51 box false "Now a quick look at more headlines from " L3 "LIVE WIRE" 14,13,16,14,14
+ok   break-reel-games t 1327.29 (story 1323.542) voice 1327.29 shot wide wall 37 walls held 37,38 light 73 box false "Build a theme park." L3 "GAMES · MARS, THEME PARKS, T" 14,14,15,14,14
+ok   subtitles sit just over the lower third cc 134-149 l3 153
+ok   story change: wipe, new wall, new banner before 9 after 10 HOUTHIS CLAIM JAZAN  wipe seen at -0.39, wall at 0.08 from the story
+ok   CC button hides subtitles 
+ok   full screen 390 843 392 854
+ok   the end runs into the start 1408.5 -> 3.6 of 1409.75, voice 3.63 card true seeking seeked playing seeking seeked playing
+    404 http://127.0.0.1:8791/news/break.json
+    ! Failed to load resource: the server responded with a status of 404 (Not Found)
+    404 http://127.0.0.1:8791/api/news
+webkit_upright 21 ok, 0 bad, 92 s, speed 5 14 13 13 12 bytes {"127.0.0.1:8791":0,"fonts.googleapis.com":0,"fonts.gstatic.com":90664,"esm.sh":1612,"ygjpnvrwhkrowkrskftk.supabase.co":0,"":2033664}

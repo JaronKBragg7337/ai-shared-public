@@ -1,0 +1,3 @@
+#!/bin/bash
+# several scripts in one place of the graphics queue:  bash ../slot.sh blender bash build/run_all.sh "p_x.py id id" "p_y.py id" ...
+cd "$(dirname "$0")/.."; for j in "$@"; do bash build/run.sh build/$j 2>&1 | grep -E "^NOTE|^SHELF|^TOOK|FAILED|Error|Traceback|line [0-9]+, in" ; done

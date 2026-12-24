@@ -1,0 +1,7 @@
+{"homes":{"url":"/homes/","wait":22000,"do":[["shot","a"],["drag",800,450,-260,30],["wait",800],["shot","b"],["drag",800,450,-260,0],["wait",800],["shot","c"]]},
+"rocket":{"url":"/games/rocket/","wait":9000,"do":[["tap","#pTank"],["wait",1500],["shot","a"],["tap","#btnLaunch"],["wait",5000],["shot","b"],["wait",5000],["shot","c"],["wait",8000],["shot","d"]]},
+"deephaven":{"url":"/games/deephaven/","wait":7000,"do":[["shot","a"],["tap","text=Build room"],["wait",1200],["tap","text=Water plant"],["wait",1500],["shot","b"],["tap","text=Dig level"],["wait",2500],["shot","c"]]},
+"fw1913":{"url":"/lab/fort-wayne-1913/","wait":9000,"do":[["shot","a"],["tap","#toWater"],["wait",2500],["shot","b"]]},
+"defender":{"url":"/lab/the-defender-3d/","frame":true,"wait":9000,"do":[["tap","text=ENTER THE COURTROOM"],["wait",2500],["shot","a"],["tap","text=CASE 01"],["wait",12000],["shot","b"]]},
+"mindgames":{"url":"/lab/mindgames/","frame":true,"wait":16000,"do":[["tap","#enter"],["wait",8000],["shot","a"],["key","w",1500],["wait",500],["shot","b"]]},
+"orbit":{"url":"/lab/orbit-salvage/","frame":true,"wait":8000,"do":[["tap","#launch"],["wait",2500],["shot","a"]]}}

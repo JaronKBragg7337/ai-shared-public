@@ -1,0 +1,9 @@
+ok   front page opens 16386 ms
+ok   walks 5.3 m
+ok   address changes at a shop door /mall/home/
+ok   and changes back outside /mall/
+FAIL escalator goes up height 3.2
+ok   map opens 30 places
+     frames a second here: 2
+walk 1 FAILED 0 errors
+exit 0

@@ -1,0 +1,9 @@
+go 1 <phone>
+s 05
+go 2 <phone>
+s 06
+go 2 <phone>
+s 07
+hold 90 650 0 -60 3000
+s 08
+see

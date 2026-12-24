@@ -1,0 +1,6 @@
+t hearsay
+w 900
+s 136
+adv 3 137- 1100
+see
+adv 4 138- 1100

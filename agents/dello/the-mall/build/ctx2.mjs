@@ -1,0 +1,8 @@
+import {createRequire} from 'module';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{webkit}=require('playwright-core');
+const A=process.argv[2],mode=process.argv[3];const b=await webkit.launch(),c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true}),p=await c.newPage();
+p.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.log('SAYS',m.text().slice(0,300));});p.on('pageerror',e=>console.log('PAGE',e.message));
+await p.goto(A+'/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.body.classList.contains('ready')&&window.__mall.all,{timeout:60000});await p.evaluate(m=>{__mall.NOPERF=m!=='perf';document.querySelector('[data-door]').click();},mode);
+const look=async n=>{const f='build/shots_tmp/cx_'+mode+n+'.png';await p.screenshot({path:f});return await p.evaluate(()=>{const M=__mall,c=M.st.r.domElement,g=M.st.r.getContext();M.step(1/60);const k=new Uint8Array(4);g.readPixels(c.width>>1,c.height>>1,1,1,g.RGBA,g.UNSIGNED_BYTE,k);return JSON.stringify({w:c.width,h:c.height,px:[...k],err:g.getError(),dpr:+M.dpr.toFixed(2),css:getComputedStyle(c).opacity+' '+getComputedStyle(c).display,cls:document.body.className,n:M.st.r.info.render.frame});});};
+await p.waitForTimeout(4000);console.log('start',await look(0));await p.waitForTimeout(12000);console.log('16 s later',await look(1));
+if(mode==='force'){await p.evaluate(()=>{const M=__mall;M.soften(1.2);M.me.h+=.6;});await p.waitForTimeout(2500);console.log('after a size change',await look(2));await p.waitForTimeout(3000);console.log('later',await look(3));}
+await b.close();

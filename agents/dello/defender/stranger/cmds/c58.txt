@@ -1,0 +1,9 @@
+t made up your mind
+w 700
+adv 8 149- 1000
+s 150
+t no more questions
+w 700
+adv 14 151- 1000
+s 152
+see

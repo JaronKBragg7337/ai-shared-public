@@ -1,0 +1,5 @@
+{"mindgames":{"url":"/lab/mindgames/","wait":15000,"frame":true,"do":[["tap","#enter"],["wait",7000],["shot","6"],["drag",250,400,-90,0,900],["wait",800],["shot","7"]]},
+"orbit":{"url":"/lab/orbit-salvage/","wait":9000,"frame":true,"do":[["tap","#launch"],["wait",1500],["drag",88,772,0,0,1500],["wait",300],["shot","6"],["wait",3000],["shot","7"],["touch",343,772],["wait",1500],["shot","8"]]},
+"fable":{"url":"/games/fable-survival/","wait":6000,"do":[["tap","#start-btn"],["wait",7000],["drag",83,759,0,-55,3500],["wait",400],["shot","6"],["drag",300,480,-110,10,900],["wait",600],["shot","7"]]},
+"homes":{"url":"/homes/","wait":22000,"do":[["tap","#sitBtn"],["wait",2500],["shot","6"],["tap","#tvBtn"],["wait",4000],["shot","7"]]},
+"deephaven":{"url":"/games/deephaven/","wait":6000,"do":[["tap","text=Defense"],["wait",1200],["shot","6"]]}}

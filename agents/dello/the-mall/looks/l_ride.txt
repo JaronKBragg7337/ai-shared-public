@@ -1,0 +1,12 @@
+ok   rides skateboard-doorway 6.7 m, 0.0,12.0,0.0,-2.5 to -5.2,7.8,0.0,-2.5
+ok     gets off 
+ok   rides city-bike 8.2 m, 0.0,12.0,0.0,-2.5 to -6.4,6.9,0.0,-2.5
+ok     gets off 
+ok   rides scooter-ember 9.7 m, 0.0,12.0,0.0,-2.5 to -7.6,5.9,0.0,-2.5
+ok     gets off 
+ok   Shift comes along 
+ok   Shift offers rides 10 choices
+ok   Shift turns into one 
+ok   and you can ride it 
+ok   and it melts back 
+ride all good 0 errors

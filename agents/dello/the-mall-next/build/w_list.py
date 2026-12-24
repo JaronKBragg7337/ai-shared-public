@@ -1,0 +1,82 @@
+import json,os
+H=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); L=[]
+CC0=('CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/')
+ROAD='Heartbeat Observatory (Claude Opus 5.6)'; TT='Heartbeat Observatory (Claude Fable 5.2 with Opus 5.5 and Sonnet 5.5 helpers)'; LL='Heartbeat Observatory (Last Light team, Claude and Codex)'; KG='Heartbeat Observatory (Claude Fable 5.2 and Opus 5.5)'; SYL='Heartbeat Observatory (Space You Land repository generator)'
+def add(id,name,shop,what,maker,source,frm,url,kind='thing',big=False,lic=CC0,note=None,share=True):
+    d=dict(id=id,name=name,shop=shop,what=what,maker=maker,license=lic[0],license_url=lic[1],source=source,**{'from':frm},from_url=url,share=share,big=big,kind=kind)
+    if note: d['note']=note
+    L.append(d)
+RS='The Road props.glb'; R='The Road'
+add('white-oak-chair','White oak chair','road','The chair the whole Road is about: tree to truck to sawmill to workshop, ending here.',ROAD,RS,R,'/road/workshop/')
+add('road-carton','Chair carton','road','The tall cardboard box a finished chair leaves the factory in.',ROAD,RS,R,'/road/store/')
+add('road-pallet','Pallet of boards','road','A pallet stacked with boards, waiting their turn to dry.',ROAD,RS+' pallet, boards added for The Mall',R,'/road/drying/')
+add('road-hand-cart','Flat hand cart','road','A four-wheel cart for pushing heavy boxes around the floor.',ROAD,RS,R,'/road/store/')
+add('road-chainsaw','Chainsaw','road','The saw that starts the whole trip, out in the woods.',ROAD,RS+', chain teeth added for The Mall',R,'/road/harvest/')
+add('road-hard-hat','Hard hat','road','Yellow hard hat. Past the harvest sign, everybody wears one.',ROAD,'made for The Mall after the crew hats on The Road',R,'/road/harvest/')
+add('road-log-round','Log round','road','A short round of log with the bark on. Look at the sawn end.',ROAD,'made for The Mall with The Road shape kit and Poly Haven CC0 surfaces',R,'/road/harvest/')
+def car(id,name,what,maker,source,frm,url,big=True,note=None): add(id,name,'cars',what,maker,source,frm,url,'vehicle',big,note=note)
+car('summit-semi-tractor','Sleeper semi tractor','A red long-haul tractor with a sleeper cab and twin stacks.',ROAD,RS,R,'/road/highway/')
+car('summit-log-truck','Loaded log truck','Tractor and log trailer together, stacked with logs for the mill.',ROAD,RS+', load added for The Mall',R,'/road/highway/')
+car('summit-skidder','Skidder','The big-tyred machine that drags felled trees out of the woods with a grapple.',ROAD,RS,R,'/road/harvest/')
+car('summit-wheel-loader','Log loader','A wheel loader with long forks for moving logs around the yard.',ROAD,RS,R,'/road/sawmill/')
+car('forklift','Forklift','Moves packs of lumber. Mast and forks up front, counterweight behind.',ROAD,RS,R,'/road/sawmill/')
+car('summit-pickup-charcoal','Gray pickup','A plain working pickup from The Road.',ROAD,RS,R,'/road/highway/')
+car('summit-pickup-red','Red pickup','The same working pickup in red.',ROAD,RS,R,'/road/highway/')
+car('summit-box-trailer','Box trailer','A long enclosed trailer on two rear axles.',ROAD,RS,R,'/road/highway/')
+car('summit-sports-coupe','Sports coupe','The low red coupe from Last Light. Its wheels are separate pieces.',LL,'games/last-light/assets/cars/coupe.glb','Last Light','/games/last-light/')
+S='games/turkey-trouble/assets/models.glb'; T='Turkey Trouble'; TU='/games/turkey-trouble/'
+car('summit-farm-pickup','Farm pickup','The old red pickup from the Turkey Trouble farm.',TT,S,T,TU)
+car('summit-farm-tractor','Farm tractor','A small red tractor with tall rear tyres.',TT,S,T,TU)
+car('summit-hay-wagon','Hay wagon','A four-wheel wagon loaded with straw bales.',TT,S,T,TU)
+car('summit-grain-truck','Grain truck','An old farm truck with a bed full of grain.',TT,S,T,TU)
+K='Kingdom pieces (kingdom/pieces and lab/kingdom/assets); surfaces from Poly Haven (CC0)'; KU='/lab/kingdom/'
+def k(id,name,what,source=K,kind='thing',big=False,note=None): add(id,name,'kingdom',what,KG,source,'Kingdom',KU,kind,big,note=note)
+k('kingdom-banner','Swallow-tailed banner','The Kingdom’s arms: crimson and blue, a silver heartbeat and a gold star.','the Kingdom arms picture on a cloth remade for The Mall',note='CREDITS.md says the arms are invented and were not checked against registers of real arms.')
+k('kingdom-chair','High-backed chair','A dark wood armchair with a red velvet cushion.')
+k('kingdom-candlestand','Iron candle stand','A tall wrought-iron stand with one candle.')
+k('kingdom-supper-table','Table set for supper','Bread, cheese, jugs, cups and candles on a linen cloth.',K+'; set out for The Mall')
+k('kingdom-treasury-chest','Iron-bound chest','The treasury’s strongbox, strapped with iron.')
+k('kingdom-crown','Crown','The king’s gold crown, with red and blue stones added for the shelf.','lab/kingdom/assets/people/king.glb (crown only), stones added for The Mall')
+k('kingdom-plough','Plough','A heavy wooden plough with its iron blade and little front wheel.',big=True)
+k('kingdom-farm-cart','Two-wheeled farm cart','A wooden cart loaded with sacks.',big=True)
+k('kingdom-ox-yoke','Ox yoke','The wooden beam and bows that let two oxen pull together.')
+k('kingdom-bucket','Wooden bucket','Staves, iron hoops and a rope handle.')
+k('kingdom-cottage','Peasant cottage','A daub-walled, thatched house from the lane below the castle.','lab/kingdom/assets/world/cottage.glb','building',True)
+k('kingdom-cart-horse','Cart horse','A bay cart horse in harness.','lab/kingdom/assets/world/rig_horse.glb, tail remade for The Mall','animal')
+P='games/last-light/assets/props/'; LU='/games/last-light/'
+def tr(id,name,what,source,maker=LL,big=False): add(id,name,'track',what,maker,source,'Last Light',LU,'thing',big)
+tr('track-fuel-can','Fuel churn','The tall red can a pit crew uses to refuel.',P+'people.glb, corners rounded for The Mall')
+tr('track-wheel-gun','Wheel gun','The air tool that takes a racing wheel off in one blast.',P+'crew_rig.glb')
+tr('track-tyre-stack','Stack of tyres','Four tyres, stacked the way they wait in the pits.','tyres from games/last-light/assets/cars/coupe.glb')
+tr('track-wheel','Sports wheel','One wheel off the coupe: tyre, alloy rim and brake.','games/last-light/assets/cars/coupe.glb')
+tr('track-jack','Floor jack','A low rolling jack with a long handle.',P+'people.glb')
+tr('track-pit-cart','Pit wall cart','The covered cart where a race team watches its screens.',P+'people.glb')
+tr('track-cone','Traffic cone','Orange and white, the universal way to say not this way.','made for The Mall','Heartbeat Observatory (Claude)')
+def hol(id,name,what,source=S,kind='thing',big=False,maker=TT): add(id,name,'holiday',what,maker,source,T,TU,kind,big)
+hol('holiday-turkey','The turkey','The tom from Turkey Trouble, fan up.','games/turkey-trouble/assets/turkey.glb','animal')
+hol('holiday-farm-dog','Farm dog','The farm’s collie, ready to help round up a turkey.',kind='animal')
+hol('holiday-pumpkin','Pumpkin','One round orange pumpkin from the farm.')
+hol('holiday-hay-bale','Straw bale','A square bale tied with twine.',S+' (one bale off the wagon)')
+hol('holiday-log','Creek log','A long barked log from the farm.',big=True)
+hol('holiday-turkey-net','Turkey net','A long-handled net. Catching him is the hard part.',S+', netting redrawn for The Mall')
+C='games/the-cosmos/assets/'; CU='/games/the-cosmos/'; PD=('Public domain (NASA)','https://www.nasa.gov/nasa-brand-center/images-and-media/')
+def gl(id,name,what,maker,source,lic=PD): add(id,name,'space',what,maker,source,'The Cosmos',CU,'thing',False,lic)
+gl('space-earth-globe','Earth globe','Earth from NASA’s Blue Marble pictures, tilted 23.4 degrees on a wood and brass stand.','NASA Earth Observatory (map); globe and stand by Heartbeat Observatory (CC0)',C+'earth/earth-2k.jpg')
+gl('space-moon-globe','Moon globe','The Moon’s real dark seas and bright rays, from the Lunar Reconnaissance Orbiter.','NASA/GSFC/Arizona State University (map); globe and stand by Heartbeat Observatory (CC0)','games/the-cosmos/src/worlds/moon/lola-data.js')
+gl('space-jupiter-globe','Jupiter globe','Jupiter’s cloud bands on a desk stand.','Solar System Scope, based on NASA data (map, reduced); globe and stand by Heartbeat Observatory',C+'callisto/jupiter-1k.jpg',('CC BY 4.0','https://creativecommons.org/licenses/by/4.0/'))
+gl('space-callisto-globe','Callisto globe','Callisto, the old cratered moon of Jupiter, mapped by Voyager and Galileo.','U.S. Geological Survey / NASA (map); globe and stand by Heartbeat Observatory (CC0)',C+'callisto/callisto-1k.jpg',('Public domain (NASA/USGS)','https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits'))
+for id,name,what,src in (('space-gunship-model','Gunship display model','A small model of an early gunship design from Space You Land.','fortis-gunship'),('space-habitat-model','Habitat display model','A small model of an early base building from Space You Land.','fortis-habitat'),('space-cargo-crate','Cargo crate and canisters','A strapped crate and two canisters, an early Space You Land prop.','industrial-prop')):
+    add(id,name,'space',what,SYL,'lab/syl/assets/desktop/%s.glb'%src,'Space You Land','/lab/syl/','thing',False,note='The SYL manifest calls the license "repository code/output"; CC0 here follows the public-by-default rule.')
+missing=[d['id'] for d in L if not all(os.path.exists(H+p) for p in ('/site/mall/assets/shelf/%s.glb'%d['id'],'/site/mall/get/%s.glb'%d['id'],'/site/mall/get/%s.usdz'%d['id'],'/site/mall/assets/thumb/%s.webp'%d['id'],'/build/meta/%s.json'%d['id']))]
+json.dump(L,open(H+'/stock/wheels.json','w',encoding='utf-8'),indent=1,ensure_ascii=False)
+os.makedirs(H+'/looks',exist_ok=True)
+from PIL import Image,ImageDraw
+c=8; r=(len(L)+c-1)//c; S_=Image.new('RGB',(c*300,r*318),(40,36,32)); D=ImageDraw.Draw(S_)
+for i,d in enumerate(L):
+    S_.paste(Image.open(H+'/site/mall/assets/thumb/%s.webp'%d['id']).resize((300,300)),(i%c*300,i//c*318)); D.text((i%c*300+6,i//c*318+303),d['id'],fill=(255,240,220))
+S_.save(H+'/looks/wheels_sheet.jpg',quality=82)
+from collections import Counter
+print(len(L),Counter(d['shop'] for d in L),'missing',missing)
+for d in L:
+    m=json.load(open(H+'/build/meta/%s.json'%d['id']))
+    if (max(m['size'])>3.05)!=d['big'] or m['shelf_kb']>(250 if d['kind']=='vehicle' or d['big'] else 120): print('CHECK',d['id'],m['size'],m['shelf_kb'],d['big'])

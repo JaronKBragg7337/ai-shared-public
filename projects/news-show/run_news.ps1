@@ -1,4 +1,4 @@
-# Heartbeat News - backup daily writer on the MSI. Registered as Windows task "Heartbeat News Writer", daily 4:20 AM local (moved from 10:20 on 2026-10-15).
+﻿# Heartbeat News - backup daily writer on the MSI. Registered as Windows task "Heartbeat News Writer", daily 4:20 AM local (moved from 10:20 on 2026-10-15).
 # The main writer is a Claude cloud routine at 3:45 AM (trig_01EnWaDLFxBZjQVYZmCNKjCT). This script costs nothing when that one
 # already shipped today's episode: it checks origin/main first and only calls Claude Code if the file is missing.
 # Written 2026-09-24 by Claude (cloud session) through the Heartbeat MAI connector.
@@ -73,7 +73,12 @@ $tokLine = Get-Content "$HOME\.secrets\keys.env" | Where-Object { $_ -match "^CL
 if ($tokLine) { $env:CLAUDE_CODE_OAUTH_TOKEN = ($tokLine -split "=",2)[1].Trim().Trim([char]34) }
 function Invoke-ClaudeWriter {
   if ($ForcePause) { "FORCED PAUSE TEST (-ForcePause / NEWS_FORCE_PAUSE=1): Claude AI usage limit reached" | Set-Content $out; return }
-  & claude -p $prompt --model claude-sonnet-5-5 --permission-mode acceptEdits --add-dir $watch --allowedTools "Read,Write,Edit,Glob,Grep,Bash(node news/tools/check-episode.mjs:*)" > $out 2>&1
+  # 12/23 (Jaron): Sonnet 5.6 writes the show; if the CLI refuses that model name, the same run falls back to Sonnet 5.5.
+  & claude -p $prompt --model claude-sonnet-5-6 --permission-mode acceptEdits --add-dir $watch --allowedTools "Read,Write,Edit,Glob,Grep,Bash(node news/tools/check-episode.mjs:*)" > $out 2>&1
+  if (-not (Test-Path "news\episodes\$day.json") -and ((Get-Content $out -Raw) -match '(?i)model.{0,80}(not.found|not.available|invalid|unknown|does not exist|not supported)')) {
+    Note "Sonnet 5.6 refused by the CLI; writing with Sonnet 5.5 instead"
+    & claude -p $prompt --model claude-sonnet-5-5 --permission-mode acceptEdits --add-dir $watch --allowedTools "Read,Write,Edit,Glob,Grep,Bash(node news/tools/check-episode.mjs:*)" > $out 2>&1
+  }
 }
 Invoke-ClaudeWriter
 # Claude hit a limit that resets soon (e.g. the 5-hour window): wait it out once if the show can still make 8 AM, then try again
@@ -97,6 +102,8 @@ if (-not (Test-Path "news\episodes\$day.json")) {
 }
 
 if (-not (Test-Path "news\episodes\$day.json")) { Note ("NO EPISODE written by Claude or Codex; last line: " + ((Get-Content "$out.codex" -Tail 1) -join " ")); exit 1 }
+# 12/23 (Dello's script): put back source links that were cut short while copying. Lists the rest. Never holds up the show.
+try { & node "C:\Users\lilli\AI-Shared\projects\news-show\pipeline\fix-sources.mjs" "news/episodes/$day.json" $watch --write > "$out.sources" 2>&1; Note ("sources: " + ((Get-Content "$out.sources" -Tail 1) -join " ")) } catch { Note "source check skipped: $_" }
 node news/tools/check-episode.mjs "news/episodes/$day.json" > "$out.check" 2>&1
 # Claude stopped mid-write on a limit and left a broken episode: no broken show, take the short break instead
 if ($LASTEXITCODE -ne 0 -and (Test-ClaudeUnavailable (Get-Content $out -Raw))) { Publish-Break ("half-written episode failed the check; " + ((Get-Content $out -Tail 1) -join " ")) }

@@ -1,0 +1,5 @@
+// which spots have no gold line: node build/leadwhy.mjs [address]
+import {createRequire} from 'module';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{chromium}=require('playwright-core');const b=await chromium.launch(),p=await b.newPage({viewport:{width:390,height:844}});await p.goto((process.argv[2]||'http://127.0.0.1:8789')+'/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__mall&&__mall.place,{timeout:60000});await p.waitForTimeout(2500);
+console.log(await p.evaluate(()=>{const M=__mall,P=M.place,Z=P.zones,o={};let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;const c0=[0,-9,0];
+for(const z of Z){let n=0,out=0,into=0,ex=[];for(let i=0;i<60;i++){const u=(R()-.5)*z.w*.85,v=.4+R()*(z.d-1),c=Math.cos(z.r),q=Math.sin(z.r),a=[z.cx+u*c-v*q,z.cy+u*q+v*c,z.z];n++;const A=P.lead(a,c0),B=P.lead(c0,a);if(!A||A.length<2){out++;ex.push(a.map(v=>+v.toFixed(1)));}if(!B||B.length<2)into++;}if(out||into)o[z.id||z.name||z.cx]={w:z.w,d:z.d,out,into,ex:ex.slice(0,4)};}
+return JSON.stringify(o,null,0)+'\nzones '+Z.length+' nodes '+P.N.length;}));await b.close();

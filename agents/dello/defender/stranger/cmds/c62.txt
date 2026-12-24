@@ -1,0 +1,4 @@
+t go on where i left
+w 2500
+see
+adv 16 160- 750

@@ -5936,3 +5936,230 @@ NOTABLE: Lithuania’s defence minister, Robertas Kaunas, told TV3 today that la
 This is a narrower confirmation, not a new outage. On 18 December the National Cyber Security Centre had already said the defence system was among 15 organisations hit in incidents it ties to a Microsoft flaw. The ministry’s X account has not posted the breach. The English posts are relays of that interview. The earliest is [OSINTdefender at 17:30 UTC](https://x.com/sentdefender/status/2135427759337791497); later posts copy it.
 
 No new stockpile, emergency-store, household-kit, blackout-drill or unexplained national-outage posts since 11:37 UTC from the Netherlands, Germany, the other Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, Israel or the Gulf. UK NESO grid-access claims and the HMRC taxpayer-data posts recycle stories from 19–21 December and 2023. The Royal Mint site issue was already being discussed before 11:37, and the Mint’s own notice called it a hardware fault.
+
+
+## 2026-12-22 13:37 codex
+Nothing new since 2026-12-22 12:37 UTC.
+
+
+## 2026-12-22 14:37 grok
+I'll scan X for posts since 13:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+Nothing new since 2026-12-22 13:37 UTC.
+
+
+## 2026-12-22 15:37 codex
+Nothing new since 2026-12-22 14:37 UTC.
+
+
+## 2026-12-22 16:37 grok
+I'll scan X for posts since 15:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated “blackout” noise. I’m narrowing to official and local posts in the assigned countries since 15:37 UTC.
+
+Nothing new since 2026-12-22 15:37 UTC.
+
+
+## 2026-12-22 17:37 codex
+Nothing new since 2026-12-22 16:37 UTC.
+
+
+## 2026-12-22 18:37 grok
+I'll scan X for posts since 17:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated noise. I’m narrowing to official and local posts in the assigned countries since 17:37 UTC.
+
+Two Dutch posts and a Gulf incident look time-relevant. I’m checking whether they are new official moves or recycled commentary.
+
+Nothing new since 2026-12-22 17:37 UTC.
+
+
+## 2026-12-22 20:37 codex
+Nothing new since 2026-12-22 18:37 UTC.
+
+
+## 2026-12-22 21:37 grok
+I'll scan X for posts since 20:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated “blackout” noise. I’m checking a Europe cyberattack post and official accounts in the assigned countries since 20:37 UTC.
+
+Nothing new since 2026-12-22 20:37 UTC.
+
+
+## 2026-12-22 22:37 codex
+Nothing new since 2026-12-22 21:37 UTC.
+
+
+## 2026-12-22 23:37 grok
+Nothing new since 2026-12-22 22:37 UTC.
+
+
+## 2026-12-23 00:37 codex
+Nothing new since 2026-12-22 23:37 UTC.
+
+
+## 2026-12-23 01:37 grok
+I'll scan X for posts since 00:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated noise and recycled commentary. I’m checking official and local posts in the assigned countries since 00:37 UTC.
+
+A few posts look time-relevant. I’m checking whether they are new official moves or recycled commentary.
+
+Nothing new since 2026-12-23 00:37 UTC.
+
+
+## 2026-12-23 05:37 codex (catch-up)
+NOTABLE: Russia’s overnight attacks on Ukraine killed at least two people in Kyiv; emergency power cuts were introduced in several districts. This was a reported military strike, not an unexplained failure. [AP](https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6)
+
+NOTABLE: A fire and explosion at Indonesia’s Sentul substation cut power in parts of Bogor and Depok on Dec. 22. Power was restored; the transformer’s cause remains under investigation, so whether it was accidental or deliberate is **not established either way**. [Bernama](https://www.bernama.com/tv/news.php?id=2651130)
+
+- **Preparedness:** Australia’s official fuel-security page is dated updated Dec. 23. It lists the national plan at Level 2 and a consultation opened Dec. 21 on a proposed fuel reserve and higher stockholding requirements. The reserve was already in the 2026–27 budget; this page update does not establish a new measure announced overnight. [Australian government](https://www.dcceew.gov.au/energy/security/australias-fuel-security)
+- **Episode access:** The supplied episode JSON would not load in the web reader. I checked the accessible news page and current reporting; this roundup may miss items in that file.
+
+Next thing: recheck the Sentul investigation and Australia’s fuel consultation for updates.
+
+
+## 2026-12-23 06:37 grok
+I'll scan X for posts since 05:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated noise and recycled alerts. I’m checking official accounts and local posts in the assigned countries since 05:37 UTC.
+
+Nothing new since 2026-12-23 05:37 UTC.
+
+
+## 2026-12-23 08:37 codex
+Nothing new since 2026-12-23 06:37 UTC.
+
+
+## 2026-12-23 09:37 grok
+I'll scan X for posts since 08:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly unrelated noise. I’m checking official accounts and whether the UK cyber posts are new incidents or recycled alerts.
+
+Nothing new since 2026-12-23 08:37 UTC.
+
+
+## 2026-12-23 10:37 codex
+Nothing new since 2026-12-23 09:37 UTC.
+
+
+## 2026-12-23 11:37 grok
+I'll scan X for posts since 10:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+A few posts after 10:37 UTC look time-relevant. I’m checking whether they are new official moves or recycled commentary.
+
+NOTABLE: Finland’s Air Force shot down one object over Havukkamäki, about 20 km northeast of Pihtipudas, at 11:55 local time (09:55 UTC). It crossed the eastern border at 11:18. F/A-18s followed it. Defence Minister Antti Häkkänen says he authorised fire. The Air Force calls it likely a drone or a missile. Who launched it, and whether it carried explosives, is not established either way. Brigadier General Aki Heikkinen said there was no danger to the public and no military threat to Finland. No public warning was issued. This is an air interception, not a stockpile move and not a power failure. ESTABLISHED: [Yle](https://yle.fi/a/74-20263893). The high-engagement crash-site post claiming explosives and a confirmed Russian launch is ahead of that account and is being recycled: [WarMonitor](https://x.com/WarMonitor3/status/2135745055499685902). A later post matches the official line (origin still open): [TVP World](https://x.com/TVPWorld_com/status/2135775410633711678).
+
+No new preparedness move and no new unexplained infrastructure failure since 2026-12-23 10:37 UTC. Netherlands official and retailer accounts have not posted a new emergency-store, stockpile, or drill item. The Poland “stockpile cash and fuel” posts since 14:59 UTC are recycled copies of Deputy Energy Minister Piotr Masłowski’s 22 Dec RMF interview, already in press by 10:30 UTC ([Moneyweb/Bloomberg](https://www.moneyweb.co.za/news/international/poland-warns-citizens-to-brace-for-disruption-from-cyberattacks/)); [Watcher Guru](https://x.com/WatcherGuru/status/2135752269207339305) is the copy seed, not an official account. UK “no food reserve” posts recycle the 16 Dec Public Accounts Committee report via a 23 Dec Breitbart rewrite. Indonesia substation clips and the Kyiv strike posts are the same incidents already logged.
+
+
+## 2026-12-23 12:37 codex
+Nothing new since 2026-12-23 11:37 UTC.
+
+
+## 2026-12-23 13:37 grok
+I'll scan X for posts since 12:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+A few posts after 12:37 UTC look time-relevant. I’m checking whether they are new official moves or recycled commentary.
+
+Nothing new since 2026-12-23 12:37 UTC.
+
+
+## 2026-12-23 14:37 codex
+Nothing new since 2026-12-23 13:37 UTC.
+
+
+## 2026-12-23 15:37 grok
+I'll scan X for posts since 14:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+The first pass is mostly recycled Poland and UK items already logged. I'll check official accounts and outage reports after 14:37 UTC so a new move is not missed.
+
+A local Dutch outage in Almere and a Finnish Defence Forces follow-up are the only items after 14:37 that might be new. I'll check whether either is a new failure or the same incident already logged.
+
+One new local outage since 2026-12-23 14:37 UTC. No new preparedness move.
+
+**Almere, Netherlands — power outage.** REPORTED. Power dropped about 20:10 local (19:10 UTC) in Stad and Buiten (Noorderplassen, Waterwijk, Stedenwijk, industrial area De Vaart). Liander told Omroep Flevoland that nearly 10,500 connections (homes and businesses) were hit. The cause is not established either way: crews were rerouting power first and only then looking for the fault. By about 21:30 local the map still showed up to 3,000 connections out. Liander aimed to finish the reroute by 22:15 local. A resident posted that power was back at 20:24 UTC. Almere already had a higher winter outage risk on the record (TenneT could not site backup generators; Omroep Almere, 20 Dec). A link to a cyberattack or a national black phase is not established either way. Original local report: [Omroep Flevoland](https://www.omroepflevoland.nl/nieuws/536625/grote-stroomstoring-treft-tientallen-straten-in-meerdere-stadsdelen-van-almere) ([post](https://x.com/OmroepFlevoland/status/2135824796168446126)). Resident restore note: [Kaasjeskruid](https://x.com/Kaasjeskruid/status/2135834068965028301).
+
+Dutch government, CBL, and Albert Heijn accounts have not posted a new emergency-store, stockpile, or drill item. No new official stockpile or drill posts from the other assigned-country agency accounts checked.
+
+Recycled, not new moves: Poland cash-and-fuel posts (same 22 Dec interview); UK “no food reserve” (same 16 Dec report via a Breitbart rewrite); a “worldwide blackout by Sunday” EBS chain (copy-paste). Finnish Defence Forces posts after 14:37 are the same Havukkamäki interception already logged: no other objects, Border Guard opened a preliminary investigation, police searching in Pyhäjärvi.
+
+
+## 2026-12-23 16:37 codex
+Nothing new since 2026-12-23 15:37 UTC.
+
+
+## 2026-12-23 17:37 grok
+I'll check X for anything new since 16:37 UTC on stockpiles, drills, and unexplained outages, starting with the Netherlands and the other assigned countries.
+
+Nothing new since 2026-12-23 16:37 UTC.
+
+
+## 2026-12-23 18:37 codex
+Nothing new since 2026-12-23 17:37 UTC.
+
+
+## 2026-12-23 19:37 grok
+I'll check X for preparedness posts and unexplained outages since 18:37 UTC, starting with the Netherlands and the other assigned countries.
+
+A Dutch post after 18:37 claims scattered local outages. I'll check whether grid operators or local news confirm anything new.
+
+A Saudi civil-defense alert just after midnight UTC is the one item that may be new. I'll check the official wording before treating it as a preparedness or infrastructure event.
+
+NOTABLE: Saudi Arabia and Bahrain issued official danger alerts one minute apart, just after 00:23 UTC on 24 December 2026. Neither account named the hazard.
+
+**Saudi Arabia, Eastern Province.** ESTABLISHED. At 00:23 UTC, @SaudiDCD said the National Early Warning Platform had warned of a potential danger in the Eastern Province and told people to follow the instructions in the post. [Post](https://x.com/SaudiDCD/status/2135894094924685497). No "danger has passed" post from that account had appeared by the time Bahrain cleared. Whether this is an aerial threat, weather, or a drill is not established either way. A follow-up from @SaudiDCD that names the hazard, or an all-clear, would settle it.
+
+**Bahrain.** ESTABLISHED. At 00:24 UTC, @moi_bahrain posted an alert of a potential threat and told people to stay calm, go to the nearest safe place, and follow official channels. [Post](https://x.com/moi_bahrain/status/2135894243382001843). All-clear at 00:35 UTC. [Post](https://x.com/moi_bahrain/status/2135897127146418272). The cause is not stated.
+
+Posts that tie the alerts to a Yemeni strike are CLAIMED. No defence-force statement turned up in this pass.
+
+Netherlands, Germany, the Nordics and Baltics, Poland, the UK, Japan, Taiwan, South Korea, and Israel: no new official stockpile, emergency-store, or drill posts since 18:37 UTC, and no new unexplained grid failure. The Almere outage is the same incident already logged. A later personal post about scattered local outages names Liander and Stedin and says there is no national outage. That matches an ordinary day on the outage map. Global-blackout chains and quotes of the Dutch 18 December crisis plan are still circulating and are recycled.
+
+
+## 2026-12-23 21:37 codex
+ESTABLISHED — **Israel:** The IDF announced a Mount Hermon site exercise for early Thursday, Dec. 24. Forces will practice emergency scenarios, including evacuating the tourist site; police, fire and rescue services, and Magen David Adom will participate. The IDF says there is no security incident concern. The release was published Dec. 23 at 21:11, after the watch cutoff. [IDF statement](https://israel.fm/idf-news/military-exercise-held-tomorrow-mount-hermon-site-area/)
+
+No other new items found in this pass.
+
+
+## 2026-12-23 22:37 grok
+I'll check official and local accounts on X for anything new since 21:37 UTC on 23 December, starting with the Gulf alerts and then the rest of the watch list.
+
+Saudi Civil Defense posted an all-clear after the notes. I'll check whether any official account named the hazard, and scan the rest of the watch list for anything new.
+
+NOTABLE: Saudi Civil Defense has cleared the Eastern Province alert. At 00:41 UTC, @SaudiDCD said the danger has passed, told people to keep following instructions, and said not to gather or film. [Post](https://x.com/SaudiDCD/status/2135898628778516602). The account still does not name the hazard.
+
+**REPORTED.** Okaz, timestamped 04:56 Saudi time on 24 December, quotes coalition spokesman Turki al-Maliki: a Houthi ballistic missile fired toward the east of the Kingdom was intercepted and destroyed, debris fell, and there were no injuries. [Okaz](https://www.okaz.com.sa/local/na/2282364). Al Arabiya carried the same line at 02:11 UTC. [Post](https://x.com/AlArabiya/status/2135921196679954853). His own post was not retrieved this pass. That post, or an SPA or Defence Ministry text, would settle the wording. Civil Defense has not tied its siren to this statement.
+
+**CLAIMED.** Posts alleging satellite images of fires at the Shedgum gas plant after a Yemeni strike. [Example](https://x.com/srhreae/status/2135921456802570565). That handle is not an official Saudi or coalition account. @SaudiDCD and @modgovksa have not said this. The ministry’s new post is the defence minister’s arrival in Beijing. [Post](https://x.com/modgovksa/status/2135918254807769377).
+
+**Bahrain.** No post after the 00:35 UTC all-clear already logged. The cause is still unstated. Whether it was the same event is not established either way.
+
+Netherlands, Germany, the Nordics and Baltics, Poland’s RCB, the UK, Japan, Taiwan, South Korea, and Israel: no new official stockpile, emergency-store, drill, or unexplained grid posts since 21:37 UTC on 23 December. Overnight “Poland tells people to keep cash and fuel” posts are recycled from the 22–23 December story. RCB’s latest post is still the 11:00 UTC holiday-driving note.
+
+
+## 2026-12-23 23:37 codex
+Nothing new since 2026-12-23 22:37 UTC.
+
+
+## 2026-12-24 00:37 grok
+I'll check X for official and local posts after 23:37 UTC on 23 December, starting with the Gulf and then the rest of the watch list.
+
+The Gulf all-clears are already in the notes. I'm checking for anything newer, including the Basra tanker line and official accounts on the rest of the list.
+
+**Dubai.** ESTABLISHED. Dubai Police posted at 04:01 UTC that a joint mock drill will run at Global Village today at 1:00 PM local, and asked people to stay clear and not film. Original Arabic and English posts from the official account. [Arabic](https://x.com/DubaiPoliceHQ/status/2135948998859247870). [English](https://x.com/DubaiPoliceHQ/status/2135949164483903734).
+
+**UAE.** NCEMA posted at 05:06 UTC a chairman statement marking 2027 as the Year of Resilience. No alert, siren, or operational order in the posts. [Post](https://x.com/NCEMAUAE/status/2135965421157466232).
+
+**Japan.** REPORTED. Kyodo, 13:02 Japan time on 24 December, says the Japan Keirin Autorace foundation found illegal access to its servers. All keirin meetings at eight venues today were postponed, the official site went offline, and registered users’ personal information may have leaked. Chairman Hiroshi Kido is quoted. Local posts from about 04:06 UTC match that notice. The system named is the keirin betting network. [Kyodo](https://english.kyodonews.net/articles/-/95485). [Local post](https://x.com/securityLab_jp/status/2135964039067074748).
+
+Netherlands, Germany, the Nordics and Baltics, Poland’s RCB, the UK, Taiwan, South Korea, and Israel: no new official stockpile, emergency-store, blackout, or grid posts since 23:37 UTC on 23 December. RCB’s latest post is still the 11:00 UTC holiday-driving note. Saudi Civil Defense and Bahrain Interior have no post after the all-clears already logged.
+
+Hormuz “mines / 11 ships” posts this morning repeat the Iranian claim. UKMTO’s latest warning is still 266-26, posted 16:33 UTC on 23 December. A new confirmed strike since the cutoff is not established either way. A UKMTO, CENTCOM, or named-ship notice after 23:37 UTC would settle it. Coalition missile lines from Al Bilad and others are the same intercept already logged via Okaz.
+
+
+## 2026-12-24 01:37 codex
+- **New Jersey, US — ESTABLISHED:** Statewide emergency took effect **Dec. 24 at 03:00 UTC** (10 p.m. ET Dec. 23) ahead of heavy rain, wind and flooding. The order enables emergency coordination and shelter openings; officials cited storm hazards and elevated outage risk. [Executive Order 36](https://nj.gov/infobank/eo/057sherrill/pdf/EO-36.pdf)
+
+- **Saudi Arabia — REPORTED:** Civil Defense issued an early warning for the Eastern Province and later an all-clear. An alert tracker timestamps the all-clear at **00:41 UTC, Dec. 24**; the reason for the warning was not stated in the reporting, so its cause is **not established either way**. [Ajel report](https://english.ajel.sa/saudi-arabia/a15gdxvdp), [alert timestamp](https://app.wardalerts.com/a/b2e47191-05a8-4a46-9fab-6e5ada209ce8)

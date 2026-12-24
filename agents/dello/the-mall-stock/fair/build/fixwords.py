@@ -1,0 +1,9 @@
+import json,sys
+R=json.load(open('f_words.json',encoding='utf8')); D={r[0]:r for r in R}
+def w(id,t): D[id][2]=t
+c='A painted game piece, seventeen centimetres tall. '
+for k,t in dict(ironclad='Shield first, questions later. He taunts everybody near him so they leave his friends alone.',emberlash='Dances forward and leaves a trail of fire where he walked.',stonewarden='Can raise a stone wall across the road, and never seems to be in a hurry.',thornheart='Throws a snare of brambles, then jumps.',nocturneblade='Blinks a short way, goes unseen for a moment, and is behind you.',gravelord='Pulls everything toward him. That is not a figure of speech.',arcanist='One very long beam of light, and he has to stand still to do it.',stormcaller='Lightning that jumps from one target to the next.',bloodrune='Pays for magic with health when the mana runs out.',mirrorblade='Leaves two copies of herself behind. Pick one.',frostfletch='Five arrows at once, or one big one across the whole map.',gunslinger='Two pistols, and a powder keg placed somewhere silly.',voidcaller='Reaches a little farther every time it wins.',chainwarden='A hook on a long chain, and an anchor for when you arrive.',dawnpriest='The one who heals everybody else.',hexwarden='Hides traps, then runs away very fast.').items(): w('rift-'+k,'From Rift Clash. '+c+t)
+w('parkworks-carousel','Twelve carved horses with painted saddles on brass poles, under a striped canopy with bulbs. It is the real size and it turns.')
+w('tree-toy-blocks','Six wooden blocks with letters and pictures. You can spell SPAN and SNAP with them.')
+[D[k].__setitem__(2,t) for k,t in json.load(open('fix.json',encoding='utf8')).items()] if len(sys.argv)>1 else 0
+open('f_words.json','w',encoding='utf8').write('[\n'+',\n'.join(json.dumps(r,ensure_ascii=False) for r in R)+'\n]\n')

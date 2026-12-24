@@ -1,0 +1,18 @@
+t Eleven photographs taken
+w 700
+s 56
+see
+t what you know
+w 700
+s 57
+see
+t the record
+w 700
+s 58
+see
+t Words
+w 700
+s 59
+see
+t close
+w 500

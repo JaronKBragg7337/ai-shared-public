@@ -1,0 +1,12 @@
+t Beth Lindgren
+drag 195 650 0 -480 400
+w 500
+t Gloria Reed
+w 400
+s 123
+see
+t send two
+w 700
+adv 14 124- 900
+s 125
+see

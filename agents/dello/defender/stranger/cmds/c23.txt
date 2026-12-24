@@ -1,0 +1,7 @@
+t look out the window
+w 1500
+s 62
+see
+go 3 <phone>
+s 63
+quit

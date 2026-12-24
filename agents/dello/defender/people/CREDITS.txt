@@ -1,0 +1,16 @@
+Outside pieces used for the cast of The Defender. Everything here was already on this PC; nothing was downloaded for it.
+
+MakeHuman body, face shapes and system assets, CC0 (public domain). Each asset file says so itself: "explicitly released as CC0 in september 2020", Copyright (C) 2020 Data Collection AB and others at the time of release.
+- clothes: female_elegantsuit01, male_casualsuit01, male_casualsuit02, male_casualsuit03, male_casualsuit05, male_elegantsuit01, male_worksuit01, shoes01, shoes02, shoes03, shoes04, shoes05
+- hair: afro01, braid01, long01, ponytail01, short01, short02, short04
+- eyebrows: eyebrow001, eyebrow003, eyebrow004, eyebrow006, eyebrow007, eyebrow008, eyebrow009, eyebrow010, eyebrow011, eyebrow012
+- skins: middleage_african_female, middleage_african_male, middleage_asian_female, middleage_caucasian_female, middleage_caucasian_male, old_african_female, old_african_male, old_asian_female, old_caucasian_female, old_caucasian_male, young_african_female, young_african_male, young_asian_female, young_asian_male, young_caucasian_female, young_caucasian_female2, young_caucasian_male
+- eyes: blue, bluegreen, brown, brownlight, green, grey, ice, lightblue
+- teeth: teeth_base
+- tongue: tongue01
+- eyelashes: eyelashes01, eyelashes02
+MPFB (MakeHuman plugin for Blender) and Blender 5.1: tools only, GPL; none of their code ships with the game.
+Shared motions stand, stand2, carry, hold, sit, sit_eat, drink, wave, point, type, talk, offer, guard, laugh, cheer: carried over from our own The Mall.
+
+Made by us: the way each face is mixed, painted skin and cloth colours, all courtroom motions, crop hair and beards, the robe, cardigans, uniforms with badge, name plate, patches, belt and radio, ties, collars, glasses, brooch, pearls, studs, the tooth strips, and js/people.js.
+Badges and patches are plain shapes. They copy no real department. Nobody is modelled on a real person.

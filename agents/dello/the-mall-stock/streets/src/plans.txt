@@ -1,0 +1,42 @@
+const PLANS: BuildingPlan[] = [
+  {
+    type: "cottage", label: "Cottage", material: "siding", wallColor: "#71826f", trimColor: "#e5d8b8", roof: "gable", roofColor: "#465156", w: 12, d: 10,
+    rooms: [room("Living room", 0.7, 0.7, 5.4, 4, "#b89a70", "sofa"), room("Kitchen", 6.3, 0.7, 5, 3.4, "#a77b68", "kitchen"), room("Bedroom", 0.7, 5.2, 5.4, 4.1, "#8096a3", "bed"), room("Bath", 6.3, 4.7, 2.3, 2.5, "#91a7a4", "bath"), room("Study", 8.9, 4.7, 2.4, 2.5, "#8a9a76", "desk")],
+  },
+  {
+    type: "craftsman", label: "Craftsman", material: "siding", wallColor: "#8d6d55", trimColor: "#d6c3a1", roof: "hip", roofColor: "#39484d", w: 15, d: 11,
+    rooms: [room("Living room", 0.7, 0.7, 5.8, 4.3, "#b79668", "sofa"), room("Dining room", 6.9, 0.7, 3.3, 4.3, "#a88566", "dining"), room("Kitchen", 10.7, 0.7, 3.6, 4.3, "#a87564", "kitchen"), room("Bedroom 1", 0.7, 5.4, 5.2, 4.8, "#788e9a", "bed"), room("Bedroom 2", 6.2, 5.4, 4.7, 4.8, "#8496a9", "bed"), room("Bath", 10.4, 5.4, 3.9, 2.5, "#8ca7a0", "bath")],
+  },
+  {
+    type: "saltbox", label: "Saltbox", material: "siding", wallColor: "#a87058", trimColor: "#f0d5a4", roof: "shed", roofColor: "#55504f", w: 13, d: 10,
+    rooms: [room("Great room", 0.7, 0.7, 6, 4.3, "#ad8b66", "dining"), room("Kitchen", 7, 0.7, 5.3, 4.3, "#a77962", "kitchen"), room("Bedroom", 0.7, 5.5, 4.6, 3.7, "#8799a3", "bed"), room("Bath", 5.6, 5.5, 2.8, 3.7, "#91aaa4", "bath"), room("Mudroom", 8.7, 5.5, 3.6, 3.7, "#9a9275", "bench")],
+  },
+  {
+    type: "bungalow", label: "Bungalow", material: "siding", wallColor: "#c4a46e", trimColor: "#fff0c8", roof: "hip", roofColor: "#4f5c56", w: 15, d: 9,
+    rooms: [room("Living room", 0.7, 0.7, 7.2, 3.5, "#bc9864", "sofa"), room("Kitchen", 8.2, 0.7, 6, 3.5, "#af7c63", "kitchen"), room("Bedroom 1", 0.7, 4.8, 4.7, 3.5, "#879dad", "bed"), room("Bedroom 2", 5.8, 4.8, 4.2, 3.5, "#8194a7", "bed"), room("Bath", 10.4, 4.8, 3.8, 3.5, "#91aaa4", "bath")],
+  },
+  {
+    type: "townhouse", label: "Townhouse", material: "brick", wallColor: "#87503d", trimColor: "#dfc9a8", roof: "gable", roofColor: "#394144", w: 9, d: 14,
+    rooms: [room("Parlor", 0.6, 0.7, 7.8, 3.5, "#a68068", "sofa"), room("Kitchen", 0.6, 4.6, 7.8, 2.9, "#a7755f", "kitchen"), room("Bedroom", 0.6, 7.9, 7.8, 3.1, "#8096a5", "bed"), room("Bath", 0.6, 11.3, 3.4, 2, "#8da5a0", "bath"), room("Stair hall", 4.3, 11.3, 4.1, 2, "#8c9276", "bench")],
+  },
+  {
+    type: "victorian", label: "Victorian", material: "siding", wallColor: "#8b6676", trimColor: "#ead5bf", roof: "mansard", roofColor: "#453e4e", w: 12, d: 12,
+    rooms: [room("Parlor", 0.7, 0.7, 5.2, 3.9, "#b79a7c", "sofa"), room("Dining room", 6.2, 0.7, 5.1, 3.9, "#ae876b", "dining"), room("Bedroom", 0.7, 5.1, 5.2, 3.2, "#8296aa", "bed"), room("Nursery", 6.2, 5.1, 5.1, 3.2, "#8898a4", "bed"), room("Bath", 0.7, 8.8, 3.6, 2.5, "#8ea8a2", "bath"), room("Stair hall", 4.6, 8.8, 6.7, 2.5, "#898f78", "bench")],
+  },
+  {
+    type: "farmhouse", label: "Farmhouse", material: "siding", wallColor: "#b49c72", trimColor: "#f4e7c8", roof: "gable", roofColor: "#4e4d48", w: 16, d: 11,
+    rooms: [room("Living room", 0.7, 0.7, 6.6, 4.3, "#b5946b", "sofa"), room("Kitchen", 7.8, 0.7, 7.4, 4.3, "#a8765c", "kitchen"), room("Bedroom 1", 0.7, 5.5, 4.8, 4.7, "#8197a5", "bed"), room("Bedroom 2", 5.9, 5.5, 4.8, 4.7, "#8799a6", "bed"), room("Mudroom", 11.1, 5.5, 4.1, 2.4, "#948e74", "bench"), room("Bath", 11.1, 8.2, 4.1, 2, "#8da6a0", "bath")],
+  },
+  {
+    type: "modern", label: "Modern", material: "concrete", wallColor: "#969b98", trimColor: "#dae8e4", roof: "flat", roofColor: "#2f3e43", w: 16, d: 10,
+    rooms: [room("Lounge", 0.7, 0.7, 7.2, 4.1, "#ac9272", "sofa"), room("Gallery", 8.2, 0.7, 3, 4.1, "#8e9c94", "desk"), room("Kitchen", 11.7, 0.7, 3.6, 4.1, "#a5735d", "kitchen"), room("Bedroom", 0.7, 5.4, 5.1, 3.8, "#7f97a8", "bed"), room("Office", 6.3, 5.4, 4.7, 3.8, "#879583", "desk"), room("Bath", 11.3, 5.4, 4, 3.8, "#91a9a3", "bath")],
+  },
+  {
+    type: "brick-duplex", label: "Brick duplex", material: "brick", wallColor: "#7e4333", trimColor: "#d8c3a8", roof: "flat", roofColor: "#3f4748", w: 17, d: 12,
+    rooms: [room("Unit A living", 0.7, 0.7, 7.4, 3.8, "#ab896c", "sofa"), room("Unit A bed", 0.7, 5, 7.4, 3.2, "#8297a7", "bed"), room("Shared entry", 8.5, 0.7, 2.2, 10.2, "#92937a", "bench"), room("Unit B living", 11.2, 0.7, 5.1, 3.8, "#ae8b6c", "sofa"), room("Unit B kitchen", 11.2, 5, 5.1, 3.2, "#a77461", "kitchen"), room("Unit B bath", 11.2, 8.6, 5.1, 2, "#8da7a2", "bath")],
+  },
+  {
+    type: "artist-studio", label: "Artist studio", material: "siding", wallColor: "#6d8a82", trimColor: "#e7d6ad", roof: "shed", roofColor: "#495455", w: 11, d: 10,
+    rooms: [room("Studio", 0.7, 0.7, 9.6, 5.2, "#b19772", "studio"), room("Workroom", 0.7, 6.3, 6.2, 3, "#8b9679", "desk"), room("Bath", 7.3, 6.3, 3, 3, "#8ca6a0", "bath")],
+  },
+];

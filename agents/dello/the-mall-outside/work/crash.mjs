@@ -1,0 +1,9 @@
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');const JS=process.argv[2],CORE=process.argv[3];
+const b=await PW.chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});
+const F=(a,x,y)=>{const t=(a-90)*Math.PI/180,c=Math.cos(t),s=Math.sin(t);return[x*c-y*s,x*s+y*c];};
+for(let k=0;k<8;k++){const p=await b.newPage({viewport:{width:390,height:844}});p.on('pageerror',e=>console.log('PAGE',e.message));p.on('crash',()=>console.log('  crashed'));await p.addInitScript(()=>{try{localStorage.setItem('mall.friend','0');}catch{}});
+if(JS)await p.route('**/mall/js/*.js*',r=>r.fulfill({path:JS+'/'+new URL(r.request().url()).pathname.split('/').pop(),contentType:'text/javascript'}));if(CORE)await p.route('**/assets/core/*',r=>r.fulfill({path:CORE+'/'+new URL(r.request().url()).pathname.split('/').pop()}));
+await p.goto('http://127.0.0.1:8791/mall/',{waitUntil:'commit'});await p.waitForFunction(()=>document.body?.classList.contains('ready')&&window.__mall?.all,{timeout:90000});await p.click('[data-door]');await p.waitForTimeout(1500);
+const[X,Y]=F(-18,3,52);let last='';try{await p.evaluate(([X,Y])=>{__mall.put(X,Y,0,0);},[X,Y]);for(let n=0;n<30;n++){const q=await Promise.race([p.evaluate(async h=>{const M=__mall;M.pause=true;const s=M.stick;for(let i=0;i<50;i++){s.on=true;s.x=0;s.y=-1;M.me.h=h;M.step(1/60);}s.on=false;s.x=s.y=0;M.pause=false;await new Promise(r=>setTimeout(r,30));return[+M.me.x.toFixed(2),+M.me.y.toFixed(2),Math.round((performance.memory?.usedJSHeapSize||0)/1e6),location.pathname];},k*Math.PI/4),new Promise((_,j)=>setTimeout(()=>j(new Error('stuck 15 s')),15000))]);last=q.join(' ');}console.log(k,'fine',last);}catch(e){console.log(k,'BROKE after',last,String(e.message).slice(0,80));}
+await p.close().catch(()=>{});}
+await b.close();

@@ -1,0 +1,22 @@
+// pictures out of The Tree's own scenes (its files are only read, nothing runs on the internet): node tree.mjs <out folder> park|town|both
+import {createRequire} from 'module';import fs from 'fs';import path from 'path';const {chromium}=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const[,,out,what='both',over]=process.argv,OV=over?JSON.parse(fs.readFileSync(over)):{},R='C:/Users/lilli/Projects/netlify-unwrapped/tree/public';fs.mkdirSync(out,{recursive:true});setTimeout(()=>{console.log('STOPPED');process.exit(1);},600000).unref();
+const b=await chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:1600,height:1000},deviceScaleFactor:1});p.on('pageerror',e=>console.log('page error',e.message.slice(0,300)));p.on('console',m=>['error','warning'].includes(m.type())&&console.log(m.text().slice(0,300)));
+const M={'.js':'text/javascript','.json':'application/json','.wasm':'application/wasm','.webp':'image/webp','.glb':'model/gltf-binary'};
+await p.route('**/*',r=>{const u=new URL(r.request().url());if(u.pathname==='/')return r.fulfill({contentType:'text/html',body:`<!doctype html><style>html,body{margin:0;background:#000}#c{position:fixed;inset:0;width:100vw;height:100vh}#sHud,#hud{display:none}</style><script type="importmap">{"imports":{"three":"/vendor/three/three.module.min.js","three/addons/":"/vendor/three/addons/"}}</script><canvas id="c"></canvas>`});const f=path.join(R,decodeURIComponent(u.pathname));if(u.protocol.startsWith('http')&&fs.existsSync(f)&&fs.statSync(f).isFile())return r.fulfill({path:f,contentType:M[path.extname(f)]});r.fulfill({status:404,body:''});});
+await p.goto('http://localhost:59991/');
+await p.evaluate(async()=>{const m=await import('/src/stage.js');window.stage=await m.createStage({canvas:document.getElementById('c'),quality:'high'});stage.renderer.setPixelRatio(1);stage.resize();});console.log('stage ready');
+const save=async n=>{const u=await p.evaluate(()=>window.shoot());fs.writeFileSync(out+'/'+n+'.png',Buffer.from(u.split(',')[1],'base64'));console.log('saved',n);};
+if(what!=='town'){
+ await p.evaluate(async()=>{const m=await import('/src/park/place.js');const pl=window.park=await m.createPark({stage});pl.enter();try{const s=await import('/src/park/snowman.js');window.snow=await s.createSnowman({stage,place:pl});console.log(Object.keys(window.snow));}catch(e){console.error('snowman '+e.message);}
+  window.cam=[[-3,3.2,13],[-14,.4,-4],56];window.shoot=()=>{const[e,a,f]=cam;pl.camera.position.set(...e);pl.camera.fov=f;pl.camera.lookAt(...a);pl.camera.updateProjectionMatrix();for(let i=0;i<4;i++)pl.update(.05,{x:a[0],y:0,z:a[2]});pl.camera.updateMatrixWorld();pl.render();return stage.renderer.domElement.toDataURL('image/png');};});
+ console.log(await p.evaluate(()=>window.snow?JSON.stringify(Object.keys(snow)):'none'));
+ for(const[n,c]of Object.entries(OV.park||{p1:[[-3,3.2,13],[-14,.4,-4],56],p2:[[-4.5,2.6,5.5],[-19,.8,-5],58],p3:[[14,5.2,-2],[-8,.2,-6],56],p4:[[-27.5,2.2,4.5],[-6,1.2,-8],60],p5:[[3.5,2.4,-7],[-14,.6,-7],60],p6:[[-13,1.5,6.5],[-3,1.4,-15],60]})){await p.evaluate(c=>{window.cam=c;},c);await save('park-'+n);}
+ await p.evaluate(()=>park.leave());}
+if(what!=='park'){
+ await p.evaluate(async()=>{const m=await import('/src/santa/run.js');const r=window.run=await m.createRun({stage,me:{}});r.begin(null);r.active=true;document.querySelectorAll('body>*:not(canvas)').forEach(e=>e.style.display='none');console.log('run');
+  window.pose=null;window.shoot=()=>{const q=window.pose;for(let i=0;i<30;i++){Object.assign(r.fly,q.fly,{pitch:q.pitch??0,roll:q.roll??0,yawRate:0,sx:0,sy:0});r.fixedCam=q.cam;r.frame(1/30,{x:0,y:0});}document.querySelectorAll('body>*:not(canvas)').forEach(e=>e.style.display='none');Object.assign(r.fly,q.fly);r.frame(.001,{});return stage.renderer.domElement.toDataURL('image/png');};});
+ const H=await p.evaluate(()=>Object.keys(run).join(' '));console.log(H);
+ await p.evaluate(()=>{for(let i=0;i<60;i++)try{run.hit(i,0);}catch{}});
+ for(const[n,q]of Object.entries(OV.town||{t1:{fly:{x:-20,y:34,z:95,yaw:Math.PI},cam:[7,5,-9,-1,-9,14]},t2:{fly:{x:30,y:30,z:80,yaw:3.4},cam:[-8,6,-10,2,-8,12]},t3:{fly:{x:60,y:36,z:60,yaw:3.9},cam:[9,6,-8,-2,-10,16]},t4:{fly:{x:-10,y:28,z:62,yaw:3.1},cam:[12,7,-16,0,-6,12]},t5:{fly:{x:70,y:30,z:-10,yaw:4.7},cam:[-10,7,-12,3,-8,14]}})){await p.evaluate(q=>{window.pose=q;},q);await save('town-'+n);}}
+await b.close();

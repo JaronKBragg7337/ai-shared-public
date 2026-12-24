@@ -1,0 +1,11 @@
+import {createRequire} from 'module';import fs from 'fs';const rq=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{webkit}=rq('playwright-core');const O='C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/f_';
+const b=await webkit.launch(),c=await b.newContext({viewport:{width:390,height:664},deviceScaleFactor:2,isMobile:true,hasTouch:true}),p=await c.newPage();p.on('pageerror',e=>console.log('!',String(e).slice(0,200)));
+const D=JSON.parse(fs.readFileSync('site/mall/assets/stock.json','utf8'));
+await p.goto('http://127.0.0.1:8788/mall/kingdom/');await p.waitForFunction(()=>window.__mall?.all);await p.evaluate(()=>document.querySelector('#title button')?.click());await p.waitForTimeout(3000);
+const btn=async t=>{const o=await p.evaluate(t=>{const q=[...document.querySelectorAll('#act button')].find(q=>q.textContent.includes(t));if(q)q.click();return[...document.querySelectorAll('#act button')].map(q=>q.textContent);},t);console.log(t,JSON.stringify(o));};
+const at=async(id,d=1.3,n=0)=>{const k=D.place.filter(q=>q[1]===id)[n][0];await p.evaluate(([k,d,flip])=>{const M=__mall,s=M.info.slots[k],h=s.h*Math.PI/180,x=s.x+Math.sin(h)*d,y=s.y-Math.cos(h)*d;M.put(x,y,s.z>4?5.5:0,Math.atan2(s.y-y,s.x-x));M.me.pitch=-.3;},[k,d]);await p.waitForTimeout(1800);};
+const shot=n=>p.screenshot({path:O+n+'.png'});
+await at('kingdom-chair',1.2);await btn('Sit');await p.waitForTimeout(1200);await shot('1throne');
+await at('road-bike',1.6);await btn('Ride');await p.waitForTimeout(3500);await shot('2ride');await p.evaluate(()=>{for(const q of document.querySelectorAll('#act button'))if(/off/i.test(q.textContent))q.click();});await p.waitForTimeout(800);
+await at('air-hockey-table',2);await shot('3hockey0');await btn('Play air');await p.waitForTimeout(3500);await shot('3hockey');await btn('Walk away');
+const z=await p.evaluate(()=>Object.entries(__mall.info.spots).map(([k,v])=>k+':'+v.map(q=>+q.toFixed?.(1)).join(',')).join(' | '));console.log(z);await b.close();

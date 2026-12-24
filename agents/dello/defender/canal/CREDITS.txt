@@ -1,0 +1,11 @@
+Canal Street, Harlow Coins, Mrs. Whitcomb's room and the evidence: outside pieces, one line each.
+Everything else (all buildings, the shop, the room, the van, the letter box, the lamps, all signs, all nine exhibits, the handwriting) was modeled and drawn here for this game.
+
+Surfaces, CC0, Poly Haven (polyhaven.com), copies already on this PC, resized and recolored:
+- red_brick_03, asphalt_02, marble_01: from cafe-sonnet/build/tex
+- dirty_concrete, brushed_concrete: from race-team/game/assets/src/tex
+- wood_floor_worn: from hb-render/assets/textures
+Lettering: Barlow, Barlow Condensed, Nunito (SIL Open Font License), drawn into pictures, the font files are not shipped here.
+Street things from our own Mall shelf (the-mall/site/mall/assets/shelf), simplified: city-sedan, city-suv, ashgrove-family-car, fire-hydrant, street-litter-bin, museum-parking-meter, park-bench-iron, old-cash-register, white-oak-chair.
+Shape kit rk.py and quiet.py: our own, from The Road and the Mall.
+three.js and its Draco decoder: MIT / Apache 2.0, the Mall's copy.

@@ -1,0 +1,5 @@
+t see what she could
+w 700
+adv 24 131- 900
+s 132
+see

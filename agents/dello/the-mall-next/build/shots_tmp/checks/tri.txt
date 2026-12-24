@@ -1,0 +1,4 @@
+ok   in walked through to castle | ware | /mall/castle/
+ok   out walked through to hall |  | /mall/
+all good
+exit 0

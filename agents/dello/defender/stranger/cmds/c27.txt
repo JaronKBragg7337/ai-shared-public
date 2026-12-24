@@ -1,0 +1,8 @@
+goto 22
+w 800
+s 76
+see
+goto 12
+w 800
+s 77
+see

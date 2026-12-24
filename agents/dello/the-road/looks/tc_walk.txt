@@ -1,0 +1,11 @@
+[chromium walk] ok   thumbstick shows 
+[chromium walk] ok   walked in the door 923.0,14.5 -> 923.0,29.6
+[chromium walk] ok   thumbstick hides 
+[chromium walk] ok   chair offers Pick it up,Sit down
+[chromium walk] ok   sat 
+[chromium walk] ok   buy at the desk Buy it,Put it down
+[chromium walk] ok   chair saved 
+[chromium walk] ok   chair still there after reload 
+[chromium walk] ok   every button is thumb size 
+[chromium walk] ok   no sideways scroll 
+[chromium walk] problems 0 15 s

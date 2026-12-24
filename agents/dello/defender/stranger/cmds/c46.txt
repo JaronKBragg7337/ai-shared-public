@@ -1,0 +1,9 @@
+t opening statement
+w 700
+s 126
+see
+tap 100 745
+w 800
+adv 12 127- 900
+s 128
+see

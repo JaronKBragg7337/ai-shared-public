@@ -1,0 +1,12 @@
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');const H=process.argv[2]||'http://127.0.0.1:8789',T=process.argv[3]||'r3b',E=process.argv[4]||'chromium';const b=await PW[E].launch(),p=await b.newPage({viewport:{width:390,height:760},deviceScaleFactor:1.5,hasTouch:true});const er=[];p.on('pageerror',e=>er.push(e.message));p.on('console',m=>m.type()==='error'&&er.push(m.text().slice(0,300)));
+const S=n=>p.screenshot({path:`build/shots_tmp/${T}_${n}.png`});const go=async(u,sel)=>{await p.goto(H+u,{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__mall?.st,null,{timeout:90000});await p.waitForTimeout(800);await p.evaluate(s=>document.querySelector(s||'#title button')?.click(),sel);await p.waitForFunction(()=>window.__mall?.all,null,{timeout:120000});await p.waitForTimeout(1500);};
+const where=()=>p.evaluate(()=>document.getElementById('where').textContent);
+await go('/mall/','[data-door="enter-lot"]');await p.waitForTimeout(2500);console.log('lot start name:',await where());await S('lot');
+await go('/mall/','[data-door="enter-trail"]');await p.waitForTimeout(2500);console.log('trail start name:',await where());await S('trail');
+// through the wall
+await go('/mall/toys/');console.log('wall pick:',await p.evaluate(async()=>{const M=__mall,o=[];const z=M.info.zones.find(z=>z.id==='toys');for(let i=0;i<60;i++){const a=i/60*6.283,q=M.place.free(z.cx+Math.cos(a)*3.4,z.cy+Math.sin(a)*4.6,z.z);M.put(q[0],q[1],z.z,a);await new Promise(r=>setTimeout(r,90));const n=M.near;if(n&&n.s.s&&n.s.s!=='toys')o.push(n.id+' from '+n.s.s);}return JSON.stringify([...new Set(o)]);}));
+await p.evaluate(()=>{const M=__mall,s=M.info.spots['door-town']||Object.entries(M.info.doors||{})[0];});
+const D=await p.evaluate(()=>JSON.stringify(__mall.info.doors.map(d=>({id:d.id||d.to||d.s,x:d.x,y:d.y,h:d.h,w:d.w}))));console.log(D);
+for(const [i,d] of JSON.parse(D).entries())for(const[n,sd]of[['mid',0],['side',2.2]]){await p.evaluate(([d,sd])=>{const M=__mall,a=(d.h)*Math.PI/180;const r=Math.hypot(d.x,d.y),ux=d.x/r,uy=d.y/r;M.put(d.x-ux*5-uy*sd,d.y-uy*5+ux*sd,0,Math.atan2(d.y-(d.y-uy*5+ux*sd),d.x-(d.x-ux*5-uy*sd)));M.me.pitch=0;},[d,sd]);await p.waitForTimeout(3500);await S('door'+i+n);}
+await p.evaluate(()=>{const M=__mall;M.put(0,4,5.5,1.2);M.me.pitch=1.1;});await p.waitForTimeout(1500);await S('stars');
+console.log(er.length?er.slice(0,5):'no errors');await b.close();

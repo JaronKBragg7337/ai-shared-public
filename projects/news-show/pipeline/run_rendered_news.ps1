@@ -2,7 +2,7 @@
 # Waits for today's episode JSON (the writer publishes ~3:45 AM; task starts 3:50 AM), then: voices (Vex eSpeak chain, Joe Kokoro Onyx + Studio knobs)
 # -> plan (timing, cameras, wall graphics, soundtrack) -> Unreal render (lip-sync, cuts, Vex mouth, walls) -> mp4 -> Supabase Storage.
 # Log: projects/news-show/rendered-runs.log. Run by hand:  powershell -File run_rendered_news.ps1 [-Date 2026-09-27]
-param([string]$Date = (Get-Date -Format "yyyy-MM-dd"), [switch]$RenderOnly, [switch]$Fast)
+param([string]$Date = (Get-Date -Format "yyyy-MM-dd"), [switch]$RenderOnly, [switch]$Fast, [switch]$DrawnOnly)   # -DrawnOnly: voices + plan already made, just the drawn show
 # 11/24 (Fable's hunt, state/msi-data-hunt.md): one fast core (logical 10+11 of the i9-14900HX) gives wrong answers at top speed -
 # bad PNG reads, silent video damage. Keep this script and everything it starts (Unreal, ffmpeg, Python) off those two.
 try { (Get-Process -Id $PID).ProcessorAffinity = [IntPtr]4294964223 } catch {}   # FFFFF3FF = all 32 except 10 and 11
@@ -24,6 +24,65 @@ function Say($m) {
 $Out = "C:/Users/lilli/Projects/necklace-unreal/NewsAudio/$Date"
 $Site = "C:\Users\lilli\Projects\heartbeat-observatory"
 $Pipe = "C:\Users\lilli\AI-Shared\projects\news-show\pipeline"
+# 12/23 THE DRAWN SHOW (Jaron 12/23: the news is drawn in the browser from Thu Dec 24; Dello built it; pipeline\drawn\README.md).
+# After the plan is made: the day folder (~1 min) -> its film (~4 min) -> published, so the show is up about 10 minutes after the voices.
+# THEN Unreal renders exactly as before, as the backup, and only publishes its video if the drawn show did not make it.
+# Nothing in here can stop the Unreal show: every step has a time limit and a failure is only logged.
+# Turn it off: create the file projects\news-show\DRAWN-OFF (the night is then the old one, word for word).
+$DrawnOff = "C:\Users\lilli\AI-Shared\projects\news-show\DRAWN-OFF"
+$DrawnDir = "$Out/drawn"; $DrawnFilm = "$DrawnDir/show.mp4"; $DrawnLive = $false; $DrawnArgs = @()
+$VoicePy = "C:\Users\lilli\Projects\necklace-voices\.venv\Scripts\python.exe"
+# Runs one program with a time limit; its words go to a log file. Gives back its exit code, or 999 if it ran out of time (then it
+# and what it started are ended, by its own process number only).
+function Invoke-Limited($exe, [string[]]$with, $logFile, [double]$minutes) {
+  $line = ($with | ForEach-Object { if ($_ -match '[\s"]') { '"' + ($_ -replace '"', '\"') + '"' } else { $_ } }) -join " "
+  $p = Start-Process $exe -ArgumentList $line -PassThru -WindowStyle Hidden -RedirectStandardOutput $logFile -RedirectStandardError "$logFile.err"
+  $null = $p.Handle   # without this Windows PowerShell forgets the exit code
+  if (-not $p.WaitForExit([int]($minutes * 60000))) { cmd /c "taskkill /PID $($p.Id) /T /F >nul 2>&1"; return 999 }
+  $p.WaitForExit(); return $p.ExitCode
+}
+# 12/21 4:48 AM and 12/23 11:41 AM the MSI lost power with no error code, both times while the NVIDIA card was working hard.
+# So the heavy steps never touch each other: a short rest lets the card and the processor cool down in between.
+function Rest([int]$seconds) { Start-Sleep -Seconds $seconds }
+function Get-LastWords($logFile) { try { $w = @(Get-Content $logFile, "$logFile.err" -ErrorAction SilentlyContinue | Where-Object { "$_".Trim() -and "$_" -notmatch "^Node\.js v" }); if ($w.Count) { "$($w[-1])".Trim() } else { "no words" } } catch { "no words" } }
+function Publish-Drawn {
+  if (Test-Path $DrawnOff) { Say "drawn show: turned off (DRAWN-OFF file)"; return }
+  $t = Get-Date
+  try {
+    New-Item -ItemType Directory -Force $DrawnDir | Out-Null
+    $c = Invoke-Limited $VoicePy @("-B", "$Pipe\drawn\day.py", $Out, "$DrawnDir/day") "$DrawnDir/day.log" 10
+    if ($c) { Say "drawn show: day folder attempt ended with $c ($(Get-LastWords "$DrawnDir/day.log")) - once more without the graphics card"
+      $c = Invoke-Limited $VoicePy @("-B", "$Pipe\drawn\day.py", $Out, "$DrawnDir/day", "--cpu") "$DrawnDir/day.log" 12 }
+    if ($c) { throw "day folder: $c, $(Get-LastWords "$DrawnDir/day.log")" }
+    $script:DrawnArgs = @("--drawn", "$DrawnDir/day")   # from here on the page can draw the day, whichever video ends up beside it
+    Say "drawn show: day folder ready"; Rest 20
+    $c = Invoke-Limited "node" @("$Pipe\drawn\film.mjs", "$DrawnDir/day", "$Out/episode.wav", $DrawnFilm) "$DrawnDir/film.log" 25
+    if ($c -and $c -ne 999) { Say "drawn show: film attempt ended with $c ($(Get-LastWords "$DrawnDir/film.log")) - once more"; $c = Invoke-Limited "node" @("$Pipe\drawn\film.mjs", "$DrawnDir/day", "$Out/episode.wav", $DrawnFilm) "$DrawnDir/film.log" 15 }
+    if ($c) { throw "film: $c, $(Get-LastWords "$DrawnDir/film.log")" }
+    Say "drawn show: film ready ($([math]::Round((Get-Item $DrawnFilm).Length / 1MB, 1)) MB; $((Select-String -Path "$DrawnDir/film.log" -Pattern "hottest.*" | Select-Object -Last 1).Matches.Value))"; Rest 45
+    $c = Invoke-Limited "ffmpeg" @("-y", "-loglevel", "error", "-ss", "0.5", "-i", $DrawnFilm, "-frames:v", "1", "-vf", "scale=1280:-1", "-q:v", "3", "$DrawnDir/poster.jpg") "$DrawnDir/poster.log" 2
+    if ($c -or -not (Test-Path "$DrawnDir/poster.jpg")) { throw "poster: $c, $(Get-LastWords "$DrawnDir/poster.log")" }
+    $v = "$Out/vertical"; $c = Invoke-Limited "python" @("$Pipe\make_vertical.py", $DrawnFilm, $Out, $v, "--short-only") "$DrawnDir/short.log" 10
+    if ($c) { Say "drawn show: short cut failed ($(Get-LastWords "$DrawnDir/short.log")) - the show still goes up"; $v = $null }
+    $with = @("$Pipe\publish_video.py", $Date, $DrawnFilm, "$DrawnDir/poster.jpg", "$Out/plan.json"); if ($v) { $with += $v }
+    $c = Invoke-Limited "python" ($with + $DrawnArgs) "$DrawnDir/publish.log" 25
+    Get-Content "$DrawnDir/publish.log" -ErrorAction SilentlyContinue | Where-Object { $_ -match "retry|NOT UP|site copy|latest" } | Select-Object -Last 6 | ForEach-Object { Say "drawn show: $_" }
+    if ($c) { throw "publish: $c, $(Get-LastWords "$DrawnDir/publish.log")" }
+    $script:DrawnLive = $true
+    # NOT the word PUBLISHED here: tools/prep_watch.py waits for that word before it uses the graphics card, and Unreal needs it next.
+    Say "drawn show is LIVE, $([math]::Round(((Get-Date) - $t).TotalMinutes, 1)) min after the plan"; Rest 60   # then Unreal
+  } catch { Say "drawn show FAILED: $_ - Unreal makes today's video as before" }
+}
+# The long phone cut and the YouTube file from the drawn film. After Unreal, because it keeps every core busy for ~18 minutes.
+function Publish-DrawnExtras {
+  try {
+    Rest 60
+    $c = Invoke-Limited "python" @("-u", "$Pipe\make_vertical.py", $DrawnFilm, $Out, "$Out/vertical") "$Out/vertical-long.log" 75
+    if ($c) { Say "drawn show: long vertical/youtube cuts FAILED: $c (show already live) - see $Out/vertical-long.log"; return }
+    $c = Invoke-Limited "python" (@("$Pipe\publish_video.py", $Date, $DrawnFilm, "$DrawnDir/poster.jpg", "$Out/plan.json", "$Out/vertical") + $DrawnArgs) "$DrawnDir/publish-extras.log" 25
+    Say "drawn show extras: $c, $(Get-LastWords "$DrawnDir/publish-extras.log")"
+  } catch { Say "drawn show extras FAILED (show already live): $_" }
+}
 $UE = "C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe"
 # 11/28 EARLY ZEN CATCH: 11/24-11/28 (5 nights) the FIRST Unreal launch sat at 'Waiting for ZenServer to be ready...' with 0 frames
 # until the 15-min stall rule ended it; the fast retry then got 'status: OK' in ~3 s. A healthy start logs that OK ~1 min in.
@@ -41,7 +100,7 @@ function Test-ZenWait($since) {
   } catch { return $false }
 }
 try {
-  if (-not $RenderOnly) {
+  if (-not $RenderOnly -and -not $DrawnOnly) {
   # 1. wait for the day's episode (up to 3 h)
   $deadline = (Get-Date).AddHours(3)
   while ($true) {
@@ -72,6 +131,9 @@ try {
   # 4b. Sapling gives the GPU to the render (Jaron 10/15: heartbeat + Unreal on one 8 GB card froze both); restarted after
   $Sap = "C:\Users\lilli\Projects\sapling"; $Py = "C:\Users\lilli\scoop\apps\python312\current\python.exe"
   $sapOut = & $Py "$Sap\tools\gpu_yield.py" stop "news render (run_rendered_news.ps1)" 2>&1; Say "sapling: $sapOut"
+  # 4c. the drawn show first: it is quick, and it is the day's show. Unreal waits for it, so the two never share the card.
+  Publish-Drawn
+  if ($DrawnOnly) { & $Py "$Sap\tools\gpu_yield.py" start "drawn news finished (run_rendered_news.ps1)" --if-ours | Out-Null; if ($DrawnLive) { Publish-DrawnExtras; Say "PUBLISHED the drawn show (no Unreal this time)"; exit 0 }; exit 1 }
   # 5. render in Unreal (the editor quits itself when Movie Render Queue finishes)
   $tag = $Date -replace "-", ""; $Frames = "C:\Users\lilli\Projects\necklace-unreal\Saved\MovieRenders\Ep_$tag"
   # 11/4: a crashed or failed run leaves its 50-60 GB of frames behind (10/31's sat there for 4 days and filled the disk,
@@ -216,6 +278,11 @@ try {
   # 11/22: ffmpeg's PNG reader failed on the frames (inflate error -3, then a crash) though every frame decoded in PIL.
   # Fall back to reading them with PIL and piping raw frames into the same x264 settings (pipe_encode.py) so the show publishes.
   if ($LASTEXITCODE) { Say "encode failed - retrying through the PIL pipe (pipe_encode.py)"; & $Py "$Pipe\pipe_encode.py" $Frames "$Out/episode.wav" $mp4 $hold; if ($LASTEXITCODE) { throw "encode failed" } }
+  if ($DrawnLive) {   # 12/23: today's show is already up, drawn. Unreal's video stays here as the backup; the frames go as always.
+    if ((Test-Path $mp4) -and (Get-Item $mp4).Length -gt 10MB) { Remove-Item -Recurse -Force $Frames; Say "frames removed" }
+    Say "PUBLISHED the drawn show; Unreal's video is ready as the backup ($([math]::Round((Get-Item $mp4).Length / 1MB, 1)) MB, not sent)"
+    Publish-DrawnExtras; exit 0
+  }
   ffmpeg -y -loglevel error -i "$Frames\f_0012.png" -vf scale=1280:-1 -q:v 3 "$Out/poster.jpg"
   if ($LASTEXITCODE -or -not (Test-Path "$Out/poster.jpg")) { & $Py -c "from PIL import Image; im=Image.open(r'$Frames\f_0012.png').convert('RGB'); w,h=im.size; im.resize((1280,round(h*1280/w))).save(r'$Out/poster.jpg',quality=88)" }
   # 6b. the 9:16 cuts for phones + social (Jaron 10/17); a failure here never stops the main show from publishing
@@ -225,15 +292,16 @@ try {
   # 10/18: the frames (50-60 GB a day) go as soon as the mp4 is encoded - a later failure must not leave them behind (the
   # disk filled on 10/18 from 5 days of leftovers). The mp4 + plan + voices can always rebuild anything.
   if ((Test-Path $mp4) -and (Get-Item $mp4).Length -gt 10MB) { Remove-Item -Recurse -Force $Frames; Say "frames removed" }
-  $pub = python "$Pipe\publish_video.py" $Date $mp4 "$Out/poster.jpg" "$Out/plan.json" $Vert 2>&1; $pubExit = $LASTEXITCODE
+  $pub = python "$Pipe\publish_video.py" $Date $mp4 "$Out/poster.jpg" "$Out/plan.json" $Vert @DrawnArgs 2>&1; $pubExit = $LASTEXITCODE
   $pub | Select-Object -Last 4 | ForEach-Object { Say "publish: $_" }
   if ($pubExit) { throw "publish failed" }
   Say "PUBLISHED $([math]::Round((Get-Item $mp4).Length / 1MB, 1)) MB"
   # 6c. the long extras after the show is live: full 9:16 cut + YouTube version, then re-publish to add the vertical
   $env:PYTHONUNBUFFERED = "1"; cmd /c "python `"$Pipe\make_vertical.py`" `"$mp4`" `"$Out`" `"$Out/vertical`" > `"$Out/vertical-long.log`" 2>&1"   # 11/17: via cmd so stderr can never trip ErrorActionPreference=Stop (the 11/17 *> version did); the log keeps the real error
   if ($LASTEXITCODE) { Say "long vertical/youtube cuts FAILED (show already live) - see $Out/vertical-long.log" } else {
-    python "$Pipe\publish_video.py" $Date $mp4 "$Out/poster.jpg" "$Out/plan.json" "$Out/vertical" 2>&1 | Select-Object -Last 1 | ForEach-Object { Say "publish extras: $_" } }
+    python "$Pipe\publish_video.py" $Date $mp4 "$Out/poster.jpg" "$Out/plan.json" "$Out/vertical" @DrawnArgs 2>&1 | Select-Object -Last 1 | ForEach-Object { Say "publish extras: $_" } }
 } catch {
+  if ($DrawnLive) { Say "PUBLISHED the drawn show; the Unreal backup FAILED: $_"; Publish-DrawnExtras; exit 0 }
   Say "FAILED: $_"
   exit 1
 }

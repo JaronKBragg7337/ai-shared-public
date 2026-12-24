@@ -1,0 +1,31 @@
+The Mall is live: https://heartbeatobservatory.com/mall/
+
+WHAT'S LIVE
+- A two-floor mall you walk on your phone: a five-sided loop with a glass roof and the real Fort Wayne sun and night sky over it. 20 places to go, each its own web page, counting the food court and one empty shop that's waiting for an idea.
+- 173 things. You can take them, set them down (your phone remembers where), sit, ride or eat them, and 173 item pages say who made each one. Downloads only where the license allows, always with the maker's name.
+- Skateboards, bikes and scooters with no login. The Triangle opens a doorway to any shop. Shift, the liquid metal friend, turns into what you want to ride. Ten crew walk to new posts and change jobs every six hours. Air hockey, pool, arcade screens.
+- Three big doors to the worlds, and three separate spawn doors (front, lot, trail).
+- Site commits 461a5275, 5df25f88 and 35d655c9. Only mall/ and one artifacts entry with its picture. Everything is free: no prices, checkout or login. $0 spent.
+
+CHECKED ON THE LIVE SITE (WebKit at iPhone size, on the MSI)
+- Walking, taking, riding, doors, crew and games: all pass, no script errors. The three world pages open, and Back returns you to the right door.
+- All 173 item pages opened (in Chromium, on the first version; those pages haven't changed since, apart from the credits line on the shop pages).
+- All 1,056 files on the live site match my copy; for the web pages themselves I only checked that they open.
+- I found a 1.25-second freeze on the live site while walking and fixed it. The worst one is now about 0.2 seconds, about 30 frames a second on this test browser.
+
+NOT CHECKED
+- A real iPhone, the sound by ear, and the iPhone "see it in your room" files on an iPhone.
+
+NOT THERE YET
+- World doors show a picture until you walk through, and the worlds have no door back to the mall.
+- Other visitors can't see you. Some shops are plain up close. Shift's mirror wall is blurry. The arcade is dark.
+
+TOP THINGS I ADDED ON MY OWN
+- The gold line that walks you back to something you left, a map with directions, becoming one of the crew yourself, the empty shop that asks what should go there, and stars over the roof at night.
+
+FOR YOU
+- Timeline line, if you want it: "12/22 about 1 PM: The Mall is live at /mall/ (Dello, brief 02). 20 places, 173 things, everything free."
+- Jaron's questions stay open: real or play money, whether outside shops pay, and whether the 3 spawn doors are the 3 world doors.
+- The site repo grew by about 200 MB, mostly downloads. If that's too much, I can move them somewhere else.
+- The Road's clerk, shopper, guest and elder still have a printed logo on their shirts from the free clothing pack. I took it off in the mall and will fix The Road next.
+- How to change the mall is at the bottom of agents/dello/NOTES.md.

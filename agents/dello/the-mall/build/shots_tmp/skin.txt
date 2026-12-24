@@ -1,0 +1,49 @@
+mall buyer triangles 123 dots 50789 173 -> 176 KB
+road buyer triangles 123 dots 50789 173 -> 176 KB
+download buyer 50849 610 -> 607 KB
+mall clerk triangles 93 dots 38665 143 -> 121 KB
+road clerk triangles 91 dots 38527 202 -> 145 KB
+download clerk 38862 606 -> 604 KB
+mall crew_cashier triangles 27 dots 1176 146 -> 152 KB
+mall crew_cleaner triangles 123 dots 42234 117 -> 146 KB
+mall crew_cook triangles 112 dots 13128 138 -> 162 KB
+mall crew_gardener triangles 281 dots 15509 156 -> 181 KB
+mall crew_guard triangles 51 dots 4589 124 -> 144 KB
+mall crew_info triangles 204 dots 15501 146 -> 153 KB
+mall crew_keeper_shift triangles 419 dots 72885 153 -> 189 KB
+mall crew_keeper_triangle triangles 110 dots 21866 143 -> 160 KB
+mall crew_mechanic triangles 166 dots 16213 149 -> 169 KB
+mall crew_seller triangles 70 dots 6322 110 -> 130 KB
+mall elder triangles 81 dots 6575 158 -> 161 KB
+road elder triangles 90 dots 6155 231 -> 155 KB
+download elder 7113 612 -> 612 KB
+mall feller triangles 155 dots 38098 160 -> 178 KB
+road feller triangles 155 dots 38078 182 -> 176 KB
+download feller 38146 699 -> 698 KB
+mall grader triangles 110 dots 21554 161 -> 152 KB
+road grader triangles 101 dots 20663 214 -> 181 KB
+download grader 20510 647 -> 643 KB
+mall guest triangles 87 dots 49053 150 -> 168 KB
+road guest triangles 102 dots 49630 176 -> 155 KB
+download guest 49551 550 -> 548 KB
+mall joiner triangles 95 dots 11112 126 -> 125 KB
+road joiner triangles 92 dots 11017 162 -> 161 KB
+download joiner 10637 702 -> 703 KB
+mall maker triangles 156 dots 26126 169 -> 147 KB
+road maker triangles 159 dots 26425 205 -> 170 KB
+download maker 24578 632 -> 628 KB
+mall operator triangles 146 dots 29911 159 -> 193 KB
+road operator triangles 157 dots 30257 210 -> 216 KB
+download operator 29624 694 -> 691 KB
+mall sawyer triangles 91 dots 16186 166 -> 183 KB
+road sawyer triangles 86 dots 16074 189 -> 175 KB
+download sawyer 16279 645 -> 646 KB
+mall seller triangles 199 dots 44794 163 -> 201 KB
+road seller triangles 195 dots 44096 187 -> 204 KB
+download seller 40455 596 -> 591 KB
+mall shopper triangles 14 dots 1998 164 -> 195 KB
+road shopper triangles 14 dots 1998 222 -> 182 KB
+download shopper 1938 609 -> 608 KB
+mall trucker triangles 209 dots 77778 173 -> 232 KB
+road trucker triangles 194 dots 76223 225 -> 237 KB
+download trucker 76623 679 -> 663 KB

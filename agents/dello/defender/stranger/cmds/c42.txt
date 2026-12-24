@@ -1,0 +1,12 @@
+t Who has ever been sure
+w 700
+s 114
+adv 12 115- 800
+t If the police arrest
+w 700
+adv 12 116- 800
+t doesn't testify
+w 700
+adv 14 117- 800
+s 118
+see

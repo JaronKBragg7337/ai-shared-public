@@ -1,0 +1,5 @@
+t excuse mr. jensen
+w 700
+adv 12 119- 1000
+s 120
+see

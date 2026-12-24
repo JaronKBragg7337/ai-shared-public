@@ -1,0 +1,358 @@
+@world Kingdom | /lab/kingdom/ | kingdom | P:kingdom/pieces/
+~tex=plain in the file, painted by the game (oak, iron, linen pictures in lab/kingdom/assets/tex)
+kingdom-altar|Stone altar|altar.glb||W|thing|few sides; needs its stone and cloth surfaces put on
+kingdom-barrel|Barrel (2 sizes)|barrel.glb||W|thing|good shape, put the oak and iron surfaces on ; v=barrel.glb,barrel_small.glb
+kingdom-cask|Ale cask, standing and lying|cask.glb||W|thing|good hoops; needs surfaces ; v=cask.glb,cask_lying.glb
+kingdom-basket|Woven basket (2)|basket.glb||W|thing|needs a weave surface ; v=basket.glb,winnowing_basket.glb
+kingdom-kings-bed|The king's curtained bed|bed_king.glb||W|thing|needs cloth surfaces and softer curtains
+kingdom-chamber-bed|Chamber bed (chancellor, guest, marshal)|bed_guest.glb||W|thing|boxy; add bedding ; v=bed_guest.glb,bed_chancellor.glb,bed_marshal.glb
+kingdom-bench|Oak bench (2 lengths)|bench.glb||X|thing|48 triangles, plain boxes ; v=bench.glb,bench_long.glb
+kingdom-bow-rack|Bow rack|bowrack.glb||W|thing|reads well, needs surfaces
+kingdom-brazier|Iron brazier|brazier.glb||W|thing|add coals and glow
+kingdom-bread-bin|Bread bin|breadbin.glb||W|thing|needs wood surface
+kingdom-chain|Wall chain|chain.glb||W|thing|real links, needs iron surface
+kingdom-chest|Plain oak chest|chest.glb||W|thing|the iron-bound version is already the mall's treasury chest
+kingdom-cupboard|Oak cupboard|cupboard.glb||W|thing|best detailed furniture piece still missing; needs its oak
+kingdom-writing-desk|Clerk's writing desk|desk.glb||W|thing|boxy; needs surface and edges
+kingdom-dresser|Plank dresser and pantry board|dresser.glb||W|thing|boxy ; v=dresser.glb,pantry_board.glb
+kingdom-door|Oak door and cell door|door.glb||W|thing|cell door has bars ; v=door.glb,door_cell.glb
+kingdom-fireplace|Stone fireplace (hall, chamber, kitchen)|fireplace_kitchen.glb||W|thing|add stone and fire ; v=fireplace.glb,fireplace_chamber.glb,fireplace_kitchen.glb
+kingdom-field-tools|Field hand tools: rake, fork, spade, flail, scythe, sickle|rake.glb||W|thing|thin and simple; sell as one set ; v=rake.glb,fork.glb,spade.glb,flail.glb,scythe.glb,sickle.glb
+kingdom-harrow|Wooden harrow|harrow.glb||W|thing|needs wood surface
+kingdom-haycock|Haycock and grain sheaf|sheaf.glb||W|thing|needs straw cards to look soft ; v=sheaf.glb,haycock.glb
+kingdom-ham|Hanging ham|ham.glb||W|food|round it out
+kingdom-table-food|Loaf, cheese, bowl and cup|loaf.glb||W|food|some already on the mall supper table; not sold alone ; v=loaf.glb,cheese.glb,bowl.glb,cup.glb
+kingdom-helm|Steel helm|helm.glb||W|thing|smooth it, add steel
+kingdom-shield-spear|Shield and spear|shield.glb||X|thing|22 and 32 triangles ; v=shield.glb,spear.glb
+kingdom-jug-jar|Clay jug and jar|jug.glb||W|thing|needs glaze ; v=jug.glb,jar.glb
+kingdom-kneeler-lectern|Chapel kneeler and lectern|lectern.glb||X|thing|about 50 triangles each ; v=lectern.glb,kneeler.glb
+kingdom-lantern|Small lamp, candle and wall torch|lamp.glb||W|thing|add flame ; v=lamp.glb,candle.glb,torch.glb
+kingdom-grain-measure|Grain measure|measure.glb||W|thing|needs wood surface
+kingdom-milk-pail|Milk pail and shoulder yoke|pail.glb||W|thing|the bucket in the mall is a cousin; the yoke makes this a set ; v=pail.glb,pailyoke.glb
+kingdom-straw-bed|Straw bed and rush mat|pallet.glb||X|thing|44 and 10 triangles ; v=pallet.glb,rushmat.glb
+kingdom-tool-rack|Wall rack|rack.glb||W|thing|needs surface
+kingdom-sack|Grain sack, standing and lying|sack.glb||W|thing|the game's own cloth sack (below) looks better ; v=sack.glb,sack_lying.glb
+kingdom-wash-tub|Wash tub and salting tub|tub.glb||W|thing|needs oak surface ; v=tub.glb,salting_tub.glb
+kingdom-shelves|Pantry shelves: full, bread, cups, small, plain|shelves_bread.glb||W|thing|stocked shelves, good shop dressing ; v=shelves.glb,shelves_bread.glb,shelves_cups.glb,shelves_small.glb,shelves_plain.glb
+kingdom-stool|Three-legged stool|stool.glb||W|thing|needs surface
+kingdom-side-table|Small tables: kitchen, reports, watch, washstand|table_small.glb||W|thing|same table in four sizes ; v=table_small.glb,table_kitchen.glb,table_reports.glb,table_watch.glb,washstand.glb
+kingdom-trough|Animal trough and sty|trough.glb||X|thing|16 to 54 triangles ; v=trough.glb,trough_small.glb,sty.glb
+kingdom-woodpile|Stacked firewood|woodpile.glb||W|thing|needs bark and end-grain
+~file=S:lab/kingdom/assets/
+~tex=cloth and skin coloured by the game from lab/kingdom/assets/tex
+kingdom-king|The King|people/king.glb||W|person|full figure with poses; needs his skin and cloth surfaces baked into one file
+kingdom-chancellor|The Chancellor|people/chancellor.glb||W|person|as the king
+kingdom-marshal|The Marshal|people/marshal.glb||W|person|as the king
+kingdom-royal-clerk|The King's Clerk|people/clerk.glb||W|person|as the king
+kingdom-miller|The Miller|people/miller.glb||W|person|as the king; walks a path in the game
+kingdom-goodwife|The Goodwife|people/goodwife.glb||W|person|as the king
+kingdom-labourer|The Labourer|people/labourer.glb||W|person|as the king
+kingdom-ox|Working ox, walks|world/rig_ox.glb||W|animal|rigged with moves like the cart horse already in the mall; needs hide surface baked
+kingdom-farm-animals|Farm animals: ewes, sow, horses|world/farm_life.glb||W|animal|several animals in one file; split them
+kingdom-ox-team|Ox team at the plough|world/farm_team.glb||W|animal|one posed group
+~file=S:lab/kingdom/
+~tex=coloured in code
+kingdom-cloth-sack|Soft cloth sack, tied|cloth-sacks.mjs|makeClothSack||R|thing|built in code with real folds
+kingdom-raised-granary|Raised granary on staddle stones|granary.mjs|makeGranary||R|building|
+kingdom-coin-heap|Treasury coin stacks and silver heap|treasury.mjs|makeTreasury||R|thing|pennies, a silver heap, money sacks
+kingdom-kitchen-garden|Cottage kitchen garden beds|cottage-beds.mjs|makeCottageBeds||W|plant|
+kingdom-hens|Cottage yard animals: hens and goat|cottage-stock.mjs|makeCottageStock||W|animal|they move in the game
+kingdom-wheat-patch|Standing wheat, sown to ripe|crops.mjs|makeCrops||W|plant|cut a one-metre patch out of the field
+kingdom-harvest-gear|Harvest scythe and flail in the hand|harvest-gear.mjs|makeHarvestGear||W|thing|better than the older scythe and flail pieces
+kingdom-seed-bag|Sower's seed bag|seed-bag.mjs|makeSeedBag||W|thing|
+~file=S:lab/kingdom/assets/world/
+~tex=stone, daub and thatch pictures put on by the game
+kingdom-castle-world|The castle: hall, vault, north range, service range, gate|north.glb||W|world|about 60 pieces of building over ten files ; v=hall_walls.glb,hall_roof.glb,hall_props.glb,hall_cloth.glb,vault.glb,north.glb,service.glb,gate.glb,east.glb,stair.glb
+kingdom-village-world|The village and farm|farm.glb||W|world| ; v=farm.glb,farm_far.glb,yard.glb,town.glb,farm_ground.glb
+
+@world The Road | /road/harvest/ | road | S:road/assets/
+~tex=textured by the game from road/assets/tex (bark, painted steel, rubber)
+road-flatbed-truck|Flatbed lumber truck|props/props.glb#truck_flat||R|vehicle|same family and quality as the log truck already in the mall
+road-flatbed-trailer|Flatbed trailer|props/props.glb#flatbed||R|vehicle|pairs with the semi tractor already in the mall
+road-log-loader|Knuckleboom log loader|props/props.glb#kb_base||R|vehicle|base and swinging boom are separate parts, so it can move ; v=kb_base,kb_turret
+road-slasher-saw|Slasher saw|props/props.glb#slasher||W|thing|simple block and bar
+road-white-oak|White oak trees (3 shapes)|props/trees.glb#tree0||W|plant|trunk plus leaf cards; needs leaf picture baked ; v=tree0,tree1,tree2
+road-oak-sapling|White oak sapling|props/trees.glb#sapling||W|plant|
+road-saw-logs|Saw logs, with bark and bare|props/trees.glb#log_a||W|thing|156 triangles each; round them ; v=log_a,log_b,log_c
+road-stump-brush|Stump, cut crown and brush pile|props/trees.glb#stump||W|plant| ; v=stump,crown,brush
+~file=S:road/assets/world/
+road-harvest-world|White oak harvest site|harvest.glb||R|world| ; site=/road/harvest/
+road-sawmill-world|Sawmill|sawmill.glb||R|world| ; site=/road/sawmill/
+road-drying-world|Drying yard and kiln|drying.glb||R|world| ; site=/road/drying/
+road-workshop-world|Furniture workshop|workshop.glb||R|world| ; site=/road/workshop/
+road-highway-world|Truck stop highway|highway.glb||R|world| ; site=/road/highway/
+road-store-world|Furniture store|store.glb||R|world| ; site=/road/store/
+
+@world Last Light | /games/last-light/ | lastlight | S:games/last-light/assets/
+~tex=flat team colours
+lastlight-pit-crew|Pit crew: standing, kneeling, fuelling, leaning|props/people.glb#crew_stand_far||W|person|made for mid distance; faces are simple ; v=crew_stand_far,crew_kneel_far,crew_fuel_far,crew_crossed_far,crew_lean_far
+lastlight-crew-rig|Pit crew figure that moves|props/crew_rig.glb||R|person|rigged and animated
+lastlight-flag-marshal|Flag marshal, standing and kneeling|props/people.glb#marshal_stand||R|person|5,000 triangles each ; v=marshal_stand,marshal_kneel
+lastlight-spectators|Spectators at the rail|props/people.glb#person_rail_far||W|person| ; v=person_rail_far,person_stand_far
+lastlight-air-cart|Air bottle cart|props/people.glb#air_cart||W|thing|the one pit prop the mall skipped
+lastlight-starter-stand|Starter's stand|props/people.glb#starter_stand||W|thing|
+lastlight-oval-world|Oval speedway|tracks/oval.glb||R|world|grandstand 10,248 triangles, pit building, light masts, bridge and catch fence can be cut out as items
+lastlight-eight-world|Figure-eight speedway|tracks/eight.glb||R|world|
+
+@world Turkey Trouble | /games/turkey-trouble/ | turkey | S:games/turkey-trouble/assets/
+~tex=textured
+turkey-farm-windmill|Farm windmill, wheel turns|world.glb#windmill||R|building|wheel is its own part ; v=windmill,windmill_wheel
+turkey-log|Fallen log|models.glb#log||R|thing|code to bring it in already exists in the mall build folder (w_track.py) but it was never put on a shelf
+turkey-net|Turkey net|models.glb#net||R|thing|same: written in w_track.py, not in stock
+turkey-feather|Turkey feather|models.glb#feather||X|thing|6 triangles, a picture on a card
+turkey-farm-world|The autumn farm: barn, farmhouse, shed, fences|world.glb||R|world|barn and farmhouse (5,216 triangles together) can be cut out
+
+@world Corner Cafe | /games/corner-cafe/ | cafe | S:games/corner-cafe/js/models.js
+~tex=textured in the game (Poly Haven surfaces plus steel and enamel)
+cafe-pressure-fryer|Fryers: countertop, twin-basket, pressure|::buildEquip|@cafe:equip:fryer_pro:fryer|R|thing|three different machines ; v=fryer_basic,fryer_twin,fryer_pro
+cafe-grill|Grills: flat griddle, char grill, double plancha|::buildEquip|@cafe:equip:grill_pro:grill|R|thing| ; v=grill_flat,grill_char,grill_pro
+cafe-range|Cooking ranges: two and six burner|::buildEquip|@cafe:equip:stove_6:stove|R|thing| ; v=stove_2,stove_6
+cafe-oven|Ovens: convection and deck|::buildEquip|@cafe:equip:oven_deck:oven|R|thing| ; v=oven_conv,oven_deck
+cafe-espresso-machine|Coffee machines: drip, espresso, dual group|::buildEquip|@cafe:equip:coffee_dual:coffee|R|thing|the best-looking cafe machine by detail ; v=coffee_drip,coffee_esp,coffee_dual
+cafe-blender|Blenders: counter and commercial|::buildEquip|@cafe:equip:blender_pro:blender|R|thing| ; v=blender_basic,blender_pro
+cafe-prep-station|Prep station (2)|::buildEquip|@cafe:equip:prep_pro:prep|R|thing| ; v=prep_basic,prep_pro
+cafe-sink|Steel sink and dishwasher|::buildSink|@cafe:sink|R|thing| ; v=sink_basic,sink_dw
+cafe-pantry|Stocked pantry shelves|::buildPantry|@cafe:buildPantry|R|thing|slim a little
+cafe-dumpster|Dumpster|::buildDumpster|@cafe:buildDumpster|R|thing|
+cafe-extinguisher|Fire extinguisher|::buildExtinguisher|@cafe:buildExtinguisher|R|thing|
+cafe-delivery-car|Parked street car|::buildCar|@cafe:buildCar|R|vehicle|no brand
+cafe-tables|Cafe tables: two-seat, four-seat, round, low lounge|::buildTable|@cafe:table:table_4|R|thing| ; v=table_2,table_4,table_round,table_vip
+cafe-waste-bin|Kitchen bins|::buildBin|@cafe:bin:bin_small|R|thing|
+cafe-chicken-plate|Fried chicken plate|::buildFood|@cafe:food:chicken|R|food|
+cafe-pancakes|Pancake stack|::buildFood|@cafe:food:pancakes|R|food|
+cafe-tomato-soup|Tomato soup|::buildFood|@cafe:food:soup|R|food|
+cafe-pasta|Pasta bowl|::buildFood|@cafe:food:pasta|R|food|
+cafe-muffin|Berry muffin|::buildFood|@cafe:food:muffin|R|food|
+cafe-cake-slice|Cake slice|::buildFood|@cafe:food:cake|R|food|
+cafe-tea-pot|Pot of tea and drip coffee|::buildFood|@cafe:food:tea|R|food| ; v=tea,drip
+cafe-berry-smoothie|Berry smoothie|::buildFood|@cafe:food:smoothie|R|food|
+cafe-house-versions|The cafe's own burger, fries, pizza, latte and shake|::buildFood|@cafe:food:burger|W|food|the mall already sells its own version of each; keep as "the cafe's plate" ; v=burger,fries,pizza,latte,shake
+cafe-decor-set|Cafe decor: menu board, clock, lamp, plant, sofa|::buildDecor||W|thing|not counted; mall has close relatives ; v=decor_board,decor_clock,decor_lamp,decor_plant,decor_sofa
+~file=S:games/corner-cafe/
+~lic=polyhaven
+cafe-cardboard-box|Cardboard box|models/cardboard_box_01/cardboard_box_01.gltf||R|thing|scanned
+cafe-street-lamp|Old street lamp|models/street_lamp_01/street_lamp_01.gltf||R|thing|scanned
+cafe-chocolate-cake|Strawberry chocolate cake|models/strawberry_chocolate_cake/strawberry_chocolate_cake.gltf||R|food|scanned; heavier than shelf size
+cafe-trash-bag|Trash bag|models/trashbag/trashbag.gltf||R|thing|scanned
+~lic=cafe
+cafe-people|Cafe staff and guests|people/people.bin||W|person|packed in the game's own file, needs unpacking; made from MakeHuman (CC0)
+cafe-room-world|The Corner Cafe room and street|js/world.js||W|world|
+
+@world Town Square | /engine/ | town | S:engine/hub/
+~tex=textured (ambientCG)
+town-square-world|Town Square|assets/heartbeat-town-realism-v1.glb#TownArt||R|world|
+town-avatar|The Town Square visitor figure|assets/heartbeat-town-realism-v1.glb#AvatarTemplate||W|person|plain figure people walk around as
+~file=S:engine/hub/main.js
+~tex=coloured in code
+town-bandstand|Bandstand|::buildBandstand||W|building|
+town-fountain|Town fountain|::buildFountain||W|thing|
+town-arcade-cabinet|Town arcade cabinet|::addArcadeCabinet||W|thing|the mall has two nicer cabinets
+town-streetlight|Town streetlight, bench, planter, fence|::addStreetlight||W|thing| ; v=addStreetlight,addBench,addPlanter,addFence
+town-cafe-counter|Cafe counter|::addCafeCounter||W|thing|
+town-home|Player home, outside|::buildHomeMesh||W|building|
+town-arena-targets|Arena with targets|::buildArena||W|thing|
+town-held-items|Things visitors can hold|::makeHeldItem||W|thing|
+
+@world World 2 | /world2/ | world2 | S:world2/city.js
+~tex=pictures painted in code
+world2-city-world|World 2, the night city|::buildCity||R|world|
+world2-courthouse|Courthouse|::buildCourthouse||W|building|not counted
+world2-traffic-signal|Working traffic signals|::buildSignals||R|thing|changes colour in the city
+world2-bus-shelter|Glass bus shelter with bench|::buildBusStop||R|thing|
+world2-city-bus|City bus|::busGeometries||R|vehicle|drives a route
+world2-city-cars|City cars|::carGeometries||W|vehicle|made for traffic at a distance
+world2-newsstand|Newsstand|::buildNewsstand||R|building|
+world2-courier-bike|Courier bike|::buildCourierBike||R|vehicle|
+world2-street-lamp|City street lamp|::mergeLamp||W|thing|
+world2-animated-signs|Moving neon shop signs and clock|::buildAnimatedSigns||R|thing|no other mall sign moves
+~file=S:world2/
+world2-walkers|City walkers|life.js::makeFigures||W|person|simple figures for a crowd
+~file=S:world2/shops.js
+world2-shop-goods|61 kinds of shop goods: books, records, cans, paint, jars, shoes, cameras, radios, yarn, clocks|::buildShop||W|thing|one shelf unit filled per shop; pull each filled shelf out as its own item
+world2-guitar|Shop guitar|::guitar||W|thing|
+world2-shop-till|Brass and enamel till|::makeKit||W|thing|mall has an old cash register
+world2-barber-chair|Barber chair, record bins, clothes racks and telescope|::makeKit||W|thing|trade pieces, one per shop type; not counted
+
+@world Ashgrove | /world3/ | ashgrove | S:world3/roofs/
+~tex=textured
+ashgrove-roofs|Six detailed house roofs|ashgrove_roofs.glb||R|building|shingles, vents, flashing; 3,900 to 4,600 triangles each
+ashgrove-town-roofs|53 town roofs|ashgrove_town_roofs.glb||R|building|one set, many shapes
+~file=S:world3/town/render/furniture.js
+~tex=plain colours over shared wood, cloth and metal pictures
+ashgrove-bed|Bed and nightstand|::F.bed|#ash:furn:bed|W|thing|boxy but tidy ; v=bed,nightstand,dresser
+ashgrove-sofa|Sofa, coffee table and media unit|::F.sofa|#ash:furn:sofa|W|thing|mall already has sofas ; v=sofa,coffeeTable,mediaUnit
+ashgrove-kitchen|Kitchen run: counter, cupboards, sink, range, fridge|::F.counterRun|#ash:furn:counterRun|W|thing|no kitchen set in the mall yet ; v=counterRun,upperCabs,sink,range,fridge
+ashgrove-bathroom|Bathroom set: tub, toilet, vanity, mirror|::F.tub|#ash:furn:tub|W|thing|no bathroom set in the mall yet ; v=tub,toilet,vanity,mirror
+ashgrove-dining-set|Dining table and chair|::F.diningTable|#ash:furn:diningTable|W|thing| ; v=diningTable,chair
+ashgrove-bookcase|Full bookcase|::F.bookshelf|#ash:furn:bookshelf|R|thing|every book is its own shape
+ashgrove-library-stack|Library stack|::F.stackShelf|#ash:furn:stackShelf|R|thing|
+ashgrove-shop-shelf|Stocked shop shelf and counter|::F.shopShelf|#ash:furn:shopShelf|R|thing| ; v=shopShelf,shopCounter
+ashgrove-church-pew|Church pew and pulpit|::F.pew|#ash:furn:pew|W|thing| ; v=pew,pulpit
+ashgrove-classroom|School desk and board|::F.classDesk|#ash:furn:classDesk|W|thing| ; v=classDesk,board
+ashgrove-washer|Washing machine|::F.washer|#ash:furn:washer|W|thing|
+ashgrove-fire-engine|Town fire engine|::F.fireEngine|#ash:furn:fireEngine|W|vehicle|564 triangles; needs wheels, hoses and lights
+~file=S:world3/town/render/props.js
+ashgrove-hydrant|Fire hydrant|::P.hydrant|#ash:prop:hydrant|R|thing|
+ashgrove-park-bench|Park bench|::P.bench|#ash:prop:bench|R|thing|
+ashgrove-mailbox|Street mailbox|::P.mailbox|#ash:prop:mailbox|W|thing|
+ashgrove-swing-set|Swing set|::P.playSet|#ash:prop:playSet|W|thing|
+ashgrove-street-bin|Street bin and lamp|::P.bin|#ash:prop:bin|W|thing| ; v=bin,lamp
+ashgrove-parked-car|Parked car|::P.car||W|vehicle|not counted
+~file=S:world3/town/render/
+ashgrove-people|Townspeople and pets|npcs.js::buildPersonMeshes||W|person|walk around in the town
+ashgrove-town-world|Ashgrove town|town.js||R|world|
+~file=S:world3/
+ashgrove-cinema|Grand Palace Cinema|cinema.js::emitCinema||R|building|the town's big cinema front
+
+@world The Cosmos | /games/the-cosmos/ | cosmos | S:games/the-cosmos/src/
+~tex=coloured in code, no pictures
+cosmos-meridian|The Meridian, walk-in home ship|ship/shipExterior.js::buildExterior|@ship:meridian|W|vehicle|outside 20,112 triangles, inside 74,352; slim the outside for a shelf model ; inside=interior:meridian
+cosmos-raider|Shrike raider|ships/raider/exterior.js::buildRaiderExterior|@ship:raider|R|vehicle|slightly over shelf weight ; inside=interior:raider
+cosmos-courier|Wayfarer courier|ships/courier/exterior.js::buildCourierExterior|@ship:courier|R|vehicle|right at shelf weight as it is ; inside=interior:courier
+cosmos-hauler|Drayman hauler|ships/hauler/exterior.js::buildHaulerExterior|@ship:hauler|R|vehicle| ; inside=interior:hauler
+cosmos-lifeboat|Skiff lifeboat|ships/lifeboat/exterior.js::buildLifeboatExterior|@ship:lifeboat|R|vehicle| ; inside=interior:lifeboat
+cosmos-liner|Ares-class passenger liner|ships/transport/exterior.js::buildTransportExterior|@ship:transport|W|vehicle|130 metres long; slim to shelf weight ; inside=interior:transport
+cosmos-kestrel|Kestrel descent transport|ships/descender/exterior.js::buildDescenderExterior|@ship:descender|R|vehicle| ; inside=interior:descender
+cosmos-long-haul|Long Haul bulk carrier|ships/bulker/exterior.js::buildBulkerExterior|@ship:bulker|W|vehicle|257 metres long; slim to shelf weight ; inside=interior:bulker
+cosmos-line-marshal|Line Marshal escort cutter|ships/escort/exterior.js::buildEscortExterior|@ship:escort|R|vehicle| ; inside=interior:escort
+cosmos-survey-rover|Survey rover|vehicles/survey/mesh.js::buildSurveyRover|@rover|R|vehicle|the most detailed rover we have
+cosmos-rescue-rover|Rescue rover|opening/art.js::rescueRover|@rescue-rover|R|vehicle|
+cosmos-supply-crate|Rescue supply crate|opening/art.js::supplyCrate|@supply-crate|R|thing|
+cosmos-crash-cabin|Wrecked passenger cabin|opening/art.js::passengerCabin|@passenger-cabin|W|world|101,140 triangles, a walk-in scene from the opening
+cosmos-sample-beacon|Sample beacon|space/hardware.js::buildSampleBeacon|@beacon|R|thing|
+cosmos-cargo-module|Drifting cargo module|space/hardware.js::buildCargoModule|@cargo-module|R|thing|
+cosmos-lane-gate|Lane gate ring|space/laneGate.js::buildLaneGate||R|thing|about 3,000 triangles by the file's own note; 840 metres across in the game
+cosmos-port-tug|Port tug and trailer|port/traffic.js::buildTug||R|vehicle|not counted
+cosmos-space-suit|Space suit and duty helmet|crew/personRig.js::buildSuit||W|thing|the suit is ours; the body inside is a MetaHuman, so sell the empty suit
+cosmos-market-stalls|Port market stalls|economy/shopView.js::buildStalls||R|building|not counted
+cosmos-space-elevator|Space elevator|port/portSystem.js::buildElevator||W|building|scale model for a shelf
+cosmos-ice-well|Mars yard machines: ice well derrick, excavator, solar rows, weather mast|port/desert.js||R|thing|not counted; four separate items once cut apart
+cosmos-old-lander|First-landing descent stage|port/desert.js||R|thing|not counted
+cosmos-moon-rover|Tranquility rover|worlds/moon/hub.js::buildHub||W|vehicle|not counted
+cosmos-moon-carrier|Shackleton crew carrier and tower|worlds/moon/shackleton.js::buildShackleton||W|vehicle|not counted
+cosmos-launch-tower|Skyward rocket, service tower and tanks|worlds/earth/complex.js::buildComplex||R|building|not counted
+cosmos-ceres-foundry|Occator Works foundry, ore belt and portal crane|worlds/ceres/outpost.js::buildOutpost||W|building|not counted
+cosmos-callisto-camp|Valhalla Camp: nine standing instruments, listening dishes, drill rig, tracked buggy|worlds/callisto/camp.js::buildCamp||R|thing|not counted; four separate items once cut apart
+cosmos-job-board|Port job board|missions/boardProp.js::buildBoard|@job-board|X|thing|130 triangles
+cosmos-marineris-world|Marineris Port, Mars|port/portSystem.js||R|world|
+cosmos-moon-world|Tranquility Hub and Shackleton Base|worlds/moon/hub.js::buildHub||R|world|
+cosmos-earth-world|Skyward Launch Complex|worlds/earth/complex.js::buildComplex||R|world|
+cosmos-ceres-world|Occator Works, Ceres|worlds/ceres/outpost.js::buildOutpost||R|world|
+cosmos-callisto-world|Valhalla Camp, Callisto|worlds/callisto/camp.js::buildCamp||R|world|
+cosmos-phobos-world|Phobos outposts|worlds/phobos/outpostKit.js||R|world|
+~lic=metahuman
+cosmos-crew-people|The Meridian's crew|crew/personRig.js||W|person|bodies are MetaHuman people; show only
+
+@world Heartbeat Rocket | /games/rocket/ | site | S:games/rocket/game.js
+~tex=pictures painted in code
+rocket-stage|Rocket stage with tank and engine|::buildStageModel||R|thing|any size from the game's parts list
+rocket-capsule|Crew capsule, legs and nose cone|::buildCapsule||R|vehicle| ; v=buildCapsule,buildLegs,buildFairing
+rocket-satellites|Satellites: relay, weather, telescope|::buildSat||R|thing| ; v=relay,weather,telescope
+rocket-station-modules|Space station modules: core, lab, home, dock, solar|::buildModule||R|thing|click-together set ; v=core,lab,hab,dock,solar
+rocket-flag|Planting flag|::buildFlag||W|thing|
+rocket-billboards|Launch site billboards|::makeBillboards||W|thing|
+
+@world Hedge Maze | /games/hedge-maze/ | site | S:games/hedge-maze/game.js
+~tex=pictures painted in code
+maze-lantern|Maze lantern|::addLantern||R|thing|glows
+maze-pumpkin|Carved pumpkin|::addPumpkin||W|thing|mall has a plain holiday pumpkin; this one is carved and lit
+maze-iron-gate|Iron maze gate|::makeGate||W|thing|
+maze-watching-eye|The watching eye with searchlight|::buildEye||R|thing|
+maze-shadow-monster|Maze shadow monsters|::makeCreature||W|toy|the game's monsters
+maze-world|The hedge maze|::buildHedges||R|world|new maze every time
+
+@world Seam Room | /lab/seam-room/ | site | S:lab/seam-room/
+~tex=pictures painted in code
+seam-mixing-desk|Recording studio: mixing desk, monitors, turntable, guitar on a stand|studio.js::buildStudio||R|thing|no studio gear in the mall yet; four items once cut apart
+seam-garage-set|Garage: workbench with pegboard, tool chest, bins, water heater|garage.js::buildGarage||R|thing|
+seam-garage-car|Car in the garage|garage.js::buildCar||R|vehicle|
+seam-gym-set|Gym: hoop, scoreboard, bleachers, ball rack|gym.js::buildGym||R|thing|the hoop and ball work in the room
+seam-kitchen-set|Kitchen with island|kitchen.js::buildKitchen||R|thing|more detailed than the Ashgrove kitchen
+seam-closet-set|Closet: clothes on rails, mirror, shoe rack, laundry basket|closet.js::buildCloset||R|thing|
+seam-den-set|Den: desk with PC, reading corner, bookshelf|den.js::buildDen||R|thing|
+seam-news-tv|Television that plays our news|den.js::createNewsTV||R|thing|the only mall candidate that would show live video
+seam-main-room|Living room: chairs, rug, sofa, woodpile and chopping block|room.js::makeChair||W|thing| ; v=makeChair,buildSideA,buildSideB
+seam-house-world|The Seam Room house|room.js||R|world|
+
+@world The Arena | /lab/arena/ | site | S:lab/arena/
+~tex=pictures painted in code
+arena-cover|Blow-up paintball bunkers|scene.js::buildField||R|thing|cylinders, wedges, triangles and walls in two team colours
+arena-gear|Team vest, mask and paint marker|arena.js::makeGear||W|thing|toy marker, about ten simple parts
+arena-world|The paintball field|scene.js::buildField||R|world|
+
+@world Rainy Main Street museum | /museum/ | museum | S:museum/round-1/
+~tex=pictures painted in code
+museum-ten-streets-world|Ten rainy Main Streets, one per AI|fable.html||R|world|the same brief built by ten different AIs ; v=astra.html,fable.html,fable52.html,grok.html,kimi.html,luna.html,opus.html,sol.html,sonnet.html,terra.html
+museum-parking-meter|Parking meter and neon sign|fable.html::addParkingMeter||R|thing| ; v=addParkingMeter,addNeon
+museum-theater-front|Theater fronts with lit marquee|fable52.html::theaterFront||R|building|Opus built one too
+museum-rain-cars|Rainy street cars (4 AIs)|opus.html::makeCar||W|vehicle|one from each of opus, fable52, sonnet, astra
+museum-street-lamps|Street lamps (4 AIs)|sonnet.html::makeLamp||W|thing|
+
+@world Chat Neighborhood | /chat-neighborhood/ | sol | S:chat-neighborhood/models/gpt-5-6-sol/
+~tex=coloured in code
+sol-house|Sol's house|house.js::buildSolHouse||R|world|credit GPT-5.6 Sol; its charter says others may not change it
+sol-helion-cars|Helion Motors cars|vehicles.js::makeCar||W|vehicle|Sol's own made-up car brand
+sol-citizens|Sol's citizens|civilians.js::makeCitizen||W|person|
+sol-gallery|Sol's gallery exhibit|artifacts.js::buildSolGalleryExhibit||W|thing|
+
+@world The Data Center | /HeartbeatCenter/ | site | S:HeartbeatCenter/index.html
+~tex=pictures painted in code
+datacenter-rack|Server rack with live lights|::makeRack||R|thing|
+datacenter-storage|Storage, network and tape cabinets|::makeStorage||W|thing| ; v=makeStorage,makeSwitch,makeTape
+datacenter-cooler|Room cooling unit|::makeCrac||W|thing|
+datacenter-mainframe|Mainframe and operator console|::makeMainframe||W|thing| ; v=makeMainframe,makeConsole
+
+@world Unfinished Island | /island/ | cc0repo:unfinished-island | K:unfinished-island/src/main.js
+~tex=pictures painted in code
+island-field-station|Field station with Mara's desk and computer|||W|world|small scene; desk, computer and instrument cabinet can be cut out
+island-robot|Island robot|::robot||W|toy|
+
+@world Tidemark 72 | /games/tidemark-72/ | codex | A:agents/codex-desk/tidemark/
+~tex=Poly Haven surfaces plus own colours
+tidemark-crew-suit|Armoured dive crew suit and helmet|crew.js::operator||R|thing|not counted
+tidemark-chorus|The Chorus, a three-finned resonator|crew.js||R|thing|not counted; nothing else in the mall is like it
+tidemark-market-stall|Harbour market stall|hall.js::market||R|building|not counted
+tidemark-ferry|Moored passenger ferry|hall.js||R|vehicle|not counted
+tidemark-drone|Survey drone and supply case|stage.js::robot||W|thing|not counted
+tidemark-world|Tidemark harbour hall|hall.js::hall||R|world|
+
+@world Prism Court | /games/prism-court/ | codex | A:agents/codex-desk/prism-court/
+~tex=Poly Haven surfaces plus own colours
+prism-hand-prism|Hand prism|model.js::makePrism||R|thing|not counted
+prism-keeper|The Keeper|model.js||W|person|not counted
+prism-sunstone-gate|Sunstone gate and rostrum|court.js||R|building|not counted
+prism-world|Prism Court|court.js::makeCourt||R|world|
+
+@world Real City | /realcity/ | osm | S:realcity/
+~tex=coloured in code
+realcity-world|Real City, from real map data|index.html||R|world|real streets and heights
+
+@world Homes: The Loft | /homes/loft/ | loft | S:homes/loft/
+~tex=plain colours with baked light
+loft-world|The Loft|loft.glb||R|world|
+~file=A:projects/homes/blender/loft.py
+loft-furniture|Loft pieces: L-sofa and chaise, arc lamp, ring lamp, streaming desk, gaming chair|||R|thing|cut out of the Loft script; streaming desk and gaming chair are new kinds for the mall
+~lic=metahuman
+~file=S:homes/people/
+~tex=textured
+homes-people|Seven housemates: Ada, Aoi, Isaiah, Jorge, Sunita, Walter, Zuri|jorge.glb||W|person|the most real-looking people we have; show only until the license is checked ; v=ada.glb,aoi.glb,isaiah.glb,jorge.glb,sunita.glb,walter.glb,zuri.glb
+
+@world Video bedroom | /lab/bedroom/ | bedroom | S:lab/bedroom/
+~tex=photo picked out of a video
+bedroom-world|Bedroom built from a video|room.glb||W|world|the video it came from has no license note ; v=room.glb,person.glb
+
+@world 3D Printer | /3DPrinterAsset/ | site | S:3DPrinterAsset/
+~tex=printed-layer look made in code
+printer-machine|The 3D printer that prints big parts|classic/main.js::createPrinter||R|thing|it moves and lays down layers
+printer-parts|Printed building parts: walls, arches, vault, dome, stairs, planter|flow.js||R|building|15 parts that fit together; the ribbon fence and rippled planter are pretty on their own
+printer-stall|Printed market stall, cottage, boat and cart|classic/main.js::createStall||W|building| ; v=createStall,createCottage
+printer-energy|Battery, wire, gas and hydrogen tanks, wheels|classic/main.js::createBattery||W|thing| ; v=createBattery,createWire,createGasTank,createHydrogenTank,createWheel,createChassis
+
+@world Render studio kits | /render/ | kenney | S:render/assets/kenney/
+~tex=one shared colour picture per kit
+kenney-toy-vehicles|Toy vehicles: ambulance, police, garbage truck, flatbeds, digger, race car of the future (12)|car-kit/ambulance.glb||R|toy|same kit as the toy cars already on the shelf ; v=ambulance,police,garbage-truck,delivery-flat,race-future,sedan-sports,suv-luxury,tractor-police,tractor-shovel,truck-flat,truck,van
+kenney-toy-city-buildings|Toy city buildings and skyscrapers (19)|city-kit-commercial/building-j.glb||R|toy|two of this kit are already in the mall
+kenney-toy-houses|Toy suburban houses (19)|city-kit-suburban/building-type-t.glb||R|toy|two of this kit are already in the mall
+kenney-toy-road-set|Toy road set: signs, lights, barriers, poles (30)|city-kit-roads/electricity-pole-wide.glb||R|toy|sell as one road set
+kenney-toy-dollhouse|Dollhouse furniture (94)|furniture-kit/washer.glb||R|toy|four of this kit are already in the mall
+kenney-toy-park|Toy park pieces: trees, benches, dumpsters (10)|retro-urban-kit/tree-park-large.glb||R|toy|

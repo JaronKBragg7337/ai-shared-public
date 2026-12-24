@@ -1,0 +1,1 @@
+bash bl.sh s_4.py nightstand-lamp chest-of-drawers ashgrove-bed ashgrove-sofa kitchen-set roll-top-bath bathroom-vanity ashgrove-dining-set ashgrove-bookcase library-stack laundry-washer church-pew church-lectern school-desk classroom-chalkboard shop-shelf-gondola; bash bl.sh s_5.py; bash bl.sh s_6.py

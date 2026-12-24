@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.."; for i in $(seq 1 40); do r=$(PYTHONIOENCODING=utf8 bash build/heavy.sh "dello: voices" /c/Users/lilli/Projects/necklace-voices/.venv/Scripts/python.exe voice/make.py 150 2>&1 | grep -E "made|there|Error|assert" | tail -3); echo "$(date +%H:%M:%S) $r"; case "$r" in *" 0 to go"*|*there*) exit 0;; esac; sleep 12; done

@@ -1,0 +1,12 @@
+t your eyes
+w 1200
+s 35
+see
+drag 200 450 60 0 400
+w 300
+s 36
+see
+drag 200 450 40 0 400
+w 300
+s 37
+see

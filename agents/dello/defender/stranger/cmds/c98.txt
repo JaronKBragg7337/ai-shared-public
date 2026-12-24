@@ -1,0 +1,20 @@
+t go straight to the courthouse
+w 2500
+t from above
+w 1800
+s 241
+t your eyes
+w 800
+t menu
+w 400
+t start over
+w 1500
+s 242
+see
+t start the night before
+w 9000
+s 243
+w 6000
+drag 230 450 -60 0 300
+w 400
+s 244

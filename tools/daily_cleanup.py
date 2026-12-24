@@ -865,6 +865,9 @@ class Run:
     def show_offsite(self, d):
         """The off-MSI backup holds this day's show file: its manifest lists Ep_<date>.mp4 at the same size and change time,
         and the upload is complete. Until the backup covers the shows, R1/R2 keep what could film the day again."""
+        # 12/23/2026: the off-MSI backup bucket was emptied for Supabase Free and the backup task is off, but its manifest
+        # still says 84 shows are backed up. Fail closed: no show counts as copied off the MSI until a real backup exists again.
+        return False, 'the off-MSI backup was emptied 12/22-23 (Supabase Free); no show has a copy off the MSI'
         if self._offsite is None:
             self._offsite = {}
             m = self._load_json(self.cfg.offsite_manifest, {})

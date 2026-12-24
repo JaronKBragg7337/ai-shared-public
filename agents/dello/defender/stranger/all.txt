@@ -1,0 +1,1727 @@
+READY 22:13:07
+## c0 t=1
+> s 01-load0
+> w 2500
+> s 01-load
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,590] [I'm him @285,590] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+> w 6000
+> s 02-first
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,590] [I'm him @285,590] [Start the night before @195,657] [Go straight to the courthouse @195,724] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+#done0
+## c1 t=17
+> t start the night before
+  tapped start the night before @195,657 top=BUTTON.go Start the night before
+> w 1500
+> s 03
+> w 4000
+> s 04
+> see
+TEXT: Ines | There it is. Harlow Coins. Trial starts in the morning, so this is our last look.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done1
+## c2 t=26
+> go 1 <phone>
+ 0: TEXT: Ines | Mrs. Whitcomb says we can go up to her room. That's her window, second floor. Go and see what she could see.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 05
+> go 2 <phone>
+ 0: TEXT: Ines | Mrs. Whitcomb says we can go up to her room. That's her window, second floor. Go and see what she could see.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: 30 ft | Go up to Mrs. Whitcomb's window, across from the shop | Left thumb walks. Right thumb looks around.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 06
+> go 2 <phone>
+ 0: TEXT: 30 ft | Go up to Mrs. Whitcomb's window, across from the shop | Left thumb walks. Right thumb looks around.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: 30 ft | Go up to Mrs. Whitcomb's window, across from the shop | Left thumb walks. Right thumb looks around.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 07
+> hold 90 650 0 -60 3000
+> s 08
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done2
+## c3 t=41
+> hold 90 650 0 -60 1500
+> s 09
+> see
+TEXT: 25 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> t from above
+  tapped from above @322,32 top=BUTTON. From above
+> w 2500
+> s 10
+> see
+TEXT: 25 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [Your eyes @330,32] [Case file @61,807]
+#done3
+## c4 t=50
+> t your eyes
+  tapped your eyes @330,32 top=BUTTON. Your eyes
+> w 1500
+> s 11
+> drag 300 450 -90 0 500
+> w 500
+> s 12
+> see
+TEXT: 25 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done4
+## c5 t=56
+> drag 340 450 -160 0 500
+> w 400
+> s 13
+> see
+TEXT: 25 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 340 450 -160 0 500
+> w 400
+> s 14
+> see
+TEXT: 25 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done5
+## c6 t=65
+> drag 340 450 -80 0 400
+> w 300
+> s 15
+> drag 340 450 -80 0 400
+> w 300
+> s 16
+> hold 90 650 0 -60 1300
+> s 17
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done6
+## c7 t=72
+> drag 300 450 50 0 300
+> hold 90 650 0 -60 700
+> w 500
+> s 18
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 400
+> w 1500
+> s 19
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done7
+## c8 t=82
+> drag 340 450 -90 0 400
+> w 300
+> s 20
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 700
+> w 1800
+> s 21
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done8
+## c9 t=90
+> drag 340 450 -140 0 400
+> w 300
+> s 22
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 340 450 -40 0 300
+> w 300
+> s 23
+> hold 90 650 0 -60 350
+> w 800
+> s 24
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done9
+## c10 t=97
+> hold 90 650 0 60 500
+> drag 340 450 -90 0 400
+> w 300
+> s 25
+> hold 90 650 0 -60 500
+> w 1500
+> s 26
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 400
+> w 1500
+> s 27
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done10
+## c11 t=106
+> hold 90 650 0 60 700
+> drag 340 450 -60 0 400
+> w 300
+> s 28
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 700
+> w 1500
+> s 29
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done11
+## c12 t=115
+> hold 90 650 0 60 600
+> drag 340 450 -50 0 400
+> w 300
+> s 30
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 500
+> w 1500
+> s 31
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 340 450 -50 0 400
+> w 300
+> s 32
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done12
+## c13 t=126
+> t from above
+  tapped from above @322,32 top=BUTTON. From above
+> w 1500
+> s 33
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [Your eyes @330,32] [Case file @61,807]
+> hold 90 650 60 0 500
+> w 800
+> s 34
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [Your eyes @330,32] [Case file @61,807]
+#done13
+## c14 t=133
+> t your eyes
+  tapped your eyes @330,32 top=BUTTON. Your eyes
+> w 1200
+> s 35
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 200 450 60 0 400
+> w 300
+> s 36
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 200 450 40 0 400
+> w 300
+> s 37
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done14
+## c15 t=140
+> drag 200 450 40 0 300
+> w 300
+> s 38
+> hold 90 650 0 -60 1500
+> w 300
+> s 39
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done15
+## c16 t=146
+> drag 300 450 -90 0 400
+> w 300
+> s 40
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 1000
+> w 500
+> s 41
+> see
+TEXT: 15 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 1000
+> w 800
+> s 42
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done16
+## c17 t=154
+> drag 300 450 -80 0 400
+> w 300
+> s 43
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 0 -60 600
+> w 500
+> s 44
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 300 450 -60 0 400
+> w 300
+> s 45
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done17
+## c18 t=162
+> drag 300 450 -80 0 400
+> w 300
+> s 46
+> hold 90 650 0 -60 600
+> w 500
+> s 47
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 300 450 -80 0 400
+> w 300
+> s 48
+> hold 90 650 0 -60 600
+> w 500
+> s 49
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done18
+## c19 t=171
+> drag 300 450 -70 0 300
+> w 300
+> s 50
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 300 450 -40 0 300
+> w 300
+> s 51
+> hold 90 650 0 -60 800
+> w 400
+> s 52
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> drag 300 450 -40 0 300
+> w 300
+> s 53
+#done19
+## c20 t=178
+> drag 200 450 25 0 300
+> hold 90 650 0 -60 600
+> w 1500
+> s 54
+> see
+TEXT: 10 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> t case file
+  tapped case file @61,807 top=BUTTON. Case file
+> w 1500
+> s 55
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop | Case file | Tap any line that matters to underline it. | Officer Pruitt's report | Notes from the photo test
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Words @61,168] [Nov 10. Call at 2:21 AM, <address> @195,314] [Front door closed, not locked. No damage. @195,384] [Neighbor D. Whitcomb, 71, saw a man leave the shop at 2:17. @195,454] [Her words: "I think it might be the boy who used to work there." @195,524] [Tan jacket with a round patch on the chest. @195,594] [Eleven photographs taken. Nine clear fingerprints. @195,664] [Nov 11, 10:30 AM. Six photographs, numbered. @195,806] [Shown by Det. C. Voss. @195,863]
+#done20
+## c21 t=186
+> t Eleven photographs taken
+  tapped Eleven photographs taken @195,664 top=BUTTON.line Eleven photographs taken. Nine
+> w 700
+> s 56
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop | Case file | Tap any line that matters to underline it. | Officer Pruitt's report | Notes from the photo test
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Words @61,168] [Nov 10. Call at 2:21 AM, <address> @195,314] [Front door closed, not locked. No damage. @195,384] [Neighbor D. Whitcomb, 71, saw a man leave the shop at 2:17. @195,454] [Her words: "I think it might be the boy who used to work there." @195,524] [Tan jacket with a round patch on the chest. @195,594] [Eleven photographs taken. Nine clear fingerprints. @195,664] [Nov 11, 10:30 AM. Six photographs, numbered. @195,806] [Shown by Det. C. Voss. @195,863]
+> t what you know
+  tapped what you know @175,117 top=BUTTON. What you know
+> w 700
+> s 57
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop | Case file | Nothing yet. Look around, read the papers, and pick up the exhibits.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Words @61,168]
+> t the record
+  tapped the record @303,117 top=BUTTON. The record
+> w 700
+> s 58
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop | Case file | Nobody has testified yet.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Words @61,168]
+> t Words
+  tapped Words @61,168 top=BUTTON. Words
+> w 700
+> s 59
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop | Case file | Reasonable doubt. | A real doubt, based on reason, after thinking about all of it. The State has to get past it. | Objection. | A lawyer stands up and says the question breaks a rule. The judge decides. | Sustained. | The judge agrees with the objection. | Overruled. | The judge doesn't agree. The question stands. | Exhibit. | A thing or a paper shown to the jury as evidence. | Direct examination. | Questions to your own witness. You may not put the answer in their mouth. | Cross-examination. | Questions to the other side's witness. Here you may lead. | Every word the court reporter types. You can only argue from what is in it.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Words @61,168]
+> t close
+  tapped close @338,49 top=BUTTON.x Close
+> w 500
+#done21
+## c22 t=194
+> hold 90 650 0 -60 500
+> w 1500
+> s 60
+> see
+TEXT: 5 ft | Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Look out the window @195,746] [Case file @61,807]
+> hold 90 650 0 -60 500
+> w 1500
+> s 61
+> see
+TEXT: Go up to Mrs. Whitcomb's window, across from the shop
+BTN: [Menu @46,32] [From above @322,32] [Look out the window @195,746] [Case file @61,807]
+#done22
+## c23 t=202
+> t look out the window
+  tapped look out the window @195,746 top=BUTTON.do  Look out the window
+> w 1500
+> s 62
+> see
+TEXT: Ines | With the light on, you can see the door pretty well. That isn't good for Eli.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> go 3 <phone>
+ 0: TEXT: 15 ft | Look around the shop and the streetlight
+BTN: [Menu @46,32] [From above @322,32] [Look out the window @195,746] [Case file @61,807]
+ 1: TEXT: 15 ft | Look around the shop and the streetlight
+BTN: [Menu @46,32] [From above @322,32] [Look out the window @195,746] [Case file @61,807]
+ 2: TEXT: 15 ft | Look around the shop and the streetlight
+BTN: [Menu @46,32] [From above @322,32] [Look out the window @195,746] [Case file @61,807]
+> s 63
+CLOSED
+READY 22:17:31
+## c24 t=2
+> w 3500
+> s 70
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,590] [I'm him @285,590] [Start the night before @195,657] [Go straight to the courthouse @195,724] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+#done24
+## c25 t=9
+> t go straight to the courthouse
+  tapped go straight to the courthouse @195,724 top=BUTTON.go soft Go straight to the courthouse
+> w 2500
+> s 71
+> see
+TEXT: 25 ft | Meet Ines at the courthouse steps
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> t menu
+  tapped menu @46,32 top=BUTTON. Menu
+> w 800
+> s 72
+> see
+TEXT: Meet Ines at the courthouse steps | The Defender | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people. | 3D drawing: three.js. Bodies started from MakeHuman (CC0). | Everyone in this story is made up. It is a game, not legal advice.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Go on @195,137] [Turn sound off @195,204] [Picture: automatic @195,272] [Objection time: normal @195,340] [Start over @195,409] [Heartbeat Observatory @195,477]
+#done25
+## c26 t=16
+> t objection time
+  tapped objection time @195,340 top=BUTTON.go soft Objection time: normal
+> w 400
+> see
+TEXT: Meet Ines at the courthouse steps | The Defender | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people. | 3D drawing: three.js. Bodies started from MakeHuman (CC0). | Everyone in this story is made up. It is a game, not legal advice.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Go on @195,137] [Turn sound off @195,204] [Picture: automatic @195,272] [Objection time: long @195,340] [Start over @195,409] [Heartbeat Observatory @195,477]
+> t objection time
+  tapped objection time @195,340 top=BUTTON.go soft Objection time: long
+> w 300
+> see
+TEXT: Meet Ines at the courthouse steps | The Defender | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people. | 3D drawing: three.js. Bodies started from MakeHuman (CC0). | Everyone in this story is made up. It is a game, not legal advice.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Go on @195,137] [Turn sound off @195,204] [Picture: automatic @195,272] [Objection time: normal @195,340] [Start over @195,409] [Heartbeat Observatory @195,477]
+> t go on
+  tapped go on @195,137 top=BUTTON.go   Go on
+> w 400
+> goto 12
+  25ft x196
+  15ft x197
+  CHANGED at 10 ft
+> w 600
+> s 73
+> adv 12 74-
+  * Ines | There you are. Did you sleep? Me neither.
+  * Ines | Remember how this works. The State has to prove it. We don't have to prove anything.
+  * 20 ft | Go up the steps and inside | Ines | Eli is waiting inside, right by the courtroom doors.
+  * 20 ft | Go up the steps and inside
+> s 75
+> see
+TEXT: 20 ft | Go up the steps and inside
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done26
+## c27 t=32
+> goto 22
+  20ft x34
+  20ft x115
+  15ft x145
+  10ft x128
+  5ft x123
+  5ft x134
+  15ft x34
+  15ft x34
+  15ft x48
+  15ft x233
+  10ft x221
+  5ft x261
+  CHANGED at 10 ft
+> w 800
+> s 76
+> see
+TEXT: 10 ft | Walk through the arch | Deputy Reyes | Good morning. Walk through for me, please.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> goto 12
+  10ft x159
+  5ft x168
+  CHANGED at 5 ft
+> w 800
+> s 77
+> see
+TEXT: Walk through the arch | Deputy Reyes | You're all set. Courtroom one, straight ahead.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done27
+## c28 t=52
+> adv 4 78-
+  * 30 ft | Find Eli by the courtroom doors
+> goto 14
+  30ft x356
+  30ft x320
+  20ft x282
+  15ft x252
+  10ft x239
+  CHANGED at 5 ft
+> w 700
+> s 79
+> adv 14 80-
+  * Eli is waiting on a bench in the hall. What do you say first?  || [How did you sleep? @195,678] [Did you do it? @195,737] [Let me do the talking today. @195,795]
+  CHOICE [How did you sleep? @195,678] [Did you do it? @195,737] [Let me do the talking today. @195,795]
+> s 81
+> see
+TEXT: Eli is waiting on a bench in the hall. What do you say first?
+BTN: [Menu @46,32] [From above @322,32] [How did you sleep? @195,678] [Did you do it? @195,737] [Let me do the talking today. @195,795]
+#done28
+## c29 t=66
+> t did you do it
+  tapped did you do it @195,737 top=SPAN.t Did you do it?
+> w 1200
+> s 82
+> adv 20
+  * Eli | No. I told the detective, I told Ines, and now I'm telling you. No.
+  (nothing new after 5 taps)
+> s 83
+#done29
+## c30 t=75
+> see
+TEXT: He looks at his hands.
+BTN: [Menu @46,32] [From above @322,32] [Is there anything the State could surprise me with? @195,642] [What were you doing that night, minute by minute? @195,724] [Tell me about the silver dollar. @195,795]
+> go 4 195 715 700
+ 0: TEXT: You | What were you doing that night, minute by minute?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: Eli | It's dumb. I was up playing chess with somebody in Portugal. I lost. I didn't think it mattered.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 2: TEXT: In your file: Eli was playing chess online. | One more question before Mr. Pell comes over.
+BTN: [Menu @46,32] [From above @322,32] [Is there anything the State could surprise me with? @195,724] [Tell me about the silver dollar. @195,795]
+ 3: TEXT: In your file: Eli was playing chess online. | You | Is there anything the State could surprise me with?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done30
+## c31 t=83
+> adv 20 84- 1100
+  * Eli | When I was nineteen I took a jacket from a store. I got caught. I paid for it and did the service. I should have told you sooner.
+  * In your file: Eli was caught shoplifting at 19. | Eli | When I was nineteen I took a jacket from a store. I got caught. I paid for it and did the service. I should have told you sooner.
+  * Conrad Pell | Counselor. One offer, and it ends when the judge walks in.
+  * Conrad Pell | He pleads to theft, the smaller charge. A year on probation, no jail. If he loses today, he's looking at three years.
+  * What do you tell Eli? | It's his choice. He listens to you, though.  || [Tell Eli you think you can win @195,654] [Tell him the good and the bad, and let him choose @195,724] [Tell him to take it @195,795]
+  CHOICE [Tell Eli you think you can win @195,654] [Tell him the good and the bad, and let him choose @195,724] [Tell him to take it @195,795]
+> s 85
+> see
+TEXT: What do you tell Eli? | It's his choice. He listens to you, though.
+BTN: [Menu @46,32] [From above @322,32] [Tell Eli you think you can win @195,654] [Tell him the good and the bad, and let him choose @195,724] [Tell him to take it @195,795]
+#done31
+## c32 t=96
+> t Tell him the good
+  tapped Tell him the good @195,724 top=SPAN.t Tell him the good and the bad,
+> w 900
+> adv 14 86- 900
+  * Eli | So it's my call. … If I say I did it, I have to say it to Walter. I can't. I want the trial.
+  * Ines | He says no, Mr. Pell.
+  * Conrad Pell | Then I'll see you both inside.
+  * Conrad Pell | These came in from the owner. Two hundred and fourteen pages. We just found them.
+  * Two hundred and fourteen pages, five minutes before trial.  || [Tell the judge it's too late to hand this over @195,724] [Take the box and say nothing @195,795]
+  CHOICE [Tell the judge it's too late to hand this over @195,724] [Take the box and say nothing @195,795]
+> s 87
+> see
+TEXT: Two hundred and fourteen pages, five minutes before trial.
+BTN: [Menu @46,32] [From above @322,32] [Tell the judge it's too late to hand this over @195,724] [Take the box and say nothing @195,795]
+#done32
+## c33 t=107
+> t too late to hand
+  tapped too late to hand @195,724 top=SPAN.t Tell the judge it's too late t
+> w 900
+> adv 16 88- 900
+  * You | Your Honor, the State gave us two hundred and fourteen pages five minutes ago.
+  * Judge Ellery | Mr. Pell, that is not how we do things here. The defense will have an hour to read, and the jury will be told why we are starting late.
+  * Ines | I'll put it with the other papers. Look at it when you can.
+  * 
+  * 15 ft | Go into the courtroom
+  (nothing new after 5 taps)
+> s 89
+> see
+TEXT: 15 ft | Go into the courtroom
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done33
+## c34 t=122
+> goto 15
+  15ft x34
+  15ft x34
+  15ft x34
+  15ft x34
+  15ft x34
+  15ft x34
+  15ft x34
+  15ft x130
+  10ft x151
+  10ft x212
+  5ft x356
+  5ft x245
+  CHANGED at 25 ft
+> w 1200
+> s 90
+> see
+TEXT: 25 ft | Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> adv 8 91- 900
+  * 25 ft | Take your seat at the table on the left. The exhibits are on the table up front.
+  (nothing new after 5 taps)
+> s 92
+> see
+TEXT: 25 ft | Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done34
+## c35 t=143
+> goto 14
+  25ft x356
+  25ft x184
+  15ft x178
+  10ft x171
+  5ft x157
+  5ft x163
+  10ft x34
+  5ft x34
+  5ft x98
+  5ft x131
+  CHANGED at 5 ft
+> w 700
+> s 93
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Sit down @195,687] [Ask Ines @195,746] [Case file @61,807]
+> goto 8
+  5ft x135
+  5ft x135
+  CHANGED at 5 ft
+> w 600
+> s 94
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,687] [Sit down @195,746] [Case file @61,807]
+#done35
+## c36 t=159
+> t ask ines
+  tapped ask ines @195,687 top=BUTTON.do  Ask Ines
+> w 1000
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+> go 2 195 715 800
+ 0: TEXT: Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,687] [Sit down @195,746] [Case file @61,807]
+ 1: TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+> drag 230 450 40 0 200
+> hold 90 650 0 -60 900
+> w 300
+> s 95
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+> hold 90 650 0 -60 700
+> w 300
+> s 96
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+#done36
+## c37 t=169
+> tap 195 715
+> w 900
+> s 97
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+> drag 230 450 60 0 200
+> hold 90 650 0 -60 700
+> w 300
+> s 98
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front. | Ines | The jacket and the coin are on that table. Turn them over.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,565] [Sit down @195,625] [Case file @61,807]
+#done37
+## c38 t=176
+> w 3500
+> see
+TEXT: Take your seat at the table on the left. The exhibits are on the table up front.
+BTN: [Menu @46,32] [From above @322,32] [Ask Ines @195,687] [Sit down @195,746] [Case file @61,807]
+> s 99
+> t sit down
+  tapped sit down @195,746 top=BUTTON.do main Sit down
+> w 1500
+> s 100
+> see
+TEXT: Tap the words any time to go to the next line. | Ines | Here we go.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> adv 12 101- 900
+  * Tap the words any time to go to the next line. | Ines | Here we go.
+  * Tap the words any time to go to the next line. | Bailiff | All rise. The Harlan County Court is in session. The Honorable Marian Ellery presiding.
+  * Bailiff | All rise. The Harlan County Court is in session. The Honorable Marian Ellery presiding.
+  * Judge Ellery | Good morning. Please be seated.
+  * Judge Ellery | This is the State versus Eli Navarro. The charge is burglary.
+#done38
+## c39 t=197
+> go 1 195 715 900
+ 0: TEXT: Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 102
+> go 1 195 715 900
+ 0: TEXT: What do you ask the sixteen?
+BTN: [Menu @46,32] [From above @322,32] [Has anyone here ever been robbed? @195,471] [If the police arrest somebody, is he probably guilty? @195,542] [Who has ever been sure about something they saw, and been wrong? @195,624] [If Eli doesn't testify, will you hold that against him? @195,707] [Does anybody work at night? @195,777] [Who here checks the numbers twice? @195,836]
+> s 103
+> go 1 195 715 900
+ 0: TEXT: Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 104
+> see
+TEXT: Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done39
+READY 22:24:27
+## c40 t=1
+> w 4500
+> s 110
+> see
+TEXT: Early version | The Defender | The light on Canal Street | Eli says he wasn't there. A neighbor says she saw him. You have one day to find out what she really saw. | A made-up story, not legal advice.
+BTN: [I'm her @105,524] [I'm him @285,524] [Go on where I left off @195,591] [Start the night before @195,657] [Go straight to the courthouse @195,724] [Sound on @63,786] [Credits @147,786] [Heartbeat Observatory @280,786]
+#done40
+## c41 t=10
+> t go on where i left
+  tapped go on where i left @195,591 top=BUTTON.go Go on where I left off
+> w 2500
+> s 111
+> adv 14 112- 700
+  * Bailiff | All rise. The Harlan County Court is in session. The Honorable Marian Ellery presiding.
+  * Judge Ellery | Good morning. Please be seated.
+  * Judge Ellery | This is the State versus Eli Navarro. The charge is burglary.
+  * Judge Ellery | Sixteen people came in this morning. We need twelve. Defense, you may ask them a few questions.
+  * Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+  * What do you ask the sixteen?  || [Has anyone here ever been robbed? @195,471] [If the police arrest somebody, is he probably guilty? @195,542] [Who has ever been sure about something they saw, and been wrong? @195,624] [If Eli doesn't testify, will you hold that against him? @195,707] [Does anybody work at night? @195,777] [Who here checks the numbers twice? @195,836]
+  CHOICE [Has anyone here ever been robbed? @195,471] [If the police arrest somebody, is he probably guilty? @195,542] [Who has ever been sure about something they saw, and been wrong? @195,624] [If Eli doesn't testify, will you hold that against him? @195,707] [Does anybody work at night? @195,777] [Who here checks the numbers twice? @195,836]
+> s 113
+> see
+TEXT: What do you ask the sixteen?
+BTN: [Menu @46,32] [From above @322,32] [Has anyone here ever been robbed? @195,471] [If the police arrest somebody, is he probably guilty? @195,542] [Who has ever been sure about something they saw, and been wrong? @195,624] [If Eli doesn't testify, will you hold that against him? @195,707] [Does anybody work at night? @195,777] [Who here checks the numbers twice? @195,836]
+#done41
+## c42 t=24
+> t Who has ever been sure
+  tapped Who has ever been sure @195,624 top=SPAN.t Who has ever been sure about s
+> w 700
+> s 114
+> adv 12 115- 800
+  * Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+  * You | Who has ever been sure about something they saw, and been wrong?
+  * Nadia Kessler | Optician | Every day. People tell me they see fine, and then they read me the wrong letters.
+  * Evelyn Sato | Retired piano teacher | I once waved at a stranger for a whole block. I was certain it was my sister.
+  * Ask them something else (2 left)  || [Has anyone here ever been robbed? @195,513] [If the police arrest somebody, is he probably guilty? @195,584] [If Eli doesn't testify, will you hold that against him? @195,666] [Does anybody work at night? @195,737] [Who here checks the numbers twice? @195,795]
+  CHOICE [Has anyone here ever been robbed? @195,513] [If the police arrest somebody, is he probably guilty? @195,584] [If Eli doesn't testify, will you hold that against him? @195,666] [Does anybody work at night? @195,737] [Who here checks the numbers twice? @195,795]
+> t If the police arrest
+  tapped If the police arrest @195,584 top=SPAN.t If the police arrest somebody,
+> w 700
+> adv 12 116- 800
+  * You | If the police arrest somebody, is he probably guilty?
+  * Gloria Reed | Insurance clerk | Well, they must have had a reason.
+  * Frank Dolan | Retired police sergeant | I was on the force thirty years. A good arrest and a good case aren't the same thing.
+  * Ask them something else (1 left)  || [Has anyone here ever been robbed? @195,596] [If Eli doesn't testify, will you hold that against him? @195,666] [Does anybody work at night? @195,737] [Who here checks the numbers twice? @195,795]
+  CHOICE [Has anyone here ever been robbed? @195,596] [If Eli doesn't testify, will you hold that against him? @195,666] [Does anybody work at night? @195,737] [Who here checks the numbers twice? @195,795]
+> t doesn't testify
+  tapped doesn't testify @195,666 top=SPAN.t If Eli doesn't testify, will y
+> w 700
+> adv 14 117- 800
+  * You | If Eli doesn't testify, will you hold that against him?
+  * Carl Jensen | Farmer | I would. If I didn't do it, I'd stand up and say so.
+  * Priya Raman | Accountant | No. The State has to prove it. That's what the judge said.
+  * Judge Ellery | Counsel, is there anyone you would like to excuse?
+  * Mr. Jensen, the farmer  || [Ask the judge to excuse Mr. Jensen He said he would hold silence against Eli. This doesn't use up one of your  @195,715] [Leave him where he is @195,795]
+  CHOICE [Ask the judge to excuse Mr. Jensen He said he would hold silence against Eli. This doesn't use up one of your  @195,715] [Leave him where he is @195,795]
+> s 118
+> see
+TEXT: Mr. Jensen, the farmer
+BTN: [Menu @46,32] [From above @322,32] [Ask the judge to excuse Mr. Jensen He said he would hold silence against Eli. This doesn't use up one of your  @195,715] [Leave him where he is @195,795]
+#done42
+## c43 t=40
+> t excuse mr. jensen
+  tapped excuse mr. jensen @195,693 top=SPAN.t Ask the judge to excuse Mr. Je
+> w 700
+> adv 12 119- 1000
+  * You | Your Honor, Mr. Jensen told us he would hold it against Eli if he stays silent. We ask that he be excused.
+  * Judge Ellery | Mr. Jensen, thank you for being honest with us. You may go home.
+  * Who do you send home? | You may send two people home, or nobody. The State does the same after you.  || [Marcy Dunn Night nurse, 44. "I work nights. You learn what tired eyes do." @195,198] [Ray Kubiak City bus driver, 58. "Thirty years behind the wheel. Mostly the late route." @195,317] [Priya Raman Accountant, 36. "I like things that add up." Follows the rules @195,440] [Otis Bell Retired electrician, 67. "I put up half the lamps in this town." @195,562] [Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think." @195,682] [Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him." @195,811] [Keep everybody @195,782]
+  CHOICE [Marcy Dunn Night nurse, 44. "I work nights. You learn what tired eyes do." @195,198] [Ray Kubiak City bus driver, 58. "Thirty years behind the wheel. Mostly the late route." @195,317] [Priya Raman Accountant, 36. "I like things that add up." Follows the rules @195,440] [Otis Bell Retired electrician, 67. "I put up half the lamps in this town." @195,562] [Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think." @195,682] [Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him." @195,811] [Keep everybody @195,782]
+> s 120
+> see
+TEXT: Who do you send home? | You may send two people home, or nobody. The State does the same after you.
+BTN: [Menu @46,32] [From above @322,32] [Marcy Dunn Night nurse, 44. "I work nights. You learn what tired eyes do." @195,198] [Ray Kubiak City bus driver, 58. "Thirty years behind the wheel. Mostly the late route." @195,317] [Priya Raman Accountant, 36. "I like things that add up." Follows the rules @195,440] [Otis Bell Retired electrician, 67. "I put up half the lamps in this town." @195,562] [Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think." @195,682] [Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him." @195,811] [Keep everybody @195,782]
+#done43
+## c44 t=48
+> drag 195 650 0 -450 500
+> w 500
+> s 121
+> see
+TEXT: Who do you send home?
+BTN: [Menu @46,32] [From above @322,32] [Priya Raman Accountant, 36. "I like things that add up." Follows the rules @195,5] [Otis Bell Retired electrician, 67. "I put up half the lamps in this town." @195,127] [Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think." @195,247] [Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him." @195,376] [Beth Lindgren School librarian, 52. "I notice the words people use." @195,496] [Darnell Hayes Warehouse manager, 35. "If something's missing on my floor, I count until I find it." @195,605] [Evelyn Sato Retired piano teacher, 70. "I listen for what people leave out." Knows people make mistakes @195,748] [Kevin Tran Software tester, 29. "I look for the one step nobody checked." @195,891] [Keep everybody @195,782]
+> t Gloria Reed
+  tapped Gloria Reed @195,451 top=BUTTON.pickone Beth Lindgren
+School librarian
+> w 400
+> t Luis Montero
+  tapped Luis Montero @195,376 top=SPAN.sub Restaurant owner, 41. "Somebod
+> w 400
+> s 122
+> see
+TEXT: Who do you send home?
+BTN: [Menu @46,32] [From above @322,32] [Priya Raman Accountant, 36. "I like things that add up." Follows the rules @195,5] [Otis Bell Retired electrician, 67. "I put up half the lamps in this town." @195,127] [Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think." @195,247] [Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him." @195,376] [Beth Lindgren School librarian, 52. "I notice the words people use." @195,496] [Darnell Hayes Warehouse manager, 35. "If something's missing on my floor, I count until I find it." @195,605] [Evelyn Sato Retired piano teacher, 70. "I listen for what people leave out." Knows people make mistakes @195,748] [Kevin Tran Software tester, 29. "I look for the one step nobody checked." @195,891] [Send two home @195,782]
+#done44
+## c45 t=55
+> t Beth Lindgren
+  tapped Beth Lindgren @195,496 top=SPAN.sub School librarian, 52. "I notic
+> drag 195 650 0 -480 400
+> w 500
+> t Gloria Reed
+  tapped Gloria Reed @195,549 top=SPAN.sub Insurance clerk, 61. "I read c
+> w 400
+> s 123
+> see
+TEXT: Who do you send home?
+BTN: [Menu @46,32] [From above @322,32] [Beth Lindgren School librarian, 52. "I notice the words people use." @195,31] [Darnell Hayes Warehouse manager, 35. "If something's missing on my floor, I count until I find it." @195,140] [Evelyn Sato Retired piano teacher, 70. "I listen for what people leave out." Knows people make mistakes @195,283] [Kevin Tran Software tester, 29. "I look for the one step nobody checked." @195,426] [Gloria Reed Insurance clerk, 61. "I read claims all day long." Leans toward the police @195,549] [Tom Hadley Hardware store owner, 49. "I collect old coins, a little. I cut keys for a living." @195,672] [Nadia Kessler Optician, 33. "I fit glasses. I hear what people think they can see." Knows how eyes fail @195,805] [Send two home @195,782]
+> t send two
+  tapped send two @195,782 top=BUTTON.go Send two home
+> w 700
+> adv 14 124- 900
+  * Judge Ellery | Thank you for your time. You may go home.
+  * Conrad Pell | The State would like to excuse these people, Your Honor.
+  * The State sends home Hannah Voigt. | Conrad Pell | The State would like to excuse these people, Your Honor.
+  * The State sends home Hannah Voigt. | Judge Ellery | Then we have our twelve. Please raise your right hands.
+  * The State sends home Hannah Voigt. | Clerk | Do you promise to listen to all of the evidence, and to decide this case fairly?
+  * Judge Ellery | Mr. Pell, your | .  || [opening statement @234,742]
+  CHOICE [opening statement @234,742]
+> s 125
+> see
+TEXT: Judge Ellery | Mr. Pell, your | .
+BTN: [Menu @46,32] [From above @322,32] [opening statement @234,742] [Case file @61,807]
+#done45
+## c46 t=71
+> t opening statement
+  NOT FOUND opening statement
+> w 700
+> s 126
+> see
+TEXT: Conrad Pell | Good morning. This is a simple case.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> tap 100 745
+> w 800
+> adv 12 127- 900
+  * Conrad Pell | On November tenth, at two seventeen in the morning, a man used a code to turn off an alarm, and he took a tray of coins from a shop that has been on Canal Street for seventy years.
+  * Conrad Pell | A neighbor saw his face. The code was his. And one of the coins was in his desk.
+  * Conrad Pell | His name is Eli Navarro. When you have heard it all, I will ask you to say so.
+  * Judge Ellery | Thank you. Defense?
+  * What do you want them to remember?  || [She is honest. She is also mistaken. @195,678] [They stopped looking too soon. @195,737] [It is their job to prove it. @195,795]
+  CHOICE [She is honest. She is also mistaken. @195,678] [They stopped looking too soon. @195,737] [It is their job to prove it. @195,795]
+> s 128
+> see
+TEXT: What do you want them to remember?
+BTN: [Menu @46,32] [From above @322,32] [She is honest. She is also mistaken. @195,678] [They stopped looking too soon. @195,737] [It is their job to prove it. @195,795]
+#done46
+## c47 t=81
+> t She is honest
+  tapped She is honest @195,678 top=SPAN.t She is honest. She is also mis
+> w 700
+> adv 24 129- 900
+  * Do you promise them anything? | Keep a promise and they trust you more. Break one and they remember.  || [Promise: you will see what she could see @195,584] [Promise: you will hear where Eli was @195,654] [Promise: you will hear about somebody else @195,724] [Promise nothing @195,795]
+  CHOICE [Promise: you will see what she could see @195,584] [Promise: you will hear where Eli was @195,654] [Promise: you will hear about somebody else @195,724] [Promise nothing @195,795]
+> s 130
+> see
+TEXT: Do you promise them anything? | Keep a promise and they trust you more. Break one and they remember.
+BTN: [Menu @46,32] [From above @322,32] [Promise: you will see what she could see @195,584] [Promise: you will hear where Eli was @195,654] [Promise: you will hear about somebody else @195,724] [Promise nothing @195,795]
+#done47
+## c48 t=85
+> t see what she could
+  tapped see what she could @195,584 top=SPAN.t Promise: you will see what she
+> w 700
+> adv 24 131- 900
+  * Judge Ellery | Thank you. Defense?
+  * You | Mrs. Whitcomb is a good neighbor and an honest woman. She will tell you what she believes.
+  * You | But being honest and being right are two different things, and somebody's freedom depends on the difference.
+  * You | Before this is over, you will know exactly what can be seen from that window.
+  * Judge Ellery | Mr. Pell, call your first witness.
+  * Conrad Pell | The State calls Officer Dale Pruitt.
+  (nothing new after 5 taps)
+> s 132
+> see
+TEXT: Conrad Pell | The State calls Officer Dale Pruitt.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done48
+## c49 t=101
+> w 1500
+> adv 9 133- 1000
+  * Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+  * Judge Ellery | Please be seated.
+  * Conrad Pell | Officer Pruitt, how long have you been with the police here?  || [Object @283,807]
+  * Officer Pruitt | Six years, sir.  || [Object @283,807]
+  * Conrad Pell | What brought you to Canal Street on November tenth?  || [Object @283,807]
+  * Officer Pruitt | A call at two twenty-one in the morning. A neighbor saw a man leaving the coin shop.  || [Object @283,807]
+> s 134
+> see
+TEXT: Conrad Pell | What did you find?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done49
+## c50 t=116
+> t Object
+  tapped Object @283,807 top=BUTTON.on Object
+> w 900
+> s 135
+> see
+TEXT: Objection! Why?
+BTN: [Menu @46,32] [From above @322,32] [Hearsay Repeating what somebody else said, to prove it is true. @195,490] [Leading The question puts the answer in the witness's mouth. @195,586] [Guessing The witness is asked to guess, not to say what they know. @195,682] [Not relevant It doesn't help decide the case. @195,768] [That's for the jury The witness is asked to decide the case. @195,843]
+#done50
+## c51 t=120
+> t hearsay
+  tapped hearsay @195,468 top=SPAN.t Hearsay
+> w 900
+> s 136
+> adv 3 137- 1100
+  * You | . Hearsay.  || [Objection @73,742]
+  * Judge Ellery | . You may answer.  || [Overruled @74,742]
+  CHOICE [Overruled @74,742]
+> see
+TEXT: Judge Ellery | . You may answer.
+BTN: [Menu @46,32] [From above @322,32] [Overruled @74,742] [Case file @61,807]
+> adv 4 138- 1100
+  * Judge Ellery | . You may answer.  || [Overruled @74,742]
+  CHOICE [Overruled @74,742]
+#done51
+## c52 t=127
+> tap 250 745
+> w 700
+> go 5 <phone>
+ 0: TEXT: Ines | Sit still and listen. If a question breaks a rule, stand up before the answer.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 1: TEXT: Ines | Sit still and listen. If a question breaks a rule, stand up before the answer.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 2: TEXT: Ines | Sit still and listen. If a question breaks a rule, stand up before the answer.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 3: TEXT: Ines | Sit still and listen. If a question breaks a rule, stand up before the answer.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 4: TEXT: Officer Pruitt | That's how it looked to me. Somebody with a key.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> s 139
+#done52
+## c53 t=138
+> t case file
+  tapped case file @61,807 top=BUTTON. Case file
+> w 500
+> t the record
+  tapped the record @303,117 top=BUTTON. The record
+> w 500
+> s 140
+> see
+TEXT: Conrad Pell | And you spoke with Mrs. Whitcomb? | Case file | What the jury has heard. In your closing, you can only use what is in here. | Officer Pruitt | There was no sign the door was forced. | Officer Pruitt | It looked like somebody with a key.
+BTN: [Menu @46,32] [From above @322,32] [Close @338,49] [Papers @61,117] [What you know @175,117] [The record @303,117] [Jury @52,168] [Words @124,168]
+> t close
+  tapped close @338,49 top=BUTTON.x Close
+> go 1 300 745 900
+ 0: TEXT: Conrad Pell | And you spoke with Mrs. Whitcomb?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> go 1 300 745 900
+ 0: TEXT: Officer Pruitt | I did. She was shaken up, but she was clear.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> go 1 300 745 900
+ 0: TEXT: Officer Pruitt | I did. She was shaken up, but she was clear.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> s 141
+#done53
+## c54 t=146
+> go 1 300 745 900
+ 0: TEXT: Conrad Pell | What did she tell you?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> see
+TEXT: Conrad Pell | What did she tell you?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done54
+## c55 t=149
+> t Object
+  tapped Object @283,807 top=BUTTON.on Object
+> w 700
+> see
+TEXT: Objection! Why?
+BTN: [Menu @46,32] [From above @322,32] [Hearsay Repeating what somebody else said, to prove it is true. @195,490] [Leading The question puts the answer in the witness's mouth. @195,586] [Guessing The witness is asked to guess, not to say what they know. @195,682] [Not relevant It doesn't help decide the case. @195,768] [That's for the jury The witness is asked to decide the case. @195,843]
+> t hearsay
+  tapped hearsay @195,468 top=SPAN.t Hearsay
+> w 900
+> s 142
+> go 6 <phone>
+ 0: TEXT: Judge Ellery | . The jury will disregard that answer.
+BTN: [Menu @46,32] [From above @322,32] [Sustained @73,714] [Case file @61,807]
+ 1: TEXT: Conrad Pell | Did you take photographs?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 2: TEXT: Officer Pruitt | Eleven of them, before anybody touched anything.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 3: TEXT: Officer Pruitt | Eleven of them, before anybody touched anything.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 4: TEXT: Conrad Pell | Nothing further.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 5: TEXT: Judge Ellery | Your witness, counsel.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 143
+#done55
+## c56 t=162
+> w 800
+> adv 8 144- 1100
+  * Ask Officer Pruitt  || [Did you have your flashlight out on that sidewalk? @195,483] [You found nine clear fingerprints. How many of them are Eli Navarro's? @195,566] [Why should this jury trust the way you handled that night? @195,649] [You made up your mind about my client before the sun came up, didn't you? @195,743] [Ask Ines @195,826]
+  CHOICE [Did you have your flashlight out on that sidewalk? @195,483] [You found nine clear fingerprints. How many of them are Eli Navarro's? @195,566] [Why should this jury trust the way you handled that night? @195,649] [You made up your mind about my client before the sun came up, didn't you? @195,743] [Ask Ines @195,826]
+> s 145
+> see
+TEXT: Ask Officer Pruitt
+BTN: [Menu @46,32] [From above @322,32] [Did you have your flashlight out on that sidewalk? @195,483] [You found nine clear fingerprints. How many of them are Eli Navarro's? @195,566] [Why should this jury trust the way you handled that night? @195,649] [You made up your mind about my client before the sun came up, didn't you? @195,743] [Ask Ines @195,826]
+#done56
+## c57 t=166
+> t nine clear fingerprints
+  tapped nine clear fingerprints @195,566 top=SPAN.t You found nine clear fingerpri
+> w 700
+> adv 10 146- 1000
+  * You | You found nine clear fingerprints. How many of them are Eli Navarro's?
+  * Officer Pruitt | None that I know of.
+  * In the record: Nine clear fingerprints. None are Eli's. | Ask Officer Pruitt  || [Did you have your flashlight out on that sidewalk? @195,485] [Why should this jury trust the way you handled that night? @195,567] [You made up your mind about my client before the sun came up, didn't you? @195,662] [Ask Ines @195,745] [No more questions @195,795]
+  CHOICE [Did you have your flashlight out on that sidewalk? @195,485] [Why should this jury trust the way you handled that night? @195,567] [You made up your mind about my client before the sun came up, didn't you? @195,662] [Ask Ines @195,745] [No more questions @195,795]
+> t flashlight out
+  tapped flashlight out @195,485 top=SPAN.t Did you have your flashlight o
+> w 700
+> adv 10 147- 1000
+  * In the record: Nine clear fingerprints. None are Eli's. | You | Did you have your flashlight out on that sidewalk?
+  * In the record: Nine clear fingerprints. None are Eli's. | Officer Pruitt | I did. I needed it.
+  * In the record: The officer needed his flashlight on that sidewalk. | Ask Officer Pruitt  || [Why should this jury trust the way you handled that night? @195,567] [You made up your mind about my client before the sun came up, didn't you? @195,662] [Ask Ines @195,745] [No more questions @195,795]
+  CHOICE [Why should this jury trust the way you handled that night? @195,567] [You made up your mind about my client before the sun came up, didn't you? @195,662] [Ask Ines @195,745] [No more questions @195,795]
+> s 148
+#done57
+## c58 t=177
+> t made up your mind
+  tapped made up your mind @195,662 top=SPAN.t You made up your mind about my
+> w 700
+> adv 8 149- 1000
+  * You | You made up your mind about my client before the sun came up, didn't you?
+  * Conrad Pell | Objection. Arguing with the witness.
+  * Judge Ellery | . Move on, counsel.  || [Sustained @73,742]
+  CHOICE [Sustained @73,742]
+> s 150
+> t no more questions
+  NOT FOUND no more questions
+> w 700
+> adv 14 151- 1000
+  * Judge Ellery | . Move on, counsel.  || [Sustained @73,742]
+  CHOICE [Sustained @73,742]
+> s 152
+> see
+TEXT: Judge Ellery | . Move on, counsel.
+BTN: [Menu @46,32] [From above @322,32] [Sustained @73,742] [Case file @61,807]
+#done58
+## c59 t=186
+> tap 300 745
+> w 900
+> see
+TEXT: Ines | I think we have what we need from him.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> t no more questions
+  NOT FOUND no more questions
+> w 700
+> adv 14 151- 1000
+  * Ines | I think we have what we need from him.
+  * Ask Officer Pruitt  || [Why should this jury trust the way you handled that night? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  CHOICE [Why should this jury trust the way you handled that night? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+> s 152
+> see
+TEXT: Ask Officer Pruitt
+BTN: [Menu @46,32] [From above @322,32] [Why should this jury trust the way you handled that night? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+#done59
+## c60 t=193
+> t no more questions
+  tapped no more questions @195,795 top=SPAN.t No more questions
+> w 900
+> go 1 <phone>
+ 0: TEXT: You | No more questions, Your Honor.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 153
+> go 9 <phone>
+ 0: TEXT: Judge Ellery | Thank you. You may step down.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 2: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 3: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 4: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 5: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 6: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 7: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 8: TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 154
+#done60
+## c61 t=212
+> w 1500
+> go 7 <phone>
+ 0: TEXT: Judge Ellery | Please be seated.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: Conrad Pell | Mrs. Whitcomb, where do you live?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 2: TEXT: Mrs. Whitcomb | Across from the coin shop. Second floor, in the front. Thirty-three years now.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 3: TEXT: Mrs. Whitcomb | Across from the coin shop. Second floor, in the front. Thirty-three years now.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 4: TEXT: Conrad Pell | Were you awake at two seventeen that morning?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 5: TEXT: Mrs. Whitcomb | I was. I don't sleep well. I had gotten up to take my pill.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+ 6: TEXT: Mrs. Whitcomb | I was. I don't sleep well. I had gotten up to take my pill.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> s 155
+CLOSED25128
+READY 22:33:42
+## c62 t=20
+> t go on where i left
+  tapped go on where i left @195,591 top=BUTTON.go Go on where I left off
+> w 2500
+> see
+TEXT: Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> adv 16 160- 750
+  * Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+  (nothing new after 5 taps)
+#done62
+## c63 t=31
+> w 6000
+> adv 7 161- 900
+  * Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+  * Mrs. Whitcomb | I do.
+  * Judge Ellery | Please be seated.
+  * Conrad Pell | Mrs. Whitcomb, where do you live?  || [Object @283,807]
+  * Mrs. Whitcomb | Across from the coin shop. Second floor, in the front. Thirty-three years now.  || [Object @283,807]
+> see
+TEXT: Conrad Pell | Were you awake at two seventeen that morning?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done63
+## c64 t=46
+> adv 3 162- 700
+  * Conrad Pell | Were you awake at two seventeen that morning?  || [Object @283,807]
+  * Mrs. Whitcomb | I was. I don't sleep well. I had gotten up to take my pill.  || [Object @283,807]
+> see
+TEXT: Conrad Pell | Tell us what you saw.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done64
+## c65 t=50
+> adv 2 163- 700
+  * Conrad Pell | Tell us what you saw.  || [Object @283,807]
+  * Mrs. Whitcomb | A man came out of the shop and pulled the door shut. Then he stopped, and he looked up, right at my window.  || [Object @283,807]
+> see
+TEXT: Mrs. Whitcomb | A man came out of the shop and pulled the door shut. Then he stopped, and he looked up, right at my window.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done65
+## c66 t=54
+> adv 2 164- 800
+  * Mrs. Whitcomb | A man came out of the shop and pulled the door shut. Then he stopped, and he looked up, right at my window.  || [Object @283,807]
+  * Conrad Pell | Could you see his face?  || [Object @283,807]
+> see
+TEXT: Conrad Pell | Could you see his face?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done66
+## c67 t=57
+> adv 2 165- 800
+  * Mrs. Whitcomb | Yes. Plain as day.  || [Object @283,807]
+> see
+TEXT: Conrad Pell | It was the defendant you saw, wasn't it?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+#done67
+## c68 t=62
+> t Object
+  tapped Object @283,807 top=BUTTON.on Object
+> w 500
+> t leading
+  tapped leading @195,564 top=SPAN.t Leading
+> w 800
+> s 166
+> adv 9 167- 900
+  * You | . Leading.  || [Objection @73,742]
+  * Judge Ellery | . The jury will disregard that answer.  || [Sustained @73,714]
+  * Conrad Pell | How sure are you?  || [Object @283,807]
+  * Mrs. Whitcomb | I'm certain. I've known that boy for two years. He used to carry my groceries.  || [Object @283,807]
+  * Conrad Pell | What was he wearing?  || [Object @283,807]
+  * Mrs. Whitcomb | A tan work jacket. Like they wear at the shop.  || [Object @283,807]
+> see
+TEXT: Mrs. Whitcomb | A tan work jacket. Like they wear at the shop.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807] [Object @283,807]
+> s 168
+#done68
+## c69 t=76
+> adv 9 169- 850
+  * Conrad Pell | And what do you think he was doing there at that hour?  || [Object @283,807]
+  * Mrs. Whitcomb | Well, stealing, I suppose. What else would he be doing?  || [Object @283,807]
+  * Conrad Pell | Nothing further.
+  * Judge Ellery | Your witness, counsel.
+  * Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [You had just gotten up, in the dark, to take a sleeping pill? @195,673] [Do you wear glasses? @195,743] [Was the streetlight by the shop on? @195,802] [Today you told Mr. Pell that you're certain. @195,872]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [You had just gotten up, in the dark, to take a sleeping pill? @195,673] [Do you wear glasses? @195,743] [Was the streetlight by the shop on? @195,802] [Today you told Mr. Pell that you're certain. @195,872]
+> see
+TEXT: Ask Mrs. Whitcomb
+BTN: [Menu @46,32] [From above @322,32] [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [You had just gotten up, in the dark, to take a sleeping pill? @195,673] [Do you wear glasses? @195,743] [Was the streetlight by the shop on? @195,802] [Today you told Mr. Pell that you're certain. @195,872]
+> s 170
+#done69
+## c70 t=87
+> t Do you wear glasses
+  tapped Do you wear glasses @195,743 top=SPAN.t Do you wear glasses?
+> w 600
+> adv 9 171- 800
+  * You | Do you wear glasses?
+  * Mrs. Whitcomb | These are for reading. I have others for far away.
+  * That opens a new question. | Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [You had just gotten up, in the dark, to take a sleeping pill? @195,673] [From your file You have glasses for far away. When you went to the window, where were they? @195,782]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [You had just gotten up, in the dark, to take a sleeping pill? @195,673] [From your file You have glasses for far away. When you went to the window, where were they? @195,782]
+> s 172
+> t just gotten up, in the dark
+  tapped just gotten up, in the dark @195,673 top=SPAN.t You had just gotten up, in the
+> w 600
+> adv 9 173- 800
+  * That opens a new question. | You | You had just gotten up, in the dark, to take a sleeping pill?
+  * That opens a new question. | Mrs. Whitcomb | Yes. I take one around two, if I'm still awake.
+  * In the record: She had just gotten up to take a sleeping pill. | Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [From your file You have glasses for far away. When you went to the window, where were they? @195,699] [Was the streetlight by the shop on? @195,797] [Today you told Mr. Pell that you're certain. @195,867]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [From your file You have glasses for far away. When you went to the window, where were they? @195,699] [Was the streetlight by the shop on? @195,797] [Today you told Mr. Pell that you're certain. @195,867]
+> s 174
+#done70
+## c71 t=93
+> t streetlight
+  tapped streetlight @195,797 top=SPAN.t Was the streetlight by the sho
+> w 600
+> adv 10 175- 800
+  * In the record: She had just gotten up to take a sleeping pill. | You | Was the streetlight by the shop on?
+  * In the record: She had just gotten up to take a sleeping pill. | Mrs. Whitcomb | Yes. There's always a light there.
+  * Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [From your file You have glasses for far away. When you went to the window, where were they? @195,699] [Today you told Mr. Pell that you're certain. @195,809]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [From your file You have glasses for far away. When you went to the window, where were they? @195,699] [Today you told Mr. Pell that you're certain. @195,809]
+> s 176
+#done71
+## c72 t=99
+> t You have glasses for far away
+  tapped You have glasses for far away @195,714 top=SPAN.t You have glasses for far away.
+> w 600
+> adv 9 177- 800
+  * You | You have glasses for far away. When you went to the window, where were they?
+  * Mrs. Whitcomb | Oh. On the dresser, I suppose. In the case.
+  * In the record: Her glasses for distance were in their case. | Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [Today you told Mr. Pell that you're certain. @195,673] [If you weren't sure, why did you say it was Eli? @195,755] [You're seventy-one. Is your memory as good as it used to be? @195,838]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [It's almost ninety feet from your window to that door. Does that sound right? @195,578] [Today you told Mr. Pell that you're certain. @195,673] [If you weren't sure, why did you say it was Eli? @195,755] [You're seventy-one. Is your memory as good as it used to be? @195,838]
+> t ninety feet
+  tapped ninety feet @195,578 top=SPAN.t It's almost ninety feet from y
+> w 600
+> adv 9 178- 800
+  * In the record: Her glasses for distance were in their case. | You | It's almost ninety feet from your window to that door. Does that sound right?
+  * In the record: Her glasses for distance were in their case. | Mrs. Whitcomb | If you say so. It's across the street and down a ways.
+  * In the record: Her window is about 87 feet from the shop door. | Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [Today you told Mr. Pell that you're certain. @195,566] [If you weren't sure, why did you say it was Eli? @195,649] [You're seventy-one. Is your memory as good as it used to be? @195,731] [Ask Ines @195,802] [No more questions @195,852]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,483] [Today you told Mr. Pell that you're certain. @195,566] [If you weren't sure, why did you say it was Eli? @195,649] [You're seventy-one. Is your memory as good as it used to be? @195,731] [Ask Ines @195,802] [No more questions @195,852]
+#done72
+## c73 t=105
+> t you're certain
+  tapped you're certain @195,566 top=SPAN.t Today you told Mr. Pell that y
+> w 600
+> adv 9 179- 800
+  * In the record: Her window is about 87 feet from the shop door. | You | Today you told Mr. Pell that you're certain.
+  * In the record: Her window is about 87 feet from the shop door. | Mrs. Whitcomb | Yes. I am.
+  * In the record: Her window is about 87 feet from the shop door. | Ask Mrs. Whitcomb  || [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,509] [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  CHOICE [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,509] [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+> s 180
+#done73
+## c74 t=112
+> t ask ines
+  tapped ask ines @195,745 top=SPAN.t Ask Ines
+> w 1200
+> see
+TEXT: Ines | Be kind to her. She isn't lying. She's wrong, and that's different.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> go 1 300 745 900
+ 0: TEXT: Ask Mrs. Whitcomb
+BTN: [Menu @46,32] [From above @322,32] [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,509] [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+> s 181
+> see
+TEXT: Ask Mrs. Whitcomb
+BTN: [Menu @46,32] [From above @322,32] [Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he? @195,509] [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+#done74
+## c75 t=116
+> t good to you
+  tapped good to you @195,509 top=SPAN.t Good morning, Mrs. Whitcomb. E
+> w 600
+> adv 9 182- 800
+  * You | Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+  * Mrs. Whitcomb | Always. That's what makes this so hard.
+  * In the record: She says Eli was always kind to her. | Ask Mrs. Whitcomb  || [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  CHOICE [If you weren't sure, why did you say it was Eli? @195,592] [You're seventy-one. Is your memory as good as it used to be? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+> t no more questions
+  tapped no more questions @195,795 top=SPAN.t No more questions
+> w 1000
+> go 4 330 745 900
+ 0: TEXT: In the record: She says Eli was always kind to her. | You | No more questions, Your Honor.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: In the record: She says Eli was always kind to her. | Judge Ellery | Thank you. You may step down.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 2: TEXT: Judge Ellery | We will take a short break.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 3: TEXT: Ines | We have a few minutes. The exhibits are on the table, and I have the file right here.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 183
+#done75
+## c76 t=127
+> go 2 330 745 900
+ 0: TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 184
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done76
+## c77 t=134
+> drag 230 450 90 0 300
+> w 200
+> s 185
+> drag 230 450 45 0 300
+> w 200
+> s 186
+> hold 90 650 0 -60 1000
+> w 300
+> s 187
+> see
+TEXT: 10 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Pick up the jacket @195,746] [Case file @61,807]
+#done77
+## c78 t=141
+> t pick up the jacket
+  tapped pick up the jacket @195,746 top=BUTTON.do  Pick up the jacket
+> w 1200
+> s 188
+> see
+TEXT: In your file: The jacket from Eli's home has no patch. | The jacket from Eli's apartment | No patch. No needle holes where one could have been.
+BTN: [Put it back @195,788]
+> drag 195 400 140 0 500
+> w 500
+> s 189
+> see
+TEXT: In your file: The jacket from Eli's home has no patch. | The jacket from Eli's apartment | No patch. No needle holes where one could have been.
+BTN: [Put it back @195,788]
+> drag 195 400 140 0 500
+> w 500
+> s 190
+> see
+TEXT: In your file: The jacket from Eli's home has no patch. | The jacket from Eli's apartment | No patch. No needle holes where one could have been.
+BTN: [Put it back @195,788]
+#done78
+## c79 t=150
+> t put it back
+  tapped put it back @195,788 top=BUTTON.go Put it back
+> w 600
+> drag 230 450 50 0 300
+> hold 90 650 0 -60 500
+> w 400
+> s 191
+> see
+TEXT: 15 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> t from above
+  tapped from above @322,32 top=BUTTON. From above
+> w 1500
+> s 192
+> see
+TEXT: 15 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [Your eyes @330,32] [Pick up the jacket @195,687] [Pick up the silver dollar @195,746] [Case file @61,807]
+#done79
+## c80 t=157
+> t pick up the silver dollar
+  tapped pick up the silver dollar @195,746 top=BUTTON.do  Pick up the silver dollar
+> w 1200
+> s 193
+> drag 195 400 150 0 500
+> w 500
+> s 194
+> see
+TEXT: The 1889 silver dollar | Drag to turn it over. Look at all of it.
+BTN: [Put it back @195,788]
+> t put it back
+  tapped put it back @195,788 top=BUTTON.go Put it back
+> w 500
+> hold 90 650 50 60 900
+> hold 90 650 0 60 500
+> w 500
+> s 195
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [Your eyes @330,32] [Ask Ines @195,746] [Case file @61,807]
+#done80
+## c81 t=168
+> t your eyes
+  tapped your eyes @330,32 top=BUTTON. Your eyes
+> w 800
+> t ask ines
+  NOT FOUND ask ines
+> w 1000
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> go 2 330 745 900
+ 0: TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> hold 90 650 60 0 500
+> w 500
+> s 196
+> see
+TEXT: 10 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done81
+## c82 t=176
+> goto 12
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x34
+  10ft x90
+  5ft x111
+  5ft x131
+  5ft x155
+  5ft x177
+  5ft x182
+  5ft x188
+  5ft x193
+  5ft x199
+  5ft x205
+  5ft x210
+  5ft x216
+  5ft x222
+> s 197
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+#done82
+## c83 t=193
+> hold 110 650 -60 0 700
+> hold 90 650 0 -60 1000
+> s 198
+> see
+TEXT: 10 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> goto 5
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x356
+  10ft x230
+> s 199
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Sit down and go on @195,746] [Case file @61,807]
+#done83
+## c84 t=211
+> t sit down and go on
+  tapped sit down and go on @195,746 top=BUTTON.do main Sit down and go on
+> w 1200
+> go 5 <phone>
+ 0: TEXT: 
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 1: TEXT: Judge Ellery | Please be seated. Mr. Pell, call your next witness.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 2: TEXT: Judge Ellery | Mr. Pell?
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 3: TEXT: Conrad Pell | The State calls Neil Farrow.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+ 4: TEXT: Conrad Pell | The State calls Neil Farrow.
+BTN: [Menu @46,32] [From above @322,32] [Case file @61,807]
+> s 200
+CLOSED40208
+READY 22:39:40
+## c85 t=3
+> w 2500
+> t go on where i left
+  tapped go on where i left @195,591 top=BUTTON.go Go on where I left off
+> w 1800
+> play 45 210- 2
+  * Conrad Pell | The State calls Neil Farrow.
+  * Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+  * Mr. Farrow | I do.
+  * Judge Ellery | Please be seated.
+  * Conrad Pell | What do you do, Mr. Farrow?
+  * Mr. Farrow | I'm with Northgate Alarm. I look after the system at the coin shop.
+  * Conrad Pell | Does that system keep a record?
+  * Mr. Farrow | Every time it goes on or off. It saves the time, and which code was used.
+  * Conrad Pell | What does it say for November tenth?
+  * Mr. Farrow | Off at two fourteen in the morning. Back on at two nineteen. Code three, both times.
+  * Conrad Pell | And code three belonged to the defendant?
+  * Mr. Farrow | That's what our list says. Eli N.
+  * Conrad Pell | So the defendant was standing in that shop at two fourteen, wasn't he?
+  >> OBJECT: Leading
+  * Objection! Why?  || [Hearsay Repeating what somebody else said, to prove it is true. @195,490] [Leading The question puts the answer in the witness's mouth. @195,586] [Guessing The witness is asked to guess, not to say what they know. @195,682] [Not relevant It doesn't help decide the case. @195,768] [That's for the jury The witness is asked to decide the case. @195,843]
+  >> because Leading The question puts the answer in the witness's mouth.
+  * You | . Leading.  || [Objection @73,742]
+  * Judge Ellery | . Ask it another way, Mr. Pell.  || [Sustained @73,714]
+  * Conrad Pell | Is the clock on that system correct?
+  * Mr. Farrow | It checks itself every night.
+  * Conrad Pell | Nothing further.
+  * Judge Ellery | Your witness, counsel.
+  * Ask Mr. Farrow  || [That list of names. When was it printed? @195,483] [Can a code be given to somebody else? @195,566] [Who turns an alarm back on after robbing a place? @195,649] [How could anybody else have known the code? @195,731] [Ask Ines @195,802] [No questions @195,852]
+  >> chose That list of names. When was it printed?
+  * You | That list of names. When was it printed?
+  * Mr. Farrow | When the system went in. Two years ago.
+  * In the record: The code list was printed two years ago. | Ask Mr. Farrow  || [Can a code be given to somebody else? @195,509] [Who turns an alarm back on after robbing a place? @195,592] [How could anybody else have known the code? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose Can a code be given to somebody else?
+  * In the record: The code list was printed two years ago. | You | Can a code be given to somebody else?
+  * In the record: The code list was printed two years ago. | Mr. Farrow | Sure. The owner calls us, and we change the name.
+  * That opens a new question. | Ask Mr. Farrow  || [Before you came here today, did you check whether code three had changed hands? @195,497] [Who turns an alarm back on after robbing a place? @195,592] [How could anybody else have known the code? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose No more questions
+  * That opens a new question. | You | No more questions, Your Honor.
+  * That opens a new question. | Judge Ellery | Thank you. You may step down.
+  * That opens a new question. | Judge Ellery | Mr. Pell?
+  * That opens a new question. | Conrad Pell | The State calls Detective Carol Voss.
+  * Conrad Pell | The State calls Detective Carol Voss.
+#done85
+## c86 t=57
+> play 60 211- 3
+  * Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+  * Detective Voss | I do.
+  * Judge Ellery | Please be seated.
+  * Conrad Pell | Detective Voss, how did you come to the defendant?
+  * Detective Voss | The neighbor named him, and he had lost his job there three weeks before.
+  * Conrad Pell | Did you show Mrs. Whitcomb photographs?
+  * Detective Voss | Six of them. She picked number four. That's the defendant.
+  * Conrad Pell | What did you find in his apartment?
+  * Detective Voss | A tan work jacket by the door. And in his desk, an 1889 silver dollar.
+  * Conrad Pell | Was there an 1889 in the missing tray?
+  * Detective Voss | It's on the owner's list. Yes.
+  * Conrad Pell | In your experience, do thieves keep a souvenir?
+  * Detective Voss | All the time.
+  * Conrad Pell | When you arrested him, did he ask for a lawyer?
+  * Detective Voss | Before I finished my sentence.
+  * Conrad Pell | Detective, is there any doubt in your mind that he did this?
+  * Detective Voss | None at all.
+  * Conrad Pell | Nothing further.
+  * Judge Ellery | Your witness, counsel.
+  * Ask Detective Voss  || [When you laid out those six photographs, you already knew which one was Eli? @195,496] [Nine clear fingerprints. Did you compare them with the family's? @195,590] [Show the exhibit Would you hold up the jacket? Is there a patch on it? @195,687] [Who else had a key to that shop? @195,772] [Why were you in such a hurry to arrest him? @195,843]
+  >> chose When you laid out those six photographs, you already knew which one was Eli?
+  * You | When you laid out those six photographs, you already knew which one was Eli?
+  * Detective Voss | Yes. It was my case.
+  * In the record: The detective running the photo test knew which one was Eli. | Ask Detective Voss  || [Nine clear fingerprints. Did you compare them with the family's? @195,483] [Show the exhibit Would you hold up the jacket? Is there a patch on it? @195,580] [Who else had a key to that shop? @195,665] [Why were you in such a hurry to arrest him? @195,736] [Ask Ines @195,806] [No more questions @195,857]
+  >> chose Nine clear fingerprints. Did you compare them with the family's?
+  * In the record: The detective running the photo test knew which one was Eli. | You | Nine clear fingerprints. Did you compare them with the family's?
+  * In the record: The detective running the photo test knew which one was Eli. | Detective Voss | No. We compared them with the defendant's.
+  * In the record: The detective running the photo test knew which one was Eli. | You | And?
+  * In the record: The detective running the photo test knew which one was Eli. | Detective Voss | No match.
+  * In the record: Nobody compared the prints with the family's. | Ask Detective Voss  || [Show the exhibit Would you hold up the jacket? Is there a patch on it? @195,519] [Who else had a key to that shop? @195,604] [Why were you in such a hurry to arrest him? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose Show the exhibit Would you hold up the jacket? Is there a patch on it?
+  * In the record: Nobody compared the prints with the family's. | You | Would you hold up the jacket? Is there a patch on it?
+  * In the record: Nobody compared the prints with the family's. | Detective Voss | No.
+  * You | Any sign that there ever was one? A thread? A needle hole?
+  * Detective Voss | No. There isn't.
+  * In the record: Eli's jacket has no patch, and never had one. | Ask Detective Voss  || [Who else had a key to that shop? @195,604] [Why were you in such a hurry to arrest him? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose No more questions
+  * In the record: Eli's jacket has no patch, and never had one. | You | No more questions, Your Honor.
+  * In the record: Eli's jacket has no patch, and never had one. | Judge Ellery | Thank you. You may step down.
+  * In the record: Eli's jacket has no patch, and never had one. | Judge Ellery | We will take a short break.
+  * In the record: Eli's jacket has no patch, and never had one. | Ines | We have a few minutes. The exhibits are on the table, and I have the file right here.
+  * Ines | We have a few minutes. The exhibits are on the table, and I have the file right here.
+  * 5 ft | Break. Look at the exhibits, or open the file
+  (stuck: nothing new)
+#done86
+## c87 t=112
+> s 212
+> goto 6
+  5ft x34
+  5ft x34
+  5ft x165
+  CHANGED at 5 ft
+> s 213
+> see
+TEXT: 5 ft | Break. Look at the exhibits, or open the file
+BTN: [Menu @46,32] [From above @322,32] [Sit down and go on @195,746] [Case file @61,807]
+#done87
+## c88 t=117
+> t sit down and go on
+  tapped sit down and go on @195,746 top=BUTTON.do main Sit down and go on
+> w 1200
+> play 60 214- 3
+  * Judge Ellery | Please be seated. Mr. Pell, call your next witness.
+  * Judge Ellery | Mr. Pell?
+  * Conrad Pell | The State calls Walter Harlow.
+  * Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+  * Mr. Harlow | I do.
+  * Judge Ellery | Please be seated.
+  * Conrad Pell | Mr. Harlow, how long have you had the shop?
+  * Mr. Harlow | Forty-one years. It was my father's before that.
+  * Conrad Pell | Did the defendant work for you?
+  * Mr. Harlow | For two years. He was good with people. I'll say that.
+  * Conrad Pell | How did that end?
+  * Mr. Harlow | I had to let him go. October seventeenth. Business was slow, and he was upset about his last check.
+  * Conrad Pell | What did he say to you?
+  >> OBJECT: Hearsay
+  * Objection! Why?  || [Hearsay Repeating what somebody else said, to prove it is true. @195,490] [Leading The question puts the answer in the witness's mouth. @195,586] [Guessing The witness is asked to guess, not to say what they know. @195,682] [Not relevant It doesn't help decide the case. @195,768] [That's for the jury The witness is asked to decide the case. @195,843]
+  >> because Hearsay Repeating what somebody else said, to prove it is true.
+  * You | . Hearsay.  || [Objection @73,742]
+  * Judge Ellery | What the defendant himself said can come in, counsel. | .  || [Overruled @231,742]
+  * Mr. Harlow | He said, "You owe me, Walter." He said it twice.
+  * Conrad Pell | And nobody but the defendant ever had code three, isn't that right?
+  * Mr. Harlow | That's right.
+  * Conrad Pell | What was taken?
+  * Mr. Harlow | A whole tray. Fourteen silver dollars, and a gold piece. My records put it at nine thousand four hundred dollars.
+  * Conrad Pell | How did you feel, walking in that morning?
+  * Mr. Harlow | Like somebody had died. My wife picked out those cases.
+  * Conrad Pell | Nothing further.
+  * Judge Ellery | Your witness, counsel.
+  * Ask Mr. Harlow  || [In the two years Eli worked for you, did anything ever go missing? @195,483] [On his last day, he gave you back his key? @195,566] [When he said you owed him, was he right? @195,649] [Who filled in the insurance claim? @195,719] [You made up that number to get the insurance money, didn't you? @195,789] [Ask Ines @195,860]
+  >> chose In the two years Eli worked for you, did anything ever go missing?
+  * You | In the two years Eli worked for you, did anything ever go missing?
+  * Mr. Harlow | No. Not once.
+  * In the record: In two years with Eli, nothing ever went missing. | Ask Mr. Harlow  || [On his last day, he gave you back his key? @195,483] [When he said you owed him, was he right? @195,566] [Who filled in the insurance claim? @195,636] [You made up that number to get the insurance money, didn't you? @195,707] [Ask Ines @195,777] [No more questions @195,828]
+  >> chose On his last day, he gave you back his key?
+  * In the record: In two years with Eli, nothing ever went missing. | You | On his last day, he gave you back his key?
+  * In the record: In two years with Eli, nothing ever went missing. | Mr. Harlow | He did. He put it right in my hand.
+  * In the record: Eli handed back his key on October 17. | Ask Mr. Harlow  || [When he said you owed him, was he right? @195,533] [Who filled in the insurance claim? @195,604] [You made up that number to get the insurance money, didn't you? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose When he said you owed him, was he right?
+  * In the record: Eli handed back his key on October 17. | You | When he said you owed him, was he right?
+  * In the record: Eli handed back his key on October 17. | Mr. Harlow | Six hundred and forty dollars. I was short that month. I meant to pay him.
+  * In the record: Walter really did owe Eli $640. | Ask Mr. Harlow  || [Who filled in the insurance claim? @195,604] [You made up that number to get the insurance money, didn't you? @195,674] [Ask Ines @195,745] [No more questions @195,795]
+  >> chose No more questions
+  * In the record: Walter really did owe Eli $640. | You | No more questions, Your Honor.
+  * In the record: Walter really did owe Eli $640. | Judge Ellery | Thank you. You may step down.
+  * In the record: Walter really did owe Eli $640. | Conrad Pell | Your Honor, the State rests.
+  * In the record: Walter really did owe Eli $640. | Ines | We can ask the judge to end it right here. She only will if they never proved it was Eli.
+  * The State has shown everything it has.  || [Ask the judge to end it now @195,737] [Go on with our case @195,795]
+  CHOICE [Ask the judge to end it now @195,737] [Go on with our case @195,795]
+#done88
+## c89 t=172
+> t ask the judge to end
+  tapped ask the judge to end @195,737 top=SPAN.t Ask the judge to end it now
+> w 800
+> play 45 215- 3
+  * You | Your Honor, the State has not proved who was in that shop. We ask you to end this case now.
+  * Judge Ellery | There is enough here for a jury to decide. We will go on.
+  * Judge Ellery | Does the defense have any witnesses?
+  * Who do you call? | You don't have to call anybody.  || [Sam Okoro, our investigator He didn't do the window test, so he has nothing to tell them. @195,552] [Grant Harlow, the nephew He has a key. He won't want to help you. @195,644] [Eli Only if he wants to. He never has to. @195,725] [Call nobody. The defense rests. @195,795]
+  CHOICE [Sam Okoro, our investigator He didn't do the window test, so he has nothing to tell them. @195,552] [Grant Harlow, the nephew He has a key. He won't want to help you. @195,644] [Eli Only if he wants to. He never has to. @195,725] [Call nobody. The defense rests. @195,795]
+> s 216
+#done89
+## c90 t=180
+> t call nobody
+  tapped call nobody @195,795 top=SPAN.t Call nobody. The defense rests
+> w 800
+> play 40 217- 3
+  * You | Your Honor, the defense rests.
+  * Judge Ellery | Mr. Pell, your | .  || [closing argument @227,742]
+  * Conrad Pell | Ladies and gentlemen, you took an oath to use your common sense. Please use it.
+  * Conrad Pell | A neighbor saw his face.
+  * Conrad Pell | The code was his.
+  * Conrad Pell | The coin was in his desk.
+  * Conrad Pell | He was angry, and he said so.
+  * Conrad Pell | Put it together, and there is only one answer.
+  * Judge Ellery | Defense, your | .  || [closing argument @233,742]
+  * Judge Ellery | Defense, your | . | Build your closing | Pick up to five lines from the record. Two that belong together are stronger than two that don't.  || [closing argument @233,802] [Nine clear fingerprints. None are Eli's. From Officer Pruitt @195,212] [The officer needed his flashlight on that sidewalk. From Officer Pruitt @195,315] [She had just gotten up to take a sleeping pill. From Mrs. Whitcomb @195,418] [Her glasses for distance were in their case. From Mrs. Whitcomb @195,521] [Her window is about 87 feet from the shop door. From Mrs. Whitcomb @195,624] [She says Eli was always kind to her. From Mrs. Whitcomb @195,727] [The code list was printed two years ago. From Mr. Farrow @195,830] [Pick at least one @195,782 off]
+  CHOICE [closing argument @233,802] [Nine clear fingerprints. None are Eli's. From Officer Pruitt @195,212] [The officer needed his flashlight on that sidewalk. From Officer Pruitt @195,315] [She had just gotten up to take a sleeping pill. From Mrs. Whitcomb @195,418] [Her glasses for distance were in their case. From Mrs. Whitcomb @195,521] [Her window is about 87 feet from the shop door. From Mrs. Whitcomb @195,624] [She says Eli was always kind to her. From Mrs. Whitcomb @195,727] [The code list was printed two years ago. From Mr. Farrow @195,830] [Pick at least one @195,782 off]
+> s 218
+#done90
+## c91 t=192
+> tap 195 212
+> w 150
+> tap 195 521
+> w 150
+> tap 195 624
+> w 200
+> drag 195 650 0 -480 350
+> w 400
+> see
+TEXT: Judge Ellery | Defense, your | . | Build your closing
+BTN: [Menu @46,32] [From above @322,32] [closing argument @233,802] [She had just gotten up to take a sleeping pill. From Mrs. Whitcomb @195,-47] [Her glasses for distance were in their case. From Mrs. Whitcomb @195,56] [Her window is about 87 feet from the shop door. From Mrs. Whitcomb @195,159] [She says Eli was always kind to her. From Mrs. Whitcomb @195,262] [The code list was printed two years ago. From Mr. Farrow @195,365] [The detective running the photo test knew which one was Eli. From Detective Voss @195,469] [Nobody compared the prints with the family's. From Detective Voss @195,572] [Eli's jacket has no patch, and never had one. From Detective Voss @195,675] [In two years with Eli, nothing ever went missing. From Mr. Harlow @195,778] [Eli handed back his key on October 17. From Mr. Harlow @195,881] [Use these 3 lines @195,782]
+> s 219
+#done91
+## c92 t=197
+> tap 195 572
+> w 150
+> tap 195 675
+> w 250
+> s 220
+> t Use these
+  tapped Use these @195,782 top=BUTTON.go Use these 5 lines
+> w 700
+> play 30 221- 3
+  * And what do you ask them for?  || [If you have a real doubt, the law gives you one answer @195,642] [Ask who had the code, the key and the money @195,724] [Send him home @195,795]
+  CHOICE [If you have a real doubt, the law gives you one answer @195,642] [Ask who had the code, the key and the money @195,724] [Send him home @195,795]
+> s 222
+#done92
+## c93 t=201
+> t real doubt
+  tapped real doubt @195,642 top=SPAN.t If you have a real doubt, the 
+> w 700
+> play 28 223- 3
+  * Judge Ellery | Defense, your | .  || [closing argument @233,742]
+  * You | Members of the jury, thank you for listening so carefully.
+  * You | Nine clear fingerprints. None are Eli's.
+  * You | Her glasses for distance were in their case.
+  * You | Her window is about 87 feet from the shop door.
+  * You | Nobody compared the prints with the family's.
+  * You | Eli's jacket has no patch, and never had one.
+  * You | You don't have to know who did it. If you have a real doubt that it was Eli, the law gives you one answer. Not guilty.
+  * Conrad Pell | Doubt has to be reasonable. Not just possible. Thank you.
+  * Judge Ellery | Thank you, both of you.
+  * Judge Ellery | Members of the jury, I will now tell you the law. The facts are up to you.
+  * Judge Ellery | The State has charged Eli Navarro with burglary. It must prove three things, and it must prove each one beyond a | .  || [reasonable doubt @195,742]
+  * Judge Ellery | One: somebody went into that shop without permission, to steal. Two: that person was Eli Navarro. Three: what was taken was worth more than seven hundred and fifty dollars.
+  * Judge Ellery | If the State has not proved the first or the second, you must find him not guilty. If it has proved everything except the third, he is guilty only of the smaller charge.
+  * Judge Ellery | He does not have to prove anything. You must all agree. Take all the time you need.
+  * Bailiff | This way, please.
+  * Eli | What are they doing in there?
+  * Ines | Talking about what you showed them. Every word of it.
+  * Bailiff | Counselor. They're coming back.
+  * Bailiff | All rise.
+  * Judge Ellery | Please be seated. The jury has finished. Will the clerk please read it for us?
+  * Clerk | We, the jury, find the defendant, Eli Navarro, guilty of burglary.
+  * Eli | I didn't do it. I didn't.
+> s 224
+#done93

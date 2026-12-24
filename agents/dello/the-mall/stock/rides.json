@@ -1,0 +1,1272 @@
+[
+ {
+  "id": "skateboard-doorway",
+  "name": "Doorway skateboard",
+  "shop": "skate",
+  "what": "A 32 inch street board. Flip it over: someone is standing in a triangle doorway with light pouring out.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "skate",
+   "deck": 0.0907,
+   "wheel_r": 0.0265,
+   "base": 0.42,
+   "speed": 5.5
+  }
+ },
+ {
+  "id": "skateboard-tree",
+  "name": "Tree to Chair skateboard",
+  "shop": "skate",
+  "what": "A 32 inch street board. The picture underneath is a tree turning into a chair.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "skate",
+   "deck": 0.0907,
+   "wheel_r": 0.0265,
+   "base": 0.42,
+   "speed": 5.5
+  }
+ },
+ {
+  "id": "skateboard-heartbeat",
+  "name": "Heartbeat skateboard",
+  "shop": "skate",
+  "what": "A 32 inch street board with a heartbeat line running nose to tail underneath.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "skate",
+   "deck": 0.0907,
+   "wheel_r": 0.0265,
+   "base": 0.42,
+   "speed": 5.5
+  }
+ },
+ {
+  "id": "cruiser-pentagon",
+  "name": "Pentagon skateboard",
+  "shop": "skate",
+  "what": "A longer, wider board on big soft wheels, made for rolling the whole mall in one go.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "skate",
+   "deck": 0.1052,
+   "wheel_r": 0.034,
+   "base": 0.62,
+   "speed": 6.0
+  }
+ },
+ {
+  "id": "skate-wheels",
+  "name": "Skate wheels",
+  "shop": "skate",
+  "what": "A set of skateboard wheels with their bearings in.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "skate-helmet",
+  "name": "Skate helmet",
+  "shop": "skate",
+  "what": "A round skate helmet with air holes and a buckled chin strap.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "skate-shoes",
+  "name": "Skate shoes",
+  "shop": "skate",
+  "what": "A pair of flat-soled skate shoes with thick laces.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "city-bike",
+  "name": "City bike",
+  "shop": "bikes",
+  "what": "An upright bike with mudguards and a wicker basket on the front.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "bike",
+   "seat": [
+    0.0,
+    0.317,
+    0.8968
+   ],
+   "bars": [
+    -0.289,
+    -0.147,
+    1.0078
+   ],
+   "wheel_r": 0.35,
+   "base": 1.075,
+   "steer_tilt": 20.5,
+   "pedal": 0.17,
+   "speed": 6.5,
+   "steer_origin": [
+    0.0,
+    -0.315,
+    0.7848
+   ],
+   "bb": [
+    0.0,
+    0.087,
+    0.2828
+   ],
+   "axle_f": [
+    0.0,
+    -0.538,
+    0.3478
+   ],
+   "axle_r": [
+    0.0,
+    0.538,
+    0.3478
+   ]
+  }
+ },
+ {
+  "id": "road-bike",
+  "name": "Road bike",
+  "shop": "bikes",
+  "what": "Drop handlebars, thin tires and a low, stretched-out seat. The fast one.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "bike",
+   "seat": [
+    0.0,
+    0.306,
+    0.9702
+   ],
+   "bars": [
+    -0.207,
+    -0.454,
+    0.8872
+   ],
+   "wheel_r": 0.336,
+   "base": 1.0,
+   "steer_tilt": 17.8,
+   "pedal": 0.172,
+   "speed": 9.5,
+   "steer_origin": [
+    0.0,
+    -0.319,
+    0.7482
+   ],
+   "bb": [
+    0.0,
+    0.094,
+    0.2662
+   ],
+   "axle_f": [
+    0.0,
+    -0.5,
+    0.3342
+   ],
+   "axle_r": [
+    0.0,
+    0.5,
+    0.3342
+   ]
+  }
+ },
+ {
+  "id": "kid-bmx",
+  "name": "Kid BMX bike",
+  "shop": "bikes",
+  "what": "A small, tough bike on 20 inch wheels, sized for a kid.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "bike",
+   "seat": [
+    0.0,
+    0.225,
+    0.6249
+   ],
+   "bars": [
+    -0.26,
+    -0.251,
+    0.8849
+   ],
+   "wheel_r": 0.252,
+   "base": 0.905,
+   "steer_tilt": 16.5,
+   "pedal": 0.15,
+   "speed": 5.5,
+   "steer_origin": [
+    0.0,
+    -0.313,
+    0.6079
+   ],
+   "bb": [
+    0.0,
+    0.103,
+    0.2699
+   ],
+   "axle_f": [
+    0.0,
+    -0.452,
+    0.2499
+   ],
+   "axle_r": [
+    0.0,
+    0.452,
+    0.2499
+   ]
+  }
+ },
+ {
+  "id": "scooter-ember",
+  "name": "Ember scooter",
+  "shop": "scooters",
+  "what": "An electric kick scooter in cream and orange. Stand on the deck and press go.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "scooter",
+   "deck": 0.163,
+   "bars": [
+    -0.217,
+    -0.161,
+    1.132
+   ],
+   "wheel_r": 0.108,
+   "base": 0.9,
+   "steer_tilt": 14.5,
+   "speed": 6.7,
+   "steer_origin": [
+    0.0,
+    -0.385,
+    0.311
+   ],
+   "axle_f": [
+    0.0,
+    -0.45,
+    0.108
+   ],
+   "axle_r": [
+    0.0,
+    0.45,
+    0.108
+   ]
+  }
+ },
+ {
+  "id": "scooter-night",
+  "name": "Night scooter",
+  "shop": "scooters",
+  "what": "An electric kick scooter in dark blue and mint, with bigger wheels.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "ride",
+  "ride": {
+   "type": "scooter",
+   "deck": 0.176,
+   "bars": [
+    -0.217,
+    -0.156,
+    1.172
+   ],
+   "wheel_r": 0.127,
+   "base": 0.94,
+   "steer_tilt": 15.5,
+   "speed": 6.7,
+   "steer_origin": [
+    0.0,
+    -0.396,
+    0.347
+   ],
+   "axle_f": [
+    0.0,
+    -0.47,
+    0.127
+   ],
+   "axle_r": [
+    0.0,
+    0.47,
+    0.127
+   ]
+  }
+ },
+ {
+  "id": "triangle-cream",
+  "name": "The Triangle",
+  "shop": "triangle",
+  "what": "Pick a shop, shoot, and a doorway to it opens in the floor. Cream enamel, brass and dark walnut, with a warm light inside.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "hold": {
+   "axis": "x=0, z=.122, pointing to -Y",
+   "ring": [
+    0,
+    -0.026,
+    0.122
+   ],
+   "mouth": [
+    0,
+    -0.1185,
+    0.122
+   ],
+   "grip": [
+    0,
+    0.05,
+    0.07
+   ],
+   "lever": [
+    0,
+    0.008,
+    0.075
+   ]
+  }
+ },
+ {
+  "id": "triangle-midnight",
+  "name": "The Triangle, midnight",
+  "shop": "triangle",
+  "what": "The same doorway maker in deep teal enamel and copper.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "hold": {
+   "axis": "x=0, z=.122, pointing to -Y",
+   "ring": [
+    0,
+    -0.026,
+    0.122
+   ],
+   "mouth": [
+    0,
+    -0.1185,
+    0.122
+   ],
+   "grip": [
+    0,
+    0.05,
+    0.07
+   ],
+   "lever": [
+    0,
+    0.008,
+    0.075
+   ]
+  }
+ },
+ {
+  "id": "triangle-stand",
+  "name": "Triangle charging stand",
+  "shop": "triangle",
+  "what": "A walnut and brass stand that holds a Triangle while it charges.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "holds": {
+   "at": [
+    0,
+    0.004,
+    0.028
+   ],
+   "turn_z": -90
+  }
+ },
+ {
+  "id": "friend-shift",
+  "name": "Shift",
+  "shop": "friend",
+  "what": "A calm little droplet of chrome and pearl, about knee high. It can melt into other shapes.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "toy",
+  "eyes": {
+   "eye_l": [
+    0.0465,
+    -0.1193,
+    0.2357
+   ],
+   "eye_r": [
+    -0.0465,
+    -0.1193,
+    0.2357
+   ]
+  }
+ },
+ {
+  "id": "friend-egg",
+  "name": "Shift's glass egg",
+  "shop": "friend",
+  "what": "A glass egg with a mossy floor and a lid that opens. This is what a Shift comes home in.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "lid": {
+   "hinge": [
+    0,
+    0.1295,
+    0.205
+   ],
+   "open_now": 78,
+   "floor_z": 0.07,
+   "inside_radius": 0.122,
+   "pieces": [
+    "lid",
+    "glass_lid"
+   ]
+  }
+ },
+ {
+  "id": "coney-dog",
+  "name": "Coney dog",
+  "shop": "food",
+  "what": "A hot dog under meat sauce, mustard and chopped onion, the way Fort Wayne has eaten them for over a hundred years.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "cheeseburger",
+  "name": "Cheeseburger",
+  "shop": "food",
+  "what": "Sesame bun, beef, melted cheese, tomato, onion and lettuce.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "fries",
+  "name": "Fries",
+  "shop": "food",
+  "what": "A striped paper boat, piled high.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "pizza-slice",
+  "name": "Pizza slice",
+  "shop": "food",
+  "what": "One slice with pepperoni and basil, on a plate.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "taco",
+  "name": "Taco",
+  "shop": "food",
+  "what": "A folded shell with beef, lettuce, cheese and tomato.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "ramen-bowl",
+  "name": "Ramen",
+  "shop": "food",
+  "what": "Noodles in broth with pork, two egg halves, seaweed and green onion. Chopsticks on the rim.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "sushi-set",
+  "name": "Sushi set",
+  "shop": "food",
+  "what": "Salmon, tuna, egg and four rolls on a wooden board, with ginger and wasabi.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "soft-pretzel",
+  "name": "Soft pretzel",
+  "shop": "food",
+  "what": "Warm brown, split along the bottom, with big salt.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "sprinkle-donut",
+  "name": "Sprinkle donut",
+  "shop": "food",
+  "what": "Pink icing and far too many sprinkles.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "cinnamon-roll",
+  "name": "Cinnamon roll",
+  "shop": "food",
+  "what": "A fat spiral with icing dripping over the edge.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "soft-serve-cone",
+  "name": "Soft serve cone",
+  "shop": "food",
+  "what": "Strawberry and vanilla twisted together in a wafer cone.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "milkshake",
+  "name": "Strawberry milkshake",
+  "shop": "food",
+  "what": "A tall glass with whipped cream, sprinkles, a cherry and a striped straw.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "latte",
+  "name": "Latte",
+  "shop": "food",
+  "what": "A paper cup with a heart poured into the foam.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "lemonade",
+  "name": "Lemonade",
+  "shop": "food",
+  "what": "Ice, mint, a lemon wheel and a striped straw.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "popcorn",
+  "name": "Popcorn",
+  "shop": "food",
+  "what": "A striped bag, full to the top. Two pieces already got away.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "shop": "food",
+  "what": "Red and gold, with the leaf still on.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "cherry-pie",
+  "name": "Cherry pie",
+  "shop": "food",
+  "what": "A slice with a woven crust, sugar on top and cherries showing.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "food"
+ },
+ {
+  "id": "food-tray",
+  "name": "Food tray",
+  "shop": "food",
+  "what": "A cafeteria tray with a paper liner. Load it up.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "top_z": 0.0045
+ },
+ {
+  "id": "air-hockey-table",
+  "name": "Air hockey table",
+  "shop": "arcade",
+  "what": "A full 8 foot table with a puck, two mallets and a heartbeat glowing down each side.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "play": {
+   "surface": [
+    1.06,
+    2.24
+   ],
+   "surface_z": 0.785,
+   "corner_radius": 0.11,
+   "rail_top_z": 0.825,
+   "wall_height": 0.036,
+   "goal_width": 0.32,
+   "goal_centres": [
+    [
+     0,
+     -1.12,
+     0.785
+    ],
+    [
+     0,
+     1.12,
+     0.785
+    ]
+   ],
+   "puck": {
+    "radius": 0.0413,
+    "height": 0.0067
+   },
+   "mallet": {
+    "radius": 0.05,
+    "height": 0.0745
+   },
+   "outside": [
+    1.224,
+    2.404
+   ]
+  }
+ },
+ {
+  "id": "pool-table",
+  "name": "Pool table",
+  "shop": "arcade",
+  "what": "A 9 foot table in walnut and green cloth, with brass triangles set into the wood.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "play": {
+   "surface": [
+    1.27,
+    2.54
+   ],
+   "surface_z": 0.785,
+   "nose_z": 0.8207,
+   "rail_top_z": 0.8255,
+   "ball_radius": 0.0286,
+   "pockets": [
+    [
+     -0.659,
+     -1.294,
+     0.063
+    ],
+    [
+     -0.659,
+     1.294,
+     0.063
+    ],
+    [
+     0.659,
+     -1.294,
+     0.063
+    ],
+    [
+     0.659,
+     1.294,
+     0.063
+    ],
+    [
+     -0.687,
+     0,
+     0.06
+    ],
+    [
+     0.687,
+     0,
+     0.06
+    ]
+   ],
+   "mouth_corner": 0.117,
+   "mouth_side": 0.132,
+   "foot_spot": [
+    0,
+    0.635
+   ],
+   "head_spot": [
+    0,
+    -0.635
+   ],
+   "outside": [
+    1.64,
+    2.91
+   ]
+  }
+ },
+ {
+  "id": "pool-balls",
+  "name": "Pool balls",
+  "shop": "arcade",
+  "what": "All fifteen balls in a wooden rack, plus the cue ball.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "play": {
+   "radius": 0.028575,
+   "rack_apex": [
+    0,
+    0.02,
+    0.028575
+   ],
+   "pieces": [
+    "cue_ball",
+    "ball_1",
+    "ball_9",
+    "ball_2",
+    "ball_10",
+    "ball_8",
+    "ball_3",
+    "ball_11",
+    "ball_4",
+    "ball_12",
+    "ball_5",
+    "ball_6",
+    "ball_13",
+    "ball_7",
+    "ball_14",
+    "ball_15",
+    "rack"
+   ]
+  }
+ },
+ {
+  "id": "pool-cue",
+  "name": "Pool cue and chalk",
+  "shop": "arcade",
+  "what": "A full-length cue with a wrapped grip, and a cube of blue chalk.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "play": {
+   "length": 1.4665,
+   "tip": [
+    0,
+    -0.737,
+    0.0146
+   ],
+   "butt": [
+    0,
+    0.733,
+    0.0146
+   ],
+   "tip_radius": 0.0058
+  }
+ },
+ {
+  "id": "arcade-sunrise",
+  "name": "Sunrise arcade cabinet",
+  "shop": "arcade",
+  "what": "An upright cabinet in cream, orange and teal. The screen is lit and waiting for a game.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "screen": {
+   "bottom_left": [
+    -0.24,
+    -0.15,
+    1.1022
+   ],
+   "bottom_right": [
+    0.24,
+    -0.15,
+    1.1022
+   ],
+   "top_right": [
+    0.24,
+    -0.0415,
+    1.4455
+   ],
+   "top_left": [
+    -0.24,
+    -0.0415,
+    1.4455
+   ],
+   "width": 0.48,
+   "height": 0.36,
+   "normal": [
+    0.0,
+    -0.9535,
+    0.3014
+   ],
+   "centre": [
+    0.0,
+    -0.0958,
+    1.2739
+   ]
+  },
+  "play": {
+   "stick": [
+    -0.176,
+    -0.3059,
+    1.0599
+   ],
+   "buttons": [
+    [
+     0.03,
+     -0.3049,
+     0.997
+    ],
+    [
+     0.092,
+     -0.2825,
+     1.0057
+    ],
+    [
+     0.158,
+     -0.2769,
+     1.0079
+    ],
+    [
+     0.04,
+     -0.3663,
+     0.9729
+    ],
+    [
+     0.102,
+     -0.344,
+     0.9816
+    ],
+    [
+     0.168,
+     -0.3384,
+     0.9838
+    ]
+   ]
+  }
+ },
+ {
+  "id": "arcade-midnight",
+  "name": "Midnight arcade cabinet",
+  "shop": "arcade",
+  "what": "A full-size arcade cabinet in dark blue, pink and mint. Here, pressing play opens one of our real games.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "screen": {
+   "bottom_left": [
+    -0.24,
+    -0.15,
+    1.1022
+   ],
+   "bottom_right": [
+    0.24,
+    -0.15,
+    1.1022
+   ],
+   "top_right": [
+    0.24,
+    -0.0415,
+    1.4455
+   ],
+   "top_left": [
+    -0.24,
+    -0.0415,
+    1.4455
+   ],
+   "width": 0.48,
+   "height": 0.36,
+   "normal": [
+    0.0,
+    -0.9535,
+    0.3014
+   ],
+   "centre": [
+    0.0,
+    -0.0958,
+    1.2739
+   ]
+  },
+  "play": {
+   "stick": [
+    -0.176,
+    -0.3059,
+    1.0599
+   ],
+   "buttons": [
+    [
+     0.03,
+     -0.3049,
+     0.997
+    ],
+    [
+     0.092,
+     -0.2825,
+     1.0057
+    ],
+    [
+     0.158,
+     -0.2769,
+     1.0079
+    ],
+    [
+     0.04,
+     -0.3663,
+     0.9729
+    ],
+    [
+     0.102,
+     -0.344,
+     0.9816
+    ],
+    [
+     0.168,
+     -0.3384,
+     0.9838
+    ]
+   ]
+  }
+ },
+ {
+  "id": "claw-machine",
+  "name": "Claw machine",
+  "shop": "arcade",
+  "what": "A glass box full of soft little friends, and a chrome claw hanging over them.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The Mall",
+  "from_url": "/mall/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "play": {
+   "claw": [
+    -0.1,
+    0.02,
+    1.625
+   ],
+   "claw_tips_z": 1.226,
+   "claw_x_range": [
+    -0.26,
+    0.26
+   ],
+   "claw_y_range": [
+    -0.3,
+    0.28
+   ],
+   "rail_z": 1.625,
+   "chute": [
+    -0.27,
+    -0.27
+   ],
+   "chute_top_z": 0.98,
+   "prize_floor_z": 0.775,
+   "finger": "each finger turns about its own origin, out/in along its own direction (-90, 30, 150 degrees)",
+   "stick": [
+    -0.13,
+    -0.509,
+    0.8
+   ],
+   "button": [
+    0.12,
+    -0.49,
+    0.74
+   ]
+  },
+  "glow": 1.7
+ },
+ {
+  "id": "plush-shift-blue",
+  "name": "A little plush Shift, sky blue",
+  "shop": "arcade",
+  "what": "A soft little Shift with stitched feet and a felt belly. It came out of the claw machine in The Arcade.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The claw machine in The Arcade",
+  "from_url": "/mall/arcade/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "prize": true
+ },
+ {
+  "id": "plush-shift-pink",
+  "name": "A little plush Shift, pink",
+  "shop": "arcade",
+  "what": "A soft little Shift with stitched feet and a felt belly. It came out of the claw machine in The Arcade.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The claw machine in The Arcade",
+  "from_url": "/mall/arcade/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "prize": true
+ },
+ {
+  "id": "plush-shift-mint",
+  "name": "A little plush Shift, mint green",
+  "shop": "arcade",
+  "what": "A soft little Shift with stitched feet and a felt belly. It came out of the claw machine in The Arcade.",
+  "maker": "Heartbeat Observatory (Dello, Claude Opus 5.6)",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Modeled in code for The Mall",
+  "from": "The claw machine in The Arcade",
+  "from_url": "/mall/arcade/",
+  "share": true,
+  "big": false,
+  "kind": "thing",
+  "prize": true
+ }
+]

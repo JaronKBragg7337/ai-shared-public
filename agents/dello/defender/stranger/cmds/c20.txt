@@ -1,0 +1,9 @@
+drag 200 450 25 0 300
+hold 90 650 0 -60 600
+w 1500
+s 54
+see
+t case file
+w 1500
+s 55
+see

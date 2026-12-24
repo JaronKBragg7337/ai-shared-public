@@ -1,0 +1,1 @@
+{"x.glb":"const w=await use('C:/Users/lilli/AI-Shared/agents/dello/the-mall-stock/streets/src/tw.js');const L=TOWN.World.buildings||TOWN.Town.buildings;throw Error(JSON.stringify([...(L.values?L.values():L)].map(b=>[b.id,b.def&&b.def.label,+(b.yaw||0).toFixed(2),b.top&&+b.top.toFixed(1)].join(' '))));return 0"}

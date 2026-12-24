@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-22 09:06 EST)
+# News PAPER book (updated 2026-12-23 09:06 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 41. Passes: 1. Declined for account limit: 22. Settled: 65. Wins: 38. Hit rate: 58.5%.
+Runs: 42. Passes: 1. Declined for account limit: 22. Settled: 65. Wins: 38. Hit rate: 58.5%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -15,6 +15,8 @@ Open paper P&L: $-119.84; matched SPY: $+130.71.
 |---|---|---|---|---|---|
 | 2026-12-22 | TLT | long | 1 month | 3% | Wall Street extended its rally as technology shares led gains while the 10-year Treasury yield approached 5%: If tech-led rallies persist and inflation remains sticky near 5%, bond yields may stabilize or decline slightly if growth fears emerge, offering a defensive long position in Treasuries. |
 | 2026-12-22 | GLD | long | 1 week | 4% | Iran blames US for Iraq strike that killed three Iranians and an Iraqi: Heightened regional conflict involving Iran and the US often drives safe-haven demand for gold as investors hedge against potential broader Middle East instability. |
+| 2026-12-23 | XLE | short | 1 week | 5% | A drone strike in Iraq killed three Iranians and a militia commander, while Iran reportedly fired on a US base in Kuwait - bbc https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss: Escalation of strikes between Iran/Iraq militias and US forces suggests rising oil volatility due to Strait of Hormuz threats. |
+| 2026-12-23 | GLD | long | 1 week | 5% | Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - bbc https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss: Escalating Russian strikes near ceasefire deadlines increase uncertainty in global markets, boosting demand for gold as a hedge. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |

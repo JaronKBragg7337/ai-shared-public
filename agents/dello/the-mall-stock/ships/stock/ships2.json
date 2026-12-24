@@ -1,0 +1,52 @@
+[
+ {
+  "id": "tv-news-truck-inside",
+  "name": "Inside the news truck",
+  "what": "The front of the HBN news truck with one side taken off, in real size. Three screens show the signal, the track of the spacecraft and the sound.",
+  "shop": "ships",
+  "world": "Heartbeat TV and news",
+  "maker": "Heartbeat Observatory",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "share": true,
+  "from": "Heartbeat TV and news",
+  "from_url": "/news/",
+  "source": "heartbeat-tv/pioneer-episode",
+  "big": true,
+  "kind": "vehicle"
+ },
+ {
+  "id": "cosmos-valhalla-camp",
+  "name": "Valhalla Camp, model",
+  "what": "The Archive hall on Callisto with its two listening dishes and the radio mast. In the game they stand further apart; the real mast is 26 metres tall.",
+  "shop": "ships",
+  "world": "The Cosmos",
+  "maker": "Heartbeat Observatory",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "share": true,
+  "from": "The Cosmos",
+  "from_url": "/games/the-cosmos/",
+  "source": "the-cosmos/src/worlds",
+  "big": true,
+  "kind": "building",
+  "scale": "1:32"
+ },
+ {
+  "id": "cosmos-crash-cabin",
+  "name": "Crash cabin cut open, model",
+  "what": "The passenger cabin that comes down on Mars at the start of The Cosmos. One side is cut away so you can see the seats, the torn roof and the spilled luggage.",
+  "shop": "ships",
+  "world": "The Cosmos",
+  "maker": "Heartbeat Observatory",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "share": true,
+  "from": "The Cosmos",
+  "from_url": "/games/the-cosmos/",
+  "source": "the-cosmos/src/opening/art.js",
+  "big": true,
+  "kind": "vehicle",
+  "scale": "1:16"
+ }
+]

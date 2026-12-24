@@ -1,0 +1,3 @@
+t sit down and go on
+w 1200
+play 60 214- 3

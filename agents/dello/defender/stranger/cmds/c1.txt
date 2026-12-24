@@ -1,0 +1,6 @@
+t start the night before
+w 1500
+s 03
+w 4000
+s 04
+see

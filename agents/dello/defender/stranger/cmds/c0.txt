@@ -1,0 +1,7 @@
+s 01-load0
+w 2500
+s 01-load
+see
+w 6000
+s 02-first
+see

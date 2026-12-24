@@ -1,0 +1,5 @@
+import {createRequire} from 'module';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{chromium}=require('playwright-core');const A='http://127.0.0.1:8788';
+const b=await chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:640,height:640},deviceScaleFactor:1});
+await p.goto(A+'/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>window.__mall&&__mall.all,{timeout:90000});await p.click('[data-door]');await p.addStyleTag({content:'header,footer,#hint,#place,#act,#tag{display:none!important}'});await p.waitForTimeout(2500);
+await p.evaluate(()=>{const M=__mall,T=M.THREE,st=M.st;M.NOPERF=1;st.dome.material=new T.ShaderMaterial({side:1,depthWrite:false,vertexShader:st.dome.material.vertexShader,fragmentShader:'void main(){gl_FragColor=vec4(1.,0.,1.,1.);}'});});
+const L=JSON.parse(process.argv[2]);let n=0;for(const s of L){await p.evaluate(s=>{const M=__mall;M.put(s[0],s[1],s[2]>4?5.5:0,0);M.shot=s;},s);await p.waitForTimeout(1200);await p.screenshot({path:'build/shots_tmp/pk'+(n++)+'.png'});}await b.close();

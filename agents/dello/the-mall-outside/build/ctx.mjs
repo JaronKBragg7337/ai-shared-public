@@ -1,0 +1,8 @@
+// does the picture survive in Safari's engine? node ctx.mjs [address] [seconds] [scale]
+import {createRequire} from 'module';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{webkit}=require('playwright-core');
+const A=process.argv[2]||'https://heartbeatobservatory.com',S=+(process.argv[3]||35),D=+(process.argv[4]||3),PATH_=process.argv[5]||'/mall/';const b=await webkit.launch(),c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:D,isMobile:true,hasTouch:true}),p=await c.newPage();
+p.on('console',m=>{if(m.type()==='error'||/context|webgl/i.test(m.text()))console.log('SAYS',m.text().slice(0,300));});p.on('pageerror',e=>console.log('PAGE',e.message));p.on('crash',()=>console.log('CRASH'));
+await p.addInitScript(()=>{window.__ev=[];addEventListener('webglcontextlost',e=>__ev.push('LOST '+Math.round(performance.now())),true);addEventListener('webglcontextrestored',e=>__ev.push('BACK '+Math.round(performance.now())),true);});
+await p.goto(A+PATH_,{waitUntil:'domcontentloaded'});await p.waitForSelector('body.ready',{timeout:60000}).catch(()=>console.log('never ready'));await p.evaluate(()=>document.querySelector('[data-door]')?.click());
+for(let i=0;i<S/5;i++){await p.waitForTimeout(5000);console.log(await p.evaluate(()=>{const M=__mall,i=M.st.r.info,g=M.st.r.getContext();let px=0;for(const t of[]);return JSON.stringify({t:Math.round(performance.now()/1000),ev:__ev,lost:g.isContextLost(),tex:i.memory.textures,geo:i.memory.geometries,calls:i.render.calls,dpr:M.dpr,parts:Object.keys(M.st.parts).filter(k=>M.st.parts[k].ok),all:!!M.all});}));}
+await p.screenshot({path:'build/shots_tmp/ctx.png'});await b.close();

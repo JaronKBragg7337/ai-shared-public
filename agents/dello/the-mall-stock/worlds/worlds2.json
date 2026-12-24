@@ -1,0 +1,58 @@
+[
+ {
+  "id": "skating-park",
+  "name": "The Skating Park",
+  "what": "A town park at dusk with a frozen pond, lit lamps, a small bridge and a snowman. One of the presents at the tree can take you there.",
+  "url": "https://heartbeat-tree.netlify.app",
+  "pic": "pics/skating-park.png"
+ },
+ {
+  "id": "snow-town",
+  "name": "The Snow Town",
+  "what": "The little town you fly over in the sleigh, asleep under the snow, with a clock tower and a lit tree in the square. One of the presents at the tree can take you there.",
+  "url": "https://heartbeat-tree.netlify.app",
+  "pic": "pics/snow-town.png"
+ },
+ {
+  "id": "valhalla-camp",
+  "name": "Valhalla Camp, Callisto",
+  "what": "A camp on the ice of one of the moons of Jupiter. Your ship stands on the pad, and the Archive hall is a short walk away.",
+  "url": "/games/the-cosmos/",
+  "pic": "pics/valhalla-camp.png"
+ },
+ {
+  "id": "phobos-station",
+  "name": "Stickney East Station, Phobos",
+  "what": "A small station beside the huge Stickney crater on Phobos, the closest moon of Mars. It has a radio mast and a landing pad with its name on it.",
+  "url": "/games/the-cosmos/",
+  "pic": "pics/phobos-station.png"
+ },
+ {
+  "id": "figure-eight",
+  "name": "Highline Eight",
+  "what": "A figure eight race track where the road crosses over itself on a bridge. Pick it from the tracks in Last Light Circuit.",
+  "url": "/games/last-light/",
+  "pic": "pics/figure-eight.png"
+ },
+ {
+  "id": "the-loft",
+  "name": "The Loft",
+  "what": "A quiet city apartment at night with a tall window and a television. Walk around, sit down, watch something.",
+  "url": "/homes/",
+  "pic": "pics/the-loft.png"
+ },
+ {
+  "id": "deephaven",
+  "name": "Deephaven",
+  "what": "A bunker under a pine forest that you dig deeper, room by room, while visitors come down from the sky.",
+  "url": "/games/deephaven/",
+  "pic": "pics/deephaven.png"
+ },
+ {
+  "id": "fort-wayne-1913",
+  "name": "Fort Wayne, 1913",
+  "what": "A map of the great flood of March 1913. Tap a place to read who found shelter there and how high the water stood.",
+  "url": "/lab/fort-wayne-1913/",
+  "pic": "pics/fort-wayne-1913.png"
+ }
+]

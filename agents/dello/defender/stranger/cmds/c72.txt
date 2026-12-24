@@ -1,0 +1,6 @@
+t You have glasses for far away
+w 600
+adv 9 177- 800
+t ninety feet
+w 600
+adv 9 178- 800

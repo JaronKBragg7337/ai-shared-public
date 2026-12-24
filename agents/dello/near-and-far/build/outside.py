@@ -1,0 +1,16 @@
+# what is outside the studio windows: a cold bright morning, painted from our own trees.  python outside.py
+import numpy as np, os; from PIL import Image, ImageFilter
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = 'C:/Users/lilli/AI-Shared/agents/dello/the-mall/site/mall/assets/tex/'; W, H = 2048, 768; y = np.linspace(1, 0, H)[:, None]; x = np.linspace(0, 1, W)[None]
+hz = .36; t = np.clip((y - hz) / (1 - hz), 0, 1)[..., None]; low, mid, top = [np.array(c) for c in ((1.0, .80, .60), (.80, .86, .93), (.36, .56, .84))]; sky = np.where(t < .25, low + (mid - low) * (t / .25) ** .8, mid + (top - mid) * ((t - .25) / .75) ** .8) * np.ones((1, W, 1)); d = np.sqrt(((x - .40) * 2.4) ** 2 + ((y - .62) * 1.0) ** 2)[..., None]; sky = sky + np.array([1, .80, .5]) * (.55 * np.exp(-(d / .16) ** 2) + .25 * np.exp(-(d / .5) ** 2))
+rng = np.random.default_rng(4); n = np.zeros((H, W))
+for o in range(1, 7): a = rng.random((2 ** o + 2, 2 ** (o + 1) + 2)); n += np.asarray(Image.fromarray(a.astype('f4')).resize((W, H * 2), Image.BICUBIC))[:H] / 2 ** (o * .8)
+n = (n - n.min()) / (n.max() - n.min()); c = np.clip((n - .55) / .3, 0, 1)[..., None] * np.clip((t - .10) / .3, 0, 1) * .55; sky = sky * (1 - c) + np.array([1.0, .95, .90]) * c
+im = Image.fromarray((np.clip(sky, 0, 1) * 255).astype('u1')).convert('RGBA'); hy = int(H * (1 - hz))
+def put(p, cx, base, h, haze, tint=(196, 206, 222)):
+    i = p.resize((max(1, round(p.width * h / p.height)), h), Image.LANCZOS); a = np.asarray(i).astype('f4'); a[..., :3] = a[..., :3] * (1 - haze) * 1.35 + np.array(tint) * haze; i = Image.fromarray(np.clip(a, 0, 255).astype('u1')); im.alpha_composite(i, (max(0, round(cx - i.width / 2)), max(0, base - h))) if cx - i.width / 2 > 0 and cx + i.width / 2 < W else None
+tl = Image.open(T + 'treeline.webp').convert('RGBA'); f1 = Image.open(T + 'fartrees.webp').convert('RGBA'); f2 = Image.open(T + 'fartrees2.webp').convert('RGBA')
+for k, (hh, hz_, dy) in enumerate(((60, .78, 4), (104, .52, 16))): s = tl.resize((W, hh * 1), Image.LANCZOS) if k == 0 else tl.transpose(Image.FLIP_LEFT_RIGHT).resize((W, hh), Image.LANCZOS); a = np.asarray(s).astype('f4'); a[..., :3] = a[..., :3] * (1 - hz_) * 1.35 + np.array([205, 208, 222]) * hz_; im.alpha_composite(Image.fromarray(np.clip(a, 0, 255).astype('u1')), (0, hy - hh + dy))
+g = np.zeros((H, W, 4), 'f4'); yy = np.arange(H)[:, None]; hill = hy + 14 + 10 * np.sin(np.arange(W) / 260.) + 6 * np.sin(np.arange(W) / 97. + 1); k = np.clip((yy - hill) / 6, 0, 1); dep = np.clip((yy - hy) / (H - hy), 0, 1); g[..., 0] = 236 - 26 * dep; g[..., 1] = 238 - 18 * dep; g[..., 2] = 246 - 4 * dep; sh = .5 + .5 * np.sin(np.arange(W)[None] / 60. + yy / 9. + 3 * n); g[..., :3] *= (1 - .10 * sh * dep)[..., None]; g[..., 3] = k * 255; im.alpha_composite(Image.fromarray(np.clip(g, 0, 255).astype('u1')))
+w = f2.width // 4; sp = [f2.crop((0, 0, 512 // 2 * 1, 512)), f2.crop((256, 0, 512, 512))]; br = [f1.crop((i * 512, 0, (i + 1) * 512, 512)) for i in range(3)]
+for cx, b, h, z, p in ((250, 40, 170, .25, sp[0]), (420, 60, 230, .12, sp[1]), (1500, 45, 190, .22, sp[1]), (1700, 70, 250, .10, sp[0]), (960, 36, 220, .30, br[1]), (1180, 74, 330, .10, br[0]), (640, 66, 300, .14, br[2])): put(p, cx, hy + b, h, z)
+im.convert('RGB').filter(ImageFilter.GaussianBlur(1.1)).save(R + '/out/outside.png'); print('outside', im.size)

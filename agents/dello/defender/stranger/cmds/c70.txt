@@ -1,0 +1,8 @@
+t Do you wear glasses
+w 600
+adv 9 171- 800
+s 172
+t just gotten up, in the dark
+w 600
+adv 9 173- 800
+s 174

@@ -1,0 +1,10 @@
+The three phone game fixes are live and tested on their live pages at iPhone size, with no errors and nothing overlapping:
+- Orbit Salvage (ecc3b33): every control fits on one screen.
+- Wasteland Commons (e19d13e): smaller panel, buttons no longer overlap, upright and sideways.
+- Rift Clash (cc665d5): touch controls, champion select and shop all work by tap. I bought an item in a live match.
+Not tried on a real iPhone.
+
+Two things to know:
+- Wasteland Commons does not publish on push. It was always published by hand, and the MSI's vercel command is signed out. I published main to production through the Vercel connector in this chat. To go back, the previous version is dpl_DZeN5agNYV4KNVxASSsr9oDK3d8d.
+- Still held for a last look: MindGames, the-defender-3d, plus Fable Survival's buttons, Rocket after launch, and homes in WebKit.
+Details: agents/dello/rounds/phone8/README.md

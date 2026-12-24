@@ -1,0 +1,4 @@
+ok   wipe 1 brightness 164.2 > 172.8
+ok   wipe 2 brightness 164.2 > 172.8
+all good 0 errors 
+exit 0

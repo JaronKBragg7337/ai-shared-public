@@ -1,0 +1,11 @@
+// Close-ups of the mouth:  node mouths.mjs <out.jpg> <json list of [label, who, {unit:amount}, side?]>
+import { createRequire } from 'module'; const { chromium } = createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core'); import fs from 'fs'; import { execFileSync } from 'child_process';
+const out = process.argv[2], list = JSON.parse(fs.existsSync(process.argv[3]) ? fs.readFileSync(process.argv[3], 'utf8') : process.argv[3]), b = await chromium.launch({ args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--headless=new'] }), p = await b.newPage({ viewport: { width: 400, height: 400 } }); p.on('pageerror', e => console.log('PAGE ERROR', String(e).slice(0, 500))); p.on('console', m => /error/i.test(m.type()) && console.log(m.text().slice(0, 500)));
+await p.goto('http://127.0.0.1:8791/news/near-and-far/try.html'); await p.waitForFunction('window.ready', { timeout: 60000 }); const er = await p.evaluate('window.err'); if (er) { console.log(er); process.exit(1); }
+const pics = await p.evaluate(async list => { const S = [300, 250]; st.size(...S); const o = []; for (const [n, who, w, side] of list) { const q = st.people[who]; for (const k in q.W) q.W[k] = 0; Object.assign(q.W, { blink: 0 }, w); q.root.updateMatrixWorld(true); const h = q.B.head.matrixWorld.elements, c = [h[12], h[13] - .032, h[14]], a = (side || 0) * Math.PI / 180 + (who === 'nora' ? .15 : -.10); const v = { pos: [c[0] + Math.sin(a) * .55, c[1] + .01, c[2] + Math.cos(a) * .55 + .1], look: [c[0], c[1], c[2] + .1], mm: 175 }; st.draw(v, 3); st.draw(v, 3); o.push(document.querySelector('canvas').toDataURL('image/png').split(',')[1]); } return o; }, list); await b.close();
+fs.writeFileSync('../out/mouths.json', JSON.stringify([list.map(l => l[0]), pics])); execFileSync('python', ['-c', `
+import json,base64,io,sys,math
+from PIL import Image,ImageDraw
+n,I=json.load(open('../out/mouths.json')); C=min(8,len(I)); R=math.ceil(len(I)/C); S=Image.new('RGB',(C*302,R*252)); D=ImageDraw.Draw(S)
+for i,(k,b) in enumerate(zip(n,I)): S.paste(Image.open(io.BytesIO(base64.b64decode(b))).convert('RGB'),(i%C*302,i//C*252)); D.text((i%C*302+6,i//C*252+4),k,fill=(255,255,0))
+S.thumbnail((1900,1900)); S.save(sys.argv[1],quality=90)`, out]); console.log(list.length, 'mouths');

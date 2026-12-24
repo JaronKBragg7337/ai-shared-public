@@ -1,0 +1,6 @@
+t no more questions
+w 900
+go 1 <phone>
+s 153
+go 9 <phone>
+s 154

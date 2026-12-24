@@ -1,0 +1,275 @@
+@world The Tree (Christmas game) | heartbeat-tree.netlify.app | tree | P:netlify-unwrapped/tree/public/
+~tex=textured (Poly Haven surfaces, baked light)
+tree-christmas-tree|The big Christmas tree, dressed|assets/world.glb#big_tree||R|plant|tree, ornaments and star are separate parts; 47,000 triangles together, slim to shelf weight ; v=big_tree,tree_ornaments,tree_star
+tree-wrapped-presents|Twelve wrapped presents|assets/world.glb#present_p01||R|thing|12 papers and shapes; mall has two ; v=present_p01 to present_p12
+tree-toy-train|Workshop toy train|northpole/hall.glb#toy_train||R|toy|
+tree-toy-bear|Workshop teddy bear|northpole/hall.glb#toy_bear||R|toy|
+tree-toy-doll|Workshop doll|northpole/hall.glb#toy_doll||R|toy|
+tree-toy-rocket|Workshop toy rocket|northpole/hall.glb#toy_rocket||R|toy|
+tree-toy-boat|Workshop toy boat and blocks|northpole/hall.glb#toy_boat||W|toy|few triangles ; v=toy_boat,toy_blocks
+~tex=plain colours
+tree-santa-sleigh|Santa's sleigh with lantern|santa/sleigh.glb#sleigh||R|vehicle|right at shelf weight ; v=sleigh,sleigh_lantern
+tree-reindeer|Reindeer|santa/sleigh.glb#reindeer||R|animal|the mall has only a dog and a cart horse
+~tex=textured (Poly Haven surfaces, baked light)
+tree-sled-set|Sledding hill things: sleds, flags, snow props|sled/props.glb#sled_props||W|thing|one joined piece, needs cutting apart
+tree-room-world|The Christmas tree room|assets/world.glb||R|world|
+tree-workshop-world|Santa's workshop hall|northpole/hall.glb||R|world|59,000 triangles of small workshop things
+tree-north-pole-world|North Pole village|northpole/pole.glb||R|world|
+tree-park-world|Skating park at night|park/park.glb||R|world|
+tree-snow-town-world|Snow town under the sleigh|santa/town.glb||R|world|
+
+@world Shared world library | not on the site | hbcore | P:hb-core/libraries/world/assets/
+~tex=textured
+library-broadleaf-tree|Broadleaf trees (3)|broadleaf_01.glb|=6562|R|plant|three detail levels in each file; fuller than the mall's own trees ; v=broadleaf_01.glb,broadleaf_02.glb,broadleaf_03.glb
+library-pine-tree|Pine trees (2)|pine_01.glb|=13268|R|plant|middle detail level is 1,816 triangles, ideal for a shelf ; v=pine_01.glb,pine_02.glb
+library-cabin|Log cabin|cabin.glb|=9696|R|building|
+library-rocks|Rocks (4)|rock_01.glb|=1280|R|thing| ; v=rock_01.glb,rock_02.glb,rock_03.glb,rock_04.glb
+library-grass-clump|Grass clump|grass_clump.glb|=710|R|plant|
+
+@world Heartbeat TV and news | /news/ and /tv/ | tv | A:projects/heartbeat-tv/
+~tex=textured, pictures made by our own script
+tv-pioneer-probe|Pioneer spacecraft with its plaque|pioneer-episode/space/meshes/pioneer.glb||R|thing|made for the Pioneer episode; slim to shelf weight
+tv-voyager-probe|Voyager spacecraft with the golden record|voyager-episode/space/meshes/voyager.glb||R|thing|made for the Voyager episode; slim to shelf weight
+tv-canberra-dish|Big deep-space dish antenna|voyager-episode/space/meshes/canberra.glb||R|building|
+tv-news-truck|HBN LIVE news truck|pioneer-episode/space/meshes/truck.glb||R|vehicle|our own channel's name on the side
+tv-roof-dish|Roof satellite dish|pioneer-episode/space/meshes/roofdish.glb||R|thing|
+tv-episode-props|Episode props: coffee cup, paper, ball, truck cab|pioneer-episode/space/meshes/props.glb||W|thing|cut apart ; v=pioneer-episode props.glb,pioneer-episode cab.glb,voyager-episode vprops.glb
+tv-inventor-drone|The inventors' first drone, frame|field-trip-series/characters/inventor/assets/B/drone_frame.fbx||W|thing|for the drone-truck series that is still being made
+tv-black-box|The black box that opens and glows (3 designs)|field-trip-series/sets/assets/box_A.fbx||W|thing|star of the drone-truck pilot; pictures of it open, closed and glowing are in sets/renders. Ask before showing it, the episode is not out yet ; v=box A,box B,box C
+~lic=metahuman
+tv-inventor-people|The two inventors, six outfits|field-trip-series/characters/inventor/assets/A/garments.fbx||W|person|our clothes on MetaHuman bodies; the clothes alone could be sold ; v=inventor A,inventor B,inventor C,woman W1,woman W2,woman W3
+~lic=tv
+~file=P:necklace-unreal/SetSource/
+~tex=textured
+tv-vex-robot|Vex, the robot news anchor|Vex/vex.glb||W|person|3.7 MB, slim to shelf weight; a lighter Vex built in code also sits in news/studio3d.js (buildVex)
+tv-news-desk|News desk with mug and papers|Newsroom/newsroom.glb||R|thing|the desk Vex reads from
+tv-rusty-anchor-world|The Rusty Anchor bar, fully stocked|RustyAnchor/rusty_anchor.glb||W|world|147 MB; bottles, stools, taps and signs could become a whole shelf once shrunk
+
+~lic=site
+~file=S:news/studio3d.js
+~tex=pictures painted in code
+news-alien-joe|Alien Joe, the news co-anchor|::buildJoe||R|person|not counted; reads the news every morning
+news-studio-set|3D newsroom: anchor desk, chairs, video wall, lighting truss|::createNewsroom||R|world|the set on the news page
+news-hologram-globe|Hologram globe on a plinth|::createNewsroom||R|thing|not counted; spins and glows
+news-wall-clocks|Four-city news clock screen|::drawClocks||R|thing|not counted; shows the real time
+
+@world Asset pack: ModKit | /lab/northstar-addressable-world/ | cc0repo:asset-pack-ue-threejs-blender-unity | K:asset-pack-ue-threejs-blender-unity/exports/GLTF/
+~tex=plain colours
+modkit-barrels|Industrial barrels: whole, dented, open|SM_Barrel.glb||R|thing| ; v=SM_Barrel,SM_Barrel_Dented,SM_Barrel_Open
+modkit-crates|Crates: small, large, broken, stack|SM_Crate_Large.glb||R|thing| ; v=SM_Crate_Small,SM_Crate_Large,SM_Crate_Broken,SM_Crate_Stack
+modkit-walls|Snap-together building parts: walls, doors, floors, roofs, stairs, pillars (29)|SM_Wall_Reinforced_4m.glb||R|building|all on one 4 metre grid; includes a pallet, pipe, hatch and wall sign that work alone
+modkit-debris|Rubble and debris|SM_Rubble_Pile.glb||R|thing| ; v=SM_Rubble_Pile,SM_Debris_Scatter
+
+~file=K:asset-pack-ue-threejs-blender-unity/examples/industrial_outpost/
+modkit-outpost-world|Industrial outpost built from the kit|ModKit_Industrial_Outpost.glb||W|world|
+
+@world Tessera building kit | not on the site | tessera | K:tessera-worldkit/build/meshes/
+~tex=plain colours
+tessera-house-kit|Tessera house kit: walls, doors, windows, stairs, roof (20)|stair.straight.4m.glb||W|building|measured to fit; plain, so sell as a building set
+tessera-workbench|Workbench and small crate|prop.workbench.glb||W|thing| ; v=prop.workbench.glb,prop.crate.small.glb
+
+@world Spectral GT-RS | not on the site | cc0repo:spectral-gt-rs | K:spectral-gt-rs/
+~tex=plain paint, glass and metal colours
+spectral-gt-rs|Spectral GT-RS sports car|spectral_gt_rs_game_ready.glb||W|vehicle|every part separate; slim to 14,000 for the shelf
+
+@world The Current | not on the site | mitrepo:the-current | K:the-current/assets/runtime/confluence-world-kit.glb
+~tex=plain colours
+current-market-stall|Market stall|#Asset_MarketStall||R|building|
+current-water-works|Water works|#Asset_WaterWorks||R|building|
+current-timber-yard|Timber yard and stone depot|#Asset_TimberYard||R|building| ; v=TimberYard,StoneDepot
+current-generator|Generator|#Asset_Generator||R|thing|
+current-farm-stand|Farm stand|#Asset_FarmStand||R|building|
+current-cargo-cart|Cargo cart|#Asset_CargoCart||R|vehicle|
+current-street-set|Street lamp and bench|#Asset_Bench||R|thing| ; v=StreetLamp,Bench
+
+@world Parkworks | /games/parkworks/ | cc0repo:parkworks-tycoon | K:parkworks-tycoon/src/world/AssetFactory.ts
+~tex=coloured in code with ambientCG surfaces (CC0)
+parkworks-carousel|Carousel, turns|::createCarousel|@park:createCarousel|R|ride|
+parkworks-sky-wheel|Sky wheel, turns|::createSkyWheel|@park:createSkyWheel|R|ride|
+parkworks-bumper-cars|Bumper cars|::createBumperCars|@park:createBumperCars|R|ride|sell a single car as its own item too
+parkworks-drop-tower|Drop tower|::createDropTower|@park:createDropTower|R|ride|
+parkworks-pirate-ship|Swinging pirate ship|::createPirateShip|@park:createPirateShip|R|ride|
+parkworks-mini-railway|Mini railway with engine and carriage|::createMiniRailway|@park:createMiniRailway|R|ride|engine alone is 5,284 triangles, shelf ready
+parkworks-meteor-coaster|Meteor coaster|::createMeteorCoaster|@park:createMeteorCoaster|W|ride|heaviest ride; needs slimming
+parkworks-food-stands|Food stands: burger, lemonade, ice cream, pizza|::createLemonadeStand|@park:createLemonadeStand|R|building| ; v=createBurgerKiosk,createLemonadeStand,createIceCreamCart,createPizzaKitchen
+parkworks-park-huts|Park huts: restroom, first aid, information, maintenance|::createInformationBooth|@park:createInformationBooth|R|building| ; v=createRestroom,createFirstAid,createInformationBooth,createMaintenanceHut
+parkworks-cash-machine|Cash machine|::createCashMachine|@park:createCashMachine|R|thing|
+parkworks-fountain|Tiered fountain|::createTieredFountain|@park:createTieredFountain|R|thing|
+parkworks-park-bench|Park bench, lamp and bin|::createBench|@park:createBench|R|thing| ; v=createBench,createParkLamp,createTrashBin
+parkworks-blossom-planter|Blossom planter and shade tree|::createBlossomPlanter|@park:createBlossomPlanter|R|plant| ; v=createBlossomPlanter,createShadeTree
+parkworks-park-gate|Park gate|::createParkGate|@park:createParkGate|R|building|
+parkworks-park-people|Park guests and janitor|::createJanitor|@park:createJanitor|W|person| ; v=createGuest,createJanitor,createPlayer
+
+@world Rustfall | /games/rustfall/ | rustfall | K:rustfall/src/game/
+~tex=textured from the game's own picture sheets
+rustfall-worker-robot|Worker and hostile robots|entities.ts::Robot|@rust:worker-robot|R|toy|
+rustfall-stalker-bot|Stalker robot|entities.ts::StalkerBot|@rust:StalkerBot|R|toy|
+rustfall-spore-boar|Spore boar|entities.ts::SporeBoar|@rust:SporeBoar|R|animal|
+rustfall-boss|Rustfall boss machine, 11 metres tall|entities.ts::Boss|@rust:Boss|R|toy|
+rustfall-buggy|Wasteland buggy|entities.ts::Buggy|@rust:Buggy|R|vehicle|drivable in the game
+rustfall-truck|Scrap truck|entities.ts::Truck|@rust:Truck|R|vehicle|
+rustfall-mech|Walking mech|entities.ts::Mech|@rust:Mech|R|vehicle|you can climb in and walk it
+rustfall-people|Survivors, trader, guard and shamblers|entities.ts::Shambler|@rust:Shambler|X|person|324 to 432 triangles, box people ; v=PLAYER,FARMER,SCRAPPER,GUARD,SHAMBLER
+rustfall-toy-guns|Rustfall rifle and shotgun|weapons.ts::makeRifleProp|@rust:rifle|W|toy|ask first if the mall wants toy guns ; v=makeRifleProp,makeShotgunProp
+rustfall-base-defence|Turret, spike trap and floodlight|build.ts::buildTurretPiece||W|thing|not counted ; v=buildTurretPiece,buildSpikeTrapPiece,buildFloodlightPiece
+rustfall-workbench|Scrap workbench, rain catcher and roof garden|site_base.ts::buildWorkbench||R|thing|not counted ; v=buildWorkbench,buildRainCatcher,buildRoofGarden
+rustfall-trading-post|Trading post|site_base.ts::buildTradingPost||R|building|not counted
+rustfall-water-tower|Water tower and watchtower|site_industrial.ts::buildWaterTower||R|building|not counted ; v=buildWaterTower,buildWatchtower
+rustfall-gas-station|Abandoned gas station|site_industrial.ts::buildGasStation||R|building|not counted
+rustfall-boxcar|Railway boxcar|site_industrial.ts::boxcar||R|vehicle|not counted
+rustfall-yard-crane|Yard crane|site_industrial.ts::buildCrane||R|vehicle|not counted
+rustfall-yard-clutter|Tyre stack, pallets, drums, tarped crates, billboard|site_industrial.ts::drumCluster||W|thing|not counted ; v=tireStack,palletPile,drumCluster,tarpedCrates,billboard
+rustfall-crash-site|Crashed aircraft and its engine|site_outer.ts::buildCrashSite||R|building|not counted ; v=buildCrashSite,makeEngine
+rustfall-junk|Crushed car, sandbag nest and loot cache|site_outer.ts::crushedCar||W|thing|not counted ; v=crushedCar,sandbagNest,makeCache
+rustfall-world|The Rustfall wasteland|site_outer.ts::buildOuter||R|world|
+
+@world Fable Survival | /games/fable-survival/ | sitegame:fable-survival | K:fable-survival/src/
+~tex=plain colours
+fable-gas-station|Survival buildings: gas station, barn, house, watchtower|world.js::_gasStation||W|building|not counted ; v=_gasStation,_barn,_house,_watchtower
+fable-campfire|Campfire and crate|world.js::_campfireProp||W|thing| ; v=_campfireProp,_crate
+fable-wreck|Wrecked car|vehicles.js::_wreck||W|vehicle|
+fable-world|The survival valley|world.js||W|world|
+
+@world Rift Clash | /lab/rift-clash/ | sitegame:rift-clash | K:rift-clash/client/src/render/models.ts
+~tex=plain colours
+rift-champions|Sixteen champion figures|::buildChampionModel|@rift:frostfletch|W|toy|712 to 1,422 triangles; as small game-piece toys they work now ; v=ironclad,emberlash,stonewarden,thornheart,nocturneblade,gravelord,arcanist,stormcaller,bloodrune,mirrorblade,frostfletch,gunslinger,voidcaller,chainwarden,dawnpriest,hexwarden
+rift-towers|Towers, nexus, minions and monsters|::buildStructureModel|@rift:structure:tower|X|toy|20 to 360 triangles ; v=buildStructureModel,buildMinionModel,buildMonsterModel,buildWardModel
+
+@world Robot Evolution Lab | /lab/robot-evolution-lab/ | sitegame:robot-evolution-lab | K:robot-evolution-lab/src/character/
+~tex=textured (Poly Haven surfaces)
+robot-mec-01|MEC-01 full-size robot|MEC01.ts::MEC01|@robot:MEC01|W|toy|1.8 metres, 25 working joints; 35,738 triangles, slim for the shelf
+
+@world Atlas Field Unit | not on the site | cc0repo:atlas-field-unit | K:atlas-field-unit/src/character/
+~tex=textured
+robot-atlas-field-unit|Atlas field robot|AtlasFieldUnit.ts::AtlasFieldUnit|@robot:Atlas|W|toy|the most detailed robot we have; must be slimmed
+
+@world MindGames | /lab/mindgames/ | cc0repo:MindGames | K:MindGames/src/world/assemblies/
+~tex=textured (Poly Haven surfaces)
+mindgames-fabricator|Industrial world printer|FabricatorAssembly.ts::FabricatorAssembly|@mind:fabricator|W|thing|slim for the shelf
+mindgames-micro-fabricator|Desk-size fabricator|MicroFabricator.ts::createMicroFabricator|@mind:micro|W|thing|slim for the shelf
+mindgames-assembler-robot|Assembler robot|AssemblerRobot.ts::createAssemblerRobot|@mind:robot|R|toy|
+mindgames-portal-terminal|Portal terminal|PortalTerminal.ts::PortalTerminal|@mind:portal|R|thing|
+mindgames-reality-key|Reality key and causality relay|RealityKey.ts||R|thing|not counted ; v=RealityKey.ts,CausalityRelay.ts
+
+@world Movie Theater | /video/3d/ | cc0repo:Movie-Theater-Three.js-Asset- | K:Movie-Theater-Three.js-Asset-/src/
+~tex=pictures painted in code
+theater-seat|Red theater seat|seat.js||R|thing|used in rows of hundreds in our cinema
+theater-screen|Movie screen that plays a video, with curtains|videoscreen.js||R|thing|
+theater-world|The movie theater with lobby|theater.js||R|world|
+
+@world Origin Works | not on the site | readme:origin-works | K:origin-works/src/geom/
+~tex=plain colours
+origin-robot-arm|Six-joint robot arm|arm.js::buildArm|@origin:buildArm|R|thing|sizes come from measured data
+origin-flatbed|Flatbed truck|vehicles.js::buildTruck|@origin:buildTruck|W|vehicle|
+origin-crosscut-saw|Crosscut saw line|saw.js::buildSaw|@origin:buildSaw|R|thing|
+origin-forklift-pallet|Forklift and pallet|vehicles.js::buildForklift|@origin:buildForklift|W|vehicle|mall already has a forklift ; v=buildForklift,buildPallet
+
+@world Space You Land | /lab/syl/ | mitrepo:SYL-Full-Game | K:SYL-Full-Game/src/render/
+~tex=plain colours
+syl-astronaut|Astronaut|props.js::makeAstronaut|@syl:makeAstronaut|R|person|
+syl-outpost-buildings|Outpost buildings: gabled hall, round hut, tower, tank, mast|props.js::makeStorageTank|@syl:makeStorageTank|W|building|42 to 314 triangles ; v=makeGabledBuilding,makeQuonsetHut,makeBlockTower,makeStorageTank,makeLatticeMast
+syl-outpost-gear|Outpost gear: dish, landing pad, container, solar panels, canopy, banner|props.js::makeDish|@syl:makeDish|W|thing| ; v=makeDish,makeLandingPad,makeContainer,makeSolarArray,makeCanopy,makeBanner
+syl-alien-nature|Alien nature: crystals, ice spire, steam vent, rocks, trees|props.js::makeCrystalCluster|@syl:makeCrystalCluster|W|plant|crystals work as they are ; v=makeCrystalCluster,makeIceSpire,makeVent,makeRock,makeTree,makePine
+~file=K:SYL-Full-Game/src/world/
+syl-civil-transport|Civil transport ship|civilTransport.js||W|vehicle|not counted
+
+@world Air Vehicles | not on the site | readme:Air-Vehicles- | K:Air-Vehicles-/src/
+~tex=pictures painted in code
+air-vertical-jet|Vertical take-off jet with swivel nozzle|jet.ts::JetRig|@jet|W|vehicle|the working nozzle is worth its own shelf spot
+
+@world Pirate World | not on the site | pirate | K:Pirate-World-Sea-Of-Fortune-/src/game/
+~tex=plain colours
+pirate-ship|Pirate ship|ship.ts::Ship|@pirate:ship|W|vehicle|simple sails and hull
+pirate-island-things|Palm tree, dock and loot crate|world.ts||W|thing|not counted
+
+@world World Building Lab | not on the site | cc0repo:worldbuilding-lab | K:worldbuilding-lab/assets/spaceship/
+~tex=plain colours
+worldlab-walk-in-ship|Walk-in spaceship with doors and lift|ship.js::makePrimaryHull||R|vehicle|not counted; cockpit, cargo, galley, cabins and a gun room
+
+@world Neighborhood builds | not on the site | nblicense | K:SYL-Neighborhood/
+~tex=plain colours
+neighborhood-houses|Nine house styles: ranch, cape, colonial, victorian, modern, bungalow, townhouse, cottage, split|src::buildHouse||W|building|not counted
+
+@world Free Online Neighborhood | not on the site | freenb | K:The-Free-Online-Neighborhood-/
+~tex=one shared picture sheet
+freenb-house-plans|Nine measured house plans|app/page.tsx||W|building|not counted
+~lic=obi
+freenb-obi-seed-home|Open Building Institute Seed Home|app/page.tsx||W|building|a real open house plan; credit and share-alike needed
+
+@world Circuit Sim | not on the site | readme:Circuit-Sim-3D-Mobile-Lab-v2 | K:Circuit-Sim-3D-Mobile-Lab-v2/js/
+~tex=plain colours, some pictures painted in code
+circuit-parts|Electronics parts: LED, resistor, button, knob, motor, buzzer, screen, battery|components.js||R|thing|14 working parts; the start of a hobby shelf
+circuit-board|Microcontroller board and breadboard|board.js||W|thing|remove the real board name before selling
+
+@world The Necklace Show | /games/the-necklace-show/ | readme:the-necklace-show | K:the-necklace-show/
+~tex=textured (CC0 surfaces with source list)
+necklace-sailboat|Sailboat|app.js::sailboat||R|vehicle|not counted
+necklace-black-yacht|Black yacht and Naia's vessel|app.js::blackYacht||R|vehicle|not counted ; v=blackYacht,naiaVessel
+necklace-lockbox|Lockbox with the silver chain necklace|app.js::lockboxNecklace||R|thing|the heart of the story
+necklace-mahogany-tree|Grandma's old mahogany tree|app.js::mahoganyTree||R|plant|
+necklace-skeleton|Cave skeleton|app.js::skeleton||W|toy|
+necklace-port|Port building and dock|app.js::portBuilding||W|building| ; v=portBuilding,dockAssembly
+necklace-world|The fifteen story scenes|app.js::buildS1||R|world|
+
+@world Wasteland Commons | /games/wasteland-commons/ | cc0repo:wasteland-commons | K:wasteland-commons/
+~tex=plain colours
+commons-buildings|Settlement buildings: radio tower, gate, cistern, garden, mech bay|src::createStructure||W|building|not counted
+commons-robot|Commons robot|src::createRobot||W|toy|not counted
+
+@world Vibe Coding Training Grounds | not on the site | vibe | K:vibecoding-training-grounds-/src/world/entityVisuals.ts
+~tex=pictures painted in code
+training-robot|Training robot RVT-01 and rover|::robotVisual||W|toy|not counted
+training-gadgets|Training gadgets: lamp, door, switch, pressure plate, sensor, target|::lampVisual||W|thing|not counted
+
+@world President Sim | /games/president-sim/ | presim | K:President-Sim/
+~tex=plain colours
+president-office|The office: desk, chairs, flags|src::createOffice||W|world|not counted; no real person is modelled
+
+@world Frontier Empires | not on the site | none:Frontier-Empires | K:Frontier-Empires/
+~tex=plain colours
+frontier-observatory|Observatory deck and model cores|src||W|thing|not counted
+
+@world World Printer Lab | not on the site | mitrepo:World-Printer-Lab-For-3D-Worlds | K:World-Printer-Lab-For-3D-Worlds/
+~tex=plain colours
+worldprinter-machines|Compact, workshop and industrial printers|src/main.js||W|thing|not counted; close cousin of the 3D Printer page
+
+@world Small CC0 scenes | not on the site | cc0repo:cinematic-inspection-lab | K:cinematic-inspection-lab/
+~tex=pictures painted in code
+inspection-lantern|Inspection lantern|src||W|thing|not counted
+~lic=cc0repo:aetherforge-threejs-mod-studio
+~file=K:aetherforge-threejs-mod-studio/
+aetherforge-courtyard-world|Rainy ruin courtyard|src||W|world|not counted
+~lic=cc0repo:showcase-world
+~file=K:showcase-world/
+showcase-city-world|Showcase city blocks|src||W|world|not counted
+
+@world Space You Land (Unreal) | not on the site | none:SpaceYouLand | K:SpaceYouLand/Content/Curtis/Meshes/
+~tex=Unreal materials
+syl-unreal-base|Unreal base pieces: gunship, crane, watchtower, gate, floodlight, crates, fuel drum|SM_Fortis_Watchtower.uasset||W|building|needs Unreal to export; the mall already sells a small gunship model
+~lic=none:SYL-Testing-pvp
+~file=K:SYL-Testing-pvp/
+syl-pvp-arena-world|Practice arena with paint marker|src||W|world|not counted
+
+@world The Shifting | not on the site | none:THE-SHIFTING | K:THE-SHIFTING/
+~tex=pictures painted in code
+shifting-maze-world|The shifting maze|src||W|world|not counted
+
+@world Race team scans | not on the site | polyhaven | P:race-team/game/assets/
+~tex=scanned pictures
+raceteam-road-barrier|Concrete road barrier|concrete_road_barrier_1k.gltf||R|thing|scanned
+raceteam-old-tyre|Old tyre|old_tyre_1k.gltf||R|thing|scanned
+raceteam-small-tree|Small tree and grass|tree_small_02_1k.gltf||W|plant|scanned; heavy ; v=tree_small_02,grass_medium_01
+
+~lic=makehuman
+~file=P:race-team/game/assets/src/makehuman/pack/
+raceteam-wardrobe|Clothes and hats: fedoras, suits, work clothes, casual outfits, shoes (17)|clothes/fedora01/fedora.obj||W|thing|a ready-made start for a clothes shop; each needs its own stand or hanger ; v=fedora01,fedora_cocked,female_casualsuit01,female_casualsuit02,female_elegantsuit01,female_sportsuit01,male_casualsuit01,male_casualsuit02,male_casualsuit03,male_casualsuit04,male_casualsuit05,male_casualsuit06,male_elegantsuit01,male_worksuit01,shoes01,shoes02,shoes03
+raceteam-hair|Hair styles (10)|hair/bob01/bob01.obj||W|thing|for a barber or wig stand ; v=afro01,bob01,bob02,braid01,long01,ponytail01,short01,short02,short03,short04
+
+@world Render studio film | /render/ | site | P:hb-render/out/
+~tex=clear plastic and sand, coloured in code
+render-bottle-in-sand|Water bottle lying in desert sand|bottle-sand.obj||W|thing|our renderer's first test shot; the file is huge because the sand is real grains, keep the bottle only
+
+@world Touch episode | /tv/ | touch | P:astra-touch-episode/work/scene/
+~tex=textured (Poly Haven wood)
+touch-oak-pail|Coopered oak pail|pail.blend||W|thing|open in Blender to count; the mall's kingdom bucket is a cousin
+touch-scenes-world|Seven small film scenes: barn, field, park, yard, rivers, watch, earth|barn.blend||W|world|made for film, not for walking

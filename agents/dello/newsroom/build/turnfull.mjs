@@ -1,0 +1,7 @@
+// the whole-show page: turn the phone while it plays, and use full screen upright: node turnfull.mjs <webkit|chromium> <base>
+import{createRequire}from'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core'),[,,eng,base]=process.argv;
+const b=await PW[eng].launch(eng==='chromium'?{args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--headless=new']}:{}),c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true}),p=await c.newPage();p.on('pageerror',e=>console.log('!!',e.message.slice(0,200)));
+await p.goto(base+'/lab/newsroom-test/full/');await p.waitForFunction(()=>{const v=document.getElementById('rv');return v&&v.look&&v.look().pic>=0;},null,{timeout:40000});
+const lit=async n=>{const f=`build/shots/full_${eng}_${n}.png`;await p.screenshot({path:f});const v=await p.evaluate(()=>{const v=document.getElementById('rv');return JSON.stringify({look:v.look(),t:+v.currentTime.toFixed(1),wide:document.documentElement.scrollWidth-innerWidth});});console.log(eng,n,v);};
+await p.waitForTimeout(800);await lit('up');await p.setViewportSize({width:844,height:390});await p.waitForTimeout(4000);await lit('side');await p.setViewportSize({width:390,height:844});await p.waitForTimeout(4000);await lit('up2');
+const fs=p.getByText('Full screen',{exact:false}).first();await fs.tap();await p.waitForTimeout(4000);await lit('max');await b.close();

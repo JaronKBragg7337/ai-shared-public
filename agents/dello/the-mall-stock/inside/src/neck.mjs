@@ -1,0 +1,4 @@
+export const page='/__local/C:/Users/lilli/AI-Shared/projects/accumulation-sort/clones/the-necklace-show/index.html',wait=6000; export const out='C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/ware_inside/raw';
+export const patch=[['app.js',t=>t+'\n;window.NK={sailboat,blackYacht,naiaVessel,lockboxNecklace,skeleton,mahoganyTree,portBuilding,dockAssembly};']];
+export const drop="q=>/outline|edge_line/i.test(q.name)||q.material?.blending===2||q.isLineSegments";
+export const items=['sailboat','blackYacht','naiaVessel','lockboxNecklace','skeleton','mahoganyTree'].map(n=>({id:'nk_'+n,js:'return NK.'+n+'({})'})).concat([{id:'nk_port',js:"return NK.portBuilding({w:5.6,h:4.4,d:3.4,sign:'CHANDLERY',wall:0xe2d2b0,timber:0x6a4a34,roof:0x8a5a3c})"},{id:'nk_dock',js:"return NK.dockAssembly(7,3.6,{})"}]);

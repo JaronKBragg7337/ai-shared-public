@@ -1,0 +1,16 @@
+[chromium ride] ok   page ready 2405 ms
+[chromium ride] ok   title gone 
+[chromium ride] ok   frames move 
+[chromium ride] frames a second 41
+[chromium ride] ok   tap opens a card The trunk of #8803
+[chromium ride] ok   card closes 
+[chromium ride] ok   credits 
+[chromium ride] ok   sound label 
+[chromium ride] ok   an old number replays #7000 | Replay | Still standing | Day 1 of about 104 | Back to live | 4× | Walk
+[chromium ride] ok   Live comes back 
+[chromium ride] ok   fast forward 
+[chromium ride] ok   address changes on the road /road/harvest/ -> /road/sawmill/
+[chromium ride] ok   Back button /road/harvest/ #7342
+[chromium ride] ok   every button is thumb size 
+[chromium ride] ok   no sideways scroll 
+[chromium ride] problems 0 29 s

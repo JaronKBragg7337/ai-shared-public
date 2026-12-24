@@ -1,0 +1,6 @@
+{"homes":{"url":"/homes/","wait":25000,"do":[["shot","2"],["drag",70,650,0,-60,2500],["wait",600],["shot","3"],["drag",290,420,-90,0,900],["wait",800],["shot","4"]]},
+"rocket":{"url":"/games/rocket/","wait":14000,"do":[["shot","2"],["tap","#pTank"],["wait",1200],["shot","3"],["tap","#btnLaunch"],["wait",6000],["shot","4"],["wait",9000],["shot","5"]]},
+"mindgames":{"url":"/lab/mindgames/","wait":12000,"frame":true,"do":[["shot","2"]]},
+"orbit":{"url":"/lab/orbit-salvage/","wait":12000,"frame":true,"do":[["shot","2"]]},
+"defender":{"url":"/lab/the-defender-3d/","wait":9000,"frame":true,"do":[["tap","text=ENTER THE COURTROOM"],["wait",9000],["shot","2"],["touch",195,560],["wait",2500],["shot","3"]]},
+"fw1913":{"url":"/lab/fort-wayne-1913/","wait":9000,"do":[["shot","2"],["tap","#toWater"],["wait",2500],["shot","3"],["tap","#toRelief"],["wait",2000],["eval","scrollTo(0,900)"],["wait",1200],["shot","4"]]}}

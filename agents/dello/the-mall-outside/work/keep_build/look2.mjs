@@ -1,0 +1,9 @@
+// node look2.mjs <name> x y z heading pitch [dist] ... one picture per set of six, chromium, phone size
+import {createRequire} from 'module';import fs from 'fs';const require=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json');const{chromium}=require('playwright-core');const A=process.env.MALL||'http://127.0.0.1:8788',L=JSON.parse(fs.readFileSync(process.argv[2]));
+const b=await chromium.launch({args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:2});p.on('pageerror',e=>console.log('PAGE',e.message));p.on('console',m=>m.type()==='error'&&console.log('ERR',m.text().slice(0,900)));
+if(process.env.ALONE)await p.addInitScript(()=>{try{localStorage.setItem('mall.friend','0');}catch{}});if(process.env.AT)await p.addInitScript(at=>{const D=Date.now.bind(Date),o=new Date(at).getTime()-D();Date.now=()=>D()+o;},process.env.AT);
+if(process.env.JS)await p.route('**/mall/js/*.js*',r=>r.fulfill({path:process.env.JS+'/'+new URL(r.request().url()).pathname.split('/').pop(),contentType:'text/javascript'}));
+if(process.env.CORE)await p.route('**/assets/core/*',r=>r.fulfill({path:process.env.CORE+'/'+new URL(r.request().url()).pathname.split('/').pop()}));
+await p.goto(A+'/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.body.classList.contains('ready')&&window.__mall.all_,{timeout:90000});await p.click('[data-door]');await p.addStyleTag({content:'header,footer,#hint,#place,#act,#tag{display:none!important}'});await p.waitForTimeout(2500);
+for(const[n,...s]of L){await p.evaluate(s=>{const M=__mall;M.NOPERF=1;if(s.length===6){M.put(s[0],s[1],s[2]>4?5.5:0,Math.atan2(s[4]-s[1],s[3]-s[0]));M.shot=s;}else M.shot=null;},s);await p.waitForTimeout(1900);await p.screenshot({path:'build/shots_tmp/k_'+n+'.png'});}
+await b.close();

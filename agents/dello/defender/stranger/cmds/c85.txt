@@ -1,0 +1,4 @@
+w 2500
+t go on where i left
+w 1800
+play 45 210- 2

@@ -1,0 +1,447 @@
+{
+"slots": {
+"road/hero": [
+"white-oak-chair"
+],
+"home/sofa": [
+"long-sofa"
+],
+"home/lounge": [
+"mid-century-lounge-chair"
+],
+"home/lounge2": [
+"mid-century-lounge-chair"
+],
+"home/bed": [
+"gothic-bed"
+],
+"home/nightstand": [
+"painted-nightstand"
+],
+"home/roundtable": [
+"round-wooden-table"
+],
+"home/dchair": [
+"cafe-dining-chair"
+],
+"home/dchair2": [
+"cafe-dining-chair"
+],
+"cars/turn": [
+"summit-sports-coupe"
+],
+"cars/floor": [
+"summit-pickup-red",
+"summit-pickup-charcoal",
+"summit-farm-tractor",
+"summit-farm-pickup"
+],
+"cars/lot": [
+"summit-log-truck",
+"summit-semi-tractor",
+"summit-grain-truck",
+"summit-skidder",
+"summit-wheel-loader",
+"summit-box-trailer"
+],
+"bikes/ride": [
+"city-bike",
+"road-bike",
+"kid-bmx"
+],
+"bikes/hangbike": [
+"kid-bmx"
+],
+"scooters/ride": [
+"scooter-ember",
+"scooter-night"
+],
+"skate/deckwall": [
+"skateboard-heartbeat",
+"skateboard-tree",
+"skateboard-doorway",
+"cruiser-pentagon",
+"skateboard-heartbeat",
+"skateboard-tree",
+"skateboard-doorway",
+"cruiser-pentagon",
+"skateboard-heartbeat",
+"skateboard-tree",
+"skateboard-heartbeat",
+"skateboard-tree",
+"skateboard-doorway",
+"cruiser-pentagon",
+"skateboard-heartbeat",
+"skateboard-tree",
+"skateboard-doorway",
+"cruiser-pentagon",
+"skateboard-heartbeat",
+"skateboard-tree"
+],
+"skate/ride1": [
+"skateboard-heartbeat"
+],
+"kingdom/throne": [
+"kingdom-chair"
+],
+"kingdom/banner": [
+"kingdom-banner"
+],
+"kingdom/banner2": [
+"kingdom-banner"
+],
+"triangle/gunhero": [
+"triangle-cream"
+],
+"triangle/gun": [
+"triangle-midnight",
+"triangle-cream",
+"triangle-midnight",
+"triangle-cream"
+],
+"friend/friendhero": [
+"friend-shift"
+],
+"friend/friend": [
+"friend-egg",
+"friend-egg",
+"friend-egg",
+"friend-egg",
+"friend-egg",
+"friend-egg"
+],
+"holiday/tree": [
+"winter-evergreen"
+],
+"garden/bigplant": [
+"fiddle-leaf-tree",
+"olive-tree",
+"monstera",
+"fiddle-leaf-tree",
+"olive-tree"
+],
+"toys/toyhero": [
+"toy-family-house"
+],
+"hall/tree": [
+"olive-tree",
+"fiddle-leaf-tree"
+],
+"hall/under1": [
+"monstera"
+],
+"hall/under4": [
+"monstera"
+],
+"track/garagecar": [
+"summit-sports-coupe"
+],
+"space/hero": [
+"space-earth-globe"
+],
+"skate/ride": [
+"cruiser-pentagon",
+"skateboard-tree",
+"skateboard-doorway"
+],
+"hall/planter-up0": [
+"fern",
+"snake-plant",
+"fern"
+],
+"hall/planter-up1": [
+"fern",
+"snake-plant",
+"fern"
+],
+"hall/planter-up2": [
+"fern",
+"snake-plant",
+"fern"
+],
+"hall/planter-up3": [
+"fern",
+"snake-plant",
+"fern"
+],
+"hall/planter-up4": [
+"fern",
+"snake-plant",
+"fern"
+],
+"road/pallet": [
+"road-pallet"
+],
+"road/carton": [
+"road-carton"
+],
+"road/handcart": [
+"road-hand-cart"
+],
+"home/chalk": [
+"standing-chalkboard"
+],
+"home/pendant": [
+"hanging-factory-lamp"
+],
+"kingdom/crown": [
+"kingdom-crown"
+],
+"kingdom/yoke": [
+"kingdom-ox-yoke"
+],
+"kingdom/bucket": [
+"kingdom-bucket"
+],
+"kingdom/cottage": [
+"kingdom-cottage"
+],
+"kingdom/supper": [
+"kingdom-supper-table"
+],
+"kingdom/chest": [
+"kingdom-treasury-chest"
+],
+"kingdom/horse": [
+"kingdom-cart-horse"
+],
+"kingdom/plough": [
+"kingdom-plough"
+],
+"kingdom/candle": [
+"kingdom-candlestand",
+"kingdom-candlestand"
+],
+"track/tyres": [
+"track-tyre-stack"
+],
+"track/pitcart": [
+"track-pit-cart"
+],
+"track/jack": [
+"track-jack"
+],
+"track/cone": [
+"track-cone",
+"track-cone"
+],
+"space/model": [
+"space-gunship-model",
+"space-habitat-model"
+],
+"space/crate": [
+"space-cargo-crate"
+],
+"holiday/hay": [
+"holiday-hay-bale",
+"holiday-hay-bale"
+],
+"holiday/turkey": [
+"holiday-turkey"
+],
+"holiday/dog": [
+"holiday-farm-dog"
+],
+"garden/planterbox": [
+"planter-box"
+],
+"cars/cart": [
+"kingdom-farm-cart"
+],
+"cars/carthorse": [
+"kingdom-cart-horse"
+],
+"cars/wagon": [
+"summit-hay-wagon"
+],
+"cars/forklift": [
+"forklift"
+],
+"hall/hockey": [
+"air-hockey-table"
+],
+"hall/pool": [
+"pool-table"
+],
+"food/eat0": [
+"coney-dog",
+"cheeseburger",
+"fries",
+"lemonade"
+],
+"food/eat1": [
+"pizza-slice",
+"soft-pretzel",
+"popcorn",
+"taco"
+],
+"food/eat2": [
+"ramen-bowl",
+"sushi-set",
+"taco",
+"apple"
+],
+"food/eat3": [
+"sprinkle-donut",
+"soft-serve-cone",
+"cherry-pie",
+"milkshake"
+],
+"food/eat4": [
+"latte",
+"cinnamon-roll",
+"apple",
+"sprinkle-donut"
+],
+"food/tray": [
+"food-tray",
+"ramen-bowl",
+"food-tray",
+"fries",
+"food-tray",
+"latte",
+"food-tray",
+"pizza-slice",
+"food-tray",
+"popcorn",
+"food-tray",
+"coney-dog"
+],
+"arcade/cab": [
+"arcade-midnight",
+"arcade-sunrise"
+],
+"arcade/arcgame": [
+"claw-machine"
+],
+"arcade/counter": [
+"popcorn"
+],
+"hall/cafe": [
+"latte",
+"little-potted-plant",
+"cherry-pie",
+"latte",
+"little-potted-plant",
+"cinnamon-roll"
+],
+"cars/counter": [
+"toy-sports-hatch"
+],
+"friend/counter": [
+"friend-egg"
+],
+"makers/makerhero": [
+"maker-poly-haven"
+],
+"makers/maker": [
+"maker-kenney",
+"maker-nasa",
+"maker-solar-system-scope",
+"maker-makehuman",
+"maker-blender",
+"maker-three"
+],
+"makers/makersmall": [
+"maker-lroc",
+"maker-barlow",
+"maker-usgs"
+],
+"makers/makerwall": [
+"maker-marble",
+"maker-bark",
+"maker-brown-leather",
+"maker-concrete-block"
+],
+"hall/street": [
+"summit-pickup-charcoal",
+"summit-farm-pickup",
+"summit-sports-coupe"
+],
+"hall/doorwreath": [
+"winter-wreath"
+]
+},
+"repeat": {
+"scooters/ride": true,
+"skate/deckwall": true,
+"hall/tree": true,
+"hall/under1": true,
+"hall/under4": true,
+"arcade/cab": true,
+"hall/doorwreath": true
+},
+"sit": {
+"white-oak-chair": [
+0.46
+],
+"long-sofa": [
+0.42
+],
+"mid-century-lounge-chair": [
+0.38
+],
+"cafe-dining-chair": [
+0.46
+],
+"kingdom-chair": [
+0.46
+]
+},
+"order": {},
+"scale": {
+"kingdom-cottage": 0.085,
+"space-habitat-model": 0.85,
+"space/hero": 3.6,
+"makers/makerwall": 4.4,
+"maker-kenney": 5.5,
+"maker-nasa": 1.6,
+"maker-solar-system-scope": 1.6,
+"maker-makehuman": 2.0,
+"maker-blender": 0.9,
+"maker-three": 7,
+"maker-lroc": 1.4,
+"maker-usgs": 1.4,
+"maker-barlow": 0.55,
+"makers/makerhero": 1.3,
+"skate/deckwall": 1.15,
+"toys/toyhero": 9,
+"throw-pillows": 0.74
+},
+"drop": [
+"holiday-log",
+"holiday-turkey-net"
+],
+"turn": {
+"hall/hockey": 90,
+"hall/pool": 90,
+"arcade/arcgame": 180,
+"kingdom/throne": 180
+},
+"extra": {
+"track": [
+"skate-helmet",
+"track-wheel-gun"
+],
+"bikes": [
+"skate-helmet"
+],
+"scooters": [
+"skate-helmet"
+],
+"friend": []
+},
+"pose": {
+"skate/deckwall": "hang",
+"surfaces/swatch": "lean",
+"surfaces/counter": "lean",
+"makers/makerwall": "face"
+},
+"face": {
+"kingdom-chair": 180
+},
+"unshelved": [
+"pool-cue",
+"pool-balls"
+]
+}

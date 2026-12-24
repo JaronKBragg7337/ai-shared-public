@@ -1,0 +1,4 @@
+ok   no flash of the old place while crossing, speed 0.28 biggest change 8.8 at step 170
+ok   no flash of the old place while crossing, speed 0.5 biggest change 12.7 at step 97
+ok   no flash of the old place while crossing, speed 0.9 biggest change 14.1 at step 114
+seam all good 0 errors

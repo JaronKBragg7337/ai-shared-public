@@ -1,0 +1,686 @@
+{
+"gothic-bed": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"desk-lamp": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"painted-nightstand": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"throw-pillows": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"mid-century-lounge-chair": [
+[
+"hb-render (our own renderer)",
+"/render/"
+],
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"long-sofa": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"round-wooden-table": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"cafe-dining-chair": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"old-cash-register": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"wall-clock": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"standing-chalkboard": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"hanging-factory-lamp": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"enamel-pot": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"wooden-cutting-board": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"toy-sedan": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-sports-hatch": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-suv": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-taxi": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-race-car": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-fire-truck": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-tractor": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-delivery-van": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-little-house": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-family-house": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-corner-shop": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-tall-tower": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-tall-tree": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-small-tree": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-armchair": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-radio": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-old-television": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"toy-wooden-chair": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"little-potted-plant": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-marble": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+],
+[
+"Prism Court",
+"/games/prism-court/"
+]
+],
+"sample-herringbone-floor": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-white-oak": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-long-white-tile": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-granite-tile": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-red-brick": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-floor-tile": [
+[
+"Corner Cafe",
+"/games/corner-cafe/"
+]
+],
+"sample-worn-wood-floor": [
+[
+"hb-render (our own renderer)",
+"/render/"
+]
+],
+"sample-stone-floor": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"sample-castle-blocks": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"sample-concrete-block": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"sample-bark": [
+[
+"The Road",
+"/road/"
+]
+],
+"sample-rusty-metal": [
+[
+"The Road",
+"/road/"
+]
+],
+"sample-corrugated-iron": [
+[
+"The Road",
+"/road/"
+],
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"sample-brown-leather": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"sample-thatch": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"person-feller": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"person-operator": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"person-trucker": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"person-sawyer": [
+[
+"The Road",
+"/road/sawmill/"
+]
+],
+"person-grader": [
+[
+"The Road",
+"/road/drying/"
+]
+],
+"person-joiner": [
+[
+"The Road",
+"/road/workshop/"
+]
+],
+"person-maker": [
+[
+"The Road",
+"/road/workshop/"
+]
+],
+"person-seller": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"person-clerk": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"person-shopper": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"person-guest": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"person-elder": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"person-buyer": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"white-oak-chair": [
+[
+"The Road",
+"/road/workshop/"
+]
+],
+"road-carton": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"road-pallet": [
+[
+"The Road",
+"/road/drying/"
+]
+],
+"road-hand-cart": [
+[
+"The Road",
+"/road/store/"
+]
+],
+"road-chainsaw": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"road-hard-hat": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"road-log-round": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"summit-semi-tractor": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"summit-log-truck": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"summit-skidder": [
+[
+"The Road",
+"/road/harvest/"
+]
+],
+"summit-wheel-loader": [
+[
+"The Road",
+"/road/sawmill/"
+]
+],
+"forklift": [
+[
+"The Road",
+"/road/sawmill/"
+]
+],
+"summit-pickup-charcoal": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"summit-pickup-red": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"summit-box-trailer": [
+[
+"The Road",
+"/road/highway/"
+]
+],
+"summit-sports-coupe": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"summit-farm-pickup": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"summit-farm-tractor": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"summit-hay-wagon": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"summit-grain-truck": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"kingdom-banner": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-chair": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-candlestand": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-supper-table": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-treasury-chest": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-crown": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-plough": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-farm-cart": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-ox-yoke": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-bucket": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-cottage": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"kingdom-cart-horse": [
+[
+"Kingdom",
+"/lab/kingdom/"
+]
+],
+"track-fuel-can": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-wheel-gun": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-tyre-stack": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-wheel": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-jack": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-pit-cart": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"track-cone": [
+[
+"Last Light",
+"/games/last-light/"
+]
+],
+"holiday-turkey": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"holiday-farm-dog": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"holiday-pumpkin": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"holiday-hay-bale": [
+[
+"Turkey Trouble",
+"/games/turkey-trouble/"
+]
+],
+"space-earth-globe": [
+[
+"The Cosmos",
+"/games/the-cosmos/"
+]
+],
+"space-moon-globe": [
+[
+"The Cosmos",
+"/games/the-cosmos/"
+]
+],
+"space-jupiter-globe": [
+[
+"The Cosmos",
+"/games/the-cosmos/"
+]
+],
+"space-callisto-globe": [
+[
+"The Cosmos",
+"/games/the-cosmos/"
+]
+],
+"space-gunship-model": [
+[
+"Space You Land",
+"/lab/syl/"
+]
+],
+"space-habitat-model": [
+[
+"Space You Land",
+"/lab/syl/"
+]
+],
+"space-cargo-crate": [
+[
+"Space You Land",
+"/lab/syl/"
+]
+]
+}

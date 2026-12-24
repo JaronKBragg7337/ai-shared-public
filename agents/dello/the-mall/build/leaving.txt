@@ -1,0 +1,12 @@
+mall/get/holiday-log.usdz
+mall/get/holiday-turkey-net.usdz
+mall/get/kingdom-chair.usdz
+mall/get/kingdom-crown.usdz
+mall/get/kingdom-supper-table.usdz
+mall/get/news-alien-joe.glb
+mall/get/news-morning-team.glb
+mall/get/space-cargo-crate.usdz
+mall/get/space-earth-globe.usdz
+mall/get/space-gunship-model.usdz
+mall/get/space-habitat-model.usdz
+mall/get/tv-vex-robot.glb

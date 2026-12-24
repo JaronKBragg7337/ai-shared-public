@@ -1,0 +1,6 @@
+{"homes":{"url":"/homes/","wait":25000,"do":[["shot","2"],["drag",70,650,0,-60,2500],["wait",600],["shot","3"],["drag",290,420,-90,0,900],["wait",800],["shot","4"]]},
+"rocket":{"url":"/games/rocket/","wait":22000,"do":[["shot","2"],["tap","#pTank"],["wait",1200],["shot","3"],["tap","#btnLaunch"],["wait",6000],["shot","4"],["wait",9000],["shot","5"]]},
+"fable":{"url":"/games/fable-survival/","wait":6000,"do":[["tap","#start-btn"],["wait",9000],["shot","2"],["drag",70,690,0,-55,3500],["wait",400],["shot","3"],["drag",300,400,-110,10,900],["wait",600],["shot","4"]]},
+"wasteland":{"url":"/games/wasteland-commons/","wait":12000,"frame":true,"do":[["tap","#inspection-toggle"],["wait",1500],["shot","2"],["drag",80,740,0,-50,3500],["wait",400],["shot","3"],["drag",300,600,-90,0,900],["wait",500],["shot","4"]]},
+"deephaven":{"url":"/games/deephaven/","wait":6000,"do":[["tap","text=Build room"],["wait",1500],["shot","2"],["touch",195,420],["wait",1200],["shot","3"],["tap","text=Explore"],["wait",1500],["shot","4"]]},
+"rift":{"url":"/lab/rift-clash/","wait":6000,"frame":true,"do":[["tap","text=PLAY VS BOTS"],["wait",5000],["shot","2"],["touch",120,400],["wait",3000],["shot","3"],["wait",12000],["shot","4"]]}}

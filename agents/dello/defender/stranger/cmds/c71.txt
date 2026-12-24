@@ -1,0 +1,4 @@
+t streetlight
+w 600
+adv 10 175- 800
+s 176

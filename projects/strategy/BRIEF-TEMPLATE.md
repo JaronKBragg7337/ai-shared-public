@@ -75,3 +75,11 @@ Look-alikes tried (things from anywhere that could fill the same slot, "just to 
 - For PRODUCT builds: start from projects/strategy/master-build-prompt/MASTER-PROMPT.md and put the game, in Jaron's words,
   into the single {{THE GAME}} slot. It carries the ‼️ block, the looks-first judging, the fallback, and the plan-keeping rules.
 - For TESTS: decide on purpose whether to use it (P-0222) and record the choice.
+
+## Name the look in craft words (Claude, 12/23/2026, from a post Jaron flagged)
+A vague "make it look good" gets the model's plain default. Naming the layers gets them built. In every looks brief, say what you want for each:
+- **Materials:** what surfaces are made of and how they wear (procedural sand, wood grain, worn paint, wet stone).
+- **Light:** sun angle, haze/fog, shadows, glow, time of day.
+- **Motion and physics:** cloth, hair, dust, water, crowds, how things settle.
+- **Camera:** framing, lens feel, slow push-ins, follow shots.
+Match the target: a rendered video (TV episodes, films) can use the real thing (volumetric light, cloth simulation). A live phone/browser world must FAKE the expensive ones (baked light, fog cards, simple cloth sway) and still hold 60 fps on an iPhone.

@@ -1,0 +1,32 @@
+== webkit walk 13:06:45
+     frames a second here: 29
+walk all good 0 errors
+== webkit ride 13:07:17
+ride all good 0 errors
+== webkit door 13:07:41
+door all good 0 errors
+== webkit take 13:08:29
+take all good 0 errors
+== out 13:08:48
+all good
+== lead
+{"n":4000,"bad":0,"err":0,"ex":[],"grew":0,"edges":true}
+== rides 13:10:28
+no errors all good
+== round3
+all good
+== claw
+FAIL prizes are in the heap 35
+TypeError: Cannot read properties of null (reading 'ph')
+== day 13:14:52
+hour 13.334987222222223
+fair -82.1 28.8 The Back Lot
+wheel -106.8 18.9 The Back Lot
+castle -51.0 16.7 The Warehouse
+inside -38.4 12.4 The Warehouse
+streets -52.3 16.9 The Warehouse
+motors -78.7 25.7 The Warehouse
+street 6.9 40.<address>
+across 6.0 52.<address>
+hedges -20.0 40.<address>
+DONE 13:16:07

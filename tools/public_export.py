@@ -8,6 +8,7 @@ Then scans the result and prints anything suspicious. Jaron's own name and story
    python tools/public_export.py --push   -> build + commit + push (after the report is clean)"""
 import functools, os, re, shutil, subprocess, sys
 
+BIG = 4_000_000   # bytes; bigger text files are data dumps, kept private (12/23)
 SRC = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 DST = r"C:\Users\lilli\Projects\ai-shared-public"
 
@@ -23,6 +24,10 @@ LEAVE_OUT = (
     # Jaron 12/5/2026 8:35 PM: names-only key list and the bot vault notes stay private too; a live inventory is a map
     # for automated reconnaissance (FBI PSA I-120526). How the systems work stays public.
     "state/KEYS.md", "docs/GROK-BOT-VAULT.md",
+    # 12/23/2026: the cloud routines snapshot (tools/where.py) holds every routine's full prompt; same reasoning as KEYS.md
+    "state/cloud-routines.json",
+    # 12/23/2026: the everything map is a full inventory (piles, jobs, copies); same reasoning as KEYS.md
+    "state/everything-map/",
 )
 # Names of other people live in a PRIVATE file (projects/life/ never goes public), so this script carries none of them.
 # Missing or empty file = no push (fails closed). Format: see the file's header.
@@ -86,11 +91,14 @@ def main():
         for n in os.listdir(DST):
             if n != ".git": p = os.path.join(DST, n); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
     os.makedirs(DST, exist_ok=True)
-    n_in = n_out = 0
+    n_in = n_out = 0; big = []
     for f in files:
         if f.startswith(leave_out) or not f.lower().endswith(TEXT): n_out += 1; continue
         src = os.path.join(SRC, f); dst = os.path.join(DST, f)
         if not os.path.isfile(src): continue
+        # 12/23: the 12/22 night run hung 12+ hours scrubbing a few huge data files (32 MB backup manifest, 30 MB render plan,
+        # 34 MB old log). Data dumps that big are not reading material; they stay private and are listed.
+        if os.path.getsize(src) > BIG: n_out += 1; big.append(f); continue
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         try: t = open(src, encoding="utf-8").read()
         except UnicodeDecodeError: n_out += 1; continue
@@ -107,6 +115,7 @@ def main():
             t = rel + "\n" + open(os.path.join(root, fn), encoding="utf-8", errors="ignore").read()
             if any(rx.search(t) for rx in names + other): flags.append(rel)
     print(f"public copy: {n_in} files in, {n_out} left out -> {DST}")
+    if big: print(f"left out for size (> {BIG // 1_000_000} MB):", big)
     print("FLAGS:", sorted(set(flags)) or "none")
     if "--push" in sys.argv and not flags:
         subprocess.run(["git", "-C", DST, "add", "-A"]); subprocess.run(["git", "-C", DST, "commit", "-q", "-m", "public export (cleaned)", "-m", "Co-Authored-By: Claude Opus 5.5 <<email>>"])

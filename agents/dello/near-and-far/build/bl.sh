@@ -1,0 +1,3 @@
+#!/bin/bash
+# one Blender job with its whole log kept: bash bl.sh script.py args…
+cd "$(dirname "$0")"; n=$(basename "$1" .py)_$2; "/c/Program Files/Blender Foundation/Blender 5.1/blender" -b --factory-startup --python "$1" -- "${@:2}" > ../out/log_$n.txt 2>&1; grep -vE "HIPEW|mpfb|mhmaterial|^$|Fra:|Saved|Time:" ../out/log_$n.txt | tail -25 | cut -c1-400

@@ -1,0 +1,2 @@
+cd /c/Users/lilli/AI-Shared/agents/dello/the-mall-stock/ships; export MALL_TMP="C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/ware_ships"
+"/c/Program Files/Blender Foundation/Blender 5.1/blender" -b --python build/look.py -- "C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/wpics/cabin.png" 3 "35,90,-35,180,0,-90" src/cabinwreck.glb 2>&1 | grep -E "Error|error" | cut -c1-200

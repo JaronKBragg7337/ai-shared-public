@@ -1,0 +1,11 @@
+t case file
+w 500
+t the record
+w 500
+s 140
+see
+t close
+go 1 300 745 900
+go 1 300 745 900
+go 1 300 745 900
+s 141
