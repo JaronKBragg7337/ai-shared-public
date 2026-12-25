@@ -46,7 +46,10 @@ Keep the ground half of the hemisphere warm: a gray or blue one turns skin gray 
 
 `bash run.sh judge,j1` (Blender through heavy.sh, 10 to 14 s a body) then `python skin.py judge,j1` (paint and pack, 10 to 18 s each). `python moves.py` motions, `python thumbs.py` portraits, `python notes.py` this page.
 Look without the graphics card: `python prev.py out/p.png judge,j1 half,face,side,close,mouth 6 '[{"open":1}]'`, `python poses.py out/q.png j1 sit_still,sit_write`, `python seat.py sit_still judge,j1`. In the browser: `site/lab/the-defender-3d/try-people.html`.
-Who everybody is: `cast.py`. Bodies: `geo.py`. Clothes of our own: `gear.py`. Outside pieces: `CREDITS.txt`.
+In the real courtroom with its own light: `node court.mjs out/c.png 480 440 4 @shots.json` (through heavy.sh), and `python views.py` for the packed files without a browser.
+Who everybody is: `cast.py`. Useful switches there: `style='part', part=.034` (side parting, metres from the middle), `weave=` (second yarn of a jacket), `folds=` (painted creases and seams), `gear=['watch']`, `sleeve=` (metres the sleeves are drawn up).
+`sit_hand` (3 s, loops): right hand up, left forearm on a 0.75 table; the raised hand is measured from each person's own shoulders (`side` in moves.json, read by js/people.js), fingertips near 1.5 m with a 0.45 seat. `tail=1` on a hair line gathers long hair low at their left and lays it over the shoulder (tail.py; -1 = the right). `gear=['drops']` = small gold earrings.
+Known small flaws: shirt collar tips on j1 and j7 are nicked beside the wool; j3 and j13 sit with their knees apart in skirts (behind the rail in the box); hair along the edge is a little speckled within arm's length. Bodies: `geo.py`. Clothes of our own: `gear.py`. Outside pieces: `CREDITS.txt`.
 
 ## Sizes (KB on disk)
 

@@ -19,6 +19,7 @@ c.setDay(21); c.setLamp(1); c.update(dt, [x, y, z]); c.stand([[x, y, z], ...]);
 - `stand(list)`: soft shadows under people, up to about 12. Call it every picture; `stand([])` clears them.
 - **Whose ground:** west of x=-30 all of it is mine and always shows; east of it the courthouse's. `js/house.js` has `cutWest`, which cuts the courthouse's ground off at x=-30 when its front loads.
 - `front(true)`: hides my plain stand-in for the ground east of x=-30 (node `south`). Call it when the courthouse front is showing.
+- **Ground color where the two meet:** while `front(true)` is on, `SEAM` in canal.js (27 times of day) turns the color of my ground into the courthouse's over the last 17 m before x=-30 (6.5 m at night). If either side's ground or daylight changes, run `seam.mjs out.json ones`, then `seamtable.py out.json canal.js`, then `seam.mjs` again: every number should be x1.00 from hour 30.5 on.
 - `setRoom(k)`, `setShop(k)`, `autoShop()`: her lamps; the shop's lights (by themselves they come on as somebody comes to the door).
 - `lockDoor('shop'|'street'|'room', true)`, `openDoor(name, 0..1)`, `wet(0..1)`, `show(on)`.
 
@@ -30,13 +31,17 @@ At night with the lamp out, people get flat, weak moonlight on purpose: a shape 
 
 Settings used at night: lamp color and strength come from the baked light, so the street and the people agree. If you light people yourself (`lights: false`), at the shop door use `spots.door.light(1)` (strength about 10) and `spots.door.light(0)` (about 1.3), and keep tone mapping at ACES, exposure 1.
 
+## Street lamps and her window
+A lamp is a dark metal hood (white inside, rolled rim) over a round frosted bowl. The bowl is a small shader (`BOWL` in canal.js, materials `glowA` and `glowB`): the bulb inside shifts as you walk past; with no power it only shows sky and ground light. Lamp 114-C uses `glowA`, so it goes dark by itself with `setLamp(0)`.
+`spots.window` is a step back from the glass (-60.78, .46): the middle rail, a strip of curtain and a faint reflection of her ceiling lamp (`canal_pane`) are in the picture, the shop door stays clear above the rail. A person can walk to x = -60.86.
+
 ## What is in `a/canal/`
-146,169 triangles in five models. The most drawn in any test view: 155,136 triangles (one person included) and 42 draw calls. Node: triangles (draw calls).
-- canal.glb: `canal` 63,328 (10), `door_street` 282 (2). The street and both sides of it.
-- near.glb: `near` 6,324 (6), `lamp_tag` 88 (2). The shop front, sidewalk and curb around the shop door, with a finer light picture (0.9 cm a dot).
-- town.glb: `town` 34,253 (9), `south` 3,070 (3). The walk to the courthouse.
-- room.glb: `room` 11,502 (6), `door_room` 328, `cal_room` 2, `glasses_case` 1,020. Hall, stair and her room.
-- shop.glb: `shop` 25,522 (5), `door_shop` 448 (3), `cal_shop` 2.
+157,191 triangles in five models. Her window with one person: 167,431 triangles and 45 draw calls (the other views were not counted again after the Dec 24 rebuild). File: triangles.
+- canal.glb: 68,810. Nodes `canal`, `door_street`. The street and both sides of it.
+- near.glb: 6,526. Nodes `near`, `lamp_tag`. The shop front, sidewalk and curb around the shop door, with a finer light picture (0.9 cm a dot).
+- town.glb: 42,061. Nodes `town`, `south` (east of x=-30 only). The walk to the courthouse.
+- room.glb: 13,822. Nodes `room`, `door_room`, `cal_room`, `glasses_case`. Hall, stair and her room.
+- shop.glb: 25,972. Nodes `shop`, `door_shop`, `cal_shop`.
 - Light pictures `<part>_<layer>.webp`: sky, sun, A (lamp 114-C), B (all other lamps), R (her lamps), S (the shop's lamps). canal 2048, the rest 1536.
 - `light.json`: the light measured at 229 places, for people. `canal.json`: walls, floors, hinges, spots.
 - Every part starts with a plain light and gets its light pictures when they come. A failed file is asked for 5 more times (12 s in all). Pictures still missing after 25 s don't hold up the game: the part keeps the plain light and they go in when they come. If town, room or shop is missing, the rest still loads. Only canal.glb and canal.json must be there.
@@ -57,5 +62,16 @@ The picture tool (`canal/build/shot.mjs`) needs the site served on port 8811: `P
 `try-canal.html?v=` window, dark, look, lookdark, street, street2, street3, shop, shop2, hooks, tray, pad, cal, room, room2, bed, night, glass, stairs, up, town, town2, town8, door, pole, her, exhibits. Add `&live` to walk around, `&a=0` lamp out, `&t=7` hour, `&nobody` without the person.
 
 ## Building it again
-`canal/build/`: `tiles.py` (pictures and signs), then `bash q.sh "why" "street" "unwrap" "bake canal:all near:all town:all room:all shop:all probes256 256" "pics 70 24"` (about 2 minutes, waits its turn). It builds in `canal/stage/` and copies into the game folder only at the end.
-`real.mjs` takes pictures in the real game at any place (`AT`), names the ground every 5 m to the courthouse (`DOWN=1`), and can drop or slow files (`FAIL`, `SLOW`). `walktest.mjs` checks the walking with numbers only.
+`canal/build/`: `tiles.py` (pictures and signs), then `bash q.sh "why" "street" "unwrap" "bake canal:all near:all town:all room:all shop:all probes256 256" "pics 64 24"` (about 2 minutes, waits its turn). It builds in `canal/stage/` and copies into the game folder only at the end.
+`real.mjs` takes pictures in the real game at any place (`AT`), names the ground every 5 m to the courthouse (`DOWN=1`), and can drop or slow files (`FAIL`, `SLOW`). `STAGE=1 CANALJS=file` tries the new model and code in the real game before anything is copied, `HIDE=1` leaves out the words on the screen. `walktest.mjs` checks the walking with numbers only.
+
+## The town behind the fronts (Dello, Thu 12/24, after Jaron's first full play)
+Jaron: "you can just see that it's not a full building and there's just other spots like that too". Every building was only a front, and the ground stopped behind the courthouse.
+- `build/behind.py` (read by street.py) makes the part `back`: sides, backs and roofs for every building, the back lots, the town square with its bandstand, the streets round it with their own buildings, the back of the courthouse, church, water tower, elevator, old mill, fields and three lines of woods. About 44,000 triangles, one extra light picture (1536).
+- `build/more_tiles.py` makes `grass.webp` and `more.webp` (tree pictures, painted signs).
+- New materials in canal.js: `flora` (tree pictures), `ghost` (faded paint on brick), `land`, `vn` (thin things). The last three carry no painted light. Part `back` fades into the sky with distance (`FAR`).
+- `cn.show('land')` shows only `back` (the jury room's windows use it).
+- `build/courtview.mjs` then `build/courtview.py` photograph the town for the courtroom's west windows -> `a/house/view.webp`. Run both again if anything west of the courthouse changes.
+- Players can only stand where there is ground (`W.under` in main.js). The street is closed with barriers at x 26 and x -96.
+- The judge's door and the holding room door open only for staff.
+- Checks: `build/reach.mjs` (every spot a player can stand) and `build/holes.mjs` (looks from all of them, eight ways and from above, and counts bare backs and missing ground).

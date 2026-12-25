@@ -9,7 +9,7 @@
 import * as THREE from 'three';
 const DIR=new URL('../a/people/',import.meta.url).href,V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z),Q=()=>new THREE.Quaternion(),lib={};
 let M=null,MP=null;
-function moves(){return MP??=Promise.all([fetch(DIR+'moves.json').then(r=>r.json()),fetch(DIR+'moves.bin').then(r=>r.arrayBuffer())]).then(([j,b])=>{
+function moves(){const get=o=>Promise.all([fetch(DIR+'moves.json',o).then(r=>r.json()),fetch(DIR+'moves.bin',o).then(r=>r.arrayBuffer())]);return MP??=get({}).then(v=>v[1].byteLength===v[0].frames*(v[0].bones.length+1)*6?v:get({cache:'reload'})).then(([j,b])=>{
  const n=j.frames,B=j.bones.length,r=new Uint16Array(b,0,n*B*3),h=new Int16Array(b,n*B*6,n*3),D=new Float32Array(n*B*4),H=new Float32Array(n*3);
  for(let i=0;i<n*B;i++){const k=(r[i*3]>>15)|((r[i*3+1]>>15)<<1),v=[0,1,2].map(a=>((r[i*3+a]&32767)/32767-.5)*1.41421356);let s=0,a=0;for(let q=0;q<4;q++)if(q!==k){D[i*4+q]=v[a];s+=v[a]*v[a];a++;}D[i*4+k]=Math.sqrt(Math.max(0,1-s));}
  for(let i=0;i<n*3;i++)H[i]=h[i]/16384*j.hipHeight;
@@ -39,12 +39,12 @@ function fit(L,name,seat){
   for(const s of S2){const h=i['thigh_'+s],kn=i['calf_'+s],ft=i['foot_'+s];t1.copy(Xr[ft]).sub(Xr[h]).normalize();pole.copy(Xr[kn]).sub(Xr[h]);pole.addScaledVector(t1,-pole.dot(t1));bend(X[h],T[s],b.th,b.ca,pole,K);
    swing(D[h],b.o[kn],want.copy(K).sub(X[h]));swing(D[kn],b.o[ft],want.copy(T[s]).sub(K));}
   mid.copy(X[i.upperarm_l]).add(X[i.upperarm_r]).multiplyScalar(.5);midr.copy(Xr[i.upperarm_l]).add(Xr[i.upperarm_r]).multiplyScalar(.5);
-  for(const s of S2){const U=i['upperarm_'+s],e=i['lowerarm_'+s],h=i['hand_'+s],sx=s==='l'?1:-1,w=T[s];pole.copy(Xr[e]).sub(Xr[U]);t1.copy(Xr[h]).sub(Xr[U]).normalize();pole.addScaledVector(t1,-pole.dot(t1));
-   if(c.hands==='free'||u>0){w.copy(X[U]).addScaledVector(t1.copy(Xr[e]).sub(Xr[U]).normalize(),b.ua).addScaledVector(t2.copy(Xr[h]).sub(Xr[e]).normalize(),b.la);
+  for(const s of S2){const hm=c.side?.[s]||c.hands,U=i['upperarm_'+s],e=i['lowerarm_'+s],h=i['hand_'+s],sx=s==='l'?1:-1,w=T[s];pole.copy(Xr[e]).sub(Xr[U]);t1.copy(Xr[h]).sub(Xr[U]).normalize();pole.addScaledVector(t1,-pole.dot(t1));
+   if(hm==='free'||u>0){w.copy(X[U]).addScaledVector(t1.copy(Xr[e]).sub(Xr[U]).normalize(),b.ua).addScaledVector(t2.copy(Xr[h]).sub(Xr[e]).normalize(),b.la);
     t1.copy(w).sub(P);qc.copy(D[0]).invert();t1.applyQuaternion(qc);const near=(1-ease(.10,.24,Math.abs(t1.z)))*(1-ease(.16,.30,t1.y)),miss=side-sx*t1.x;if(miss>0&&near>0){t1.x+=sx*miss*near;w.copy(t1.applyQuaternion(D[0])).add(P);if(pole.lengthSq()<1e-5)pole.set(0,0,-1);}free.copy(w);}
-   if(c.hands==='body')w.set(mid.x+(Xr[h].x-midr.x),mid.y+(Xr[h].y-midr.y)*(Xr[h].y>midr.y?1:fa),mid.z+(Xr[h].z-midr.z)*fa+fat*(1-ease(midr.y-.12,midr.y+.05,Xr[h].y)));
-   else if(c.hands==='lap'||c.hands==='rise'){w.set(Xr[h].x-Pr.x+P.x,Xr[h].y-Pr.y+P.y+(b.sb-r.sb)*.8,P.z+(Xr[h].z-Pr.z)*f+fat*.5);if(u>0)w.lerp(free,u);}
-   else if(c.hands==='abs')w.copy(Xr[h]);
+   if(hm==='body')w.set(mid.x+(Xr[h].x-midr.x),mid.y+(Xr[h].y-midr.y)*(Xr[h].y>midr.y?1:fa),mid.z+(Xr[h].z-midr.z)*fa+fat*(1-ease(midr.y-.12,midr.y+.05,Xr[h].y)));
+   else if(hm==='lap'||hm==='rise'){w.set(Xr[h].x-Pr.x+P.x,Xr[h].y-Pr.y+P.y+(b.sb-r.sb)*.8,P.z+(Xr[h].z-Pr.z)*f+fat*.5);if(u>0)w.lerp(free,u);}
+   else if(hm==='abs')w.copy(Xr[h]);
    if(pole.lengthSq()<1e-6)pole.set(0,0,-1);bend(X[U],w,b.ua,b.la,pole,K);swing(D[U],b.o[e],want.copy(K).sub(X[U]));swing(D[e],b.o[h],want.copy(w).sub(K));}
   for(let a=0;a<B;a++){qa.copy(D[a]);if(M.par[a]>=0)qa.premultiply(qb.copy(D[M.par[a]]).invert());qa.normalize();if(k){const j=((k-1)*B+a)*4;if(qa.x*out.q[j]+qa.y*out.q[j+1]+qa.z*out.q[j+2]+qa.w*out.q[j+3]<0)qa.set(-qa.x,-qa.y,-qa.z,-qa.w);}qa.toArray(out.q,(k*B+a)*4);}
   P.toArray(out.p,k*3);}
@@ -178,7 +178,7 @@ export class People{
  /** height, metres of one walk cycle, eye height standing, and how far in front of the chair a person stands after 'rise' */
  facts(name){const L=lib[name]?.L;if(!L)return null;const f=L.f,k=(f.th+f.ca)/(M.ref.th+M.ref.ca),r=M.j.fit.rise;return{tall:f.ms.tall,stride:M.clip.walk.stride*k,carry:M.clip.carry.stride*k,eye:L.eyes[0].y,rise:r[2]+(r[3]-r[2])*k,tris:L.h.t,points:L.h.n};}
  end(){for(const[k,v]of this.on)if(!v.seen)this.drop(k,v);if(this.shade)this.floor();}
- floor(){const S=this.shade,I=M.I;if(this.on.size*3>S.cap)S.make(this.on.size*4);
+ floor(){if(!M)return; /* the movement file is still on its way: nobody stands anywhere yet */ const S=this.shade,I=M.I;if(this.on.size*3>S.cap)S.make(this.on.size*4);
   for(const v of this.on.values()){const B=v.b,o=B.o,k=o.scale.x,ry=o.rotation.y,y=o.position.y+.008;let mx=0,mz=0;
    for(const s of['l','r']){t1.copy(B.b[0].position);qb.copy(B.b[0].quaternion);for(const n of['thigh_','calf_','foot_']){const b=B.b[I[n+s]];t1.add(t2.copy(b.position).applyQuaternion(qb));qb.multiply(b.quaternion);}
     const up=Math.max(0,t1.y-.11);t1.z+=.055;t1.multiplyScalar(k).applyQuaternion(o.quaternion);const x=o.position.x+t1.x,z=o.position.z+t1.z;mx+=x/2;mz+=z/2;S.put(x,y,z,ry,.115*k,.215*k,.72*Math.exp(-up*7));}

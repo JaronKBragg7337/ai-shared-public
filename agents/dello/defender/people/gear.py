@@ -70,11 +70,41 @@ def dress(name,sp,G,e):
         rows=[[((R0[i]+g_)*math.sin(a),ny+.004-(R0[i]+g_)*math.cos(a),Zg[j,i]+(.0050,.0085,.0085,.0070,-.002)[j]) for i,a in enumerate(A_)] for j,g_ in enumerate(G_)]
         w=np.zeros((len(G_)*len(A_),len(BONES))); w[:,BI['spine_03']]=.86; w[:,BI['neck_01']]=.14; q=e['sheet'](rows,col,'cloth',False,w); f3=q.V[q.F]; up=np.cross(f3[:,1]-f3[:,0],f3[:,2]-f3[:,0])[:,2].sum(); 
         if up<0: q.F=q.F[:,::-1]; q.UV=q.UV[:,::-1]
+    def band(Q,wf,z0,col,wide,near=False,step=.017):
+        """one smooth knitted band all along the opening: up one front edge, round the neck, down the other"""
+        qb=e['bvh'](Q,F[top]); qn=nrm(weld(normals(Q,F))); used=np.unique(F[top]); kd=e['KDTree'](len(used)); [kd.insert(Vector(Q[i]),n_) for n_,i in enumerate(used)]; kd.balance(); ny=J('neck_01')[1]+.004; tr=e['skt']; P_=[]
+        for z in np.arange(z0,nz-.040,.010): x=float(wf(z))+wide*.36; h=qb.ray_cast(Vector((x,-1.,z)),Vector((0,1,0)))[0]; P_+=[(x,h.y if h else (P_[-1][1] if P_ else -.1),z)]
+        R0=[min(tr.ray_cast(Vector((0,ny,nz+.006)),Vector((math.sin(a),-math.cos(a),0)),.13)[3] or .06,.074) for a in np.linspace(math.radians(78),math.pi,12)]; R0=np.convolve(np.r_[R0[0],R0[0],R0,R0[-1],R0[-1]],np.ones(5)/5,'valid')
+        for a,r0 in zip(np.linspace(math.radians(78),math.pi,12),R0): r_=max(r0+(.021 if not near else .015),.088 if not near else .080)+(.006 if a<2.2 else .0); p=(r_*math.sin(a),ny-r_*math.cos(a)); h=qb.ray_cast(Vector((p[0],p[1],nz+.30)),Vector((0,0,-1)))[0]; P_.append((p[0],p[1],h.z if h else nz-.02))
+        P_=np.array(P_); P_=np.r_[P_,(P_[:-1]*[-1,1,1])[::-1]]; P_[-1]*=1          # the body is the same on both sides: mirror it, then lay both halves on the wool
+        def resample(P_,n): s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P_,axis=0),axis=1))]; t=np.linspace(0,s[-1],n); return np.c_[[np.interp(t,s,P_[:,i]) for i in range(3)]].T
+        L_=np.linalg.norm(np.diff(P_,axis=0),axis=1).sum(); n=int(L_/step)|1; P_=resample(P_,n)
+        for k_ in range(14):
+            M_=P_.copy(); M_[1:-1]=(P_[:-2]+2*P_[1:-1]+P_[2:])/4; P_=M_
+            if k_%5==4: P_=np.array([np.array(qb.find_nearest(Vector(p))[0]) for p in P_]); P_=resample(P_,n)
+        NN=np.array([nrm(sum(qn[used[i]] for _,i,_ in kd.find_n(Vector(p),10))) for p in P_])
+        for _ in range(3): NN[1:-1]=(NN[:-2]+2*NN[1:-1]+NN[2:])/4; NN=nrm(NN)
+        T_=np.gradient(P_,axis=0); T_=nrm(T_); B_=nrm(np.cross(NN,T_)); out=B_*np.array([1,0,0])*np.sign(P_[:,:1]); B_*=np.sign(out[:n//4].sum()+out[-n//4:].sum()+1e-9); rows=[]; ds=[(-.52,.0005),(-.45,.0052),(-.12,.0064),(.30,.0062),(.48,.0048),(.60,.0010),(.66,-.0060)]; HH=[]
+        for d,o_ in ds:
+            h=[]
+            for p,b,m in zip(P_,B_,NN):
+                q=p+b*d*wide; t=qb.ray_cast(Vector(q+m*.045),Vector(-m),.09); h.append(.045-t[3] if t[0] is not None else 0.)
+            h=np.array(h); hx_=np.maximum.reduce([h,np.r_[h[1:],h[-1]],np.r_[h[0],h[:-1]]]); 
+            for _ in range(3): hx_=np.r_[hx_[0],(hx_[:-2]+2*hx_[1:-1]+hx_[2:])/4,hx_[-1]]
+            HH.append(np.clip(hx_ if d<.55 else np.minimum(hx_,h),-.045,.022))
+        for (d,o_),h in zip(ds,HH): rows.append(P_+B_*d*wide+NN*(h+o_)[:,None])
+        rows=[[tuple(p) for p in r_] for r_ in rows]; V_=np.array([p for r_ in rows for p in r_]); w=np.array([np.mean([W[used[i]] for _,i,_ in kd.find_n(Vector(p),4)],0) for p in V_]); q=e['sheet'](rows,col,'cloth',False,w); f3=q.V[q.F]; fn=np.cross(f3[:,1]-f3[:,0],f3[:,2]-f3[:,0]); ref=np.tile(NN,(len(rows),1))[q.F].mean(1)
+        if (fn*ref).sum()<0: q.F=q.F[:,::-1]; q.UV=q.UV[:,::-1]
+        print('BAND',n,'long %.2f'%L_)
     if 'studs' in G:
         k=K('st'); S=e['V']; er=S[e['ear']]
         for sd in(1,-1):
             q=er[(er[:,0]>0)==(sd>0)]; lo=q[q[:,2]<np.percentile(q[:,2],10)]; p=lo[np.argmin(lo[:,1])] if 0 else lo.mean(0); x=np.abs(lo[:,0]).max(); k.set(hx(sp.get('stud','#efe9dc')),.25); k.lathe([(0,-.0036),(.0027,-.0024),(.0036,0),(.0027,.0024),(0,.0036)],sd*(x+.0010),p[1]-.002,p[2]+.003,7)
         rigid(k,'head','glass')
+    if 'drops' in G:          # small gold drops
+        k=K('dr'); S=e['V']; er=S[e['ear']]
+        for sd in(1,-1): q=er[(er[:,0]>0)==(sd>0)]; lo=q[q[:,2]<np.percentile(q[:,2],10)]; p=lo.mean(0); x=sd*(np.abs(lo[:,0]).max()+.0016); k.set(hx('#d9b45f'),.3); k.lathe([(0,-.0022),(.0020,0),(0,.0022)],x,p[1]-.002,p[2]+.003,6); k.lathe([(.0005,-.0150),(.0005,.0)],x,p[1]-.002,p[2]+.001,4); k.lathe([(0,-.0275),(.0030,-.0245),(.0040,-.0212),(.0026,-.0172),(0,-.0140)],x,p[1]-.002,p[2],8)
+        rigid(k,'head','metal')
     if 'robe' in G:
         blk=hx('#17171b'); P=weld(smooth(V,10,.55)); t=np.clip(((P-J('upperarm_l'))*(P[:,:1]>0)@nrm(J('hand_l')-J('upperarm_l')))+((P-J('upperarm_r'))*(P[:,:1]<=0)@nrm(J('hand_r')-J('upperarm_r'))),0,None)/np.linalg.norm(J('hand_l')-J('upperarm_l')); Q=P.copy()
         for s in 'lr':
@@ -89,19 +119,13 @@ def dress(name,sp,G,e):
         for _ in range(3): d_=((Q-V)*N).sum(1); Q=weld(smooth(Q+N*np.clip(.0085-d_,0,.03)[:,None],1,.4))
         d_=((Q-V)*N).sum(1); Q=weld(Q+N*np.clip(.0060-d_,0,.03)[:,None]); w_=ss(nz-.150,nz-.110,Q[:,2])*ss(.165,.135,np.hypot(Q[:,0],Q[:,1]-J('neck_01')[1]))*(Q[:,1]<cyy+.03); Q=weld(smooth(Q,60,.6,w_)); Q=Q+nrm(np.c_[Q[:,0],Q[:,1]-cyy,Q[:,2]*0])*(.0035*w_)[:,None]; wr=np.zeros(len(V))
         for s in 'lr': a,b=J('lowerarm_'+s),J('hand_'+s); u=nrm(b-a); h=(P-a)@u/np.linalg.norm(b-a); wr=np.maximum(wr,((P[:,0]>0)==(s=='l'))*(arm>.5)*ss(.90,.93,h))
-        c=Q[F].mean(1); op=np.interp(c[:,2],[wz-.1,wz+.10,nz-.17,nz-.06,nz-.02,nz+.03],[.050,.030,.028,.076,.088,.094]) if not o.get('buttons') else np.interp(c[:,2],[wz-.1,wz+.10,nz-.18,nz-.06,nz-.02,nz+.03],[.004,.004,.010,.074,.086,.094]); open_=(c[:,1]<cyy+.01)&(np.abs(c[:,0])<op+.008) if not o.get('pull') else (c[:,1]<cyy)&(np.abs(c[:,0])<np.clip((c[:,2]-(nz-.135))/.145,0,1)**.85*.080+.010*(c[:,2]>nz-.130)); nk=np.hypot(c[:,0],c[:,1]-J('neck_01')[1])<np.where(c[:,1]>cyy+.03,.086,.100); keep=top&~open_&~((c[:,2]>nz-.036)&nk)&(wr[F].max(1)<.5)
+        c=Q[F].mean(1); op=np.interp(c[:,2],[wz-.1,wz+.10,nz-.17,nz-.06,nz-.02,nz+.03],[.050,.030,.028,.076,.088,.094]) if not o.get('buttons') else np.interp(c[:,2],[wz-.1,wz+.10,nz-.18,nz-.06,nz-.02,nz+.03],[.004,.004,.010,.074,.086,.094]); tn_=(lambda z,h_:np.minimum(h_,np.interp(z,[nz-.17,nz-.09,nz-.05,nz-.02,nz+.03],[.030,.050,.062,.070,.078]))) if 'tie' in G else (lambda z,h_:h_); op=tn_(c[:,2],op); open_=(c[:,1]<cyy+.01)&(np.abs(c[:,0])<op+.008) if not o.get('pull') else (c[:,1]<cyy)&(np.abs(c[:,0])<np.clip((c[:,2]-(nz-.135))/.145,0,1)**.85*.080+.010*(c[:,2]>nz-.130)); nk=np.hypot(c[:,0],c[:,1]-J('neck_01')[1])<np.where(c[:,1]>cyy+.03,.076,.094 if 'tie' not in G else .080); keep=top&~open_&~((c[:,2]>nz-.036)&nk)&(wr[F].max(1)<.5)
         g=Part('cloth2',Q,F,cl.UV,W,'over','over','cloth').cut(keep); g=e['decimate'](g,2100 if sp.get('big',True) else 1200); parts.append(g); low=e['bvh'](Q,F[keep]); cov=np.array([low.ray_cast(Vector(p+n*.0005),Vector(n),.03)[0] is not None for p,n in zip(V,N)]); gone|=cov[F].any(1)&keep
         gone|=cov[F].all(1); inside_=np.interp(ce[:,2],[wz-.1,wz+.10,nz-.17,nz-.06,nz-.02,nz+.03],[.050,.030,.028,.076,.088,.094]) if not(o.get('buttons') or o.get('pull')) else np.interp(ce[:,2],[wz-.1,wz+.10,nz-.18,nz-.06,nz-.02,nz+.03],[.004,.004,.010,.074,.086,.094]) if o.get('buttons') else np.clip((ce[:,2]-(nz-.135))/.145,0,1)**.85*.080; gone|=top&(ce[:,1]<cyy)&(ce[:,2]<nz-.030)&(ce[:,2]>wz+.02)&(np.abs(ce[:,0])>inside_+.014)&(wr[F].max(1)<.3)          # the shirt under the wool goes: its collar would push the wool out
         # everything of the shirt that belongs under the wool is laid smoothly under it, and what is wholly under goes
         hw=lambda z: np.interp(z,[wz-.1,wz+.10,nz-.17,nz-.06,nz-.02,nz+.03],[.050,.030,.028,.076,.088,.094]) if not(o.get('buttons') or o.get('pull')) else np.interp(z,[wz-.1,wz+.10,nz-.18,nz-.06,nz-.02,nz+.03],[.004,.004,.010,.074,.086,.094]) if o.get('buttons') else np.clip((z-(nz-.135))/.145,0,1)**.85*.080
         gone|=tuck(Q,hw,wr<.05); print('SHIRT gone',int(gone.sum()))
-        fz_=Q[np.unique(F[keep])]; fz_=fz_[(np.abs(fz_[:,0])<.10)&(fz_[:,1]<cyy)]; hem=float(fz_[:,2].min())+.002; dark=tuple(x*(.72 if not o.get('pull') else .92) for x in hx(o['col'])); yoke(Q,dark,np.array([.018,.023,.034,.050,.068]),a0=52 if not o.get('pull') else 46)
-        if o.get('pull'): vband(.080,.135,.018,.0150,dark,z0=.010)
-        for s in(1,-1) if not o.get('pull') else():          # the knitted band down each front edge
-            rows=[]
-            for z in np.linspace(nz-.014,hem,15):
-                w=float(np.interp(z,[wz-.1,wz+.10,nz-.17,nz-.06,nz-.02,nz+.03],[.050,.030,.028,.076,.088,.094]) if not o.get('buttons') else np.interp(z,[wz-.1,wz+.10,nz-.18,nz-.06,nz-.02,nz+.03],[.004,.004,.010,.074,.086,.094])); ys=[front_(s*(w+d),z) for d in(-.004,.006,.016,.028)]; ys=[y if y is not None else -.05 for y in ys]; m=min(ys); rows.append([(s*(w-.004),m-.0085,z),(s*(w+.006),m-.0130,z),(s*(w+.017),min(m+.006,ys[2])-.0125,z),(s*(w+.030),min(m+.012,ys[3])-.0080,z)])
-            sheet(rows,dark)
+        fz_=Q[np.unique(F[keep])]; fz_=fz_[(np.abs(fz_[:,0])<.10)&(fz_[:,1]<cyy)]; hem=float(fz_[:,2].min())+.002; dark=tuple(x*(.72 if not o.get('pull') else .92) for x in hx(o['col'])); wf_=lambda z:tn_(z,hw(np.array(z))); band(Q,wf_,hem if not o.get('pull') else nz-.139,tuple(x*(.80 if not o.get('pull') else .86) for x in hx(o['col'])),.032 if not o.get('pull') else .026,near='tie' in G,step=.019 if sp.get('big',True) else .025)
         if o.get('buttons'):
             k=K('b')
             for z in np.linspace(nz-.18,hem+.028,5): plate(k,.0,z,lambda:(k.set(hx('#e8e0cc'),.4),k.cyl((0,0,0),(0,-.004,0),.0075,.0065,8)),.016)
@@ -120,6 +144,15 @@ def dress(name,sp,G,e):
         k=K('patch'); ring=lambda r:[(r*math.cos(math.tau*i/28),r*math.sin(math.tau*i/28)) for i in range(28)]
         def patch(): k.set(hx('#2c4437'),.8); coin(k,ring(.036),-.0030,.004); k.set(hx('#e9dfc4'),.8); coin(k,ring(.0305),-.0040,-.002); k.set(hx('#2c4437'),.8); coin(k,ring(.0275),-.0049,-.003); k.set(hx('#c79a4e'),.7); coin(k,ring(.0165),-.0058,-.004); k.set(hx('#e2bf77'),.7); coin(k,ring(.0120),-.0066,-.005)
         plate(k,.084,nz-.140,patch,.0060); rigid(k,'spine_03','cloth')
+    if 'watch' in G:          # a thin one, on the left wrist, just above the cuff's end
+        a,b=J('lowerarm_l'),J('hand_l'); u=nrm(b-a); S=e['V']; tr=e['skt']; up_=nrm(np.array([0,0,1.])-u*u[2]); sd=np.cross(u,up_); L_=np.linalg.norm(b-a); n=18; rows=[]; i0=np.argsort(((S-(a+u*(L_-.014)))**2).sum(1))[:40]; w0=e['W'][i0].mean(0); w0/=w0.sum()
+        for t,o_ in((-.0045,.0006),(-.0040,.0019),(.0040,.0019),(.0045,.0006)):
+            c0=a+u*(L_-.014+t); r_=[]
+            for i in range(n): an=math.tau*i/n; d=up_*math.cos(an)+sd*math.sin(an); h=tr.ray_cast(Vector(c0+d*.06),Vector(-d),.058); r_.append((.06-h[3]) if h[0] is not None else .026)
+            r_=np.array(r_); r_=(np.roll(r_,1)+2*r_+np.roll(r_,-1))/4; rows.append([tuple(c0+(up_*math.cos(math.tau*i/n)+sd*math.sin(math.tau*i/n))*(r_[i]+o_)) for i in range(n)]); top_=r_[0]
+        q=e['sheet'](rows,hx('#2b1c17'),'leather',True,np.tile(w0,(n*4,1))); fc=q.V[q.F].mean(1); f3=q.V[q.F]; ax_=a+u*(L_-.014)
+        if (np.cross(f3[:,1]-f3[:,0],f3[:,2]-f3[:,0])*(fc-ax_)).sum()<0: q.F=q.F[:,::-1]; q.UV=q.UV[:,::-1]
+        k=K('watch'); p=ax_+up_*(top_+.0012); k.set(hx('#c9b37e'),.3); k.cyl(tuple(p),tuple(p+up_*.0046),.0125,.0118,16); k.set(hx('#f1ecdf'),.4); k.cyl(tuple(p+up_*.0044),tuple(p+up_*.0050),.0100,.0100,16); k.set(hx('#1a1a1c'),.4); f_=u; k.cyl(tuple(p+up_*.0050),tuple(p+up_*.0053+f_*.0066),.0006,.0006,4); k.cyl(tuple(p+up_*.0050),tuple(p+up_*.0053+sd*.0048),.0007,.0007,4); rigid(k,lambda q_:w0,'metal')
     if 'pearls' in G:
         k=K('p'); S=e['V']; tr=e['bvh'](np.r_[V,S],np.r_[F,e['F']+len(V)])
         for i in range(27):

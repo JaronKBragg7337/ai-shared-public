@@ -32,6 +32,10 @@ def strands(P,ok,J,sp,h,seed=0):
     """what short hair looks like, by where it sits on the head: straight hair falls from the crown, curls are little cells. Gives 0..1 tone and 0..1 thickness"""
     C=np.array(J['C']); up=np.array([0,.42,.90]); q=P-C; r=np.linalg.norm(q,axis=-1)+1e-6; q=q/r[...,None]; e1=np.array([1.,0,0]); e2=np.cross(up,e1); a=np.arctan2(q@e2,q@e1)/6.2832; t=np.arccos(np.clip(q@up,-1,1)); st=h.get('style','straight')
     if st=='curl': z=h.get('curl',.0036); c1,c2=cells(P+z*.3*np.sin(P[...,[1,2,0]]*4.4/z),z,3+seed),cells(P,z*.55,9+seed); n=np.clip(1.10-1.05*c1,0,1)*.6+np.clip(1.05-1.0*c2,0,1)*.4; n=.5+(n-.5)*h.get('deep',.75); return np.clip(n,0,1),np.clip(n*1.5-.05,0,1)
+    if st=='part':          # combed over from a parting on his left: strands run across the head and a little back, and down again at the back of the head
+        px=J['hx']+h['crop']['part']; z0=J['ez']+J['H']*.35; x,y,z=P[...,0]-px,P[...,1],P[...,2]; s_=np.where(x<0,-1.,1.); along=np.hypot(np.abs(x),np.maximum(J['ez']+J['H']-z,0)); u=y+.12*np.abs(x)-(.42*along*ss(.0,.10,along)+.10*along)-s_*.004; v=along/.09
+        n1=.5*tab(u/.56*2.6+.06*np.sin(v*3),v*.05+seed*.31,NT)+.35*tab(u/.56*6.0+.3,v*.08+.17,NT)+.22*tab(u/.56*1.1,v*.03+.6,NT); n2=.5*tab(a*2.2,t*.045+seed*.31,NT)+.35*tab(a*5.1+.3,t*.07+.17,NT)+.25*tab(a*.8,t*.03+.6,NT); k=ss(C[1]+.015,C[1]+.060,y); n=.5+.27*(n1*(1-k)+n2*k)
+        ln=np.exp(-(x/.0021)**2)*ss(C[1]+.045,C[1]+.005,y)*ss(.42,.55,(z-J['ez'])/J['H']); n=n*(1-.55*ln); return np.clip(n,0,1),np.clip(.5+.55*(n-.42)*2.2,0,1)
     w=.012*np.sin(t*9+a*19) if st=='wave' else .004*np.sin(t*7+a*25); u=a+w; n=.5*tab(u*2.2,t*.045+seed*.31,NT)+.35*tab(u*5.1+.3,t*.07+.17,NT)+.25*tab(u*.8,t*.03+.6,NT); wv=.5*np.sin(t*42+a*30+1.2*np.sin(a*44)) if st=='wave' else 0; n=.5+.26*n+.18*wv; return np.clip(n,0,1),np.clip(.5+.55*(n-.42)*2.2,0,1)
 def paint(name,sp,Z,J):
     S={}; cr=J['crop']; X0,Y0,X1,Y1=cr; ok=Z['map_ok']; P=Z['map_P'].astype('f8'); big=sp.get('big',True); C=np.array(J['C']); ez,ey,H,yl,hx0=J['ez'],J['ey'],J['H'],J['yl'],J['hx']; h=sp['hair']; hair=np.array(hx(h['col'])); hair2=np.array(hx(h.get('col2',h['col']))); up2=lambda a:np.asarray(Image.fromarray(a.astype('f4')).resize((X1-X0,Y1-Y0),Image.BILINEAR)); seed=sum(map(ord,name))
@@ -49,6 +53,7 @@ def paint(name,sp,Z,J):
     if h.get('below') or h.get('line') and h['line'][0][1]>.7: k=ss(.34,.66,hg)*(ears<.3)*ok; half=half*(1-k[...,None])+sc*k[...,None]          # a bare head: no painted hair left from the photo
     if h.get('crop'): lm=<email>([.3,.6,.1]); k=blur((ss(.97,.74,lm/fl)*ss(-.040,-.018,sd)*(ok&(az>50)&(hg>-.12)&(ears<.35))).astype('f4'),5); k=np.clip(k*1.5,0,1)[...,None]; half=half*(1-k)+sc*.96*k          # dark temples left over from the photo
     root=np.minimum(hair*(1-h.get('gray',0))+np.array([.42,.40,.37])*h.get('gray',0),.34)*.75; pw_=float(ss(.28,.60,np.array(hair.mean()))); root=root*(1-pw_)+fore*.86*pw_
+    if h.get('tail') and 'map_cover' in Z: Z['map_cover']=Z['map_cover']*np.maximum(ss(-.040,-.020,P[...,2]-ez),ss(118,135,az)).astype('f4')          # no hair painted on the neck below the ear
     if 'map_cover' in Z: cw=blur(Z['map_cover'],9); Z['map_cw']=cw; cv=np.maximum(np.maximum(blur(Z['map_cover'],2.2),np.clip(cw*1.7,0,1)**1.3*np.clip(.56+.10*gr,0,1)),ss(-.07,.05,hg+.030*(2*strands(P,ok,J,sp,dict(h,style='straight'))[0]-1)-np.interp(az,[0,14,30,46,180],[.57,.59,.63,.55,.55]))*ok); bk_=ss(96,106,az)*ss(-.22,-.08,hg)*ok; cv=np.maximum(cv,bk_); rs_=strands(P,ok,J,sp,dict(h,style='straight'))[0]; rb=root[None,None]*((.42+.75*rs_)[...,None]*(1-pw_)+pw_)*(1-bk_[...,None]*pw_)+(hair*.80)[None,None]*bk_[...,None]*pw_; k=np.clip(cv*1.15,0,1)*(.93 if pw_>.3 else .985)*(ears<.5); half=half*(1-k[...,None])+rb*k[...,None]
     if h.get('crop'):
         t,d=strands(P,ok,J,sp,h); out_=np.interp(np.where(ok,az,0),[0,40,58,180],[.009,.011,.017,.018]); e_=np.where(ok,sd,-1)+.0035*(2*t-1)+.0012*gr; k=ss(-1.,.25,e_/out_)**(1.0 if h.get('style')!='curl' else 1.2); k=k*(.30+.70*d+(1-.30-.70*d)*ss(0,.7,e_/out_))*(ears<.35)*.94; k=np.where(hg<-.62,0,k); half=half*(1-k[...,None])+((hair*(1-h.get('gray',0))*.72+hair2*.28)*((.55+.75*t) if h.get('style')!='curl' else (.80+.30*t))[...,None])*k[...,None]
@@ -86,9 +91,38 @@ def paint(name,sp,Z,J):
         for i in(0,1):
             if b.get('curl'): c1=cells(P,.0034,31+i); t=np.clip(1.15-1.2*c1,0,1); d=np.clip(t*1.5-.05,0,1)
             else: u=(P[...,0]-hx0)*np.where(P[...,0]>hx0,1,-1); t=np.clip(.5+.30*tab(u*30+.6*P[...,1]*12,P[...,2]*4.5+i*.4,NT)+.22*tab(u*62,P[...,2]*9+.3,NT),0,1); d=np.clip(.5+1.1*(t-.42),0,1)
-            S['beard%d'%i]=sheet(t,np.clip(d+(.40 if i==0 else .05),0,1),bcol,np.minimum(bcol*2.2,.6),-.10,ss(.22,.80,w+.10*gr),seed+30+i,b)
+            S['beard%d'%i]=sheet(t,np.clip(d+(.40 if i==0 else .05),0,1),bcol,np.minimum(bcol*2.2,.6),-.10,ss(.20,1.0,w+.05*gr+.30*(t-.5)),seed+30+i,b)
     T=Z['map_teeth']; T=np.asarray(Image.fromarray((np.clip(T,0,1)*255).astype('u1')).resize((640,352),Image.LANCZOS),'f4')/255; q=s2l(T); L=<email>([.3,.6,.1]); q=np.where((q[...,0]>q[...,1]*2.0)[...,None]&(L>.03)[...,None],np.minimum(q*1.5+.05,.55),np.where((L>.12)[...,None],np.minimum(q*.90,.64)*np.array([1,.955,.86]),q+np.array([.10,.03,.03]))); T2=np.zeros((640,640,4),'f4'); T2=np.dstack([np.asarray(Image.fromarray((l2s(np.clip(q,0,1))*255).astype('u1')).resize((640,640),Image.BILINEAR),'f4')/255,np.ones((640,640),'f4')]); S['teeth']=T2
     S.update(clothes(name,sp,Z,J,seed)); return S
+def posmap(Z):
+    """where on the body every dot of the clothes picture lies (1024 size)"""
+    if 'pm_' in Z: return Z['pm_']
+    m=1024; Fc,Vc,tri=Z['nF'],Z['nV'].astype('f8'),Z['nU']; Pm=np.zeros((m,m,3),'f4'); on=np.zeros((m,m),bool)
+    for f in range(len(Fc)):
+        t=tri[f]*m; lo=np.maximum(np.floor(t.min(0)).astype(int)-1,0); hi=np.minimum(np.ceil(t.max(0)).astype(int)+2,m)
+        if (hi<=lo).any(): continue
+        gx,gy=np.meshgrid(np.arange(lo[0],hi[0])+.5,np.arange(lo[1],hi[1])+.5); a,b,c=t; d=(b[0]-a[0])*(c[1]-a[1])-(c[0]-a[0])*(b[1]-a[1])
+        if abs(d)<1e-9: continue
+        y=((gx-a[0])*(c[1]-a[1])-(c[0]-a[0])*(gy-a[1]))/d; z=((b[0]-a[0])*(gy-a[1])-(gx-a[0])*(b[1]-a[1]))/d; x=1-y-z; ok=(x>-.6)&(y>-.6)&(z>-.6)&(~on[lo[1]:hi[1],lo[0]:hi[0]]|((x>=0)&(y>=0)&(z>=0))); q=x[...,None]*Vc[Fc[f,0]]+y[...,None]*Vc[Fc[f,1]]+z[...,None]*Vc[Fc[f,2]]; Pm[lo[1]:hi[1],lo[0]:hi[0]][ok]=q[ok]; on[lo[1]:hi[1],lo[0]:hi[0]]|=ok
+    Z['pm_']=(Pm,on); return Pm,on
+def folds(Z,J,n,amt=1.):
+    """soft creases, seams and hems painted where they really are on the body: elbows, armpits, the small of the back, the middle back seam"""
+    m=1024; Pm,on=posmap(Z)
+    B=J['bones']; JP=Z['J'].astype('f8'); jn=lambda b:JP[B.index(b)]; X,Y,Zz=Pm[...,0],Pm[...,1],Pm[...,2]; nz=J['nz']; wz=J['wz']; cy=jn('spine_02')[1]; o=np.ones((m,m)); g=lambda d,w:np.exp(-(d/w)**2); wob=noise((m,m),18,77)*.004
+    arm=np.zeros((m,m),bool)
+    for s,sg in(('l',1),('r',-1)):
+        a,b,h=jn('upperarm_'+s),jn('lowerarm_'+s),jn('hand_'+s); u=(b-a)/np.linalg.norm(b-a); w=(h-b)/np.linalg.norm(h-b); d=Pm-b; side=(X*sg>0); ta=(Pm-a)@u/np.linalg.norm(b-a); r=np.linalg.norm(Pm-a-((Pm-a)@u)[...,None]*u,axis=-1); isarm=side&(ta>.18)&(r<.13)&(X*sg>abs(a[0])*.98); arm|=isarm; t=d@((u+w)/np.linalg.norm(u+w)); fr=np.clip(-(d[...,1])/.045,-1,1)          # + on the inside of the bend
+        for c,k,wd in((-.040,.8,.0100),(-.014,1.,.0085),(.012,.95,.0090),(.040,.7,.0115)): v=t-c-.020*(fr**2)*np.sign(c+.001)+wob; o-=amt*isarm*(.22*k*g(v,wd)*(.35+.65*np.clip(fr,0,1))-.10*k*g(v-wd*1.8,wd)*(.35+.65*np.clip(fr,0,1)))
+        pit=a+np.array([-sg*.030,0,-.095]); 
+        for front in(-1,1):          # drag lines from the armpit
+            for ex,ez_,k in((.055,-.060,1.),(.075,-.125,.8),(.060,-.200,.6)):
+                p0=pit+np.array([0,front*.055,0]); p1=p0+np.array([-sg*ex,0,ez_]); e=p1-p0; q=np.clip(((X-p0[0])*e[0]+(Zz-p0[2])*e[2])/(e[0]**2+e[2]**2),0,1); dist=np.hypot(X-p0[0]-q*e[0],Zz-p0[2]-q*e[2]); ps=~arm&((Y-cy)*front>0)&side; o-=amt*ps*(.20*k*g(dist+wob,.0105)*(1-q*.8)-.07*k*g(dist-.014,.008)*(1-q*.8))
+        o-=amt*.30*side*g(np.abs(X*sg)-(abs(a[0])-.004)+.10*np.clip(a[2]-Zz,-.05,.10),.0022)*(Zz>a[2]-.085)*(Zz<a[2]+.09)          # armhole seam
+    bk=~arm&(Y>cy)&(Zz>wz-.14)
+    for c,k in((.085,1.),(.062,.7),(.110,.6)): v=Zz-(wz+c)-.35*np.abs(X)+wob*1.5; o-=amt*bk*(.17*k*g(v,.0090)-.07*k*g(v-.018,.010))*g(X,.10)          # the small of the back
+    o-=amt*.42*bk*g(X,.0019)*(Zz<nz-.01); o+=amt*.07*bk*g(np.abs(X)-.0055,.0028)*(Zz<nz-.01)          # the middle back seam
+    o-=amt*.16*bk*ss(nz-.045,nz-.005,Zz)*0
+    o=np.where(on,o,1.); return np.asarray(Image.fromarray(np.clip(blur(o.astype('f4'),.7),.45,1.25)).resize((n,n),Image.BICUBIC),'f4')
 def clothes(name,sp,Z,J,seed):
     R={}; c=sp['col']; d=PACK+'clothes/'+sp['top']+'/'; f={k:next((d+x for x in os.listdir(d) if x.endswith(k+'.png')),None) for k in('diffuse','normal','ao')}; n=2048; D=pic(f['diffuse'],n)[...,:3]; tri=Z['nU']; Fc=Z['nF']; Vc=Z['nV']; cl=Z['nC']
     if D.shape[0]!=n: n=D.shape[0]
@@ -108,6 +142,8 @@ def clothes(name,sp,Z,J,seed):
     def cloth_(col,pat=None,c2=None):
         col=np.array(hx(col)); o=np.repeat((col*1.)[None,None],n,0).repeat(n,1).astype('f4'); sq=lambda v,p,w:((np.mod(v,p)<w)).astype('f4')
         if pat=='tweed': h_=np.mod(my+np.abs(np.mod(mx,.012)-.006)*1.0,.005)/.005; w_=(h_<.5)*.30-.15; o=o*(1+w_+.16*grain)[...,None]*(1+.10*noise((n,n),1.6,seed+42))[...,None]; k=(noise((n,n),.9,seed+43)>2.4); o[k]=np.array([.35,.16,.06]); 
+        elif pat=='weave':          # herringbone of two yarns, with the odd thick thread
+            q=np.array(hx(c2 or '#cfcfc8')); cw=.016; zz=np.abs(np.mod(mx,cw)-cw/2)*1.15; h_=np.mod(my+zz,.0072)/.0072; a=ss(.30,.50,h_)*ss(.98,.78,h_); slub=noise((n,n),1.6,seed+42); a=np.clip(a*(.55+.22*slub)+.10*np.clip(slub-1.4,0,1),0,1); o=o*(1-a[...,None]*.42)+q*a[...,None]*.42; o=o*(1+.07*grain)[...,None]*(1+.06*noise((n,n),7,seed+44))[...,None]
         elif pat=='cord': o=o*(.74+.42*np.abs(np.sin(mx*math.pi/.0045)))[...,None]*(1+.04*grain)[...,None]
         elif pat=='knit': o=o*(.80+.26*np.abs(np.sin(mx*math.pi/.0052))*(.6+.4*np.abs(np.sin(my*math.pi/.0060+np.floor(mx/.0052)*1.57))))[...,None]*(1+.05*grain)[...,None]
         elif pat in('plaid','check'):
@@ -116,8 +152,10 @@ def clothes(name,sp,Z,J,seed):
         else: o=o*(1+.030*grain)[...,None]
         return o*(1+.03*big)[...,None]
     kind=c['kind']; o=np.zeros((n,n,3),'f4'); srgb=D; r,g,b=D[...,0],D[...,1],D[...,2]; lum=<email>([.3,.59,.11],'f4'); sat=(D.max(2)-D.min(2))/np.maximum(D.max(2),.02)
+    def calm(f):          # the pieces meet at the armhole: their dark painted edges would show there as torn patches
+        Pm,on=posmap(Z); d=np.min([np.linalg.norm(Pm-Z['J'][J['bones'].index('upperarm_'+q)],axis=-1) for q in 'lr'],0); q=(ss(.135,.095,d)*on).astype('f4'); q=np.asarray(Image.fromarray((q*255).astype('u1')).filter(ImageFilter.MaxFilter(21)),'f4')/255; q=np.asarray(Image.fromarray(np.clip(blur(q,3),0,1)).resize((n,n),Image.BICUBIC),'f4'); return f*(1-q)+np.clip(1+(f-1)*.25,.98,1.05)*q
     if kind=='suit':
-        jk=(lum<.30)&(sat<.35); low=~topm; H=yy/n; W_=xx/n; low=(H<.53)&(W_<.735)&~topm if topm.any() else (H<.53)&(W_<.735); f_=det(30,.60,.70,1.30)*np.clip(rel,.86,1.14); J_=cloth_(c['jacket'],'tweed' if c.get('tweed') else 'cord' if c.get('cord') else None)*f_[...,None]; Pn=cloth_(c['pants'])*f_[...,None]; sh=np.array(hx(c['shirt'])); cond=(~jk)&(lum>.35)|(~jk&(b>r+.03)); tp=[(385,362),(430,390),(432,490),(395,560),(335,700),(265,800),(172,912),(155,885),(186,790),(200,690),(240,590),(266,520),(270,435)]; ti=Image.new('L',(n,n),0); ImageDraw.Draw(ti).polygon([((.33+x/900*.17)*n,(1-.01-y/950*.18)*n) for x,y in tp],fill=255); tie=np.asarray(ti)>0; zone=(W_>.345)&(W_<.492)&(H>.815); jk&=~tie
+        jk=(lum<.30)&(sat<.35); low=~topm; H=yy/n; W_=xx/n; low=(H<.53)&(W_<.735)&~topm if topm.any() else (H<.53)&(W_<.735); f_=calm(det(30,.60,.70,1.30)*np.clip(rel,.86,1.14)); J_=cloth_(c['jacket'],'tweed' if c.get('tweed') else 'cord' if c.get('cord') else 'weave' if c.get('weave') else None,c.get('weave'))*f_[...,None]; Pn=cloth_(c['pants'])*f_[...,None]; sh=np.array(hx(c['shirt'])); cond=(~jk)&(lum>.35)|(~jk&(b>r+.03)); tp=[(385,362),(430,390),(432,490),(395,560),(335,700),(265,800),(172,912),(155,885),(186,790),(200,690),(240,590),(266,520),(270,435)]; ti=Image.new('L',(n,n),0); ImageDraw.Draw(ti).polygon([((.33+x/900*.17)*n,(1-.01-y/950*.18)*n) for x,y in tp],fill=255); tie=np.asarray(ti)>0; zone=(W_>.345)&(W_<.492)&(H>.815); jk&=~tie
         o=np.where(low[...,None],Pn,J_); lw=np.clip(L/np.percentile(L[~jk&~tie&(lum>.5)],70),.35,1.08) if (~jk&~tie&(lum>.5)).any() else np.ones((n,n)); o=np.where((~jk&~tie)[...,None],sh*lw[...,None],o)
         if c['tie']!='none': tn=np.array(hx(c['tie'])); sd=np.abs(tab(xx/n*0+mx/.020,my/.020,NT))*0; st=blur((np.mod((mx+my*.9)/.0125,1)<.16).astype('f4'),1); t_=tn*(1+.05*grain)[...,None]*np.clip(.62+.5*blur(rel,4),.6,1.2)[...,None]; t_=t_*(1-.55*st[...,None])+np.array(hx('#cbbd9a'))*.55*st[...,None]; o=np.where(tie[...,None],t_,o)
         else: mid=np.abs((W_-.33)/.17*900-(395-(((1-H)-.01)/.18*950-370)*.40))<4; bt=(np.mod(((1-H)-.01)/.18*950,95)<11)&(np.abs((W_-.33)/.17*900-(395-(((1-H)-.01)/.18*950-370)*.40))<9); o=np.where(tie[...,None],sh*(.90+.02*grain)[...,None]*np.where(mid,.84,1.)[...,None]*np.where(bt,.80,1.)[...,None],o)
@@ -126,6 +164,7 @@ def clothes(name,sp,Z,J,seed):
     elif kind=='stripe': o=np.where(topm[...,None],cloth_(c['top'],c.get('pattern'),c.get('c2'))*rel[...,None],cloth_(c['bottom'])*det(60,.8,.4,1.5)[...,None])
     elif kind=='coat': red=blur((r-g).astype('f4'),7)>.055; o=np.where(topm[...,None],np.where(red[...,None],cloth_(c['shirt'])*rel[...,None],cloth_(c['top'])*(det(30,.8,.5,1.4)*np.sqrt(rel))[...,None]),cloth_(c['bottom'])*det(60,.8,.4,1.5)[...,None])
     elif kind=='bib': blue=blur((b-r).astype('f4'),5)>.12; o=np.where(blue[...,None],cloth_(c['bib'])*det(60,.9,.4,1.6)[...,None],np.where((lum>.62)[...,None],cloth_(c['shirt'],'pin','#a8432f')*rel[...,None],np.array([.30,.28,.25])*np.clip(L*3,.2,1.5)[...,None]))
+    if c.get('folds'): o=o*folds(Z,J,n,c['folds'])[...,None]
     R['cloth']=np.dstack([l2s(np.clip(o,0,1)),np.ones((n,n),'f4')]); 
     if 'over' in sp: q=sp['over']; R['over']=np.dstack([l2s(np.clip(cloth_(q['col'],'knit' if q.get('knit') else None)*(blur(rel,5)**.8)[...,None],0,1)),np.ones((n,n),'f4')])
     d=PACK+'clothes/'+sp['shoe']+'/'; a=pic(d+next(x for x in os.listdir(d) if x.endswith('diffuse.png')),1024)[...,:3]; q=s2l(a); l=<email>([.3,.6,.1]); s_=(a.max(2)-a.min(2))/np.maximum(a.max(2),.02); sock=(l>.22)&(s_<.30)
@@ -187,8 +226,18 @@ def softer(name,sp,Z,J,V,F,Wt,Nn,mat,ao):
     if main and over and 'tie' in (sp.get('gear') or []):
         for p in np.unique(own):
             k=np.nonzero(own==p)[0]
-            if len(k)==70 and mat[k[0]]==5: x_=np.abs(V[k][:,0]); top_=np.interp(x_,[0,.045,.070,.085],[.02,.012,-.034,-.060])+J['nz']; V[k,1]=np.minimum(V[k,1]-up[k,1]+np.minimum(up[k,1],top_),V[k,1])          # the shirt front ends under the wool, not above it
+            if len(k)==70 and mat[k[0]]==5:          # the shirt front ends under the collar, all round it, and under the wool at the sides
+                cl_=np.isin(own,[q_ for q_ in np.unique(own) if (own==q_).sum()==108]); cp=V[cl_]; c0=np.array([0,(cp[:,2].min()+cp[:,2].max())/2]); ca=np.arctan2(cp[:,0],cp[:,2]-c0[1]); cr_=np.hypot(cp[:,0],cp[:,2]-c0[1]); row=np.arange(70)//7; cx_=(np.arange(70)%7-3)/3; hi=ss(J['nz']-.17,J['nz']-.09,up[k,1]); V[k,0]*=1-hi*(1-.072/.076); V[k,2]-=hi*.006*np.abs(cx_)
+                for i_ in np.nonzero(row<2)[0]: a_=cx_[i_]*(1.42 if row[i_]==0 else 1.26); d_=np.abs(ca-a_); n_=d_<.30; lo_=cp[n_][:,1].min(); b_=n_&(cp[:,1]<lo_+.006); r_=cr_[b_].mean()*(.90 if row[i_]==0 else .965); V[k[i_]]=[r_*np.sin(a_),lo_+(.014 if row[i_]==0 else -.005),c0[1]+r_*np.cos(a_)]
+                sk=np.nonzero((mat==0)&(V[:,1]<cp[:,1].min()+.020)&(V[:,1]>J['nz']-.20)&(np.abs(V[:,0])<.13))[0]; f_=1-.26*ss(cp[:,1].min()+.020,cp[:,1].min()+.004,V[sk,1]); V[sk,0]*=f_; V[sk,2]=c0[1]+(V[sk,2]-c0[1])*f_          # the throat below the collar stays behind the shirt
             if len(k)==42 and mat[k[0]]==5: V[k,2]+=.0035
+    if 'skirt' in (sp.get('gear') or []) and main:          # thighs stay inside the skirt when she sits
+        hem=V[own==main[0]][:,1].min(); B_=J['bones']; Jp=Z['J'].astype('f8'); Jp=np.stack([Jp[:,0],Jp[:,2],-Jp[:,1]],-1)
+        for s_ in 'lr':
+            a_,b_=Jp[B_.index('thigh_'+s_)],Jp[B_.index('calf_'+s_)]; u_=b_-a_; k=np.nonzero((mat==0)&(V[:,1]>hem)&(V[:,1]<J['wz']+.02)&((V[:,0]>0)==(a_[0]>0))&(Wt[:,[B_.index('thigh_'+s_),B_.index('calf_'+s_),B_.index('pelvis')]].sum(1)>.5))[0]; t_=np.clip((V[k]-a_)@u_/(u_@u_),0,1)[:,None]; c_=a_+t_*u_; V[k]=c_+(V[k]-c_)*(1-.34*ss(hem+.004,hem+.055,V[k,1]))[:,None]
+    if main:          # the armpit is a dark fold when the arm goes forward or up, never a bright spot
+        JQ=Z['J'].astype('f8'); JQ=np.stack([JQ[:,0],JQ[:,2],-JQ[:,1]],-1)
+        for s_ in 'lr': a_=JQ[J['bones'].index('upperarm_'+s_)]; p_=a_+np.array([-.012*np.sign(a_[0]),-.092,-.012]); k=np.isin(own,main+over); d_=np.linalg.norm((V-p_)*np.array([1,1,.62]),axis=1); ao[k]*=(1-.72*ss(.066,.022,d_[k]))
     C=np.array(J['C']); vz=Z['V']; back=np.degrees(np.arctan2(np.abs(vz[:,0]-C[0]),-(vz[:,1]-C[1]))); k=(mat==0)&(back>95)&(np.abs(vz[:,0]-C[0])<.09)&(vz[:,2]>J['ez']-2.2*J['H'])&(vz[:,2]<J['ez']-.2*J['H']); ao[k]=np.maximum(ao[k],.62)          # the nape under the hair: shade, not a dark red patch
     return ao
 def pack(name,sp,Z,J,N):
@@ -229,7 +278,7 @@ def pack(name,sp,Z,J,N):
         h['pic']=pic; hj=json.dumps(h,separators=(',',':')).encode(); return gzip.compress(struct.pack('<I',len(hj))+hj+body,9,mtime=0)
     z=done(123456); return done,dict(id=name,name=sp['name'],tall=ms['tall'],points=n,tris=len(r),moving=nm,shape_kb=round(len(z)/1024,1))
 def make(name,N=None):
-    t0=time.time(); sp=CAST[name]; Z=dict(np.load(OUT+name+'.npz',allow_pickle=False)); J=json.load(open(OUT+name+'.json')); big=sp.get('big',True); N=N or (1024 if big else 768); S=paint(name,sp,Z,J); A=sheet_(Z,J,S,N)[::-1]; im=Image.fromarray((A*255+.5).astype('u1')); im.save(OUT+name+'_sheet.png'); tmp=DST+name+'.new.webp'; cap=(420 if big else 230); done,r=pack(name,sp,Z,J,N); q=90
+    t0=time.time(); sp=CAST[name]; Z=dict(np.load(OUT+name+'.npz',allow_pickle=False)); J=json.load(open(OUT+name+'.json')); big=sp.get('big',True); N=N or sp.get('sheet') or (1024 if big else 768); S=paint(name,sp,Z,J); A=sheet_(Z,J,S,N)[::-1]; im=Image.fromarray((A*255+.5).astype('u1')); im.save(OUT+name+'_sheet.png'); tmp=DST+name+'.new.webp'; cap=(420 if big else 230); done,r=pack(name,sp,Z,J,N); q=90
     while True:
         im.save(tmp,quality=q,alpha_quality=60,method=6,exact=True); kb=os.path.getsize(tmp)/1024
         if kb+r['shape_kb']<=cap-4 or q<50: break

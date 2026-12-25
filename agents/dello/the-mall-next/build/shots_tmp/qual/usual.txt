@@ -1,0 +1,56 @@
+== webkit walk 18:44:09
+ok   front page opens 4935 ms
+ok   walks 9.1 m
+ok   address changes at a shop door /mall/home/
+ok   and changes back outside /mall/
+ok   escalator goes up height 5.5
+ok   map opens 30 places
+     frames a second here: 15
+walk all good 0 errors
+== webkit ride 18:44:47
+ok   rides skateboard-doorway 5.0 m, 0.0,12.0,0.0,-2.5 to -3.9,8.9,0.0,-2.5
+ok     gets off 
+ok   rides city-bike 7.6 m, 0.0,12.0,0.0,-2.1 to -4.1,5.6,0.0,-2.1
+ok     gets off 
+ok   rides scooter-ember 4.0 m, 0.0,12.0,0.0,-2.5 to -3.2,9.5,0.0,-2.5
+ok     gets off 
+ok   Shift comes along 
+ok   Shift offers rides 10 choices
+ok   Shift turns into one 
+ok   and you can ride it 
+ok   and it melts back 
+ride all good 0 errors
+== webkit door 18:45:16
+ok   the doorway shows shelves, cars and people too 
+ok   walks through the Triangle into a shop /mall/kingdom/
+ok     standing in it 10.5,28.1,0.0,0.9
+ok   and back out through it /mall/
+ok   works for upstairs shops /mall/space/
+ok   world door: town /engine/hub/
+ok     Back returns to that door 2.9 m away
+ok   world door: world2 /world2/
+ok     Back returns to that door 2.9 m away
+ok   world door: ashgrove /world3/
+ok     Back returns to that door 2.9 m away
+door all good 0 errors
+== webkit take 18:46:31
+ok   a shop opens on its own page 
+ok   picks up desk-lamp
+ok   sets down 
+ok   still there after a reload 
+ok   leads you back to it Follow the gold line to your orange desk lamp.
+ok   download is there http://127.0.0.1:8789/mall/get/long-sofa.glb
+ok   its own page is there /mall/look/long-sofa/
+ok   sits down (somebody may already be in the first seat) 
+ok   stands up 
+take all good 0 errors
+== out
+all good
+== lead
+{"n":4000,"bad":0,"err":0,"ex":[],"grew":0,"edges":true}
+== rides
+no errors all good
+== round3
+== claw
+all good 0 errors 
+DONE

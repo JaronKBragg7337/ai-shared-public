@@ -1,6 +1,6 @@
-import sys,glob,os,time
-from PIL import Image
-P=sys.argv[1]; F=[f for f in sorted(glob.glob('out/%s*.png'%P)) if time.time()-os.path.getmtime(f)<float(sys.argv[2] if len(sys.argv)>2 else 600)]; C=int(sys.argv[3]) if len(sys.argv)>3 else 7; w=int(sys.argv[4]) if len(sys.argv)>4 else 292; h=int(w*844/390)
-S=Image.new('RGB',((w+4)*min(C,len(F)),(h+4)*((len(F)+C-1)//C)))
-for i,f in enumerate(F): S.paste(Image.open(f).convert('RGB').resize((w,h),Image.LANCZOS),((i%C)*(w+4),(i//C)*(h+4)))
-S.save('out/sheet.jpg',quality=88); print([os.path.basename(f) for f in F])
+# python build/sheet.py <tag> <columns> [width] : puts out/eye/<tag>_*.jpg on one page, in the order they were made
+import sys,glob,os
+from PIL import Image,ImageDraw
+t,c=sys.argv[1],int(sys.argv[2]); w=int(sys.argv[3]) if len(sys.argv)>3 else 640; F=sorted(glob.glob(f'out/eye/{t}_*.jpg'),key=os.path.getmtime); I=[Image.open(f).convert('RGB') for f in F]; h=int(I[0].height*w/I[0].width); S=Image.new('RGB',(c*(w+4),-(-len(I)//c)*(h+4))); d=ImageDraw.Draw(S)
+for n,(f,i) in enumerate(zip(F,I)): x,y=(n%c)*(w+4),(n//c)*(h+4); S.paste(i.resize((w,h)),(x,y)); d.rectangle([x,y,x+9*len(os.path.basename(f)[len(t)+1:-4])+8,y+16],fill=(0,0,0)); d.text((x+4,y+2),os.path.basename(f)[len(t)+1:-4],fill=(255,255,120))
+S.save(f'out/eye_{t}.jpg',quality=86); print(S.size)

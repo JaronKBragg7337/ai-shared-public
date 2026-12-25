@@ -3,9 +3,9 @@
 import sys,os,json,math,time; HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
 import bpy,bmesh,numpy as np; import rk; from rk import *
 T0=time.time(); W_=HERE+'/../out/'; OUT=HERE+'/../stage/'; TMP=W_+'lm/'; A=sys.argv[sys.argv.index('--')+1:]; J=json.load(open(W_+'street.json'))
-SZ={'canal':2048,'near':1536,'town':1536,'room':1536,'shop':1536}; LAY={'canal':('sky','sun','A','B'),'near':('sky','sun','A','B'),'town':('sky','sun','B'),'room':('sky','A','B','R'),'shop':('sky','A','B','S')}
+SZ={'canal':2048,'near':1536,'town':1536,'room':1536,'shop':1536,'back':1536}; LAY={'canal':('sky','sun','A','B'),'near':('sky','sun','A','B'),'town':('sky','sun','B'),'room':('sky','A','B','R'),'shop':('sky','A','B','S'),'back':('sky','sun','B')}
 if 'fast' in A: SZ={k:v//2 for k,v in SZ.items()}
-UN={'glass','glowA','glowB','glowR','glowS','lit'}; PACK=.0006
+UN={'glass','glowA','glowB','glowR','glowS','lit','flora','ghost','land','vn'}; PACK=.0006
 def opn(f): bpy.ops.wm.open_mainfile(filepath=os.path.abspath(W_+f)); gpu()
 def weight(part,m,c):
     if part=='canal':
@@ -14,10 +14,12 @@ def weight(part,m,c):
         elif c.z>3.4: w*=.72
         return w
     if part=='town': return (.34 if c.x<-79 or c.y<-43 else 1.)*(.62 if c.z>3.2 else 1.)
+    if part=='back':      # how near can anyone stand? the places people look from: Canal Street, Court Street, the courthouse windows
+        d=min(math.hypot(c.x+70,max(0,abs(c.y+8)-24)),math.hypot(max(0,abs(c.x+35)-60),c.y+36),math.hypot(c.x+13,c.y+12)*.8,math.hypot(c.x-13,c.y+12)*.8); return min(1.5,max(.16,(11/max(d,3))**.85))*(.55 if m=='asphalt' and c.z>3 else 1.)
     if part=='room': return .6 if c.x>-56.4 or c.y<-3.05 else 1.15
     return 1.
 def slivers(me,size,part=None,need=2.0):
-    need={'canal':2.6,'town':3.0,'near':3.4}.get(NOW,4.2)
+    need={'canal':2.6,'town':3.0,'near':3.4,'back':2.2}.get(NOW,4.2)
     n=len(me.loops); u=np.empty(n*2,np.float32); L=me.uv_layers['lm'].data; L.foreach_get('uv',u); u=u.reshape(-1,2); lv=np.empty(n,np.int32); me.loops.foreach_get('vertex_index',lv); P=list(range(len(me.polygons))); K_={}; lp=np.empty(n,np.int32)
     def f(a):
         while P[a]!=a: P[a]=P[P[a]]; a=P[a]
@@ -36,7 +38,7 @@ def unwrap(ob,size):
     A3=sum(p.area for p in me.polygons if p.material_index not in un); print('UNWRAP',ob.name,'max',u.max().round(3),'used',round(ar,3),'cm per dot',round(100*math.sqrt(A3/max(ar,1e-6))/size,1),round(time.time()-T0,1),'s',flush=True)
 def split(ob):
     """one node per moving piece"""
-    out=[]; me=ob.data; me.uv_layers.active=me.uv_layers['uv']; u=np.empty(len(me.loops)*2,np.float32); me.uv_layers['uv'].data.foreach_get('uv',u); u=u.reshape(-1,2); bare={i for i,m in enumerate(me.materials) if m.name.split('.')[0] in('vc','glass','glowA','glowB','glowR','glowS')}
+    out=[]; me=ob.data; me.uv_layers.active=me.uv_layers['uv']; u=np.empty(len(me.loops)*2,np.float32); me.uv_layers['uv'].data.foreach_get('uv',u); u=u.reshape(-1,2); bare={i for i,m in enumerate(me.materials) if m.name.split('.')[0] in('vc','glass','glowA','glowB','glowR','glowS','land','vn','lit') and m.name.split('.')[0]!='lit'}
     for p in me.polygons:
         if p.material_index in bare: u[p.loop_start:p.loop_start+p.loop_total]=0
         else: q=u[p.loop_start:p.loop_start+p.loop_total]; q-=np.floor(q.min(0)+1e-4)

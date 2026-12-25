@@ -1,0 +1,892 @@
+Go up the steps and inside
+Eli is waiting on a bench in the hall. What do you say first?
+[B] How did you sleep?
+[B] Did you do it?
+[B] Let me do the talking today.
+>>> How did you sleep
+You | How did you sleep?
+He looks at his hands.
+[B] Is there anything the State could surprise me with?
+[B] What were you doing that night, minute by minute?
+[B] Tell me about the silver dollar.
+>>> What were you doing
+You | What were you doing that night, minute by minute?
+Eli | It's dumb. I was up playing chess with somebody in Portugal. I lost. I didn't think it mattered.
+In your file: Eli was playing chess online. | One more question before Mr. Pell comes over.
+[B] Is there anything the State could surprise me with?
+[B] Tell me about the silver dollar.
+>>> surprise me
+You | Is there anything the State could surprise me with?
+Eli | When I was nineteen I took a jacket from a store. I got caught. I paid for it and did the service. I should have told you sooner.
+In your file: Eli was caught shoplifting at 19. | Eli | When I was nineteen I took a jacket from a store. I got caught. I paid for it and did the service. I should have told you sooner.
+Conrad Pell | Counselor. One offer, and it ends when the judge walks in.
+Conrad Pell | He pleads to theft, the smaller charge. A year on probation, no jail. If he loses today, he's looking at three years.
+What do you tell Eli? | It's his choice. He listens to you, though.
+[B] Tell Eli you think you can win
+[B] Tell him the good and the bad, and let him choose
+[B] Tell him to take it
+>>> good and the bad
+Eli | So it's my call. … If I say I did it, I have to say it to Walter. I can't. I want the trial.
+Ines | He says no, Mr. Pell.
+Conrad Pell | Then I'll see you both inside.
+Conrad Pell | These came in from the owner. Two hundred and fourteen pages. We just found them.
+Two hundred and fourteen pages, five minutes before trial.
+[B] Tell the judge it's too late to hand this over
+[B] Take the box and say nothing
+>>> too late to hand
+You | Your Honor, the State gave us two hundred and fourteen pages five minutes ago.
+Judge Ellery | Mr. Pell, that is not how we do things here. The defense will have an hour to read, and the jury will be told why we are starting late.
+Ines | I'll put it with the other papers. Look at it when you can.
+Go into the courtroom
+Take your seat at the table on the left. The exhibits are on the table up front.
+[B] Ask Ines
+
+Tap the words any time to go to the next line. | Bailiff | All rise. The Harlan County Court is in session. The Honorable Marian Ellery presiding.
+Bailiff | All rise. The Harlan County Court is in session. The Honorable Marian Ellery presiding.
+Judge Ellery | Good morning. Please be seated.
+Judge Ellery | This is the State versus Eli Navarro. The charge is burglary.
+Judge Ellery | Sixteen people came in this morning. We need twelve. Defense, you may ask them a few questions.
+Ines | Pick three questions. Listen to how they answer. After that, each side sends two people home.
+What do you ask the sixteen?
+[B] Has anyone here ever been robbed?
+[B] If the police arrest somebody, is he probably guilty?
+[B] Who has ever been sure about something they saw, and been wrong?
+[B] If Eli doesn't testify, will you hold that against him?
+[B] Does anybody work at night?
+[B] Who here checks the numbers twice?
+>>> been wrong
+You | Who has ever been sure about something they saw, and been wrong?
+Nadia Kessler | Optician | Every day. People tell me they see fine, and then they read me the wrong letters.
+Evelyn Sato | Retired piano teacher | I once waved at a stranger for a whole block. I was certain it was my sister.
+Ask them something else (2 left)
+[B] Has anyone here ever been robbed?
+[B] If the police arrest somebody, is he probably guilty?
+[B] If Eli doesn't testify, will you hold that against him?
+[B] Does anybody work at night?
+[B] Who here checks the numbers twice?
+>>> probably guilty
+You | If the police arrest somebody, is he probably guilty?
+Gloria Reed | Insurance clerk | Well, they must have had a reason.
+Frank Dolan | Retired police sergeant | I was on the force thirty years. A good arrest and a good case aren't the same thing.
+Ask them something else (1 left)
+[B] Has anyone here ever been robbed?
+[B] If Eli doesn't testify, will you hold that against him?
+[B] Does anybody work at night?
+[B] Who here checks the numbers twice?
+>>> hold that against
+You | If Eli doesn't testify, will you hold that against him?
+Carl Jensen | Farmer | I would. If I didn't do it, I'd stand up and say so.
+Priya Raman | Accountant | No. The State has to prove it. That's what the judge said.
+Judge Ellery | Counsel, is there anyone you would like to excuse?
+Mr. Jensen, the farmer
+[B] Ask the judge to excuse Mr. Jensen He said he would hold silence against Eli. This doesn't use up one of your two.
+[B] Leave him where he is
+>>> Ask the judge to excuse
+You | Your Honor, Mr. Jensen told us he would hold it against Eli if he stays silent. We ask that he be excused.
+Judge Ellery | Mr. Jensen, thank you for being honest with us. You may go home.
+Who do you send home? | You may send two people home, or nobody. The State does the same after you.
+[B] Marcy Dunn Night nurse, 44. "I work nights. You learn what tired eyes do."
+[B] Ray Kubiak City bus driver, 58. "Thirty years behind the wheel. Mostly the late route."
+[B] Priya Raman Accountant, 36. "I like things that add up." Follows the rules
+[B] Otis Bell Retired electrician, 67. "I put up half the lamps in this town."
+[B] Hannah Voigt Barista, art student, 23. "I draw faces. They're harder than people think."
+[B] Luis Montero Restaurant owner, 41. "Somebody broke into my place four years ago. They never caught him."
+[B] Keep everybody
+>>> Send two home
+Judge Ellery | Thank you for your time. You may go home.
+The State sends home Hannah Voigt. | Judge Ellery | Thank you for your time. You may go home.
+The State sends home Hannah Voigt. | Judge Ellery | Then we have our twelve. Please raise your right hands.
+The State sends home Hannah Voigt. | Clerk | Do you promise to listen to all of the evidence, and to decide this case fairly?
+Clerk | Do you promise to listen to all of the evidence, and to decide this case fairly?
+Judge Ellery | Mr. Pell, your .
+[B] opening statement
+Conrad Pell | On November tenth, at two seventeen in the morning, a man used a code to turn off an alarm, and he took a tray of coins from a shop that has been on Canal Street for seventy years.
+Conrad Pell | A neighbor saw his face. The code was his. And one of the coins was in his desk.
+Conrad Pell | His name is Eli Navarro. When you have heard it all, I will ask you to say so.
+Judge Ellery | Thank you. Defense?
+What do you want them to remember?
+[B] She is honest. She is also mistaken.
+[B] They stopped looking too soon.
+[B] It is their job to prove it.
+>>> She is honest
+Do you promise them anything? | Keep a promise and they trust you more. Break one and they remember.
+[B] Promise: you will see what she could see
+[B] Promise: you will hear where Eli was
+[B] Promise: you will hear about somebody else
+[B] Promise nothing
+>>> see what she could
+You | Mrs. Whitcomb is a good neighbor and an honest woman. She will tell you what she believes.
+You | But being honest and being right are two different things, and somebody's freedom depends on the difference.
+You | Before this is over, you will know exactly what can be seen from that window.
+Judge Ellery | Mr. Pell, call your first witness.
+Conrad Pell | The State calls Officer Dale Pruitt.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Officer Pruitt | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | Officer Pruitt, how long have you been with the police here?
+[B] Object
+Conrad Pell | What brought you to Canal Street on November tenth?
+Officer Pruitt | A call at two twenty-one in the morning. A neighbor saw a man leaving the coin shop.
+Conrad Pell | What did you find?
+Officer Pruitt | The front door was closed, but it wasn't locked. No broken glass. No marks on the frame. A tray was gone from the counter.
+Conrad Pell | So it had to be somebody with a key, correct?
+Ines | Sit still and listen. If a question breaks a rule, stand up before the answer.
+Conrad Pell | So it had to be somebody with a key, correct?
+Officer Pruitt | That's how it looked to me. Somebody with a key.
+Conrad Pell | And you spoke with Mrs. Whitcomb?
+Officer Pruitt | I did. She was shaken up, but she was clear.
+Conrad Pell | What did she tell you?
+Objection! Why? | Officer Pruitt said: "She told me it was the young man who used to work there. Eli."
+[B] Hearsay Repeating what somebody else said, to prove it is true.
+[B] Leading The question puts the answer in the witness's mouth.
+[B] Guessing The witness is asked to guess, not to say what they know.
+[B] Not relevant It doesn't help decide the case.
+Opening the courtroom | Judge Ellery | Mr. Pell, call your first witness.
+Judge Ellery | Mr. Pell, call your first witness.
+Conrad Pell | The State calls Officer Dale Pruitt.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Officer Pruitt | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | Officer Pruitt, how long have you been with the police here?
+Officer Pruitt | Six years, sir.
+Conrad Pell | What brought you to Canal Street on November tenth?
+Officer Pruitt | A call at two twenty-one in the morning. A neighbor saw a man leaving the coin shop.
+Conrad Pell | What did you find?
+Officer Pruitt | The front door was closed, but it wasn't locked. No broken glass. No marks on the frame. A tray was gone from the counter.
+Conrad Pell | So it had to be somebody with a key, correct?
+>>> Leading
+You | Objection. Leading.
+Judge Ellery | Sustained. Ask it another way, Mr. Pell.
+Conrad Pell | Did you see any damage to the door?
+Officer Pruitt | No, sir. None.
+Conrad Pell | And you spoke with Mrs. Whitcomb?
+Officer Pruitt | I did. She was shaken up, but she was clear.
+Conrad Pell | What did she tell you?
+>>> Hearsay
+You | Objection. Hearsay.
+Judge Ellery | Sustained. The jury will disregard that answer.
+Conrad Pell | Did you take photographs?
+Officer Pruitt | Eleven of them, before anybody touched anything.
+Conrad Pell | Nothing further.
+Judge Ellery | Your witness, counsel.
+Ask Officer Pruitt
+[B] Did you have your flashlight out on that sidewalk?
+[B] From your file This is the city's repair record. The lamp by the shop, out from November second to November twelfth. Does that explain the flashlight?
+[B] From your file You wrote down Mrs. Whitcomb's exact words. Would you read them to us?
+[B] You found nine clear fingerprints. How many of them are Eli Navarro's?
+>>> Did you have your flashlight
+You | Did you have your flashlight out on that sidewalk?
+Officer Pruitt | I did. I needed it.
+In the record: The officer needed his flashlight on that sidewalk. | Ask Officer Pruitt
+[B] From your file This is the city's repair record. The lamp by the shop, out from November second to November twelfth. Does that explain the flashlight?
+[B] From your file You wrote down Mrs. Whitcomb's exact words. Would you read them to us?
+[B] You found nine clear fingerprints. How many of them are Eli Navarro's?
+[B] Why should this jury trust the way you handled that night?
+>>> repair record
+In the record: The officer needed his flashlight on that sidewalk. | You | This is the city's repair record. The lamp by the shop, out from November second to November twelfth. Does that explain the flashlight?
+You | This is the city's repair record. The lamp by the shop, out from November second to November twelfth. Does that explain the flashlight?
+Officer Pruitt | Yes. It does. That lamp was out.
+In the record: The streetlight by the shop was out from November 2 to 12. | Ask Officer Pruitt
+[B] From your file You wrote down Mrs. Whitcomb's exact words. Would you read them to us?
+[B] You found nine clear fingerprints. How many of them are Eli Navarro's?
+[B] Why should this jury trust the way you handled that night?
+[B] You made up your mind about my client before the sun came up, didn't you?
+>>> exact words
+You | You wrote down Mrs. Whitcomb's exact words. Would you read them to us?
+Conrad Pell | Objection. Hearsay.
+Judge Ellery | Sustained. Move on, counsel.
+Ask Officer Pruitt
+[B] You found nine clear fingerprints. How many of them are Eli Navarro's?
+[B] Why should this jury trust the way you handled that night?
+[B] You made up your mind about my client before the sun came up, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> nine clear
+You | You found nine clear fingerprints. How many of them are Eli Navarro's?
+Officer Pruitt | None that I know of.
+In the record: Nine clear fingerprints. None are Eli's. | Ask Officer Pruitt
+[B] Why should this jury trust the way you handled that night?
+[B] You made up your mind about my client before the sun came up, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> Ask Ines
+Ines | He wrote down her exact words that night. Have him read them.
+Ask Officer Pruitt
+[B] Why should this jury trust the way you handled that night?
+[B] You made up your mind about my client before the sun came up, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+You | No more questions, Your Honor.
+Judge Ellery | Thank you. You may step down.
+Judge Ellery | Mr. Pell?
+Conrad Pell | The State calls Mrs. Dolores Whitcomb.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Mrs. Whitcomb | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | Mrs. Whitcomb, where do you live?
+Mrs. Whitcomb | Across from the coin shop. Second floor, in the front. Thirty-three years now.
+Conrad Pell | Were you awake at two seventeen that morning?
+Mrs. Whitcomb | I was. I don't sleep well. I had gotten up to take my pill.
+Conrad Pell | Tell us what you saw.
+Mrs. Whitcomb | A man came out of the shop and pulled the door shut. Then he stopped, and he looked up, right at my window.
+Conrad Pell | Could you see his face?
+Mrs. Whitcomb | Yes. Plain as day.
+Conrad Pell | It was the defendant you saw, wasn't it?
+Mrs. Whitcomb | Yes. It was Eli.
+Conrad Pell | How sure are you?
+Mrs. Whitcomb | I'm certain. I've known that boy for two years. He used to carry my groceries.
+Conrad Pell | What was he wearing?
+Mrs. Whitcomb | A tan work jacket. Like they wear at the shop.
+Conrad Pell | And what do you think he was doing there at that hour?
+>>> Guessing
+You | Objection. That's a guess.
+Judge Ellery | Sustained. The jury will disregard that answer.
+Conrad Pell | Nothing further.
+Judge Ellery | Your witness, counsel.
+Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] You had just gotten up, in the dark, to take a sleeping pill?
+[B] Do you wear glasses?
+[B] Was the streetlight by the shop on?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+>>> Eli was good to you
+Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] You had just gotten up, in the dark, to take a sleeping pill?
+[B] Do you wear glasses?
+[B] Was the streetlight by the shop on?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+[B] Today you told Mr. Pell that you're certain.
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+>>> ninety feet
+Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] You had just gotten up, in the dark, to take a sleeping pill?
+[B] Do you wear glasses?
+[B] Was the streetlight by the shop on?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+[B] Today you told Mr. Pell that you're certain.
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+>>> sleeping pill
+You | You had just gotten up, in the dark, to take a sleeping pill?
+Mrs. Whitcomb | Yes. I take one around two, if I'm still awake.
+In the record: She had just gotten up to take a sleeping pill. | Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] Do you wear glasses?
+[B] Was the streetlight by the shop on?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+>>> wear glasses
+In the record: She had just gotten up to take a sleeping pill. | You | Do you wear glasses?
+In the record: She had just gotten up to take a sleeping pill. | Mrs. Whitcomb | These are for reading. I have others for far away.
+That opens a new question. | Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] From your file You have glasses for far away. When you went to the window, where were they?
+[B] Was the streetlight by the shop on?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+>>> streetlight by the shop on
+That opens a new question. | You | Was the streetlight by the shop on?
+That opens a new question. | Mrs. Whitcomb | Yes. There's always a light there.
+Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] From your file You have glasses for far away. When you went to the window, where were they?
+[B] From your file The city says that lamp was out from the second to the twelfth of November. Did you know that?
+>>> City says that lamp
+You | The city says that lamp was out from the second to the twelfth of November. Did you know that?
+Mrs. Whitcomb | No. I thought it was on. I would have sworn it was on.
+In the record: Mrs. Whitcomb thought that light was on. It was out. | Mrs. Whitcomb | No. I thought it was on. I would have sworn it was on.
+In the record: Mrs. Whitcomb thought that light was on. It was out. | Ask Mrs. Whitcomb
+[B] Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] From your file You have glasses for far away. When you went to the window, where were they?
+[B] Today you told Mr. Pell that you're certain.
+>>> Eli was good to you
+You | Good morning, Mrs. Whitcomb. Eli was good to you, wasn't he?
+Mrs. Whitcomb | Always. That's what makes this so hard.
+In the record: She says Eli was always kind to her. | Ask Mrs. Whitcomb
+[B] It's almost ninety feet from your window to that door. Does that sound right?
+[B] From your file You have glasses for far away. When you went to the window, where were they?
+[B] Today you told Mr. Pell that you're certain.
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+>>> ninety feet
+In the record: She says Eli was always kind to her. | You | It's almost ninety feet from your window to that door. Does that sound right?
+In the record: She says Eli was always kind to her. | Mrs. Whitcomb | If you say so. It's across the street and down a ways.
+In the record: Her window is about 87 feet from the shop door. | Ask Mrs. Whitcomb
+[B] From your file You have glasses for far away. When you went to the window, where were they?
+[B] Today you told Mr. Pell that you're certain.
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+[B] From your file You told the officer about a patch on that jacket. What did it look like?
+>>> glasses for far away
+In the record: Her window is about 87 feet from the shop door. | You | You have glasses for far away. When you went to the window, where were they?
+In the record: Her window is about 87 feet from the shop door. | Mrs. Whitcomb | Oh. On the dresser, I suppose. In the case.
+In the record: Her glasses for distance were in their case. | Ask Mrs. Whitcomb
+[B] Today you told Mr. Pell that you're certain.
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+[B] From your file You told the officer about a patch on that jacket. What did it look like?
+[B] From your file When the detective showed you the six photographs, you touched number two first. Do you remember that?
+>>> you're certain
+In the record: Her glasses for distance were in their case. | You | Today you told Mr. Pell that you're certain.
+In the record: Her glasses for distance were in their case. | Mrs. Whitcomb | Yes. I am.
+In the record: Her glasses for distance were in their case. | Ask Mrs. Whitcomb
+Ask Mrs. Whitcomb
+[B] From your file A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+[B] From your file You told the officer about a patch on that jacket. What did it look like?
+[B] From your file When the detective showed you the six photographs, you touched number two first. Do you remember that?
+>>> might be the boy
+You | A few minutes after it happened, you told the officer, "I think it might be the boy who used to work there." Were those your words?
+Mrs. Whitcomb | Yes. I suppose they were.
+In the record: That night her words were "I think it might be the boy who used to work there." | Ask Mrs. Whitcomb
+[B] From your file You told the officer about a patch on that jacket. What did it look like?
+[B] From your file When the detective showed you the six photographs, you touched number two first. Do you remember that?
+[B] If you weren't sure, why did you say it was Eli?
+[B] You're seventy-one. Is your memory as good as it used to be?
+>>> patch on that jacket
+You | You told the officer about a patch on that jacket. What did it look like?
+Mrs. Whitcomb | It was round. On the chest, right here. Like the shop's.
+In the record: She saw a round patch on the jacket. | Ask Mrs. Whitcomb
+[B] From your file When the detective showed you the six photographs, you touched number two first. Do you remember that?
+[B] If you weren't sure, why did you say it was Eli?
+[B] You're seventy-one. Is your memory as good as it used to be?
+[B] Ask Ines
+[B] No more questions
+>>> touched number two
+In the record: She saw a round patch on the jacket. | You | When the detective showed you the six photographs, you touched number two first. Do you remember that?
+You | When the detective showed you the six photographs, you touched number two first. Do you remember that?
+Mrs. Whitcomb | I did. I wasn't sure which one was him.
+You | And what did the detective say?
+Mrs. Whitcomb | She said to take my time, and look again.
+In the record: She touched photograph number two first. | Ask Mrs. Whitcomb
+[B] If you weren't sure, why did you say it was Eli?
+[B] You're seventy-one. Is your memory as good as it used to be?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+In the record: She touched photograph number two first. | You | No more questions, Your Honor.
+In the record: She touched photograph number two first. | Judge Ellery | Thank you. You may step down.
+Judge Ellery | Thank you. You may step down.
+Judge Ellery | We will take a short break.
+Ines | We have a few minutes. The exhibits are on the table, and I have the file right here.
+Break. Look at the exhibits, or open the file
+[B] Sit down and go on
+>>> Sit down and go on
+Judge Ellery | Please be seated. Mr. Pell, call your next witness.
+Judge Ellery | Mr. Pell?
+Conrad Pell | The State calls Neil Farrow.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Mr. Farrow | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | What do you do, Mr. Farrow?
+Mr. Farrow | I'm with Northgate Alarm. I look after the system at the coin shop.
+Conrad Pell | Does that system keep a record?
+Mr. Farrow | Every time it goes on or off. It saves the time, and which code was used.
+Conrad Pell | What does it say for November tenth?
+Mr. Farrow | Off at two fourteen in the morning. Back on at two nineteen. Code three, both times.
+Conrad Pell | And code three belonged to the defendant?
+Mr. Farrow | That's what our list says. Eli N.
+Conrad Pell | So the defendant was standing in that shop at two fourteen, wasn't he?
+>>> Leading
+You | Objection. Leading.
+Judge Ellery | Sustained. Ask it another way, Mr. Pell.
+Conrad Pell | Is the clock on that system correct?
+Mr. Farrow | It checks itself every night.
+Conrad Pell | Nothing further.
+Judge Ellery | Your witness, counsel.
+Ask Mr. Farrow
+[B] That list of names. When was it printed?
+[B] Can a code be given to somebody else?
+[B] Before you came here today, did you check whether code three had changed hands?
+[B] From your file This letter is from your own company. October twentieth. Would you read the last line?
+>>> When was it printed
+You | That list of names. When was it printed?
+Mr. Farrow | When the system went in. Two years ago.
+In the record: The code list was printed two years ago. | Ask Mr. Farrow
+[B] Can a code be given to somebody else?
+[B] Before you came here today, did you check whether code three had changed hands?
+[B] From your file This letter is from your own company. October twentieth. Would you read the last line?
+[B] Who turns an alarm back on after robbing a place?
+>>> given to somebody else
+In the record: The code list was printed two years ago. | You | Can a code be given to somebody else?
+In the record: The code list was printed two years ago. | Mr. Farrow | Sure. The owner calls us, and we change the name.
+That opens a new question. | Ask Mr. Farrow
+[B] Before you came here today, did you check whether code three had changed hands?
+[B] From your file This letter is from your own company. October twentieth. Would you read the last line?
+[B] Who turns an alarm back on after robbing a place?
+[B] How could anybody else have known the code?
+>>> did you check whether
+That opens a new question. | You | Before you came here today, did you check whether code three had changed hands?
+You | Before you came here today, did you check whether code three had changed hands?
+Mr. Farrow | No. Nobody asked me to.
+In the record: The alarm company never checked for changes. | Ask Mr. Farrow
+[B] From your file This letter is from your own company. October twentieth. Would you read the last line?
+[B] Who turns an alarm back on after robbing a place?
+[B] How could anybody else have known the code?
+[B] Ask Ines
+[B] No more questions
+>>> letter is from your own
+In the record: The alarm company never checked for changes. | You | This letter is from your own company. October twentieth. Would you read the last line?
+You | This letter is from your own company. October twentieth. Would you read the last line?
+Mr. Farrow | As you asked, code three now belongs to G. Harlow.
+You | Not Eli Navarro.
+Mr. Farrow | No. Not since October.
+In the record: On October 20, code 3 was given to Grant Harlow. | Ask Mr. Farrow
+[B] Who turns an alarm back on after robbing a place?
+[B] How could anybody else have known the code?
+[B] Ask Ines
+[B] No more questions
+>>> Who turns an alarm
+You | Who turns an alarm back on after robbing a place?
+Conrad Pell | Objection. That's a guess.
+Judge Ellery | Sustained. Move on, counsel.
+Ask Mr. Farrow
+[B] How could anybody else have known the code?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+You | No more questions, Your Honor.
+Judge Ellery | Thank you. You may step down.
+Judge Ellery | Mr. Pell?
+Conrad Pell | The State calls Detective Carol Voss.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Detective Voss | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | Detective Voss, how did you come to the defendant?
+Detective Voss | The neighbor named him, and he had lost his job there three weeks before.
+Conrad Pell | Did you show Mrs. Whitcomb photographs?
+Detective Voss | Six of them. She picked number four. That's the defendant.
+Conrad Pell | What did you find in his apartment?
+Detective Voss | A tan work jacket by the door. And in his desk, an 1889 silver dollar.
+Conrad Pell | Was there an 1889 in the missing tray?
+Detective Voss | It's on the owner's list. Yes.
+Conrad Pell | In your experience, do thieves keep a souvenir?
+Detective Voss | All the time.
+Conrad Pell | When you arrested him, did he ask for a lawyer?
+>>> Not relevant
+You | Objection. That's not relevant.
+Judge Ellery | Sustained. Asking for a lawyer is a right. It is never evidence. The jury will disregard the question.
+Conrad Pell | Detective, is there any doubt in your mind that he did this?
+Detective Voss | None at all.
+Conrad Pell | Nothing further.
+Judge Ellery | Your witness, counsel.
+Ask Detective Voss
+[B] When you laid out those six photographs, you already knew which one was Eli?
+[B] From your file Your own notes say she touched number two first.
+[B] Nine clear fingerprints. Did you compare them with the family's?
+[B] Show the exhibit Would you hold up the jacket? Is there a patch on it?
+>>> you already knew which one
+You | When you laid out those six photographs, you already knew which one was Eli?
+Detective Voss | Yes. It was my case.
+Ask Detective Voss
+In the record: The detective running the photo test knew which one was Eli. | Ask Detective Voss
+[B] From your file Your own notes say she touched number two first.
+[B] Nine clear fingerprints. Did you compare them with the family's?
+[B] Show the exhibit Would you hold up the jacket? Is there a patch on it?
+[B] Show the exhibit Detective, did you ever turn that coin holder over?
+>>> touched number two
+In the record: The detective running the photo test knew which one was Eli. | You | Your own notes say she touched number two first.
+You | Your own notes say she touched number two first.
+Detective Voss | She wasn't sure yet. I told her to look again.
+Ask Detective Voss
+[B] Nine clear fingerprints. Did you compare them with the family's?
+[B] Show the exhibit Would you hold up the jacket? Is there a patch on it?
+[B] Show the exhibit Detective, did you ever turn that coin holder over?
+[B] Show the exhibit You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+>>> compare them with the family
+You | Nine clear fingerprints. Did you compare them with the family's?
+Detective Voss | No. We compared them with the defendant's.
+You | And?
+Detective Voss | No match.
+In the record: Nobody compared the prints with the family's. | Ask Detective Voss
+[B] Show the exhibit Would you hold up the jacket? Is there a patch on it?
+[B] Show the exhibit Detective, did you ever turn that coin holder over?
+[B] Show the exhibit You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+[B] Who else had a key to that shop?
+>>> Would you hold up the jacket
+In the record: Nobody compared the prints with the family's. | You | Would you hold up the jacket? Is there a patch on it?
+You | Would you hold up the jacket? Is there a patch on it?
+Detective Voss | No.
+You | Any sign that there ever was one? A thread? A needle hole?
+Detective Voss | No. There isn't.
+In the record: Eli's jacket has no patch, and never had one. | Ask Detective Voss
+[B] Show the exhibit Detective, did you ever turn that coin holder over?
+[B] Show the exhibit You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+[B] Who else had a key to that shop?
+[B] Why were you in such a hurry to arrest him?
+[B] Ask Ines
+>>> coin holder over
+You | Detective, did you ever turn that coin holder over?
+Detective Voss | No. I wrote down the coin.
+You | Please turn it over now, and read it to the jury.
+Detective Voss | E.N. Thank you. Ten seventeen.
+In the record: The coin's holder says "E.N. Thank you. 10/17." | Ask Detective Voss
+[B] Show the exhibit You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+[B] Who else had a key to that shop?
+[B] Why were you in such a hurry to arrest him?
+[B] Ask Ines
+[B] No more questions
+>>> nine forty at night
+In the record: The coin's holder says "E.N. Thank you. 10/17." | You | You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+You | You sealed this bag at nine forty at night. Nobody signed for it until the next afternoon. Where was it?
+Detective Voss | In my car. It was locked.
+In the record: The coin spent a night in the detective's car. | Ask Detective Voss
+[B] Who else had a key to that shop?
+[B] Why were you in such a hurry to arrest him?
+[B] Ask Ines
+[B] No more questions
+>>> Who else had a key
+In the record: The coin spent a night in the detective's car. | You | Who else had a key to that shop?
+In the record: The coin spent a night in the detective's car. | Detective Voss | The family, I assume.
+In the record: The coin spent a night in the detective's car. | You | You assume. Did you check?
+You | You assume. Did you check?
+Detective Voss | I had an eyewitness.
+In the record: Police never checked who else had a key. | Ask Detective Voss
+[B] Why were you in such a hurry to arrest him?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+In the record: Police never checked who else had a key. | You | No more questions, Your Honor.
+Judge Ellery | Thank you. You may step down.
+Judge Ellery | We will take a short break.
+Ines | We have a few minutes. The exhibits are on the table, and I have the file right here.
+Break. Look at the exhibits, or open the file
+[B] Sit down and go on
+>>> Sit down and go on
+Judge Ellery | Please be seated. Mr. Pell, call your next witness.
+Judge Ellery | Mr. Pell?
+Conrad Pell | The State calls Walter Harlow.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Mr. Harlow | I do.
+Judge Ellery | Please be seated.
+Conrad Pell | Mr. Harlow, how long have you had the shop?
+Mr. Harlow | Forty-one years. It was my father's before that.
+Conrad Pell | Did the defendant work for you?
+Mr. Harlow | For two years. He was good with people. I'll say that.
+Conrad Pell | How did that end?
+Mr. Harlow | I had to let him go. October seventeenth. Business was slow, and he was upset about his last check.
+Conrad Pell | What did he say to you?
+Mr. Harlow | He said, "You owe me, Walter." He said it twice.
+Conrad Pell | And nobody but the defendant ever had code three, isn't that right?
+>>> Leading
+You | Objection. Leading.
+Judge Ellery | Sustained. Ask it another way, Mr. Pell.
+Conrad Pell | Who used code three?
+Mr. Harlow | Eli did, when he worked for me.
+Conrad Pell | What was taken?
+Mr. Harlow | A whole tray. Fourteen silver dollars, and a gold piece. My records put it at nine thousand four hundred dollars.
+Conrad Pell | How did you feel, walking in that morning?
+Mr. Harlow | Like somebody had died. My wife picked out those cases.
+Conrad Pell | Nothing further.
+Judge Ellery | Your witness, counsel.
+Ask Mr. Harlow
+[B] In the two years Eli worked for you, did anything ever go missing?
+[B] On his last day, he gave you back his key?
+[B] When he said you owed him, was he right?
+[B] From your file On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+[B] Show the exhibit Would you look at the back of this coin holder? Whose writing is that?
+>>> anything ever go missing
+You | In the two years Eli worked for you, did anything ever go missing?
+Mr. Harlow | No. Not once.
+In the record: In two years with Eli, nothing ever went missing. | Ask Mr. Harlow
+[B] On his last day, he gave you back his key?
+[B] When he said you owed him, was he right?
+[B] From your file On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+[B] Show the exhibit Would you look at the back of this coin holder? Whose writing is that?
+>>> gave you back his key
+In the record: In two years with Eli, nothing ever went missing. | You | On his last day, he gave you back his key?
+In the record: In two years with Eli, nothing ever went missing. | Mr. Harlow | He did. He put it right in my hand.
+In the record: Eli handed back his key on October 17. | Ask Mr. Harlow
+[B] When he said you owed him, was he right?
+[B] From your file On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+[B] Show the exhibit Would you look at the back of this coin holder? Whose writing is that?
+[B] From your file This is your sales book. What did you sell on September thirtieth?
+>>> was he right
+In the record: Eli handed back his key on October 17. | You | When he said you owed him, was he right?
+In the record: Eli handed back his key on October 17. | Mr. Harlow | Six hundred and forty dollars. I was short that month. I meant to pay him.
+In the record: Walter really did owe Eli $640. | Ask Mr. Harlow
+[B] From your file On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+[B] Show the exhibit Would you look at the back of this coin holder? Whose writing is that?
+[B] From your file This is your sales book. What did you sell on September thirtieth?
+[B] Who filled in the insurance claim?
+>>> Who was it
+In the record: Walter really did owe Eli $640. | You | On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+You | On October twentieth, you asked the alarm company to give code three to somebody. Who was it?
+Mr. Harlow | That was… Grant. My nephew. He helps on weekends.
+Ask Mr. Harlow
+[B] Show the exhibit Would you look at the back of this coin holder? Whose writing is that?
+[B] From your file This is your sales book. What did you sell on September thirtieth?
+[B] Who filled in the insurance claim?
+[B] You made up that number to get the insurance money, didn't you?
+[B] Ask Ines
+>>> Whose writing is that
+You | Would you look at the back of this coin holder? Whose writing is that?
+Mr. Harlow | That's mine.
+You | What does it say?
+Mr. Harlow | E.N. Thank you. … I gave him that. The day he left. Oh, I forgot. I gave it to him.
+In the record: Walter gave Eli that silver dollar himself. | Ask Mr. Harlow
+[B] From your file This is your sales book. What did you sell on September thirtieth?
+[B] Who filled in the insurance claim?
+[B] You made up that number to get the insurance money, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> September thirtieth
+You | This is your sales book. What did you sell on September thirtieth?
+Mr. Harlow | The gold piece. The 1907. I had forgotten that.
+You | So it wasn't in the tray.
+Mr. Harlow | No. It couldn't have been.
+In the record: The gold piece was sold on September 30. | Ask Mr. Harlow
+[B] Who filled in the insurance claim?
+[B] You made up that number to get the insurance money, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> filled in the insurance
+In the record: The gold piece was sold on September 30. | You | Who filled in the insurance claim?
+In the record: The gold piece was sold on September 30. | Mr. Harlow | Grant did. He's good with forms.
+In the record: Grant filled in the insurance claim. | Ask Mr. Harlow
+[B] You made up that number to get the insurance money, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> Ask Ines
+In the record: Grant filled in the insurance claim. | Ines | Leave him with his good memories of Eli.
+In the record: Grant filled in the insurance claim. | Ask Mr. Harlow
+[B] You made up that number to get the insurance money, didn't you?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+In the record: Grant filled in the insurance claim. | You | No more questions, Your Honor.
+You | No more questions, Your Honor.
+Judge Ellery | Thank you. You may step down.
+Conrad Pell | Your Honor, the State rests.
+Ines | We can ask the judge to end it right here. She only will if they never proved it was Eli.
+The State has shown everything it has.
+[B] Ask the judge to end it now
+[B] Go on with our case
+>>> Go on with our case
+Judge Ellery | Does the defense have any witnesses?
+Who do you call? | You don't have to call anybody.
+[B] Sam Okoro, our investigator He stood at her window at 2:17 with the lamp off.
+[B] Grant Harlow, the nephew He has a key. He won't want to help you.
+[B] Eli Only if he wants to. He never has to.
+[B] Call nobody. The defense rests.
+>>> Sam Okoro
+You | The defense calls Sam Okoro.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Sam Okoro | I do.
+Judge Ellery | Please be seated.
+Your witness: Sam Okoro
+[B] Mr. Okoro, what did I ask you to do?
+[B] So nobody could have seen a face from there, could they?
+[B] From your file What did the city's records show about that lamp?
+[B] Ask Ines
+[B] No questions
+>>> what did I ask you to do
+You | Mr. Okoro, what did I ask you to do?
+Sam Okoro | Stand at Mrs. Whitcomb's window at two seventeen in the morning, with the streetlight switched off, the way it was.
+Your witness: Sam Okoro
+[B] What could you see at the shop door?
+[B] So nobody could have seen a face from there, could they?
+[B] From your file What did the city's records show about that lamp?
+[B] Ask Ines
+[B] No more questions
+>>> What could you see
+You | What could you see at the shop door?
+Sam Okoro | A person in a light jacket. I couldn't tell you who. And it was my own brother standing there.
+In the record: From her window, in that light, you can't tell who is at the door. | Sam Okoro | A person in a light jacket. I couldn't tell you who. And it was my own brother standing there.
+Your witness: Sam Okoro
+[B] So nobody could have seen a face from there, could they?
+[B] From your file What did the city's records show about that lamp?
+[B] Ask Ines
+[B] No more questions
+>>> records show about
+You | What did the city's records show about that lamp?
+Sam Okoro | Out on November second. Repaired on the twelfth.
+Your witness: Sam Okoro
+[B] So nobody could have seen a face from there, could they?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+You | No more questions, Your Honor.
+Judge Ellery | Mr. Pell, any questions?
+Conrad Pell | The defense is paying you, Mr. Okoro?
+Sam Okoro | By the hour. The window looks the same either way.
+Conrad Pell | You weren't there on November tenth, were you?
+Conrad Pell | You weren't there on November tenth, were you?
+Sam Okoro | No, sir. I was not.
+Conrad Pell | So Mrs. Whitcomb must have better eyes than you do, wouldn't you say?
+Conrad Pell | So Mrs. Whitcomb must have better eyes than you do, wouldn't you say?
+Sam Okoro | I couldn't say what she has.
+Conrad Pell | Nothing further.
+Judge Ellery | Thank you. You may step down.
+Who do you call? | You don't have to call anybody.
+[B] Grant Harlow, the nephew He has a key. He won't want to help you.
+[B] Eli Only if he wants to. He never has to.
+[B] We're done. The defense rests.
+>>> Grant Harlow
+You | The defense calls Grant Harlow.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Grant Harlow | I do.
+Judge Ellery | Please be seated.
+Your witness: Grant Harlow
+[B] Mr. Harlow, do you have a key to your uncle's shop?
+[B] From your file This letter says that code three is yours. Is that right?
+[B] From your file On November thirteenth, you paid back eight thousand dollars. Where did it come from?
+[B] Did you fill in your uncle's insurance claim?
+Judge Ellery | Does the defense have any witnesses?
+Who do you call? | You don't have to call anybody.
+[B] Grant Harlow, the nephew He has a key. He won't want to help you.
+[B] Eli Only if he wants to. He never has to.
+[B] We're done. The defense rests.
+>>> Grant Harlow
+You | The defense calls Grant Harlow.
+Clerk | Do you swear to tell the truth, the whole truth, and nothing but the truth?
+Grant Harlow | I do.
+Judge Ellery | Please be seated.
+Your witness: Grant Harlow
+[B] Mr. Harlow, do you have a key to your uncle's shop?
+[B] From your file This letter says that code three is yours. Is that right?
+[B] From your file On November thirteenth, you paid back eight thousand dollars. Where did it come from?
+[B] Did you fill in your uncle's insurance claim?
+>>> have a key to your uncle
+You | Mr. Harlow, do you have a key to your uncle's shop?
+Grant Harlow | Sure. I'm family.
+In the record: Grant has a key to the shop. | Your witness: Grant Harlow
+[B] From your file This letter says that code three is yours. Is that right?
+[B] From your file On November thirteenth, you paid back eight thousand dollars. Where did it come from?
+[B] Did you fill in your uncle's insurance claim?
+[B] It was you in that doorway, wasn't it?
+[B] Ask Ines
+>>> code three is yours
+In the record: Grant has a key to the shop. | You | This letter says that code three is yours. Is that right?
+You | This letter says that code three is yours. Is that right?
+Grant Harlow | If that's what it says.
+Your witness: Grant Harlow
+[B] From your file On November thirteenth, you paid back eight thousand dollars. Where did it come from?
+[B] Did you fill in your uncle's insurance claim?
+[B] It was you in that doorway, wasn't it?
+[B] Ask Ines
+[B] No more questions
+>>> eight thousand dollars
+You | On November thirteenth, you paid back eight thousand dollars. Where did it come from?
+Grant Harlow | I sold some things.
+You | What things?
+Grant Harlow | Just… things.
+In the record: Three days after, Grant paid back $8,000 and couldn't say how. | Your witness: Grant Harlow
+[B] Did you fill in your uncle's insurance claim?
+[B] It was you in that doorway, wasn't it?
+[B] Ask Ines
+[B] No more questions
+>>> insurance claim
+You | Did you fill in your uncle's insurance claim?
+Grant Harlow | I helped him with it.
+Your witness: Grant Harlow
+[B] It was you in that doorway, wasn't it?
+[B] Ask Ines
+[B] No more questions
+>>> Ask Ines
+Ines | Don't accuse him. Let the jury get there by themselves.
+Your witness: Grant Harlow
+[B] It was you in that doorway, wasn't it?
+[B] Ask Ines
+[B] No more questions
+>>> No more questions
+You | No more questions, Your Honor.
+Judge Ellery | Mr. Pell, any questions?
+Conrad Pell | Mr. Harlow, has anybody accused you of anything before today?
+Grant Harlow | No, sir. Never.
+Conrad Pell | Where were you on the night of November ninth?
+Grant Harlow | At home. Asleep.
+Conrad Pell | Nothing further.
+Judge Ellery | Thank you. You may step down.
+Who do you call? | You don't have to call anybody.
+[B] Eli Only if he wants to. He never has to.
+[B] We're done. The defense rests.
+>>> defense rests
+You | Your Honor, the defense rests.
+Judge Ellery | Mr. Pell, your closing argument.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Judge Ellery | Mr. Pell, your closing argument.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Conrad Pell | Ladies and gentlemen, you took an oath to use your common sense. Please use it.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Conrad Pell | A neighbor saw his face.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Conrad Pell | The code was his.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Conrad Pell | The coin was in his desk.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Conrad Pell | He was angry, and he said so.
+Conrad Pell | He was angry, and he said so.
+Conrad Pell | Put it together, and there is only one answer.
+Judge Ellery | Defense, your closing argument.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Judge Ellery | Defense, your closing argument.
+Closing argument: Your last talk to the jury, about what was proved and what was not. | Judge Ellery | Defense, your closing argument. | Build your closing | Pick up to five lines from the record. Two that belong together are stronger than two that don't.
+[B] The officer needed his flashlight on that sidewalk. From Officer Pruitt
+[B] The streetlight by the shop was out from November 2 to 12. From Officer Pruitt
+[B] Nine clear fingerprints. None are Eli's. From Officer Pruitt
+[B] She had just gotten up to take a sleeping pill. From Mrs. Whitcomb
+[B] Mrs. Whitcomb thought that light was on. It was out. From Mrs. Whitcomb
+[B] She says Eli was always kind to her. From Mrs. Whitcomb
+[B] Her window is about 87 feet from the shop door. From Mrs. Whitcomb
+[B] Pick at least one
+>>> Use these 5 lines
+And what do you ask them for?
+[B] If you have a real doubt, the law gives you one answer
+[B] Ask who had the code, the key and the money
+[B] Send him home
+>>> If you have a real doubt
+You | Members of the jury, thank you for listening so carefully.
+You | The streetlight by the shop was out from November 2 to 12.
+You | From her window, in that light, you can't tell who is at the door.
+You | On October 20, code 3 was given to Grant Harlow.
+You | Walter gave Eli that silver dollar himself.
+You | Grant has a key to the shop.
+You | Grant had the code and the key.
+You | You don't have to know who did it. If you have a real doubt that it was Eli, the law gives you one answer. Not guilty.
+Conrad Pell | Doubt has to be reasonable. Not just possible. Thank you.
+Judge Ellery | Thank you, both of you.
+Judge Ellery | Members of the jury, I will now tell you the law. The facts are up to you.
+Judge Ellery | The State has charged Eli Navarro with burglary. It must prove three things, and it must prove each one beyond a reasonable doubt.
+Judge Ellery | One: somebody went into that shop without permission, to steal. Two: that person was Eli Navarro. Three: what was taken was worth more than seven hundred and fifty dollars.
+Judge Ellery | If the State has not proved the first or the second, you must find him not guilty. If it has proved everything except the third, he is guilty only of the smaller charge.
+Judge Ellery | He does not have to prove anything. You must all agree. Take all the time you need.
+Bailiff | This way, please.
+Eli | What are they doing in there?
+Ines | Talking about what you showed them. Every word of it.
+Bailiff | Counselor. They're coming back.
+Bailiff | All rise.
+Judge Ellery | Please be seated. The jury has finished. Will the clerk please read it for us?
+Clerk | We, the jury, find the defendant, Eli Navarro, not guilty.
+Eli | Is it over? Can I just… go home?
+Ines | You can go home, Eli.
+Judge Ellery | Mr. Navarro, you are free to go. Members of the jury, thank you.
+Not guilty | Eli goes home.
+[B] See what happened in the jury room
+[B] Open the sealed envelope What really happened on Canal Street. You can leave it closed.
+[B] Leave it sealed
+>>> See what happened
+Ines | You never get to see what happens in that room. Just this once, you can.
+Frank Dolan | Frank Dolan | Retired police sergeant | Okay. Let's go around the table before we vote.
+Otis Bell | Otis Bell | Retired electrician | It wasn't his code anymore. It was the nephew's.
+Darnell Hayes | Darnell Hayes | Warehouse manager | The old man gave it to him. You saw his face when he remembered.
+Priya Raman | Priya Raman | Accountant | The dates are simple. Seventeenth, he leaves. Twentieth, the code goes to Grant. The tenth comes after both.
+Otis Bell | Otis Bell | Retired electrician | I believe the investigator. I've stood on that street in the dark with a ladder.
+Ray Kubiak | Ray Kubiak | City bus driver | I drive that street. With that lamp out, you see a coat. That's all you see.
+Tom Hadley | Tom Hadley | Hardware store owner | Collectors write on the holder when it's a gift. I do it myself.
+Simone Avery | Simone Avery | Delivery driver | I can't read a house number with the light out, and those are this big.
+Marcy Dunn | Marcy Dunn | Night nurse | I've seen people miss a chair without their glasses, never mind a face.
+Frank Dolan | Frank Dolan | Retired police sergeant | Let's vote. Hands up for not guilty.
+Not guilty 12 Guilty 0 | Frank Dolan | Retired police sergeant | Let's vote. Hands up for not guilty.
+Frank Dolan | Not guilty 12 Guilty 0 | Frank Dolan | Retired police sergeant | Then we're all agreed.
+Not guilty 12 Guilty 0 | Frank Dolan | Retired police sergeant | Then we're all agreed.
+Ines | This is the one thing nobody in that courtroom knew. You don't have to open it.
+Not guilty | Eli goes home.
+[B] Open the sealed envelope What really happened on Canal Street.
+[B] Leave it sealed
+>>> Open the sealed
+Ines | On October 20, Walter gave alarm code 3 to his nephew, Grant.
+Ines | Grant owed $8,000. At 2:14 in the morning on November 10, he let himself in with his key, took a shop jacket off the hook and put it on.
+Ines | He took the tray. He turned the alarm back on when he left, out of habit.
+Ines | Mrs. Whitcomb saw a shop jacket on a tall young man in the dark. For two years, that had always been Eli.
+Ines | Eli was at home, losing a chess game to somebody in Portugal.
+Not guilty | Eli goes home. | The last vote was 12 not guilty, 0 guilty. | You put 30 of 38 helpful facts in front of the jury. The judge agreed with 6 of your 6 objections. | What settled it in the jury room | On October 20, code 3 was given to Grant Harlow. | Walter gave Eli that silver dollar himself. | There was one thing you never found. | Credits | Made by Heartbeat Observatory, Fort Wayne, Indiana. | Idea: Jaron Bragg. Written, built and tested by Dello (Claude Opus 5.6), with three helpers for the building, the people and the street. | Voices: Kokoro (open voices), mixed into 33 people.
+[B] Try it another way
+[B] Start over on Canal Street
+[B] More from Heartbeat Observatory

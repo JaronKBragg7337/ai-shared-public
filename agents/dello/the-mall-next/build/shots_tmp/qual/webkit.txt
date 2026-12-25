@@ -1,0 +1,71 @@
+       opens on Sharp 60/s canvas 702 full plain
+ok    opens on the look it always had Sharp 60/s canvas 702 full plain
+ok    screen alive and moving 1420213
+ok    Picture menu Automatic, Lightest, Light, Good, Sharp, Sharpest, Showpiece, Automatic, Soft, Clear, Sharp, Finest, Automatic, Off, A little, More, All of it
+ok    its buttons fit a thumb 
+ok    nothing wider than the screen 
+ok    Lightest: alive and moving 1291653 Lightest 60/s canvas 702 scale(1.8) plain
+ok    a photo on Lightest is still full size [702,1519]
+ok    and the picture goes back to Lightest Lightest 60/s canvas 702 scale(1.8) plain
+ok    back to Sharp: alive and moving 1426892 Sharp 60/s canvas 702 full plain
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+! WebGL: INVALID_OPERATION: delete: object does not belong to this context
+ok    picture wiped by the phone: comes back lit 1385003 Good 9/s canvas 702 scale(1.2) plain
+       menu 54 s
+all right
+ok    closed by itself last time: one step lower, says so on This page closed by itself last time, so the picture is a step simpler now.Keep it simplerPut it back
+ok    the note goes away 
+       notes 14 s
+all right
+ok    Sharpest: alive, moving, shiny 1456641 Sharpest 60/s canvas 936 full shiny
+       at a shop door Sharpest 60/s canvas 936 full shiny
+ok      back to Sharp: the shine goes away Sharp 60/s canvas 936 scale(1.333333) plain
+ok      and it stays alive 1271921
+ok    Showpiece: alive, moving, shiny 1425423 Showpiece 60/s canvas 1170 full shiny
+       at a shop door Showpiece 60/s canvas 1170 full shiny
+ok      back to Sharp: the shine goes away Sharp 60/s canvas 1170 scale(1.666667) plain
+ok      and it stays alive 1264758
+ok    picking Showpiece mid-visit: shine now, sharper after reopening on The sharper picture starts when you open this page again.Open it again nowLater
+ok      opened again: full sharpness Showpiece 60/s canvas 1170 full shiny
+       steps 75 s
+all right

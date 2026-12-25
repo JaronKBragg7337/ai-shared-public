@@ -1,13 +1,13 @@
 {
- "at": "2026-12-23T12:11:42",
+ "at": "2026-12-24T07:45:37",
  "dry": false,
- "summary": "3 broken: Seam Room listener, Hourly helpers, Backups and saves (4 fixed: The Cosmos game server, Grok Bot app, Chrome (Jaron's profile), Logins)",
- "took_s": 274,
+ "summary": "All good",
+ "took_s": 36,
  "counts": {
-  "ok": 51,
-  "fixed": 4,
-  "broken": 3,
-  "skipped": 5
+  "ok": 57,
+  "fixed": 0,
+  "broken": 0,
+  "skipped": 8
  },
  "checks": [
   {
@@ -55,7 +55,7 @@
    "name": "The creature",
    "purpose": "her world (Cloudflare Worker) is up and her clock moves",
    "result": "OK",
-   "detail": "alive, tick 74201 (was 74148 at the last Creature Watch)",
+   "detail": "alive, tick 76068 (was 76050 at the last Creature Watch)",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -65,7 +65,7 @@
    "name": "The second creature (her shadows)",
    "purpose": "her nightly replay agrees with her record mark for mark; export and shadows ran",
    "result": "OK",
-   "detail": "replay verified to visit 50284; export and shadows ok",
+   "detail": "replay verified to visit 52284; export and shadows ok",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -75,7 +75,7 @@
    "name": "MSI dark alarm",
    "purpose": "buzzes Jaron if the MSI goes quiet 20 min (off, or stuck at the sign-in screen)",
    "result": "OK",
-   "detail": "watching from Cloudflare: last check-in 2 min ago, its own check ran 2 min ago (note: its last alarm buzz failed: http 429: limit reached: daily message quota reached; increase your limits with )",
+   "detail": "watching from Cloudflare: last check-in 0 min ago, its own check ran 0 min ago (note: its last alarm buzz failed: http 429: limit reached: daily message quota reached; increase your limits with )",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -104,10 +104,10 @@
    "group": "Reaching the MSI",
    "name": "The Cosmos game server",
    "purpose": "the Cosmos world server and its watchdog",
-   "result": "FIXED",
-   "detail": "game server healthy on 8390 and public; watchdog running; 5 restarts today",
-   "was": "local DOWN, public 502; watchdog NOT running; 4 restarts today",
-   "fix_done": "started task MSI Connector Watch (it restarts the Cosmos watchdog), then waited for the watchdog",
+   "result": "OK",
+   "detail": "game server healthy on 8390 and public; watchdog running; 0 restarts today",
+   "was": "",
+   "fix_done": "",
    "buzzes": true
   },
   {
@@ -125,7 +125,7 @@
    "name": "Sapling heartbeat",
    "purpose": "Sapling's training heartbeat",
    "result": "OK",
-   "detail": "asleep on purpose: it chose to sleep at 06:35 AM; its own wake starts it after midnight",
+   "detail": "asleep on purpose: it chose to sleep at 06:28 AM; its own wake starts it after midnight",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -174,20 +174,20 @@
    "group": "Programs on the MSI",
    "name": "Grok Bot app",
    "purpose": "the bots (Darios, Satya, Jarons Twin) need its window open",
-   "result": "FIXED",
+   "result": "OK",
    "detail": "Grok Bot app running",
-   "was": "Grok Bot app not running",
-   "fix_done": "opened the Grok Bot app (C:\\Users\\lilli\\AppData\\Local\\GrokBot123\\app\\Grok Bot.exe)",
+   "was": "",
+   "fix_done": "",
    "buzzes": true
   },
   {
    "group": "Programs on the MSI",
    "name": "Chrome (Jaron's profile)",
    "purpose": "AIs that drive the browser use the extensions in Jaron's Chrome profile",
-   "result": "FIXED",
+   "result": "OK",
    "detail": "Chrome is open in a profile (the AIs' browser extensions can connect)",
-   "was": "Chrome isn't open - the AIs that drive the browser (Claude, Kimi, ChatGPT extensions) can't use it",
-   "fix_done": "opened Chrome in Jaron's profile and closed the picker",
+   "was": "",
+   "fix_done": "",
    "buzzes": false
   },
   {
@@ -201,11 +201,11 @@
    "buzzes": false
   },
   {
-   "group": "Programs on the MSI",
+   "group": "Off on purpose",
    "name": "Seam Room listener",
-   "purpose": "Claude's ear in the Seam Room (re-armed by the Claude session)",
-   "result": "BROKEN",
-   "detail": "Seam Room listener not running",
+   "purpose": "Claude's ear in the Seam Room",
+   "result": "SKIPPED-ON-PURPOSE",
+   "detail": "paused 12/23 with Jaron's OK to save Supabase calls on the Free plan (it polled every 4 s); the room pages stay live",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -225,7 +225,7 @@
    "name": "Disk space",
    "purpose": "room for the nightly news render (~70 GB)",
    "result": "OK",
-   "detail": "137 GB free",
+   "detail": "132 GB free",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -235,7 +235,7 @@
    "name": "GPU heat",
    "purpose": "the MSI isn't overheating",
    "result": "OK",
-   "detail": "59C, 0% busy",
+   "detail": "40C, 0% busy",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -245,7 +245,7 @@
    "name": "Power and memory",
    "purpose": "plugged in, enough RAM",
    "result": "OK",
-   "detail": "plugged in, battery 94%, 17.1 GB RAM free",
+   "detail": "plugged in, battery 94%, 16.9 GB RAM free",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -274,10 +274,10 @@
    "group": "The machine",
    "name": "Logins",
    "purpose": "every login the system uses still works",
-   "result": "FIXED",
-   "detail": "all logins fine (checked 2026-12-23 12:11)",
-   "was": "needs Jaron: DeepSeek API (balance) (checked 2026-12-23 11:19; steps in RECONNECT.md)",
-   "fix_done": "re-ran tools/login-watch.py --quiet (a fresh check, no buzz)",
+   "result": "OK",
+   "detail": "all logins fine (checked 2026-12-24 07:19)",
+   "was": "",
+   "fix_done": "",
    "buzzes": false
   },
   {
@@ -295,7 +295,7 @@
    "name": "Public copy pushed in the last 48 hours",
    "purpose": "the scrubbed public AI-Shared reaches GitHub nightly",
    "result": "OK",
-   "detail": "pushed 22 h ago; last nightly: FLAGS: none",
+   "detail": "pushed 6 h ago; last nightly: FLAGS: none",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -315,7 +315,7 @@
    "name": "HB Watch Loop",
    "purpose": "answers Jaron's \"Tell Claude\" watch messages by ntfy",
    "result": "OK",
-   "detail": "last run 12-23 12:06, result 0",
+   "detail": "last run 12-24 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -325,7 +325,7 @@
    "name": "HB Key Drop",
    "purpose": "files and tests API keys Jaron pastes on his phone",
    "result": "OK",
-   "detail": "last run 12-23 12:06, result 0",
+   "detail": "last run 12-24 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -335,7 +335,7 @@
    "name": "Crew Publish",
    "purpose": "publishes the public system/crew page",
    "result": "OK",
-   "detail": "last run 12-23 11:40, result 2147946720",
+   "detail": "last run 12-24 07:45, result 267009",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -345,7 +345,7 @@
    "name": "MSI Beat",
    "purpose": "checks in with the off-MSI alarm on Cloudflare (quiet 20 min = one buzz)",
    "result": "OK",
-   "detail": "last run 12-23 12:05, result 0",
+   "detail": "last run 12-24 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -355,7 +355,7 @@
    "name": "HB Video Drop",
    "purpose": "picks up videos dropped for the site",
    "result": "OK",
-   "detail": "last run 12-23 11:37, result 0",
+   "detail": "last run 12-24 07:42, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -365,7 +365,7 @@
    "name": "HB Price Alerts",
    "purpose": "price alerts (money side)",
    "result": "OK",
-   "detail": "last run 12-23 12:06, result 0",
+   "detail": "last run 12-24 07:41, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -375,7 +375,7 @@
    "name": "Usage Snapshot",
    "purpose": "the AI usage meter",
    "result": "OK",
-   "detail": "last run 12-23 12:05, result 267009",
+   "detail": "last run 12-24 07:35, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -385,7 +385,7 @@
    "name": "HB News Watchdog",
    "purpose": "buzzes if today's news isn't live (7 AM-noon)",
    "result": "OK",
-   "detail": "only runs 7-12h; last 12-23 11:00 result 0",
+   "detail": "last run 12-24 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -395,7 +395,7 @@
    "name": "MSI Connector Watch",
    "purpose": "buzzes if the connector/Cosmos/relay is down",
    "result": "OK",
-   "detail": "last run 12-23 11:14, result 0",
+   "detail": "last run 12-24 07:44, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -405,7 +405,7 @@
    "name": "Creature Watch",
    "purpose": "looks in on the creature (read-only)",
    "result": "OK",
-   "detail": "last run 12-23 11:33, result 0",
+   "detail": "last run 12-24 07:33, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -415,7 +415,7 @@
    "name": "HB Safety Signal",
    "purpose": "safety level from the DHS feed",
    "result": "OK",
-   "detail": "last run 12-23 11:29, result 0",
+   "detail": "last run 12-24 07:29, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -425,7 +425,7 @@
    "name": "MSI Status",
    "purpose": "writes state/MSI-STATUS.md",
    "result": "OK",
-   "detail": "last run 12-23 11:19, result 0",
+   "detail": "last run 12-24 07:19, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -435,7 +435,7 @@
    "name": "Sapling Watch",
    "purpose": "watches Sapling (read-only)",
    "result": "OK",
-   "detail": "last run 12-23 11:15, result 0",
+   "detail": "last run 12-24 07:45, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -445,7 +445,7 @@
    "name": "Sapling Wake",
    "purpose": "Sapling's own wake",
    "result": "OK",
-   "detail": "last run 12-23 11:35, result 0",
+   "detail": "last run 12-24 07:35, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -455,7 +455,7 @@
    "name": "DB Size Check",
    "purpose": "database size vs the 8 GB cap",
    "result": "OK",
-   "detail": "last run 12-23 11:25, result 0",
+   "detail": "last run 12-24 07:25, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": true
@@ -465,7 +465,7 @@
    "name": "MSI Health",
    "purpose": "hourly task/port health",
    "result": "OK",
-   "detail": "last run 12-23 11:02, result 0",
+   "detail": "last run 12-24 07:02, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -475,7 +475,7 @@
    "name": "HB AI Fund",
    "purpose": "AI fund (money side)",
    "result": "OK",
-   "detail": "last run 12-23 11:17, result 0",
+   "detail": "last run 12-24 07:17, result 0",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -484,8 +484,8 @@
    "group": "Scheduled jobs",
    "name": "Hourly helpers",
    "purpose": "live readings, news desks, rolling wire, prep watch",
-   "result": "BROKEN",
-   "detail": "HB News Desks last ran 12-23 11:05 (due 12-23 12:05)",
+   "result": "OK",
+   "detail": "all 4 ran on time and finished ok",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -513,9 +513,9 @@
   {
    "group": "Scheduled jobs",
    "name": "Backups and saves",
-   "purpose": "nightly save 22:55, creature 21:15, off-MSI backup 21:30, Sapling GitHub 18:17",
-   "result": "BROKEN",
-   "detail": "Offsite Backup disabled",
+   "purpose": "nightly save 22:55, creature 21:15, Supabase tables 9:00, Sapling GitHub 18:17",
+   "result": "OK",
+   "detail": "all 4 ran on time and finished ok",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -585,7 +585,7 @@
    "name": "Nightly integrity test",
    "purpose": "30-minute wrong-answer test on every core, 01:15 (ended 2 = stopped early for RAM, not a fault)",
    "result": "OK",
-   "detail": "clean: 2026-12-23 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 8.0 G",
+   "detail": "clean: 2026-12-24 01:15 | **CLEAN** | 30.2 min | 30 workers, below_normal | RAM 6.3 G",
    "was": "",
    "fix_done": "",
    "buzzes": false
@@ -639,6 +639,26 @@
    "was": "",
    "fix_done": "",
    "buzzes": true
+  },
+  {
+   "group": "Off on purpose",
+   "name": "Offsite Backup",
+   "purpose": "the old off-MSI backup into Supabase storage",
+   "result": "SKIPPED-ON-PURPOSE",
+   "detail": "off since 12/22: its Supabase bucket was emptied for the Free plan; the cleanup treats NO show as copied off the MSI until a new off-MSI backup exists",
+   "was": "",
+   "fix_done": "",
+   "buzzes": false
+  },
+  {
+   "group": "Off on purpose",
+   "name": "Cleanup jobs (hold)",
+   "purpose": "the 12:30 PM cleanup and the 2 AM news disk guard",
+   "result": "SKIPPED-ON-PURPOSE",
+   "detail": "Jaron's cleanup HOLD (12/23 10:29 AM): no cleanups or deleting until things are organized; both cleanup jobs stay off",
+   "was": "",
+   "fix_done": "",
+   "buzzes": false
   }
  ],
  "mail": "mailed Claude",

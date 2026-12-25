@@ -1,0 +1,56 @@
+waiting for: dello: mall usual checks since 18:44:08 (1 in line)
+waiting for: dello: mall usual checks since 18:44:08 (1 in line)
+== dropped files
+ok   quality.js dropped 1 times -> all in 12.1 s, page loads 3
+ok   quality.js dropped 3 times -> all in 11.0 s, page loads 5
+ok   js/main.js dropped 1 times -> all in 9.7 s, page loads 3
+ok   hall.glb dropped 18 times -> asks to try again 13.6 s, page loads 4
+all good
+== chrome menu
+       opens on Sharp 60/s canvas 702 full plain
+ok    opens on the look it always had Sharp 60/s canvas 702 full plain
+ok    screen alive and moving 1297286
+ok    Automatic stays at the usual look on a phone 
+ok    Picture menu Automatic, Lightest, Light, Good, Sharp, Sharpest, Showpiece, Automatic, Soft, Clear, Sharp, Finest, Automatic, Off, A little, More, All of it
+ok    its buttons fit a thumb 
+ok    nothing wider than the screen 
+ok    Lightest: alive and moving 1190984 Lightest 60/s canvas 702 scale(1.8) plain
+ok    a photo on Lightest is still full size [702,1519]
+ok    and the picture goes back to Lightest Lightest 48/s canvas 702 scale(1.8) plain
+ok    back to Sharp: alive and moving 1245078 Sharp 41/s canvas 702 full plain
+ok    picture wiped by the phone: comes back lit 1320823 Sharp 60/s canvas 702 full plain
+       menu 32 s
+all right
+== chrome steps
+ok    Sharpest: alive, moving, shiny 1322415 Sharpest 60/s canvas 936 full shiny
+       at a shop door Sharpest 60/s canvas 936 full shiny
+ok      back to Sharp: the shine goes away Sharp 60/s canvas 936 scale(1.33333) plain
+ok      and it stays alive 1202878
+ok    Showpiece: alive, moving, shiny 1320733 Showpiece 60/s canvas 1170 full shiny
+       at a shop door Showpiece 60/s canvas 1170 full shiny
+ok      back to Sharp: the shine goes away Sharp 60/s canvas 1170 scale(1.66667) plain
+ok      and it stays alive 1198896
+ok    picking Showpiece mid-visit: shine now, sharper after reopening on The sharper picture starts when you open this page again.Open it again nowLater
+ok      opened again: full sharpness Showpiece 60/s canvas 1170 full shiny
+       steps 39 s
+all right
+== chrome half
+ok    a phone saving its battery (30 a second): ends sharp Sharp > Sharp > Sharp > Sharp > Good > Light > Sharp > Sharp > Sharp
+       half 26 s
+all right
+== safari menu
+       opens on Sharp 60/s canvas 702 full plain
+ok    opens on the look it always had Sharp 60/s canvas 702 full plain
+ok    screen alive and moving 1419902
+ok    Automatic stays at the usual look on a phone 
+ok    Picture menu Automatic, Lightest, Light, Good, Sharp, Sharpest, Showpiece, Automatic, Soft, Clear, Sharp, Finest, Automatic, Off, A little, More, All of it
+ok    its buttons fit a thumb 
+ok    nothing wider than the screen 
+ok    Lightest: alive and moving 1292903 Lightest 60/s canvas 702 scale(1.8) plain
+ok    a photo on Lightest is still full size [702,1519]
+ok    and the picture goes back to Lightest Lightest 60/s canvas 702 scale(1.8) plain
+ok    back to Sharp: alive and moving 1450234 Sharp 60/s canvas 702 full plain
+ok    picture wiped by the phone: comes back lit 1310658 Good 9/s canvas 702 scale(1.2) plain
+       menu 53 s
+all right
+DONE

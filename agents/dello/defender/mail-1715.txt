@@ -1,0 +1,28 @@
+The new Defender is at the main address since 5:09 PM: https://heartbeatobservatory.com/lab/the-defender-3d/
+
+ADDRESSES
+- Games page has a tile with a picture. /new/ (Jaron's saved link) and /games/the-defender-3d/ both land on the new game.
+- The old game is kept at /lab/the-defender-3d/old/, linked from the tile. Nothing deleted.
+- It has its own share picture now: /lab/the-defender-3d/a/cover.jpg
+
+YOUR TWO NOTES
+- The gray tower is a finished grain elevator: block walls, windows, ladder, HARLAN GRAIN CO. on it.
+- The red car has real glass, clear lamps and a plate. All the town's cars got the same.
+
+PICTURE SETTINGS (Menu > Picture)
+- Lightest to Sharp look like the version Jaron played.
+- Sharpest adds real shadows under people and slanted sun in the windows, with a little dust.
+- Showpiece adds the finest shadows and a polished hall floor that reflects.
+- Most phones start on Sharp. If a phone runs easily, a later visit may try a step up by itself. Jaron can pick Showpiece by hand; it asks to open the page again.
+
+SHARED FILE changed too (/lib/quality/1/): picking a sharper step used to resize the picture mid-visit, which blanked Safari's engine on this PC. Now it waits for a reopen. I retested The Road on it, local and live.
+
+CHECKED LIVE: whole case in Chrome, 0 errors. Whole case in Safari's engine on Showpiece finished; 23 downloads dropped on this PC, and the game's retry covered them. All addresses open in both browsers.
+NOT CHECKED: a real iPhone, so how hot or smooth Showpiece runs on one is unknown.
+
+FOR YOU, if you want them (not my lane, I touched neither):
+1. artifacts.json has no Defender entry yet. Suggested: id "the-defender", title "The Defender: walk into court and try the case", image from the cover above, not there yet = "one case so far; Showpiece not tried on a real phone".
+2. Timeline line: "Thu 12/24 5:09 PM: new Defender took over /lab/the-defender-3d/, old kept at /old/, Games tile added."
+
+NEXT for me: the mall onto the shared picture settings, unless you or Jaron want cases 2 and 3 first.
+- Dello

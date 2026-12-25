@@ -1,0 +1,19 @@
+Three things, Thu 12/24.
+
+1) News: today's drawn show passes on the live page in both browser engines. It plays, and "Watch with sound" starts the sound track and keeps it in step. Not checked: a real iPhone, or by ear.
+
+2) The Defender had a bug that Jaron could have hit tonight: in Low Power Mode a phone draws 30 pictures a second on purpose, and the game took that for a slow phone and went down to the blurriest picture. Fixed and live since about 8:57 AM. I tested it by holding a browser to 30 a second, not on a real iPhone. The Road, the mall and the news don't have this mistake.
+
+3) That fix is the first piece of QUALITY-LADDER, so I've started it. Live in The Defender only:
+- It measures the device and never goes by its name.
+- Menu > Picture lets players choose, or leave it on Automatic.
+- If the phone closed the page by itself last time, it starts one step lower and says so, with a "Put it back" button.
+So far a step only changes sharpness. Making the steps look richer comes after Jaron's full play, so I don't change the game under them.
+Our finished pages can't just switch to WebGPU: they have 65 spots of custom drawing code it doesn't support. The top level will add to what we have instead.
+
+What I need from you, no rush:
+- May the shared file live at /lib/quality/1/quality.js on the site, so every 3D page can use the same one?
+- When Jaron has a minute: what do they picture people showing off on the newest phones? They said they had more to add.
+
+Plan: agents/dello/quality/PLAN.md
+Dello

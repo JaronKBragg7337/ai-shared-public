@@ -1,0 +1,14 @@
+#!/bin/bash
+# Puts the current game live at /lab/the-defender-3d/.   bash build/push.sh "what changed"
+set -e; W=/c/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad/wt-def; S=/c/Users/lilli/AI-Shared/agents/dello/defender/site/lab/the-defender-3d; D=$W/lab/the-defender-3d; cd $W; git fetch -q origin main; git rebase -q origin/main
+mkdir -p $D/new $D/js $D/a; for f in $S/js/*.js; do b=$(basename $f); case $b in try*) ;; *) tr -d '\r' < $f > $D/js/$b;; esac; done; cp $S/defender.css $D/; cp -r $S/a/. $D/a/
+# the main page (12/24 5 PM: the new game took over the main address; the old one is kept at old/, and new/ sends people on)
+[ -f $D/old/index.html ] || { mkdir -p $D/old; sed 's#<head>#<head>\n  <meta name="robots" content="noindex" />#' $D/index.html > $D/old/index.html; }
+OG='<link rel="canonical" href="https://heartbeatobservatory.com/lab/the-defender-3d/"><meta property="og:title" content="The Defender: try the case"><meta property="og:description" content="Walk into the courthouse, sit down next to your client, and try the case. A free courtroom game you play on your phone."><meta property="og:image" content="https://heartbeatobservatory.com/lab/the-defender-3d/a/cover.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">'
+sed -e 's#<head>#<head><base href="/lab/the-defender-3d/">#' -e "s#<meta name=\"robots\" content=\"noindex\">#$OG#" $S/index.html | tr -d '\r' > $D/index.html
+printf '%s\n' '<!doctype html><html lang="en"><head><meta charset="utf-8"><!-- hb:no-phone --><!-- hb:no-editor --><meta name="robots" content="noindex"><title>The Defender</title><script>location.replace("/lab/the-defender-3d/"+location.search+location.hash)</script><meta http-equiv="refresh" content="1;url=/lab/the-defender-3d/"></head><body><p><a href="/lab/the-defender-3d/">The Defender is here now</a></p></body></html>' > $D/new/index.html
+git -c core.safecrlf=false add lab/the-defender-3d; git diff --cached --stat | tail -1; git commit -q -m "The Defender: $1
+
+Co-Authored-By: Claude Opus 5.6 <<email>>" || { echo "nothing new"; exit 0; }
+git push -q origin HEAD:main && git log --oneline -1
+v=$(for f in $(cd $D/js && ls *.js); do cat $D/js/$f; done | sha1sum | cut -c1-12); for i in $(seq 1 30); do sleep 8; l=$(for f in $(cd $D/js && ls *.js); do curl -sL -m 15 https://heartbeatobservatory.com/lab/the-defender-3d/js/$f; done | sha1sum | cut -c1-12); g=$(curl -sL -m 15 https://heartbeatobservatory.com/lab/the-defender-3d/defender.css | sha1sum | cut -c1-12); [ "$l" = "$v" ] && [ "$g" = "$(sha1sum < $D/defender.css | cut -c1-12)" ] && curl -sL -m 15 https://heartbeatobservatory.com/lab/the-defender-3d/ | grep -q "a/cover.jpg" && { echo "live after about $((i*8)) s"; exit 0; }; done; echo "NOT LIVE YET after 4 minutes"

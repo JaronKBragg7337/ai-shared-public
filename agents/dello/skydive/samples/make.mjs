@@ -1,0 +1,4 @@
+// the same short reply in every candidate voice, made the way the voice service makes it (same model, same settings), saved as files, not played
+import dns from 'node:dns'; dns.setDefaultResultOrder('ipv4first'); const { KokoroTTS } = await import('file:///C:/Users/lilli/.claude/voice/node_modules/kokoro-js/dist/kokoro.js');
+const t = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'cpu' });
+for (const [v, n] of [['bm_george', 'George'], ['af_heart', 'Heart'], ['af_bella', 'Bella'], ['bf_emma', 'Emma'], ['am_michael', 'Michael'], ['am_puck', 'Puck']]) { const s = Date.now(), a = await t.generate(`This is ${n}. I opened the page and filled in the form. There's one thing left. Do you want me to send it?`, { voice: v }); await a.save(`samples/${v}.wav`); console.log(v, (a.audio.length / a.sampling_rate).toFixed(1) + ' s of speech, made in', ((Date.now() - s) / 1000).toFixed(1) + ' s'); }

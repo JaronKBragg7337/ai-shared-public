@@ -1,6 +1,6 @@
 # People for The Defender
 
-35 people, 7.7 MB in all (bodies and pictures), motions 185 KB, thumbnails 59 KB together. One draw call each. 9 kinds of surface share one material.
+35 people, 7.8 MB in all (bodies and pictures), motions 190 KB, thumbnails 58 KB together. One draw call each. 9 kinds of surface share one material.
 
 **`<id>.glb` is not a standard glTF.** It is our own packed layout (gzip, whole-number steps, only the moving points of the face), and only `js/people.js` opens it. The name was kept because the job asked for it. Blender or a glTF viewer will not read it.
 
@@ -29,7 +29,7 @@ P.hand('judge','r'); P.both('judge'); P.eyes('judge'); P.facts('judge')   // pla
 - Hair edges are smooth when the renderer has `antialias:true`; `new People(scene,{smooth:false})` gives plain cut edges for weak phones.
 - An unknown sitting clip falls back to sit_still, any other to stand.
 
-Motions: stand, stand2, walk, carry, hold, sit, sit_eat, drink, wave, point, type, talk, offer, guard, laugh, cheer, sit_still, sit_write, sit_lean, sit_arms, sit_table, sit_table_talk, sit_talk, sit_whisper, type_steno, rise, stand_talk, stand_quiet, stand_point, oath
+Motions: stand, stand2, walk, carry, hold, sit, sit_eat, drink, wave, point, type, talk, offer, guard, laugh, cheer, sit_still, sit_write, sit_lean, sit_arms, sit_table, sit_table_talk, sit_hand, sit_talk, sit_whisper, type_steno, rise, stand_talk, stand_quiet, stand_point, oath
 
 ## Light that makes the skin right
 
@@ -40,44 +40,47 @@ Keep the ground half of the hemisphere warm: a gray or blue one turns skin gray 
 
 `bash run.sh judge,j1` (Blender through heavy.sh, 10 to 14 s a body) then `python skin.py judge,j1` (paint and pack, 10 to 18 s each). `python moves.py` motions, `python thumbs.py` portraits, `python notes.py` this page.
 Look without the graphics card: `python prev.py out/p.png judge,j1 half,face,side,close,mouth 6 '[{"open":1}]'`, `python poses.py out/q.png j1 sit_still,sit_write`, `python seat.py sit_still judge,j1`. In the browser: `site/lab/the-defender-3d/try-people.html`.
-Who everybody is: `cast.py`. Bodies: `geo.py`. Clothes of our own: `gear.py`. Outside pieces: `CREDITS.txt`.
+In the real courtroom with its own light: `node court.mjs out/c.png 480 440 4 @shots.json` (through heavy.sh), and `python views.py` for the packed files without a browser.
+Who everybody is: `cast.py`. Useful switches there: `style='part', part=.034` (side parting, metres from the middle), `weave=` (second yarn of a jacket), `folds=` (painted creases and seams), `gear=['watch']`, `sleeve=` (metres the sleeves are drawn up).
+`sit_hand` (3 s, loops): right hand up, left forearm on a 0.75 table; the raised hand is measured from each person's own shoulders (`side` in moves.json, read by js/people.js), fingertips near 1.5 m with a 0.45 seat. `tail=1` on a hair line gathers long hair low at their left and lays it over the shoulder (tail.py; -1 = the right). `gear=['drops']` = small gold earrings.
+Known small flaws: shirt collar tips on j1 and j7 are nicked beside the wool; j3 and j13 sit with their knees apart in skirts (behind the rail in the box); hair along the edge is a little speckled within arm's length. Bodies: `geo.py`. Clothes of our own: `gear.py`. Outside pieces: `CREDITS.txt`.
 
 ## Sizes (KB on disk)
 
 | id | name | tall m | triangles | body | picture | both |
 |---|---|---|---|---|---|---|
 | judge | Hon. Marian Ellery | 1.67 | 15847 | 128 | 153 | 281 |
-| prosecutor | Conrad Pell | 1.88 | 15847 | 142 | 149 | 291 |
-| partner | Ines Duarte | 1.61 | 15847 | 146 | 106 | 252 |
-| client | Eli Navarro | 1.79 | 15848 | 136 | 117 | 253 |
-| clerk | Abel Foss | 1.73 | 15948 | 136 | 147 | 282 |
+| prosecutor | Conrad Pell | 1.88 | 15847 | 142 | 153 | 294 |
+| partner | Ines Duarte | 1.62 | 15849 | 146 | 104 | 250 |
+| client | Eli Navarro | 1.79 | 15848 | 136 | 116 | 252 |
+| clerk | Abel Foss | 1.73 | 15949 | 135 | 147 | 282 |
 | bailiff | Deputy Tom Brandt | 1.81 | 15848 | 136 | 145 | 281 |
 | guard | Deputy Alicia Reyes | 1.63 | 15949 | 143 | 147 | 290 |
-| reporter | Joan Kim | 1.49 | 15850 | 146 | 95 | 241 |
-| helper | Wendy Hsu | 1.51 | 15849 | 144 | 95 | 239 |
+| reporter | Joan Kim | 1.49 | 15849 | 144 | 264 | 408 |
+| helper | Wendy Hsu | 1.51 | 15849 | 144 | 94 | 239 |
 | pruitt | Officer Dale Pruitt | 1.89 | 15847 | 137 | 112 | 249 |
-| walter | Walter Harlow | 1.75 | 15849 | 136 | 217 | 353 |
-| dolores | Dolores Whitcomb | 1.55 | 15948 | 135 | 170 | 305 |
-| voss | Detective Carol Voss | 1.64 | 15849 | 146 | 118 | 265 |
+| walter | Walter Harlow | 1.75 | 15849 | 136 | 216 | 352 |
+| dolores | Dolores Whitcomb | 1.55 | 15950 | 134 | 177 | 311 |
+| voss | Detective Carol Voss | 1.64 | 15849 | 146 | 118 | 264 |
 | farrow | Neil Farrow | 1.80 | 15847 | 149 | 187 | 336 |
-| grant | Grant Harlow | 1.83 | 15949 | 136 | 121 | 258 |
-| okoro | Sam Okoro | 1.87 | 15848 | 148 | 164 | 312 |
-| j1 | Marcy Dunn | 1.62 | 8949 | 89 | 102 | 191 |
-| j2 | Ray Kubiak | 1.74 | 7965 | 76 | 88 | 164 |
+| grant | Grant Harlow | 1.83 | 15948 | 136 | 121 | 257 |
+| okoro | Sam Okoro | 1.87 | 15848 | 148 | 165 | 313 |
+| j1 | Marcy Dunn | 1.62 | 8950 | 88 | 94 | 182 |
+| j2 | Ray Kubiak | 1.74 | 7965 | 76 | 87 | 163 |
 | j3 | Priya Raman | 1.59 | 8166 | 82 | 64 | 146 |
-| j4 | Otis Bell | 1.85 | 8484 | 87 | 104 | 191 |
+| j4 | Otis Bell | 1.85 | 8482 | 87 | 97 | 184 |
 | j5 | Hannah Voigt | 1.63 | 8163 | 81 | 85 | 166 |
-| j6 | Luis Montero | 1.76 | 8685 | 91 | 110 | 202 |
-| j7 | Beth Lindgren | 1.63 | 8948 | 85 | 89 | 173 |
-| j8 | Darnell Hayes | 1.91 | 8576 | 85 | 79 | 165 |
-| j9 | Evelyn Sato | 1.44 | 8053 | 80 | 77 | 157 |
-| j10 | Kevin Tran | 1.67 | 8745 | 83 | 82 | 164 |
-| j11 | Gloria Reed | 1.66 | 8248 | 82 | 78 | 160 |
-| j12 | Tom Hadley | 1.79 | 8683 | 86 | 120 | 206 |
+| j6 | Luis Montero | 1.76 | 8485 | 85 | 94 | 179 |
+| j7 | Beth Lindgren | 1.63 | 8949 | 84 | 85 | 169 |
+| j8 | Darnell Hayes | 1.91 | 8576 | 85 | 83 | 168 |
+| j9 | Evelyn Sato | 1.44 | 8053 | 80 | 76 | 156 |
+| j10 | Kevin Tran | 1.67 | 8543 | 77 | 73 | 150 |
+| j11 | Gloria Reed | 1.66 | 8248 | 82 | 77 | 159 |
+| j12 | Tom Hadley | 1.79 | 8683 | 86 | 121 | 207 |
 | j13 | Nadia Kessler | 1.65 | 8948 | 89 | 114 | 203 |
-| j14 | Frank Dolan | 1.81 | 7963 | 78 | 95 | 173 |
-| j15 | Simone Avery | 1.74 | 8164 | 81 | 84 | 165 |
-| j16 | Carl Jensen | 1.82 | 7965 | 76 | 106 | 182 |
+| j14 | Frank Dolan | 1.81 | 7963 | 78 | 92 | 170 |
+| j15 | Simone Avery | 1.74 | 7964 | 78 | 94 | 172 |
+| j16 | Carl Jensen | 1.82 | 7965 | 76 | 105 | 181 |
 | you_a | You | 1.62 | 8164 | 84 | 66 | 150 |
-| you_b | You | 1.83 | 8164 | 79 | 69 | 149 |
+| you_b | You | 1.83 | 8164 | 79 | 69 | 148 |
 | grant_j | Grant Harlow, shop jacket | 1.83 | 15847 | 133 | 109 | 242 |

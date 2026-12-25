@@ -1,0 +1,2 @@
+[hb] wrote out/dello/pa2.png  (128 spp, render 54.2s, build 9.9s, wall 65.3s)
+[hb] wrote out/dello/pb2.png  (128 spp, render 57.3s, build 9.1s, wall 67.5s)

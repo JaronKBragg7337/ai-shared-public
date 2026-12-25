@@ -1,0 +1,3 @@
+import os from 'node:os'; os.setPriority(0, os.constants.priority.PRIORITY_BELOW_NORMAL);
+import dns from 'node:dns'; dns.setDefaultResultOrder('ipv4first'); const { KokoroTTS } = await import('file:///C:/Users/lilli/.claude/voice/node_modules/kokoro-js/dist/kokoro.js'); const t = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'cpu' });
+for (const x of ['Testing. One more short line.', 'Testing. One more short line.', 'All done. The form is filled in, and I stopped before sending it.']) { const s = Date.now(), a = await t.generate(x, { voice: 'af_heart' }); console.log(((Date.now() - s) / 1000).toFixed(1) + ' s to make', (a.audio.length / a.sampling_rate).toFixed(1) + ' s of speech'); }

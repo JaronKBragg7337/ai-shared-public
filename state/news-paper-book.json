@@ -1548,11 +1548,11 @@
           "entry_close": 81.2699966430664,
           "spy_entry_close": 728.3200073242188,
           "due_date": "2026-12-27",
-          "mark_date": "2026-12-21",
-          "mark_close": 79.9800033569336,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -7.94,
-          "spy_pnl": 2.17
+          "mark_date": "2026-12-23",
+          "mark_close": 79.88999938964844,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -8.49,
+          "spy_pnl": 4.2
         }
       ]
     },
@@ -3304,7 +3304,7 @@
           "size_pct": 8,
           "story": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
           "reason": "Export restrictions on key AI hardware components directly threaten QQQ's heavy exposure to semiconductor and tech growth stocks.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-15",
           "decision_at": "2026-12-15T09:05:51-05:00",
           "entry_not_before": "2026-12-15",
@@ -3312,11 +3312,12 @@
           "entry_close": 626.530029296875,
           "spy_entry_close": 688.5700073242188,
           "due_date": "2026-12-22",
-          "mark_date": "2026-12-21",
-          "mark_close": 677.989990234375,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -65.71,
-          "spy_pnl": 49.85
+          "mark_date": "2026-12-22",
+          "mark_close": 669.1900024414062,
+          "spy_mark_close": 728.7000122070312,
+          "pnl": -54.47,
+          "spy_pnl": 46.62,
+          "result": "loss"
         },
         {
           "etf": "USO",
@@ -3400,7 +3401,7 @@
           "size_pct": 5,
           "story": "Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit",
           "reason": "Potential disruption to global oil supply chains near the Strait of Hormuz could drive energy prices higher, making a short position in XLE risky if tensions escalate.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-16",
           "decision_at": "2026-12-16T09:05:49-05:00",
           "entry_not_before": "2026-12-16",
@@ -3408,11 +3409,12 @@
           "entry_close": 57.189998626708984,
           "spy_entry_close": 696.1500244140625,
           "due_date": "2026-12-23",
-          "mark_date": "2026-12-21",
-          "mark_close": 60.54999923706055,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -29.38,
-          "spy_pnl": 25.38
+          "mark_date": "2026-12-23",
+          "mark_close": 61.540000915527344,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -38.03,
+          "spy_pnl": 27.5,
+          "result": "loss"
         },
         {
           "etf": "GLD",
@@ -3421,7 +3423,7 @@
           "size_pct": 5,
           "story": "Iran's Revolutionary Guard reportedly said two oil tankers exploded after striking naval mines east of the Strait of Hormuz, while the United States denied any ships were hit",
           "reason": "Escalation in the Strait of Hormuz often drives investors toward safe-haven assets like gold as geopolitical risk premiums increase.",
-          "status": "open",
+          "status": "settled",
           "decision_date": "2026-12-16",
           "decision_at": "2026-12-16T09:05:49-05:00",
           "entry_not_before": "2026-12-16",
@@ -3429,11 +3431,12 @@
           "entry_close": 335.0899963378906,
           "spy_entry_close": 696.1500244140625,
           "due_date": "2026-12-23",
-          "mark_date": "2026-12-21",
-          "mark_close": 331.2900085449219,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -5.67,
-          "spy_pnl": 25.38
+          "mark_date": "2026-12-23",
+          "mark_close": 331.30999755859375,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -5.64,
+          "spy_pnl": 27.5,
+          "result": "loss"
         },
         {
           "etf": "TLT",
@@ -3512,11 +3515,11 @@
           "entry_close": 667.3900146484375,
           "spy_entry_close": 719.1400146484375,
           "due_date": "2026-12-24",
-          "mark_date": "2026-12-21",
-          "mark_close": 677.989990234375,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -7.94,
-          "spy_pnl": 8.58
+          "mark_date": "2026-12-23",
+          "mark_close": 677.260009765625,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -7.39,
+          "spy_pnl": 10.64
         },
         {
           "etf": "XLE",
@@ -3533,11 +3536,11 @@
           "entry_close": 58.689998626708984,
           "spy_entry_close": 719.1400146484375,
           "due_date": "2026-12-24",
-          "mark_date": "2026-12-21",
-          "mark_close": 60.54999923706055,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -9.51,
-          "spy_pnl": 5.15
+          "mark_date": "2026-12-23",
+          "mark_close": 61.540000915527344,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -14.57,
+          "spy_pnl": 6.38
         },
         {
           "etf": "TLT",
@@ -3554,11 +3557,11 @@
           "entry_close": 80.58000183105469,
           "spy_entry_close": 719.1400146484375,
           "due_date": "2026-12-24",
-          "mark_date": "2026-12-21",
-          "mark_close": 79.9800033569336,
-          "spy_mark_close": 731.47998046875,
-          "pnl": 3.72,
-          "spy_pnl": 8.58
+          "mark_date": "2026-12-23",
+          "mark_close": 79.88999938964844,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 4.28,
+          "spy_pnl": 10.64
         }
       ]
     },
@@ -3624,11 +3627,11 @@
           "entry_close": 136.6199951171875,
           "spy_entry_close": 727.3900146484375,
           "due_date": "2026-12-25",
-          "mark_date": "2026-12-21",
-          "mark_close": 137.94000244140625,
-          "spy_mark_close": 731.47998046875,
-          "pnl": 4.83,
-          "spy_pnl": 2.81
+          "mark_date": "2026-12-23",
+          "mark_close": 137.47000122070312,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 3.11,
+          "spy_pnl": 4.85
         },
         {
           "etf": "TLT",
@@ -3645,11 +3648,11 @@
           "entry_close": 80.33999633789062,
           "spy_entry_close": 727.3900146484375,
           "due_date": "2026-12-25",
-          "mark_date": "2026-12-21",
-          "mark_close": 79.9800033569336,
-          "spy_mark_close": 731.47998046875,
-          "pnl": -2.24,
-          "spy_pnl": 2.81
+          "mark_date": "2026-12-23",
+          "mark_close": 79.88999938964844,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -2.8,
+          "spy_pnl": 4.85
         }
       ]
     },
@@ -3715,11 +3718,11 @@
           "entry_close": 137.94000244140625,
           "spy_entry_close": 731.47998046875,
           "due_date": "2026-12-28",
-          "mark_date": "2026-12-21",
-          "mark_close": 137.94000244140625,
-          "spy_mark_close": 731.47998046875,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-23",
+          "mark_close": 137.47000122070312,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -2.73,
+          "spy_pnl": 3.24
         },
         {
           "etf": "TLT",
@@ -3736,11 +3739,11 @@
           "entry_close": 79.9800033569336,
           "spy_entry_close": 731.47998046875,
           "due_date": "2026-12-28",
-          "mark_date": "2026-12-21",
-          "mark_close": 79.9800033569336,
-          "spy_mark_close": 731.47998046875,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-23",
+          "mark_close": 79.88999938964844,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -0.68,
+          "spy_pnl": 2.43
         },
         {
           "etf": "GLD",
@@ -3757,11 +3760,11 @@
           "entry_close": 331.2900085449219,
           "spy_entry_close": 731.47998046875,
           "due_date": "2026-12-28",
-          "mark_date": "2026-12-21",
-          "mark_close": 331.2900085449219,
-          "spy_mark_close": 731.47998046875,
-          "pnl": 0.0,
-          "spy_pnl": 0.0
+          "mark_date": "2026-12-23",
+          "mark_close": 331.30999755859375,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 0.03,
+          "spy_pnl": 2.02
         }
       ]
     },
@@ -3982,10 +3985,19 @@
           "size_pct": 3,
           "story": "Wall Street extended its rally as technology shares led gains while the 10-year Treasury yield approached 5%",
           "reason": "If tech-led rallies persist and inflation remains sticky near 5%, bond yields may stabilize or decline slightly if growth fears emerge, offering a defensive long position in Treasuries.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-22",
           "decision_at": "2026-12-22T09:06:01-05:00",
-          "entry_not_before": "2026-12-22"
+          "entry_not_before": "2026-12-22",
+          "entry_date": "2026-12-22",
+          "entry_close": 79.87999725341797,
+          "spy_entry_close": 728.7000122070312,
+          "due_date": "2027-01-22",
+          "mark_date": "2026-12-23",
+          "mark_close": 79.88999938964844,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 0.04,
+          "spy_pnl": 2.36
         },
         {
           "etf": "GLD",
@@ -3994,10 +4006,19 @@
           "size_pct": 4,
           "story": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
           "reason": "Heightened regional conflict involving Iran and the US often drives safe-haven demand for gold as investors hedge against potential broader Middle East instability.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-22",
           "decision_at": "2026-12-22T09:06:01-05:00",
-          "entry_not_before": "2026-12-22"
+          "entry_not_before": "2026-12-22",
+          "entry_date": "2026-12-22",
+          "entry_close": 329.67999267578125,
+          "spy_entry_close": 728.7000122070312,
+          "due_date": "2026-12-29",
+          "mark_date": "2026-12-23",
+          "mark_close": 331.30999755859375,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 1.98,
+          "spy_pnl": 3.15
         }
       ]
     },
@@ -4055,10 +4076,19 @@
           "size_pct": 5,
           "story": "A drone strike in Iraq killed three Iranians and a militia commander, while Iran reportedly fired on a US base in Kuwait — bbc https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
           "reason": "Escalation of strikes between Iran/Iraq militias and US forces suggests rising oil volatility due to Strait of Hormuz threats.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-23",
           "decision_at": "2026-12-23T09:06:28-05:00",
-          "entry_not_before": "2026-12-23"
+          "entry_not_before": "2026-12-23",
+          "entry_date": "2026-12-23",
+          "entry_close": 61.540000915527344,
+          "spy_entry_close": 734.4400024414062,
+          "due_date": "2026-12-30",
+          "mark_date": "2026-12-23",
+          "mark_close": 61.540000915527344,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": -0.0,
+          "spy_pnl": 0.0
         },
         {
           "etf": "GLD",
@@ -4067,10 +4097,104 @@
           "size_pct": 5,
           "story": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire — bbc https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
           "reason": "Escalating Russian strikes near ceasefire deadlines increase uncertainty in global markets, boosting demand for gold as a hedge.",
-          "status": "pending",
+          "status": "open",
           "decision_date": "2026-12-23",
           "decision_at": "2026-12-23T09:06:28-05:00",
-          "entry_not_before": "2026-12-23"
+          "entry_not_before": "2026-12-23",
+          "entry_date": "2026-12-23",
+          "entry_close": 331.30999755859375,
+          "spy_entry_close": 734.4400024414062,
+          "due_date": "2026-12-30",
+          "mark_date": "2026-12-23",
+          "mark_close": 331.30999755859375,
+          "spy_mark_close": 734.4400024414062,
+          "pnl": 0.0,
+          "spy_pnl": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "at": "2026-12-24T09:05:52-05:00",
+      "model": "qwen3.5:9b",
+      "context": {
+        "news_list": "2026-12-24-top.md",
+        "completed_prices": {
+          "SPY": {
+            "date": "2026-12-23",
+            "close": 734.4400024414062
+          },
+          "QQQ": {
+            "date": "2026-12-23",
+            "close": 677.260009765625
+          },
+          "XLE": {
+            "date": "2026-12-23",
+            "close": 61.540000915527344
+          },
+          "USO": {
+            "date": "2026-12-23",
+            "close": 137.47000122070312
+          },
+          "GLD": {
+            "date": "2026-12-23",
+            "close": 331.30999755859375
+          },
+          "ITA": {
+            "date": "2026-12-23",
+            "close": 75.30999755859375
+          },
+          "TLT": {
+            "date": "2026-12-23",
+            "close": 79.88999938964844
+          },
+          "UUP": {
+            "date": "2026-12-23",
+            "close": 29.75
+          }
+        },
+        "workspace": false,
+        "open_positions": false,
+        "past_results": false,
+        "prior_conversation": false,
+        "tools": false
+      },
+      "calls": [
+        {
+          "etf": "USO",
+          "direction": "short",
+          "horizon": "1 week",
+          "size_pct": 8,
+          "story": "Brent crude fell about 3% after U.S. President Donald Trump said there were no immediate plans for military action against Iran",
+          "reason": "Trump's statement de-escalates geopolitical risk in the Middle East, likely reducing oil price volatility and downward pressure on energy stocks.",
+          "status": "pending",
+          "decision_date": "2026-12-24",
+          "decision_at": "2026-12-24T09:05:52-05:00",
+          "entry_not_before": "2026-12-24"
+        },
+        {
+          "etf": "TLT",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 5,
+          "story": "U.S. data showed core inflation reached a three-year high of 3.4%, reinforcing expectations of further Federal Reserve rate increases",
+          "reason": "Higher-than-expected inflation suggests the Fed may hold rates steady or cut later, which is generally bullish for long-term bonds as real yields stabilize.",
+          "status": "pending",
+          "decision_date": "2026-12-24",
+          "decision_at": "2026-12-24T09:05:52-05:00",
+          "entry_not_before": "2026-12-24"
+        },
+        {
+          "etf": "SPY",
+          "direction": "long",
+          "horizon": "1 week",
+          "size_pct": 7,
+          "story": "U.S. and China agree to extend their trade truce for 6 months until July",
+          "reason": "An extended trade truce reduces global uncertainty and supports risk-on sentiment in U.S. equities during the holiday season.",
+          "status": "pending",
+          "decision_date": "2026-12-24",
+          "decision_at": "2026-12-24T09:05:52-05:00",
+          "entry_not_before": "2026-12-24"
         }
       ]
     }

@@ -33,3 +33,4 @@ Every change to the fund, newest at the bottom. Three kinds of line:
 - 2026-12-21 (close) | engine | volcore | Late AGG dividend for 2026-12-18: $52.03 credited
 - 2026-12-21 (close) | engine | volcore | Late SPY dividend for 2026-12-18: $10.97 credited
 - 2026-12-21 (close) | engine | macro | Late IEF dividend for 2026-12-18: $27.15 credited
+- 2026-12-24 (close) | engine | dipbuy | Late BIL dividend for 2026-12-22: $34.35 credited

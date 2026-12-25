@@ -1,0 +1,7 @@
+[hb] wrote out/dello/pa.png  (96 spp, render 47.4s, build 11.9s, wall 60.7s)
+[hb] wrote out/dello/pw.png  (96 spp, render 48.6s, build 9.9s, wall 59.5s)
+[hb] wrote out/dello/pb.png  (96 spp, render 45.5s, build 10.2s, wall 56.6s)
+[hb] wrote out/dello/look-bedroom.png  (96 spp, render 10.9s, build 2.9s, wall 17.8s)
+[hb] wrote out/dello/look-vex-dusk-study-v3.png  (96 spp, render 7.9s, build 1.4s, wall 9.6s)
+[hb] wrote out/dello/look-canoe.png  (96 spp, render 6.7s, build 3.7s, wall 10.7s)
+done

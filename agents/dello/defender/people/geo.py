@@ -122,6 +122,8 @@ def build(name):
     mu0=UV.mean(1); in0=((mu0[:,0]<.17)&(mu0[:,1]>.52)&(mu0[:,1]<.66))|((mu0[:,0]>.74)&(mu0[:,0]<.95)&(mu0[:,1]<.15)); deep=np.zeros(len(V),bool); deep[np.unique(F[in0])]=True; deep[np.unique(F[~in0])]=False; deep&=head&(V[:,2]<ez-.02); mc_=np.array([hx0,ey+.040,yl]); far_=ss(.004,.016,np.linalg.norm(V-V[lip].mean(0),axis=1)); pull=(mc_-V)*np.array([.34,.20,.42])*(deep*np.maximum(far_,.35))[:,None]; D['purse']=np.where(deep[:,None],D['purse']*.6+pull,D['purse']); print('CHEEK inside points',deep.sum())
     # ---- which skin shows: head, hands, and what the clothes leave open
     Vc,Fc,Uc,Wc,_=evald(O['cloth']); cdom=Wc.argmax(1); arms=np.array([BONES[b].startswith(('upperarm','lowerarm','hand')) for b in cdom]); nz=JP[BI['neck_01']][2]; wz=JP[BI['pelvis']][2]; kz=JP[BI['calf_l']][2]
+    if sp.get('sleeve'):          # sleeves drawn up a little, so the wrist shows
+        for s_ in 'lr': a_,b_=JP[BI['lowerarm_'+s_]],JP[BI['hand_'+s_]]; m_=((Vc[:,0]>0)==(a_[0]>0))&arms; l_=np.linalg.norm(b_-a_); u__=(b_-a_)/l_; t_=((Vc-a_)@u__)/l_; Vc=Vc-u__*(sp['sleeve']*ss(.35,1.,t_)*m_)[:,None]
     puff=sp.get('puff',0.)
     if puff: Vc=Vc+normals(Vc,Fc)*puff*ss(nz+.02,nz-.05,Vc[:,2])[:,None]
     if sp.get('short'):
@@ -184,8 +186,13 @@ def build(name):
                     lo_,hi_=Fh_[:,q_],Fh_[:,r_]; m=(~up_[lo_])&up_[hi_]; t=((zb-Vh[lo_,2])/np.maximum(Vh[hi_,2]-Vh[lo_,2],1e-6))[:,None]; p_=Vh[lo_]+(Vh[hi_]-Vh[lo_])*t; np.add.at(acc,lo_[m],np.c_[p_,np.ones(len(p_))][m]); uu=Uh[:,q_]+(Uh[:,r_]-Uh[:,q_])*t; ua[m,q_]+=np.c_[uu,np.ones(len(uu))][m]
             m=acc[:,3]>0; Vh[m]=acc[m,:3]/acc[m,3:]; m=ua[...,2]>0; Uh[m]=ua[m][:,:2]/ua[m][:,2:]; us_=np.unique(Fh_); re_=np.zeros(len(Vh),int); re_[us_]=np.arange(len(us_)); Vh,Fh_=Vh[us_],re_[Fh_]
             t=np.clip((ez-.02-Vh[:,2])/max(ez-.02-zb,.01),0,1); cen=np.array([hx0,hy+.012]); d_=Vh[:,:2]-cen; r_=np.linalg.norm(d_,axis=1); back_=np.clip(d_[:,1]/.09,0,1); lim_=.105+.012*(1-t) if hair['bob']<.17 else 9.; r2=np.where(r_>lim_,lim_+(r_-lim_)*.25,r_); r2=r2*(1+.05*np.sin(np.pi*np.clip(t*1.1,0,1))-hair.get('curl_in',.10 if hair['bob']<.17 else .02)*ss(.60,1.,t)*(.4+.6*back_)); Vh[:,:2]=cen+d_*np.where(t>0,r2/np.maximum(r_,1e-6),1)[:,None]; print('BOB cut',len(Fh_),'reach %.3f'%r2.max())
+        if hair.get('tail'):          # gathered low at one side, over the front of the shoulder
+            import tail; sb_=bvh(V,F[~(isH[F]>.1).any(1)])
+            def ray_(o,d,far): q_=[h_[3] for h_ in(sb_.ray_cast(Vector(o),Vector(d),far),ctree.ray_cast(Vector(o),Vector(d),far)) if h_[0] is not None]; return min(q_) if q_ else None
+            Vh=tail.sidetail(Vh,dict(ez=ez,nz=nz,ny=float(JP[BI['neck_01']][1]),ray=ray_),hair['tail']); print('TAIL to',Vh[:,2].min()-nz)
         hp=Part('hair',Vh,Fh_,Uh,np.eye(len(BONES))[[BI['head']]*len(Vh)],'hair','hair','hair')
         if Vh[:,2].min()<nz+.02: t=ss(nz+.10,nz-.06,Vh[:,2])*.75; hp.W[:,BI['head']]=1-t; hp.W[:,BI['neck_01']]=t*.45; hp.W[:,BI['spine_03']]=t*.55
+        if hair.get('tail'): a=ss(nz+.060,nz-.015,Vh[:,2]); b=ss(nz+.005,nz-.045,Vh[:,2]); hp.W[:]=0; hp.W[:,BI['head']]=1-a; hp.W[:,BI['neck_01']]=a*.4*(1-b); hp.W[:,BI['spine_03']]=a*(1-.4*(1-b))
         Ah=pic(next(PACK+'hair/%s/%s'%(hair['mh'],x) for x in os.listdir(PACK+'hair/'+hair['mh']) if x.endswith('diffuse.png'))); ht=bvh(Vh,Fh_); cov=np.zeros(ok.shape,'f4')
         Cv=np.array(C); tuck=0
         for i in np.where(head&~Gr['ears'].astype(bool)&(V[:,2]>ez+.012))[0]:          # no scalp through the hair
@@ -212,13 +219,15 @@ def build(name):
         c=hair['crop']; me=maps['edge']; b_=np.zeros(ok.shape,bool); b_[:,1:]|=ok[:,1:]&ok[:,:-1]&((me[:,1:]>0)!=(me[:,:-1]>0)); b_[1:]|=ok[1:]&ok[:-1]&((me[1:]>0)!=(me[:-1]>0)); bp=Pm[b_]; kb=KDTree(len(bp)); [kb.insert(Vector(p),i) for i,p in enumerate(bp)]; kb.balance()          # real distance to the hairline, not height: a steep temple has a soft edge too
         eV=E(V); dV=np.array([kb.find(Vector(p))[2] if h_ else 1. for p,h_ in zip(V,head)])/Hh; want=np.where(ear|~head,-1,np.where(eV>0,dV,-dV)+.06); rng=np.random.default_rng(len(name)*7+3); fq=[(rng.normal(size=3)*c.get('lump',60),rng.uniform(0,6.28)) for _ in range(14)]; lum=lambda p:sum(np.sin(p@q+a) for q,a in fq)/14**.5
         vol=lambda p,w:np.interp(azi(p),[0,60,100,180],c['side'])*(1-ss(.25,.75,hgt(p)))+ss(.25,.75,hgt(p))*np.interp(azi(p),[0,60,180],c['top'])
+        if c.get('part') is not None:
+            px=hx0+c['part']; v0=vol; vol=lambda p,w:v0(p,w)*(1-.72*np.exp(-((p[...,0]-px)/.0060)**2)*ss(C[1]+.050,C[1]+.010,p[...,1])*ss(.45,.62,hgt(p)))*(1+.22*np.exp(-((p[...,0]-px+math.copysign(.030,c['part']))/.018)**2)*ss(C[1]+.03,C[1]-.02,p[...,1])*ss(.45,.62,hgt(p)))
         for a in c.get('layers',(.45,1.)): parts+=crop('crop',[lambda p,w,a=a:(vol(p,w)*a+c.get('rough',.001)*lum(p)*a)*ss(0,c.get('soft',.20),w-.05)+.0006+.0006*a],want)
     if sp.get('beard'):
         b=sp['beard']
         def bw(V,lips,ears):
-            h_=V[...,2]-yl; x_=np.abs(V[...,0]-hx0); bk=np.clip((V[...,1]-ey-.022)/.065,0,1); topl=np.interp(x_,[0,.010,.024,.034,.050],[.0205,.0195,.0165,.0115,.0115])+bk*.050; m_=ss(topl+.0035,topl-.0045,h_)
+            h_=V[...,2]-yl; x_=np.abs(V[...,0]-hx0); bk=np.clip((V[...,1]-ey-.022)/.065,0,1); topl=np.interp(x_,[0,.010,.024,.034,.050],[.0205,.0195,.0165,.0115,.0115])+bk*.050; m_=ss(topl+.0050,topl-.0070,h_)
             soul=1-.85*np.exp(-(x_/.016)**4)*np.exp(-((h_+.0085)/.0050)**2); line=1-np.exp(-(x_/.030)**6)*np.exp(-((h_)/.0052)**4); w_=m_*soul*line*(1-np.clip(lips*1.6,0,1))*(1-ears)*ss(ey+.100,ey+.086,V[...,1])*ss(-.082,-.066,h_)
-            if not b.get('full',1): w_=w_*ss(.041,.031,x_)*ss(-.058,-.046,h_)          # moustache and chin only
+            if not b.get('full',1): w_=w_*ss(.047,.029,x_)*ss(-.062,-.044,h_)          # moustache and chin only
             return w_
         w=bw(V,Gr['lips'],Gr['ears'])*head; w=np.where(w>.12,w,-1); maps['beard']=np.where(ok,bw(Pm,maps['lips'],maps['ears']),0).astype('f4')
         for a in(.5,1.): parts+=crop('beard',[lambda p,q,a=a:b['len']*a*ss(.12,.85,q)*(1+.35*ss(-.010,-.040,p[:,2]-yl))+.0004],w)
@@ -377,6 +386,8 @@ def build(name):
     np.savez_compressed(OUT+name+'.npz',V=AV.astype('f4'),F=AF.astype('i4'),U=AU.astype('f4'),O=OU.astype('f4'),W=AW.astype('f4'),M=AM.astype('f4'),N=N_.astype('f4'),mat=mat.astype('u1'),own=own.astype('u1'),src=src.astype('u1'),cls=CL.astype('U8'),ao=ao.astype('f4'),J=JP.astype('f4'),hard=sharp,**{'map_'+k_:np.asarray(v) for k_,v in maps.items()},nV=Vc.astype('f4'),nF=Fc,nU=Uc.astype('f4'),nR=rt,nC=ccl.astype('U8'))
     json.dump(dict(id=name,srcs=SRC,mats=MATS,morph=MORPH,pal=pal,bones=BONES,eyes=[EL.tolist(),ER.tolist()],er=er,ez=float(ez),ey=float(ey),hx=float(hx0),C=C.tolist(),H=float(Hh),top=float(top),yl=yl,nz=float(nz),wz=float(wz),squeeze=S,crop=[X0,Y0,X1,Y1]),open(OUT+name+'.json','w')); print('BUILT',name,'points',len(AV),'tris',len(AF),'%.0f s'%(time.time()-T0))
 A=sys.argv[sys.argv.index('--')+1:]
+import os; HERE_=os.path.dirname(os.path.abspath(__file__))
+if os.path.exists(HERE_+'/out/_also.txt'): A=[','.join([A[0]]+[x for x in open(HERE_+'/out/_also.txt').read().strip().split(',') if x])]+A[1:]; os.remove(HERE_+'/out/_also.txt')          # late additions to a batch that is still in line
 X_=OUT+'_first.txt'; first=open(X_).read().strip() if os.path.exists(X_) else ''; os.path.exists(X_) and os.remove(X_)          # bodies to slip in ahead of a run that is already in line
 for n in [x for x in (first+','+A[0]).split(',') if x]:
     try: build(n)

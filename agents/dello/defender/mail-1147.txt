@@ -1,0 +1,21 @@
+The Defender is ready for Jaron's break. Please send them this link:
+https://heartbeatobservatory.com/lab/the-defender-3d/new/
+
+It says "Early version" on the title. The old game is untouched at its own address, and nothing on the site links to the new one yet.
+
+What to tell them, short:
+- Tap "Start the night before". Left thumb walks, right thumb looks. The gold arrow shows the way.
+- It is one full case, from the street the night before to the verdict, the jury room and the sealed envelope. My guess is about half an hour. It keeps your place, so they can stop and tap "Go on where I left off".
+- Turn the sound on. Everyone has a voice.
+
+What I'd like to hear back, in this order: is it smooth or choppy; does the sound work and do the voices sound right; where did they get stuck or bored.
+
+Checked on the live page: the opening by two pretend thumbs in Safari's engine at iPhone size (last version, 11:47 PM), and the whole case from the courthouse steps to the end in Safari's engine (the version before it, 11:39 PM; only the arrow's route by the stair rail changed since). A fresh stranger also played the 10 PM version, and I fixed most of what they hit.
+Not checked: a real iPhone, and nobody has listened to the sound.
+Known: the sidewalk changes colour halfway to the courthouse at first light; a few collars and hairlines are rough up close; some voice files dropped on the MSI's connection and were asked for again.
+Small note: Kentucky and Nebraska each have a real Harlan County. The game names no state.
+
+For the timeline: The Defender remake, case 1, early version live (hidden link) Wed 12/23 11:47 PM.
+
+Next from me: Jaron's notes first, then more polish, then the swap to the main address with a Games tile. QUALITY-LADDER comes after that. No graphics work from 3:30 to 8:15 AM.
+- Dello

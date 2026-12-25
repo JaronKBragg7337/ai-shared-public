@@ -18,6 +18,9 @@ HM['sit_arms']=dict(flat_l=.4,flat_r=.4)
 def table(t,a=0,b=0,**o): k=dict(pp=2,lean=9+.8*br(t),head=(3,2.5*s_(t)),al=at(w=(.155-.01*a,.788+.07*a,.405+.02*a),hand=(-.62,-.03+.5*a,.8),palm=(-.12-.5*a,-1+.5*a,0),el=(.95,-.42,-.45)),ar=at(w=(.135+.02*b,.790+.08*b,.415+.03*b),hand=(-.66+.35*b,-.03+.5*b,.8),palm=(-.12-.6*b,-1+.7*b,0),el=(.95,-.42,-.45))); k.update(o); return S(t,**k)
 C['sit_table']=(60,7.5,1,'abs','seat',table); HM['sit_table']=dict(flat_l=.75,flat_r=.75)
 C['sit_table_talk']=(66,6.0,1,'abs','seat',lambda t:table(t,.8*bump(t,.40,.50,.60,.74),bump(t,.05,.16,.34,.48)+.7*bump(t,.70,.78,.88,.97),head=(3+2*s_(t*3),4*s_(t)),roll=2*s_(t+.2))); HM['sit_table_talk']=dict(flat_l=.55,flat_r=.55)
+# a vote: left forearm stays on the table, right hand straight up beside the head, held with a little life
+def vote(t): return table(t,lean=5+.7*br(t),shrug=1.5+.5*br(t),side=2+.4*s_(t),head=(0,3*s_(t)),roll=1.*s_(t+.3),ar=at(w=(.265+.005*s_(t+.15),1.330+.006*s_(t*2),.130+.004*s_(t)),hand=(-.06+.05*s_(t+.1),1,.06),palm=(-.16+.05*s_(t+.4),0,1),el=(.85,-.9,.30)))
+C['sit_hand']=(45,3.0,1,'abs','seat',vote); HM['sit_hand']=dict(flat_l=.75,flat_r=.8); SIDE={'sit_hand':dict(r='body')}          # the raised hand is measured from each person's own shoulders
 def stalk(t):
     a=bump(t,.04,.14,.30,.42)+.75*bump(t,.62,.70,.82,.94); b=.8*bump(t,.34,.44,.54,.66); G=lambda q,x:at(g=(.105+x*q,.672+.155*q,.205+.075*q),hand=(-.30+.42*q,-.20+.50*q,1),palm=(-.10-.45*q,-1+1.35*q,-.22+.3*q),el=(.8,-.7,-.5)); return S(t,lean=6+1.6*a,head=(2+2.2*s_(t*3),4*s_(t)),roll=2*s_(t+.25),twist=3*(a-b),al=G(b,.03),ar=G(a,.05))
 C['sit_talk']=(66,6.6,1,'lap','seat',stalk); HM['sit_talk']=dict(flat_l=.3,flat_r=.3)
@@ -47,7 +50,7 @@ if __name__=='__main__':
             Q,D=fn(i/n if loop else i/(n-1)); hips.append(Q/HIPY)
             for b in BONES:
                 q=mq(D[b]); k=int(np.argmax(np.abs(q))); q=q*(1 if q[k]>0 else -1); r=[int(round((q[j]*.70711+.5)*32767)) for j in range(4) if j!=k]; recs+=[r[0]|((k&1)<<15),r[1]|((k>>1)<<15),r[2]]
-        clips.append(dict(name=nm,start=n0,frames=n,seconds=secs,loop=bool(loop),hands=hands,feet=feet,**({'hand':HM[nm]} if nm in HM else {}))); n0+=n
+        clips.append(dict(name=nm,start=n0,frames=n,seconds=secs,loop=bool(loop),hands=hands,feet=feet,**({'hand':HM[nm]} if nm in HM else {}),**({'side':SIDE[nm]} if nm in SIDE else {}))); n0+=n
     for c in clips:
         if c['name'] in('walk','carry'): c['stride']=dict(walk=1.22,carry=.94)[c['name']]
     h=np.round(np.array(hips)*16384).astype(np.int16); r=np.array(recs,np.uint16); rr=lambda v,k=5:[round(float(x),k) for x in v]

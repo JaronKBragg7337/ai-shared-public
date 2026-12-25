@@ -1,5 +1,5 @@
 # Money desk - today
-Wed 12/23/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Thu 12/24/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -13,12 +13,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - No ideas on the board yet.
 
 ## Scout
-- Newest: scout/2026-12-23.md, 4 items, 4 new.
+- Newest: scout/2026-12-24.md, 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/24 The Light Blinks Twice - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/the-light-blinks-twice
-  - 12/26 GAMEJAM HUGODEVX 2026 - Game copies, not cash. 1st: Batman: Arkham Origins. 2nd: Mortal... - https://itch.io/jam/gamejam-hugodevx-2026
-  - 12/28 Week Week Jam #3 (Winter) - No prize. The page says it is for fun. - https://itch.io/jam/week-week-jam-3
-  - 1/3 Smart Buildings Competition - $40,000 in all. Main leaderboard $25,000: 1st $5,750, 2nd $3,750, 3rd... - https://www.kaggle.com/competitions/neurips-2026-smart-buildings/overview/timeline
+  - 12/24 Soccer Action Jam - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/soccer-actionjam
+  - 12/24 YouthGames Christmas Jam 2026 - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/youthgames-christmas-jam-2026
+  - 12/27 The World Has a Glitch - No cash or physical prizes are announced. The FAQ says no prizes are... - https://itch.io/jam/the-world-has-a-glitch
+  - 1/10 Gamevision 2027.1 - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/gamevision-20271-
 
-## Skeptic read
-Not yet today (tools/money_skeptic.py adds three lines at 9:15 AM).
+## Skeptic read (DeepSeek, 2026-12-24 9:15 AM)
+- What earned: nothing yet; outside money is $0.00 confirmed and no idea has earned outside money.
+- At its kill date: none; no ideas are on the Ideas board yet.
+- Fantasy: The World Has a Glitch; its FAQ says no prizes are announced and it pays nothing.

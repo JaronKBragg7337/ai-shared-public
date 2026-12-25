@@ -39,16 +39,16 @@ The building ignores live lights, so any light you add only touches people. Made
 - DirectionalLight: color (1.08, 0.99, 0.87), strength 1.3, coming from (east -0.3, north -0.3, up 0.9), which in three.js is position (-0.3, 0.9, 0.3) times 8
 `H.light()` is better: the judge sits in softer light than you do, and it follows the hour. `node house/build/people.mjs 10` prints the numbers for every main spot at 10 o'clock (from the files, no browser).
 
-## Numbers (version of 9:45 PM, Dec 23)
+## Numbers (version of 11:28 PM, Dec 23)
 | Part | Triangles | Drawings | 3D file | Light pictures |
 |---|---|---|---|---|
-| Courtroom | 141,536 | 33 | 1,387 KB | 740 KB |
-| Hall and lobby | 64,429 | 33 | 593 KB | 600 KB |
-| Street and front | 79,445 | 16 | 677 KB | 725 KB |
-| Jury room | 18,120 | 12 | 191 KB | 90 KB |
-| All | 303,530 | 94 | 2,850 KB | 2,150 KB |
+| Courtroom | 141,552 | 33 | 1,387 KB | 744 KB |
+| Hall and lobby | 64,567 | 33 | 594 KB | 606 KB |
+| Street and front | 77,771 | 16 | 672 KB | 704 KB |
+| Jury room | 18,122 | 12 | 191 KB | 88 KB |
+| All | 302,012 | 94 | 2,844 KB | 2,142 KB |
 
-Surfaces, signs, reflections and house.json make up the rest: 5,909 KB (5.8 MB) for all files. The triangle total is over the 250,000 in the brief; only part of it is ever drawn at once (table below).
+Surfaces, signs, reflections and house.json make up the rest: 5,902 KB (5.8 MB) for all files. The triangle total is over the 250,000 in the brief; only part of it is ever drawn at once (table below).
 
 Drawn at the same moment, building only, measured in Chromium at 390x844 (2x):
 | Where | Drawings | Triangles |
@@ -61,6 +61,9 @@ Drawn at the same moment, building only, measured in Chromium at 390x844 (2x):
 | Street | 49 | 144,000 |
 
 ## Good to know
+- Hall benches (centre x, y; length; facing), seat top 0.45 m: (-6.7, -10.02) 1.9 m south; (4.6, -10.02) 1.9 m south; (-11.2, -10.02) 1.5 m south; (11.9, -14.18) 1.5 m north; (-7.6, -14.18) 1.2 m north; (7.6, -14.18) 1.2 m north. Keep x 5.36 on the second and x -5.93 on the first free: a glove and a sheet of paper lie there.
+- The street model ends at x -30. West of that the ground belongs to Canal Street.
+- Looking for holes: `house/build/gaps.py` (step `gaps`) lists missing walls, wrong sides and surfaces in the same place from many standing spots.
 - Loading order: street and hall first, then the courtroom, then the jury room. If a file will not come, it is tried again; if a light picture still will not come, that part gets one even light and the rest goes on.
 - "Harlan County" was meant as a made-up name, but real counties have it (in Kentucky and Nebraska). The seal, the flag and the signs have no state on them.
 - The seal, the flag, the signs and the view through the courtroom windows are all in `signs.webp`, made by `house/build/signs.py`.

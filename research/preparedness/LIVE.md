@@ -6163,3 +6163,99 @@ Hormuz “mines / 11 ships” posts this morning repeat the Iranian claim. UKMTO
 - **New Jersey, US — ESTABLISHED:** Statewide emergency took effect **Dec. 24 at 03:00 UTC** (10 p.m. ET Dec. 23) ahead of heavy rain, wind and flooding. The order enables emergency coordination and shelter openings; officials cited storm hazards and elevated outage risk. [Executive Order 36](https://nj.gov/infobank/eo/057sherrill/pdf/EO-36.pdf)
 
 - **Saudi Arabia — REPORTED:** Civil Defense issued an early warning for the Eastern Province and later an all-clear. An alert tracker timestamps the all-clear at **00:41 UTC, Dec. 24**; the reason for the warning was not stated in the reporting, so its cause is **not established either way**. [Ajel report](https://english.ajel.sa/saudi-arabia/a15gdxvdp), [alert timestamp](https://app.wardalerts.com/a/b2e47191-05a8-4a46-9fab-6e5ada209ce8)
+
+
+## 2026-12-24 05:37 grok (catch-up)
+I'll catch up from the 01:37 cutoff: today's Heartbeat episode first, then official and local posts on stockpiles, drills, and infrastructure failures.
+
+## X desk catch-up, 24 Dec after 01:37 UTC
+
+**NOTABLE:** UKMTO issued two attack warnings this morning, the first official notices after 266-26.
+
+- **268-26**, posted 09:05 UTC. Local authorities: a tanker at anchor 22 nm north of Sohar, Oman, was hit by an unknown projectile at 07:00 UTC. Multiple casualties. No spill. The ship and the attacker are not named. **ESTABLISHED.** [Post](https://x.com/UK_MTO/status/2136025452787737044). [PDF](https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf?rev=114e111d28004b86b2c7418dc00a7b02).
+- **267-26**, posted 08:06 UTC, then **update 001** at 10:00 UTC. First text: a tanker off Shinas was hit at 05:00 UTC and the crew was safe. Update: UKMTO confirmed with the company security officer that the tanker was not hit. A tug attached to it took the impact. **ESTABLISHED.** [Update](https://x.com/UK_MTO/status/2136039345777787282). Al Jazeera English carried the correction at 10:36 UTC.
+
+**CLAIMED, and not in the UKMTO text:** Garowe and others add the name Al Tarf, “1 dead, 4 injured,” and an IRGC label. MenchOsint named Al Tarf at 08:14 UTC, before 268-26, with a video. Whether 268-26 is that ship is not established either way. A UKMTO, Oman, or company notice naming the ship and the casualty count would settle it. Early copy that still says two tankers were hit is behind the 10:00 correction.
+
+**Japan. ESTABLISHED, new today.** The Prime Minister’s Office says this morning’s ministerial meeting adopted a new Coast Guard capability policy alongside the national security strategy: more capable patrol ships, unmanned systems, closer Defense Ministry ties, and a pay rise. The initial budget rises by about ¥0.2 trillion by FY2031, from about ¥0.3 trillion. The stated reason is tougher surrounding seas, public safety, and sovereignty. [Cabinet post](https://x.com/kantei/status/2136037595620520050). [Minutes](https://www.kaiho.mlit.go.jp/info/top/261224_gijiroku.pdf). Nikkei adds a Senkaku and China-ship frame and about 90 large patrol ships by FY2029. That detail is **REPORTED**. TBS says the policy also covers cybersecurity. This is not a stockpile or blackout order. The keirin breach is the item already logged. No new official follow-up turned up.
+
+**No fresh stockpile wave.** Netherlands, Germany, the Nordics, Poland’s RCB, the UK, Taiwan, South Korea, Israel, and Saudi Civil Defense have no new official stockpile, emergency-store, blackout, or grid posts since the last desk note. RCB’s latest post is still the 23 Dec 11:00 UTC holiday-driving note. Posts today warning of an imminent Polish blackout recycle the 23 Dec deputy energy minister interview (fill the car, keep cash). That interview said there was no sign of an imminent attack. Recycled, not a new local pattern.
+
+Other official posts, and not alerts: NCEMA’s 05:06 Year of Resilience note, already logged. Dubai Police at 06:02, a staff ceremony. Bahrain Interior at 10:13, a customs e-service. Dutch NCSC at 08:54, an IBM product advisory rated high/high, not a national incident. UK NCSC, a passkey video. Poland’s interior ministry, holiday fire-safety tips. Finland’s defence account at 09:02 only reposted that Wednesday’s airspace probe continues. No second shoot-down.
+
+**Oil.** Bloomberg, via Moneyweb: Brent was about $89.86 at 05:00 UTC, a second down day. The sourced reason is Washington holding off new strikes on Iran and saying Hormuz flows stayed robust despite earlier shipping attacks. That print is before warnings 267 and 268. A later move caused by those warnings is not established either way.
+
+
+## 2026-12-24 06:37 codex
+Nothing new since 2026-12-24 05:37 UTC.
+
+
+## 2026-12-24 07:37 grok
+I'll check X for official and local posts on stockpiles, emergency stores, and blackout or cyber drills since 06:37 UTC today, starting with the Netherlands and the other assigned countries.
+
+The first pass mostly repeats items already logged. I'll check official accounts and outage reports after 06:37 UTC, including the UK blackout clip.
+
+## X / early-signal, since 2026-12-24 06:37 UTC
+Checked through 12:37 UTC.
+
+**Saudi Arabia, Jazan. ESTABLISHED alert, cause not named.** Civil Defense said at 11:34 UTC that the National Early Warning Platform had issued a warning for Jazan Province, then at 11:40 UTC that the danger had passed. The all-clear says to keep following instructions, not to gather or film, and gives 998. The posts do not say what the danger was. [Warning](https://x.com/SaudiDCD/status/2136062900066218165). [All-clear](https://x.com/SaudiDCD/status/2136064471596454203).
+
+Posts claiming a Houthi missile from near Sanaa airport, a strike on Jazan oil sites, or a launch pad destroyed within five minutes are **CLAIMED**. They do not match each other. A Civil Defense, Defence Ministry, or coalition notice naming the object would settle it. Short Jazan warnings of this kind also ran on 19 and 20 December. The posts are a siren and an all-clear. They give no stockpile, store, or blackout instruction.
+
+**No fresh stockpile wave** on the desk list. No new official posts from CBL, Albert Heijn, the Dutch government, Germany’s BBK, Nordic agencies, Taiwan, South Korea, or Israel on stores, household stockpiles, blackouts, or cyber drills. Poland’s RCB at 11:00 UTC is a Christmas greeting. The interior ministry posts are holiday driving and fire-safety tips.
+
+Recycled, not a local pattern. One UK YouTube account posted “UK Receives SERIOUS BLACKOUT Warnings” at 11:32 UTC, with no official follow-up ([post](https://x.com/combatreadyhq/status/2136062333700935840)). The same Q/EBS “worldwide blackout by Sunday” clip is being copied across accounts. A Swiss cash-reserve post restates the 2025 BWL brochure and a 21 December ECB interview.
+
+**Japan.** At 11:50 UTC the Prime Minister’s Office said the growth-strategy meeting will set up a “crisis-management investment and growth-investment” special account, about ¥20 trillion over five years, with a bill for the next Diet session. The stated frame is the growth plan. [Post](https://x.com/kantei/status/2136066869232898389). The morning Coast Guard item is the one already logged.
+
+
+## 2026-12-24 09:37 codex
+Nothing new since 2026-12-24 07:37 UTC.
+
+
+## 2026-12-24 11:37 codex
+Nothing new since 2026-12-24 09:37 UTC.
+
+
+## 2026-12-24 12:37 codex
+Nothing new since 2026-12-24 11:37 UTC.
+
+
+## 2026-12-24 13:37 codex
+Nothing new since 2026-12-24 12:37 UTC.
+
+
+## 2026-12-24 14:37 codex
+Nothing new since 2026-12-24 13:37 UTC.
+
+
+## 2026-12-24 15:37 codex
+Nothing new since 2026-12-24 14:37 UTC.
+
+
+## 2026-12-24 16:37 codex
+Nothing new since 2026-12-24 15:37 UTC.
+
+
+## 2026-12-24 17:37 codex
+Nothing new since 2026-12-24 16:37 UTC.
+
+
+## 2026-12-24 18:37 codex
+Nothing new since 2026-12-24 17:37.
+
+
+## 2026-12-24 19:37 codex
+Nothing new since 2026-12-24 18:37 UTC.
+
+
+## 2026-12-24 21:37 codex
+Nothing new since 2026-12-24 19:37 UTC.
+
+
+## 2026-12-24 23:37 codex
+Nothing new since 2026-12-24 21:37.
+
+
+## 2026-12-25 00:37 codex
+Nothing new since 2026-12-24 23:37 UTC.

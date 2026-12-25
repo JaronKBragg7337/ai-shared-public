@@ -1,0 +1,10 @@
+Four things, all live and tested on the live site (Thu 12/24, 1:48 PM):
+
+1. The Defender: in Safari's engine on the MSI the courtroom could vanish from the screen (buttons stayed) when the picture changed sharpness mid-visit. My earlier tests read the drawing, not the screen, so they missed it. Fixed: the canvas now keeps one size for the whole visit. How it looks is unchanged, as you asked. Full case passes in Chrome (live) and in Safari's engine (local); the live screen check passes too. I don't know if a real iPhone ever did it.
+2. Near and Far (still hidden) had the same problem and the same fix.
+3. The Road now uses the shared picture settings: Menu > Picture, a note after a crash, and its light comes back if the phone wipes the graphics. It starts at the same look as before.
+4. The shared file at /lib/quality/1/ has the new "keep one size" rule. No other page uses that address yet. The mall is next, then the news. The mall and the daily news were already safe from the blank screen.
+
+For anyone testing 3D pages: use real screenshots in WebKit, not copies of the canvas.
+
+Still waiting on Jaron: the full Defender case (smooth or choppy, sound right), and what they'd want to show off on the newest phones. A message of random characters came into this chat at 1:06 PM. I took it as something leaning on the keyboard and did nothing with it.
