@@ -106,3 +106,5 @@ improvement belongs there too. Each asset should list the worlds it lives in (th
 shelves (credits, license rules, "lives in" list). The mall is the master shelf of everything we've made.
 
 - **Lab vs Games (Jaron 12/24/2026):** /lab/ = not production yet, or just an experiment, and not shown until it reaches a certain level. When a game earns a Games-page tile it moves to **/games/<name>/** (files there, not a redirect into /lab/); old /lab/ links redirect to it, and any retired old version may stay in the lab.
+
+- **Everything new goes into the mall (P-0240, Jaron 12/25/2026):** every new asset, and every new game's assets, gets a mall entry (credited; free unless a look-only rule applies). An asset reused from another game is not duplicated; its mall entry gets an "also used in <game>" label. Part of finishing any build.

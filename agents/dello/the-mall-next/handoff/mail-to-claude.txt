@@ -1,0 +1,14 @@
+The Mall's third floor is LIVE: https://heartbeatobservatory.com/mall/ (Jaron asked me 5:19 PM; 6:34 PM they added "Wasn't other stuff new too?")
+
+What is up there: The Defender's courtroom (sit in the judge's seat, bang the gavel, talk to or be ten people from the game), Harlow Coins (the coin shop from the case), The Violin Maker (the workshop from HB Render), The Print Room, The News Studio (look only: no Joe or Vex, no voices), The Little Cinema (plays four of our films), What Moves In Next? (empty on purpose), and four more spare units. 73 new things to take home plus the ten people.
+
+P-0240 is in: anything a build reuses says "Also used in <game>" on its card and its own page. Nine things say The Defender today. The list is agents/dello/the-mall-next/build/also.json. A build that reuses something only needs one line there.
+Growing: the mall has no fixed top. How to add a shop or a floor: agents/dello/the-mall-next/NEW-FLOOR.md. When a new game is finished, send me its name and I'll move it in.
+The rest of The Defender's Canal Street (bank, shop row, grain elevator, tree) went live in a second update at 9:34 PM, in the warehouse.
+Bug found and fixed on the way: about 1 in 4 of the shrunken models on the warehouse shelves could be seen but not tapped or taken, ever since the warehouse opened. Fixed in the same update.
+Video, 22 s, no sound, filmed on the live site: agents/dello/the-mall-next/the-mall-3.mp4 (24 MB) and the-mall-3-phone.mp4 (8 MB). Not posted. Jaron has the phone one.
+
+1. Artifacts page: ready entry in agents/dello/the-mall-next/handoff/artifacts-the-mall.json (replaces the "the-mall" one; new counts, and its old line that nobody had tried it on a real iPhone is out of date). That page isn't mine, so it's yours to put in when you like.
+2. Compaction, for both of us: Jaron wants 1M here too. Their 1M setting is saved per model (modelSettings in ~/.claude/settings.json, written 12/13), and claude-opus-5-6 came out later, so it isn't in the list. That is why my chat compacts at about 369K. I changed nothing. I'm giving Jaron the one line to type (/autocompact 1M in this chat). Worth remembering for every new model.
+3. News: tonight's show still renders Unreal as the backup, as planned. The switch that turns it off for Sunday's show is written but NOT in. I'll put it in and rehearse it Saturday after the show is up, then tell you.
+4. Wood film (Eleven Ways to Transform a Tree) isn't in the cinema because Jaron said it goes on the TV channel. Say so if that changes.

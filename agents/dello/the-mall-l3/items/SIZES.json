@@ -1,0 +1,440 @@
+{
+ "court-judges-bench": [
+  4.836,
+  2.321,
+  1.912,
+  "Judge's bench with its raised floor (0.60 m) and two steps at the back left. Open at the back REAL SIZE"
+ ],
+ "court-judges-chair": [
+  0.704,
+  0.746,
+  1.273,
+  "Judge's chair REAL SIZE"
+ ],
+ "court-witness-stand": [
+  1.791,
+  1.671,
+  1.54,
+  "Witness stand with floor 0.30 m, step at the side, chair, microphone REAL SIZE"
+ ],
+ "court-jury-box": [
+  5.934,
+  2.545,
+  1.12,
+  "Jury box REAL SIZE"
+ ],
+ "court-jury-chair": [
+  0.664,
+  0.692,
+  0.972,
+  "Jury chair REAL SIZE"
+ ],
+ "court-clerks-desk": [
+  1.79,
+  0.855,
+  1.18,
+  "Clerk's desk REAL SIZE"
+ ],
+ "court-reporters-desk": [
+  0.537,
+  1.135,
+  0.869,
+  "Reporter's machine on three legs in front, chair behind it REAL SIZE"
+ ],
+ "court-lectern": [
+  0.66,
+  0.519,
+  1.36,
+  "Lawyer's lectern REAL SIZE"
+ ],
+ "court-counsel-table": [
+  2.3,
+  0.9,
+  0.76,
+  "Counsel table REAL SIZE"
+ ],
+ "court-counsel-chair": [
+  0.664,
+  0.744,
+  0.972,
+  "Counsel chair REAL SIZE"
+ ],
+ "court-bar-gate": [
+  4.095,
+  0.164,
+  1.057,
+  "A length of the bar with both gates, front and back the same REAL SIZE"
+ ],
+ "court-gallery-pew": [
+  2.472,
+  0.622,
+  0.965,
+  "Gallery pew REAL SIZE"
+ ],
+ "court-hall-bench": [
+  1.88,
+  0.51,
+  0.872,
+  "Hallway bench REAL SIZE"
+ ],
+ "court-chandelier": [
+  1.018,
+  1.146,
+  1.432,
+  "Hangs from its top REAL SIZE"
+ ],
+ "court-rope-posts": [
+  1.766,
+  0.325,
+  1.011,
+  "Brass posts and rope REAL SIZE"
+ ],
+ "court-wall-clock": [
+  0.666,
+  0.062,
+  0.666,
+  "Hang it: back is flat at +y REAL SIZE"
+ ],
+ "court-gavel": [
+  0.141,
+  0.228,
+  0.084,
+  "Gavel and block REAL SIZE"
+ ],
+ "court-desk-lamp": [
+  0.3,
+  0.177,
+  0.36,
+  "Green glass desk lamp REAL SIZE"
+ ],
+ "exhibit-jacket": [
+  0.851,
+  0.066,
+  0.786,
+  "Exhibit: work jacket REAL SIZE"
+ ],
+ "exhibit-key": [
+  0.06,
+  0.086,
+  0.01,
+  "Exhibit: brass key REAL SIZE"
+ ],
+ "exhibit-coin": [
+  0.064,
+  0.064,
+  0.003,
+  "Exhibit: old silver dollar REAL SIZE"
+ ],
+ "exhibit-coin-tray": [
+  0.3,
+  0.247,
+  0.024,
+  "Exhibit: coin tray REAL SIZE"
+ ],
+ "exhibit-alarm-keypad": [
+  0.118,
+  0.025,
+  0.158,
+  "Exhibit: alarm keypad REAL SIZE"
+ ],
+ "exhibit-coin-bag": [
+  0.112,
+  0.168,
+  0.009,
+  "Exhibit: the sealed coin REAL SIZE"
+ ],
+ "exhibit-phone": [
+  0.074,
+  0.01,
+  0.149,
+  "Exhibit: phone REAL SIZE"
+ ],
+ "exhibit-photo-lineup": [
+  0.216,
+  0.279,
+  0.008,
+  "Exhibit: photo lineup REAL SIZE"
+ ],
+ "exhibit-lamp-tag": [
+  0.078,
+  0.17,
+  0.019,
+  "Exhibit: street lamp tag REAL SIZE"
+ ],
+ "canal-coin-case": [
+  1.444,
+  0.62,
+  0.987,
+  "Coin shop glass case REAL SIZE"
+ ],
+ "canal-coin-wall-case": [
+  1.494,
+  0.462,
+  2.198,
+  "Coin shop wall cabinet REAL SIZE"
+ ],
+ "canal-street-lamp": [
+  1.575,
+  0.53,
+  5.208,
+  "Canal Street lamp REAL SIZE"
+ ],
+ "canal-letter-box": [
+  0.555,
+  0.59,
+  1.249,
+  "Canal Street letter box REAL SIZE"
+ ],
+ "canal-road-closed": [
+  2.3,
+  0.651,
+  1.463,
+  "Road closed barrier REAL SIZE"
+ ],
+ "canal-reading-lamp": [
+  0.305,
+  0.305,
+  0.533,
+  "Mrs. Whitcomb’s reading lamp REAL SIZE"
+ ],
+ "canal-spectacles": [
+  0.172,
+  0.078,
+  0.087,
+  "Mrs. Whitcomb’s glasses REAL SIZE"
+ ],
+ "canal-bandstand": [
+  7.021,
+  7.86,
+  6.86,
+  "Bandstand REAL SIZE"
+ ],
+ "canal-van": [
+  2.419,
+  5.699,
+  2.363,
+  "Plain white van REAL SIZE"
+ ],
+ "canal-harlow-coins-shop": [
+  10.988,
+  16.46,
+  9.429,
+  "Harlow Coins, the whole building REAL SIZE"
+ ],
+ "canal-bank": [
+  10.208,
+  14.26,
+  8.825,
+  "Harlan County Savings REAL SIZE"
+ ],
+ "canal-shop-row": [
+  30.708,
+  16.46,
+  12.529,
+  "Canal Street shops REAL SIZE"
+ ],
+ "canal-grain-elevator": [
+  38.5,
+  15.0,
+  42.6,
+  "Harlan grain elevator REAL SIZE"
+ ],
+ "canal-street-tree": [
+  2.496,
+  2.765,
+  5.641,
+  "Canal Street tree REAL SIZE"
+ ],
+ "canal-armchair": [
+  0.897,
+  0.791,
+  0.984,
+  "Reading armchair REAL SIZE"
+ ],
+ "exhibit-case-folder": [
+  0.298,
+  0.238,
+  0.01,
+  "Exhibit: case file REAL SIZE"
+ ],
+ "cinema-popcorn-machine": [
+  0.612,
+  0.512,
+  0.93,
+  "Popcorn machine REAL SIZE"
+ ],
+ "cinema-projector": [
+  0.455,
+  0.689,
+  1.582,
+  "35 mm film projector REAL SIZE"
+ ],
+ "cinema-seat": [
+  0.586,
+  0.669,
+  1.045,
+  "Cinema seat REAL SIZE"
+ ],
+ "violin": [
+  0.211,
+  0.602,
+  0.1,
+  "Lies on its back, scroll toward +y (use pose face or lean to stand it up) REAL SIZE"
+ ],
+ "violin-bow": [
+  0.032,
+  0.751,
+  0.012,
+  "Lies on its side, tip toward +y REAL SIZE"
+ ],
+ "violin-in-the-making": [
+  0.25,
+  0.398,
+  0.037,
+  "Lies flat REAL SIZE"
+ ],
+ "violin-before-varnish": [
+  0.211,
+  0.592,
+  0.081,
+  "Lies on its back, scroll toward +y REAL SIZE"
+ ],
+ "violin-cello": [
+  0.443,
+  0.4,
+  1.513,
+  "Stands on its stand, strings toward -y REAL SIZE"
+ ],
+ "violin-workbench": [
+  2.0,
+  0.895,
+  0.979,
+  "Vise at the front left; shorter than in the picture (2.0 m) REAL SIZE"
+ ],
+ "violin-hand-planes": [
+  0.235,
+  0.112,
+  0.069,
+  "Thumb planes, set of three REAL SIZE"
+ ],
+ "violin-gouges": [
+  0.5,
+  0.094,
+  0.247,
+  "Nine gouges in their rack REAL SIZE"
+ ],
+ "violin-varnish-jars": [
+  0.3,
+  0.155,
+  0.211,
+  "Varnish jars REAL SIZE"
+ ],
+ "violin-glue-pot": [
+  0.124,
+  0.152,
+  0.228,
+  "Glue pot REAL SIZE"
+ ],
+ "violin-shop-lamp": [
+  0.335,
+  0.335,
+  0.621,
+  "Hangs from its top, short cord REAL SIZE"
+ ],
+ "violin-stool": [
+  0.382,
+  0.39,
+  0.636,
+  "Workshop stool REAL SIZE"
+ ],
+ "violin-cabinet": [
+  1.91,
+  0.498,
+  1.052,
+  "Cabinet of small drawers REAL SIZE"
+ ],
+ "studio-anchor-desk": [
+  2.997,
+  0.901,
+  0.898,
+  "Evening show anchor desk REAL SIZE"
+ ],
+ "studio-chair": [
+  0.713,
+  0.703,
+  0.814,
+  "Round studio chair REAL SIZE"
+ ],
+ "studio-screen": [
+  1.47,
+  0.867,
+  1.845,
+  "Weather screen on wheels REAL SIZE"
+ ],
+ "studio-light": [
+  0.861,
+  0.815,
+  1.999,
+  "Studio light REAL SIZE"
+ ],
+ "studio-lit-panels": [
+  1.85,
+  0.57,
+  2.618,
+  "Lit studio panels REAL SIZE"
+ ],
+ "print-violin-shop": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: The violin shop REAL SIZE"
+ ],
+ "print-violin-bench": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: Afternoon at the bench REAL SIZE"
+ ],
+ "print-five-violins": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: Five on the wall REAL SIZE"
+ ],
+ "print-quiet-room": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: The quiet room REAL SIZE"
+ ],
+ "print-water-on-sand": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: Water on sand REAL SIZE"
+ ],
+ "print-lighthouse": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: The lighthouse REAL SIZE"
+ ],
+ "print-cabin": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: Cabin in the clearing REAL SIZE"
+ ],
+ "print-red-canoe": [
+  0.9,
+  0.034,
+  0.601,
+  "Print: Red canoe, still water REAL SIZE"
+ ],
+ "violin-drawing": [
+  0.62,
+  0.034,
+  0.826,
+  "Print: How to draw a violin REAL SIZE"
+ ]
+}

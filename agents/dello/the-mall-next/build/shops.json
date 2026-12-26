@@ -1,29 +1,172 @@
 [
-{"id":"road","n":"From The Road","d":"Everything one white oak needed to become a chair: the log, the saw, the pallets, the carton, and the chair."},
-{"id":"home","n":"Room & Board","d":"Sofas, beds, lamps and tables. Sit down, look around, take home the ones you like."},
-{"id":"cars","n":"Summit Motors","d":"Walk around the big machines from The Road, then out the back to the lot where the trucks are."},
-{"id":"kingdom","n":"The King's Chest","d":"The king's chair, the crown, the banners and the plough. Everything here comes from The Kingdom."},
-{"id":"people","n":"Casting","d":"Walk up to a person and become them. You walk the mall as whoever you pick."},
-{"id":"triangle","n":"Triangle","d":"The teleport gun. Pick a shop, shoot, and a triangle opens from the floor up. Walk through it."},
-{"id":"friend","n":"Shift","d":"A small friend made of liquid metal. It follows you, and turns into any ride you ask for."},
-{"id":"skate","n":"Drop In","d":"Skateboards you can take off the wall and ride around the loop. No sign-up, no paying."},
-{"id":"bikes","n":"Spokes","d":"Bikes. Take one, ride the loop, leave it anywhere."},
-{"id":"scooters","n":"Glide","d":"Electric scooters. Step on and go."},
-{"id":"surfaces","n":"The Sample Room","d":"Wood, stone, brick, bark. Every surface we build with, on a tile you can hold."},
-{"id":"makers","n":"Makers' Row","d":"The people whose free work helped build this place. Every object here opens their site."},
-{"id":"arcade","n":"The Arcade","d":"Each cabinet is one of our games. Walk up and play it."},
-{"id":"toys","n":"The Toy Shelf","d":"Small cars, small houses, small trees. Everything fits in your hand."},
-{"id":"garden","n":"The Greenhouse","d":"Plants, pots, planters and a watering can."},
-{"id":"track","n":"Last Light Garage","d":"The race car, the wheels, the tools and the fuel from Last Light."},
-{"id":"space","n":"Liftoff","d":"Ships and stations, small enough to walk around."},
-{"id":"holiday","n":"Seasons","d":"Whatever time of year it is, it is on this table."},
-{"id":"open","n":"This space is open","d":"An empty shop, waiting for an idea."},
-{"id":"food","n":"Food Court","d":"Five counters. Everything is free and none of it is real. Some counters know a real place in Fort Wayne."},
-{"id":"castle","n":"The Kingdom","d":"Castle walls, towers and everything a village needs, on racks and out on the floor. Walk in and look around."},
-{"id":"ships","n":"Ships and Space","d":"Hulls, rockets, satellites and strange planets from the space games. The biggest one is parked out back."},
-{"id":"inside","n":"Kitchens and Rooms","d":"Whole kitchens, furnished rooms, and the thousand small things that make a place feel lived in."},
-{"id":"streets","n":"Streets and Houses","d":"Houses, street lamps, benches, bins and trees. Everything a street is made of."},
-{"id":"fair","n":"The Fair","d":"Booths, prizes, lights and rides. The big rides are in the back lot, right through the open door."},
-{"id":"motors","n":"Motors and Machines","d":"Trucks, engines, saws and tools. Everything with a motor, and a few things that push back."},
-{"id":"backlot","n":"The Back Lot","d":"The things too big for a shelf, at real size, under strings of lights in the snow."}
+ {
+  "id": "road",
+  "n": "From The Road",
+  "d": "Everything one white oak needed to become a chair: the log, the saw, the pallets, the carton, and the chair."
+ },
+ {
+  "id": "home",
+  "n": "Room & Board",
+  "d": "Sofas, beds, lamps and tables. Sit down, look around, take home the ones you like."
+ },
+ {
+  "id": "cars",
+  "n": "Summit Motors",
+  "d": "Walk around the big machines from The Road, then out the back to the lot where the trucks are."
+ },
+ {
+  "id": "kingdom",
+  "n": "The King's Chest",
+  "d": "The king's chair, the crown, the banners and the plough. Everything here comes from The Kingdom."
+ },
+ {
+  "id": "people",
+  "n": "Casting",
+  "d": "Walk up to a person and become them. You walk the mall as whoever you pick."
+ },
+ {
+  "id": "triangle",
+  "n": "Triangle",
+  "d": "The teleport gun. Pick a shop, shoot, and a triangle opens from the floor up. Walk through it."
+ },
+ {
+  "id": "friend",
+  "n": "Shift",
+  "d": "A small friend made of liquid metal. It follows you, and turns into any ride you ask for."
+ },
+ {
+  "id": "skate",
+  "n": "Drop In",
+  "d": "Skateboards you can take off the wall and ride around the loop. No sign-up, no paying."
+ },
+ {
+  "id": "bikes",
+  "n": "Spokes",
+  "d": "Bikes. Take one, ride the loop, leave it anywhere."
+ },
+ {
+  "id": "scooters",
+  "n": "Glide",
+  "d": "Electric scooters. Step on and go."
+ },
+ {
+  "id": "surfaces",
+  "n": "The Sample Room",
+  "d": "Wood, stone, brick, bark. Every surface we build with, on a tile you can hold."
+ },
+ {
+  "id": "makers",
+  "n": "Makers' Row",
+  "d": "The people whose free work helped build this place. Every object here opens their site."
+ },
+ {
+  "id": "arcade",
+  "n": "The Arcade",
+  "d": "Each cabinet is one of our games. Walk up and play it."
+ },
+ {
+  "id": "toys",
+  "n": "The Toy Shelf",
+  "d": "Small cars, small houses, small trees. Everything fits in your hand."
+ },
+ {
+  "id": "garden",
+  "n": "The Greenhouse",
+  "d": "Plants, pots, planters and a watering can."
+ },
+ {
+  "id": "track",
+  "n": "Last Light Garage",
+  "d": "The race car, the wheels, the tools and the fuel from Last Light."
+ },
+ {
+  "id": "space",
+  "n": "Liftoff",
+  "d": "Ships and stations, small enough to walk around."
+ },
+ {
+  "id": "holiday",
+  "n": "Seasons",
+  "d": "Whatever time of year it is, it is on this table."
+ },
+ {
+  "id": "open",
+  "n": "This space is open",
+  "d": "An empty shop, waiting for an idea."
+ },
+ {
+  "id": "food",
+  "n": "Food Court",
+  "d": "Five counters. Everything is free and none of it is real. Some counters know a real place in Fort Wayne."
+ },
+ {
+  "id": "defender",
+  "n": "The Defender",
+  "d": "The courtroom from our game, big enough to walk into. Sit in the jury box, stand at the lectern, pick up the evidence."
+ },
+ {
+  "id": "coins",
+  "n": "Harlow Coins",
+  "d": "The coin shop from The Defender's first case, right beside the courtroom. Glass cases, a wall of albums, and the coin itself."
+ },
+ {
+  "id": "violin",
+  "n": "The Violin Maker",
+  "d": "A small workshop in late sun. The violin, the cello, the clamps, the glue pot: all of it made here, all of it yours."
+ },
+ {
+  "id": "prints",
+  "n": "The Print Room",
+  "d": "Pictures made by our own renderer. Take one off the wall and hang it at home."
+ },
+ {
+  "id": "studio",
+  "n": "The News Studio",
+  "d": "Sit at the desk under the lights. The screens behind you show today's real show."
+ },
+ {
+  "id": "cinema",
+  "n": "The Little Cinema",
+  "d": "Thirty-two red seats, one screen and a popcorn counter. Sit down and pick one of our films."
+ },
+ {
+  "id": "next",
+  "n": "What Moves In Next?",
+  "d": "A shop that isn't finished. Every new game gets one, and this floor still has room."
+ },
+ {
+  "id": "castle",
+  "n": "The Kingdom",
+  "d": "Castle walls, towers and everything a village needs, on racks and out on the floor. Walk in and look around."
+ },
+ {
+  "id": "ships",
+  "n": "Ships and Space",
+  "d": "Hulls, rockets, satellites and strange planets from the space games. The biggest one is parked out back."
+ },
+ {
+  "id": "inside",
+  "n": "Kitchens and Rooms",
+  "d": "Whole kitchens, furnished rooms, and the thousand small things that make a place feel lived in."
+ },
+ {
+  "id": "streets",
+  "n": "Streets and Houses",
+  "d": "Houses, street lamps, benches, bins and trees. Everything a street is made of."
+ },
+ {
+  "id": "fair",
+  "n": "The Fair",
+  "d": "Booths, prizes, lights and rides. The big rides are in the back lot, right through the open door."
+ },
+ {
+  "id": "motors",
+  "n": "Motors and Machines",
+  "d": "Trucks, engines, saws and tools. Everything with a motor, and a few things that push back."
+ },
+ {
+  "id": "backlot",
+  "n": "The Back Lot",
+  "d": "The things too big for a shelf, at real size, under strings of lights in the snow."
+ }
 ]

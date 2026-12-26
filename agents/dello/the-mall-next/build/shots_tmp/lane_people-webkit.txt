@@ -1,0 +1,20 @@
+waiting for:  (9 in line)
+waiting for: dello: check claw since 20:35:16 (8 in line)
+waiting for: dello: check webkit door since 20:36:03 (8 in line)
+waiting for: dello: far pictures since 20:37:31 (7 in line)
+ok   10 people have a place to stand
+ok   court-judge: Be the judge
+ok   court-bailiff: Be the bailiff
+ok   court-reporter: Be the court reporter
+ok   court-clerk: Be the court reporter
+ok   court-prosecutor: Be the prosecutor
+ok   court-defense: Be the prosecutor
+ok   court-detective: Be the detective
+ok   court-guard: Be the courthouse guard
+ok   coin-dealer: Be the coin shop owner
+ok   canal-neighbor: Be the neighbor across the street
+ok   a tap opens the card
+ok   walking as canal-neighbor
+ok   their own page 200
+ok   the file to take home 200
+ALL GOOD no errors

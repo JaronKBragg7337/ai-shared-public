@@ -1,0 +1,15 @@
+waiting for:  (6 in line)
+waiting for: dello: check rides since 20:21:32 (7 in line)
+waiting for:  (8 in line)
+ok   walk to defender {"ok":true,"n":807,"z":11} /mall/defender/ | The Defender · The Mall · Heartbeat Observatory
+ok   walk to violin {"ok":true,"n":234,"z":11} /mall/violin/ | The Violin Maker · The Mall · Heartbeat Observatory
+ok   walk to prints {"ok":true,"n":60,"z":11} /mall/prints/ | The Print Room · The Mall · Heartbeat Observatory
+ok   walk to coins {"ok":true,"n":64,"z":11} /mall/coins/ | Harlow Coins · The Mall · Heartbeat Observatory
+ok   walk to studio {"ok":true,"n":252,"z":11} /mall/studio/ | The News Studio · The Mall · Heartbeat Observatory
+ok   walk to cinema {"ok":true,"n":133,"z":11} /mall/cinema/ | The Little Cinema · The Mall · Heartbeat Observatory
+ok   walk to next {"ok":true,"n":204,"z":11} /mall/next/ | What Moves In Next? · The Mall · Heartbeat Observatory
+ok   back down to the front door {"ok":true,"n":698,"z":0}
+ok   up twice by side 1 {"ok":true,"n":190,"z":11}
+ok   up twice by side 4 {"ok":true,"n":190,"z":11}
+memory {"tex":166,"geo":242,"stock":82}
+all good

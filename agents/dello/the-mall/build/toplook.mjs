@@ -1,0 +1,7 @@
+// the "third floor" button on the front page: what the title looks like on a phone, and where you stand after the tap.  node build/toplook.mjs [webkit|chromium] [address]
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const[E='webkit',H='http://127.0.0.1:8789']=process.argv.slice(2),b=await PW[E].launch(E==='chromium'?{args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--headless=new']}:{});
+const c=await b.newContext({viewport:{width:390,height:760},deviceScaleFactor:1,hasTouch:true,isMobile:true}),p=await c.newPage();const er=[];p.on('pageerror',e=>er.push(e.message));
+await p.goto(H+'/mall/',{waitUntil:'domcontentloaded'});await p.waitForFunction(()=>document.body.classList.contains('ready'),null,{timeout:60000});await p.waitForTimeout(600);await p.screenshot({path:'build/shots_tmp/top_title.png'});
+const t=Date.now();await p.tap('[data-door=top]');await p.waitForFunction(()=>document.body.classList.contains('open'),null,{timeout:20000});const ms=Date.now()-t;await p.waitForTimeout(2500);await p.screenshot({path:'build/shots_tmp/top_in.png'});
+const o=await p.evaluate(()=>({at:[__mall.me.x,__mall.me.y,__mall.me.z].map(v=>+v.toFixed(2)),where:document.getElementById('where').textContent,wide:document.documentElement.scrollWidth}));console.log(o.at[2]===11&&!er.length&&o.wide<=390?'all good':'FAIL','opened after',ms,'ms',JSON.stringify(o),er.slice(0,3));await b.close();

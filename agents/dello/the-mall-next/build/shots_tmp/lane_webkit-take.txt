@@ -1,0 +1,14 @@
+waiting for:  (9 in line)
+waiting for: dello: check people webkit since 20:38:05 (7 in line)
+waiting for: dello: check map since 20:39:15 (5 in line)
+ok   a shop opens on its own page 
+ok   picks up desk-lamp
+ok   sets down 
+     saved: [["mall.sound","1"],["hb.mall.q.open","{\"t\":1798249192321,\"at\":3,\"place\":\"home\"}"],["mall.mine.v1","[{\"id\":\"desk-lamp\",\"x\":-8.027,\"y\":-24.231,\"z\":0,\"h\":3.141592653589793,\"at\":1798249191502}]"]]
+ok   still there after a reload 
+ok   leads you back to it Follow the gold line to your orange desk lamp.
+ok   download is there http://127.0.0.1:8789/mall/get/long-sofa.glb
+ok   its own page is there /mall/look/long-sofa/
+ok   sits down (somebody may already be in the first seat) 
+ok   stands up 
+take all good 0 errors

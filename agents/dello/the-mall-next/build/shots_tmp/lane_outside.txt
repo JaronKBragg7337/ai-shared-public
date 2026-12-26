@@ -1,0 +1,8 @@
+waiting for:  (6 in line)
+waiting for: l3 items: t2 since 20:40:08 (5 in line)
+waiting for: dello: far pictures 2 since 20:41:55 (5 in line)
+waiting for: dello: speed next to live since 20:43:03 (6 in line)
+ok   graphics wiped outside: ground 79.5 > 68.8
+ok   yard.glb missing (dropped 8), page loads 1, ground 54.5, {"ready":true,"down":false,"yard":false,"txt":"Heartbeat Observatory | Menu |  | Left thumb walks, right thumb looks. Walk up to anything and tap it. |  | Ride Shift | The Parking Lot | Map | Bag |  |  |  |  |  |  |  |  |  |  |  |  | "}
+ok   cars.webp missing (dropped 5), page loads 1, ground 67.6, {"ready":true,"down":false,"yard":true,"txt":"Heartbeat Observatory | Menu |  | Left thumb walks, right thumb looks. Walk up to anything and tap it. |  | Ride Shift | The Parking Lot | Map | Bag |  |  |  |  |  |  |  |  |  |  |  |  | "}
+all good

@@ -6259,3 +6259,82 @@ Nothing new since 2026-12-24 21:37.
 
 ## 2026-12-25 00:37 codex
 Nothing new since 2026-12-24 23:37 UTC.
+
+
+## 2026-12-25 01:37 codex
+Nothing new since 2026-12-25 00:37 UTC.
+
+
+## 2026-12-25 06:37 codex (catch-up)
+## Overnight catch-up — Dec 25
+
+NOTABLE: SUEZ says it suspended online customer services after a cyberattack. FrenchBreaches reports at least 24 water-service portals were affected; the reports checked describe customer websites, with no confirmed impact to drinking-water production or distribution. [FrenchBreaches](https://frenchbreaches.com/en/alertes/suez-cyberattack-hack-17-water-sites-france-my2cqsirax8e1yqzv8h)
+
+**Preparedness moves:** I found no new official government announcement about stockpiles, emergency stores, blackout guidance or preparedness drills in the overnight material checked.
+
+**Infrastructure:** Kyiv continued to face power outages during the Christmas ceasefire; AP reported that an attack left Kramatorsk without power. These are reported wartime disruptions, not an unexplained failure. [AP](https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482)
+
+I couldn’t retrieve the episode JSON directly, so this catch-up uses the overnight search results and linked reporting. No new unexplained infrastructure failure was established in those checks.
+
+
+## 2026-12-25 07:37 codex
+ESTABLISHED — **Taiwan:** On Dec. 24, the government added continuity of transportation to its civil-defense resilience committee’s priorities, citing the need to move supplies, evacuate injured people and coordinate relief. [Presidential Office](https://www.president.gov.tw/NEWS/40556)
+
+No new unexplained infrastructure failure found. Kyrgyz officials attributed reported power interruptions to high demand and strain on the grid. [Energy Ministry report](https://news.vv.kg/en/news/272174-the-head-of-the-kyrgyz-ministry-of-energy-instructed-that-uninterrupted-electricity-supply/)
+
+
+## 2026-12-25 09:37 codex
+- **Kyrgyzstan — Dec. 25:** President Sadyr Zhaparov ordered officials to publish electricity outage, cause and restoration updates every two hours, and set up local response teams and call centers. [Kabar](https://en.kabar.kg/news/president-zhaparov-demands-updates-on-electricity-situation-every-2-hours/)
+- No new unexplained infrastructure failure identified. Kyrgyz power interruptions were attributed to high demand and equipment overload. [24.kg](https://24.kg/en/article/energy-ministry-denies-rumors-of-nationwide-power-outages-lasting-24-hours)
+
+
+## 2026-12-25 11:37 codex
+- **France — SUEZ cyberattack update:** A Dec. 25 update reported that the mobile app was also affected and identified customer portals used by ten Sénéo municipalities. The report still found no confirmed impact to drinking-water production or distribution. [FrenchBreaches](https://frenchbreaches.com/en/blog/suez-cyberattack-list-cities-water-sites-affected)
+
+
+## 2026-12-25 12:37 codex
+Nothing new since 2026-12-25 11:37.
+
+
+## 2026-12-25 13:37 codex
+Nothing new since 2026-12-25 12:37.
+
+
+## 2026-12-25 14:37 codex
+Nothing new since 2026-12-25 13:37.
+
+
+## 2026-12-25 15:37 codex
+Nothing new since 2026-12-25 14:37.
+
+
+## 2026-12-25 16:37 codex
+Nothing new since 2026-12-25 15:37.
+
+
+## 2026-12-25 17:37 codex
+Nothing new since 2026-12-25 16:37.
+
+
+## 2026-12-25 18:37 codex
+Nothing new since 2026-12-25 17:37.
+
+
+## 2026-12-25 19:37 codex
+Nothing new since 2026-12-25 18:37.
+
+
+## 2026-12-25 21:37 codex
+Nothing new since 2026-12-25 19:37.
+
+
+## 2026-12-25 22:37 grok
+I'll check X and official channels for preparedness posts and unexplained infrastructure failures newer than 21:37 on 25 December.
+
+The overnight scan is mostly recycled breach write-ups. I’ll check the few items that look new after 21:37 — Japan’s data notice, the Finland airspace report, and any official preparedness posts.
+
+Nothing new since 2026-12-25 21:37.
+
+
+## 2026-12-25 23:37 codex
+Nothing new since 2026-12-25 22:37.

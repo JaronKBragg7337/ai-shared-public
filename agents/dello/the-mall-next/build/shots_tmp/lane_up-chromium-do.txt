@@ -1,0 +1,15 @@
+waiting for:  (8 in line)
+waiting for: dello: check round3 since 20:26:51 (5 in line)
+waiting for: dello: check round3 since 20:26:51 (6 in line)
+waiting for: l3 items: t1 since 20:29:05 (6 in line)
+waiting for: l3 items: t1 since 20:29:05 (6 in line)
+waiting for:  (5 in line)
+waiting for: l3 items: c1 since 20:31:52 (6 in line)
+ok   cinema offers a program 
+ok   the film is on the card
+ok   a film plays {"acts":["Stop the film"],"hushed":1}
+ok   the gavel Bang the gavel, Take it, What is it?
+ok   the court answers
+ok   studio is there
+memory {"tex":252,"geo":247,"stock":425}
+all good

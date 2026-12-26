@@ -1,0 +1,12 @@
+waiting for: dello: share pictures since 20:19:39 (6 in line)
+waiting for: dello: check up webkit do since 20:20:33 (5 in line)
+waiting for: dello: check rides since 20:21:32 (7 in line)
+waiting for: dello: check rides since 20:21:32 (7 in line)
+ok   front page opens 3785 ms
+ok   walks 9.3 m
+ok   address changes at a shop door /mall/home/
+ok   and changes back outside /mall/
+ok   escalator goes up height 5.5
+ok   map opens 37 places
+     frames a second here: 19.5
+walk all good 0 errors

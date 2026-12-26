@@ -1,0 +1,14 @@
+waiting for: l3 items: t1 since 20:29:05 (6 in line)
+waiting for: l3 items: t1 since 20:29:05 (6 in line)
+waiting for: l3 items: g8 since 20:30:53 (6 in line)
+waiting for: l3 items: c1 since 20:31:52 (6 in line)
+waiting for: dello: check up chromium do since 20:33:56 (6 in line)
+waiting for: dello: look at the cast since 20:34:23 (8 in line)
+ok   the machine offers the game Play the claw,What is it?
+ok   prizes are in the heap 35
+buttons Drop the claw,Walk away
+ok   a miss gives another go {"n":35,"left":35,"x":-0.2763999999999999,"y":-0.18568,"ph":"aim"} Only air. Put the ring on a toy. When it turns green, drop.
+ok   and the button comes back 
+ok   off the middle it slips and falls back {"n":35,"left":35,"x":-0.18804155934204347,"y":0.1623297300732817,"ph":"aim"} It slipped. Closer to the middle this time.
+ok   you win it and it is in your hands left the game Set it down,Into the bag
+all good 0 errors 

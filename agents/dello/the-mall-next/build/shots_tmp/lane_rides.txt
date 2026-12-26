@@ -1,0 +1,29 @@
+waiting for:  (6 in line)
+waiting for: dello: share pictures since 20:19:39 (6 in line)
+waiting for: dello: check up webkit do since 20:20:33 (5 in line)
+ok   sky-wheel moves by itself 
+ok   sky-wheel offers a ride when you walk up Ride the wheel | What is it?
+ok   sky-wheel takes you along 
+ok   sky-wheel carries you 7.6 m, height 1.4 to 8.33
+ok   sky-wheel lets you off where you were 1.60
+ok   carousel moves by itself 
+ok   carousel offers a ride when you walk up Ride the carousel | What is it? | Ride Shift
+ok   carousel takes you along 
+ok   carousel carries you 6.7 m, height 2.29 to 2.56
+ok   carousel lets you off where you were 1.60
+ok   coaster moves by itself 
+ok   coaster offers a ride when you walk up Ride the coaster | What is it? | Ride Shift
+ok   coaster takes you along 
+ok   coaster carries you 12.2 m, height 2.68 to 8.89
+ok   coaster lets you off where you were 1.60
+ok   drop-tower moves by itself 
+ok   drop-tower offers a ride when you walk up Ride the tower | What is it? | Ride Shift
+ok   drop-tower takes you along 
+ok   drop-tower carries you 9.3 m, height 2.55 to 11.85
+ok   drop-tower lets you off where you were 1.60
+ok   pirate-ship moves by itself 
+ok   pirate-ship offers a ride when you walk up Ride the ship | What is it? | Ride Shift
+ok   pirate-ship takes you along 
+ok   pirate-ship carries you 2.5 m, height 3.7 to 7.57
+ok   pirate-ship lets you off where you were 1.60
+no errors all good

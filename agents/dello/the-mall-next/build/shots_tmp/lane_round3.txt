@@ -1,0 +1,11 @@
+waiting for:  (8 in line)
+waiting for: dello: check up chromium walk since 20:25:11 (7 in line)
+ok   walls hold with 1.5 m steps []
+ok   straight ahead ends at -0.9,8.9
+ok   dead center, around the clock, ends at 0.0,11.9
+ok   toy shop has no arcade button 
+ok   back from town: inside at -2.4,-16.2
+ok   back from world2: inside at 11.5,11.7
+ok   back from ashgrove: inside at -7.6,14.5
+[["summit-log-truck",48.859,-0.103],["summit-semi-tractor",47.481,-5.964],["summit-grain-truck",45.689,-11.48],["summit-skidder",43.711,-17.567],["summit-wheel-loader",41.414,-23.34],["summit-box-trailer",39.499,-29.237],["tree-christmas-tree",-6.5,-45.5],["tree-santa-sleigh",-12.2,-42],["tree-reindeer",-15.6,-43.3]]
+all good

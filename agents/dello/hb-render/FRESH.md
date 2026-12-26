@@ -23,7 +23,7 @@ What I read: the whole light tracer, the finishing step, the render tool, and wh
 - The bar Jaron named on 12/12: real blades of grass, "objects look like it's a real real" thing.
 
 ## My copy
-`C:/Users/lilli/Projects/hb-render-dello`, branch `dello/first-room`, from master e1e89c4. Master is not touched.
+`C:/Users/lilli/Projects/hb-render-dello`, branch `dello/first-room`, from master e1e89c4. **Merged into the main copy (`C:/Users/lilli/Projects/hb-render`, master 38491c4) Fri 12/25/2026 2:00 AM; Jaron: "Go ahead and put them in."** Undo point: tag `before-look-pieces-2026-12-25`. The room scripts still write into my copy; copy `room.glb` across after a rebuild. The website's `render/` has its own older version of the engine and was not changed.
 
 ## Order I would build in
 1. Before pictures: the six old scenes as they are now.
@@ -35,7 +35,7 @@ What I read: the whole light tracer, the finishing step, the render tool, and wh
 A violin maker's workshop, 2.35 million triangles (after the garden was regrown), all our own shapes. Scripts in `room/`: `shapes.py` (wood parts with rounded edges, turned parts, sheets, tubes, leaves; writes wear, openness and piece numbers into each corner), `violin.py` (a violin built from its real measurements), `tex.py` (grain, linen, worn metal, the maker's drawing), `build.py` (the whole room, about 45 s on the CPU), `scene.py` (cameras, light, materials; `new=` turns engine pieces on by name), `shot.sh`.
 No downloads. Wood grain partly from a CC0 scan already on disk.
 
-Engine pieces, all off until a scene asks (how to use: README "The look pieces" in my branch):
+Engine pieces, all off until a scene asks (how to use: README "The look pieces"):
 light choice, air with sunbeams, developing (curve, glow, corners, grain), noise-aware clean-up, light through thin things, coloured varnish, wear/dirt/dust/variation, rough metal, boxes with rounded edges at true picture size.
 
 Proof they are not tied to the workshop: old bedroom, Vex's dusk room and the canoe with only a `look` block added (`scenes/*-look.json`), same samples. The bedroom gained the most.
@@ -52,3 +52,10 @@ Old scenes with nothing turned on: the same picture as before the work. Bedroom 
 - Cost: the new pieces take about 1.5 times as long on the workshop (351 s against 234 s at 1600x900, 400 samples) and about 2 times on the bedroom (34 s against 18 s).
 - Pictures: `pictures/`.
 - Leaves (Claude's catch, 9:09 PM): scattering leaves at random around a branch end looks like confetti. `foliage()` in `room/build.py` hangs each leaf on a twig by its stem; `tree()` grows trunk, limbs, branches, twigs, then leaves. A hedge is leaves on the outside of a box, facing out. Keepers: `final-wide3.png`, `final-bench3.png`.
+
+## Make anything gets the new look (12/25)
+- The ugly rooms were mostly wrong pictures, not weak light: `pickTexture` takes the first name that matches, so "plaster" was mossy sewer brick, "grass" was pavement, "metal" a rusty grate. `src/dress.js` has one hand-picked surface per word, colour matched to what was asked.
+- Exposure: rooms 0.24, outdoors 0.34, with a cap so the sky keeps its colour (`autoExposure(target, {bright, sky})`).
+- Box unticked = the same picture as before, 0.00% of pixels different on all 7 test scenes. If the new light fails on a device, the page draws the plain version instead (tested by breaking a shader on purpose).
+- Cost on the MSI: room about 9 s instead of 5.6 at the same samples, misty lake 8 to 10 instead of 4.4.
+- A page check against `innerWidth` misses a page that is too wide on a phone, because the phone zooms out. Compare with `screen.width`.

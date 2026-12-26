@@ -1,0 +1,8 @@
+heartbeatobservatory.com  door      fps 15.5 / 23.2 | draws 182 | k triangles 296 | pictures 223 | shapes 222
+heartbeatobservatory.com  fountain  fps 25.0 / 46.8 | draws 141 | k triangles 228 | pictures 192 | shapes 213
+heartbeatobservatory.com  loop      fps 43.2 / 45.9 | draws 134 | k triangles 170 | pictures 221 | shapes 215
+heartbeatobservatory.com  shop      fps 27.7 / 32.3 | draws 44 | k triangles 123 | pictures 260 | shapes 226
+127.0.0.1:8789            door      fps 20.5 / 29.1 | draws 217 | k triangles 369 | pictures 221 | shapes 262
+127.0.0.1:8789            fountain  fps 22.7 / 38.6 | draws 162 | k triangles 276 | pictures 197 | shapes 253
+127.0.0.1:8789            loop      fps 23.2 / 40.5 | draws 163 | k triangles 222 | pictures 227 | shapes 254
+127.0.0.1:8789            shop      fps 17.7 / 30.0 | draws 53 | k triangles 153 | pictures 263 | shapes 265

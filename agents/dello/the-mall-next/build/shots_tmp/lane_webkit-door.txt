@@ -1,0 +1,14 @@
+waiting for:  (7 in line)
+waiting for: dello: look at the cast since 20:34:23 (8 in line)
+ok   the doorway shows shelves, cars and people too 
+ok   walks through the Triangle into a shop /mall/kingdom/
+ok     standing in it 10.2,27.7,0.0,0.9
+ok   and back out through it /mall/
+ok   works for upstairs shops /mall/space/
+ok   world door: town /engine/hub/
+ok     Back returns to that door 2.9 m away
+ok   world door: world2 /world2/
+ok     Back returns to that door 2.9 m away
+ok   world door: ashgrove /world3/
+ok     Back returns to that door 2.9 m away
+door all good 0 errors

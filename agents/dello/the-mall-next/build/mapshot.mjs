@@ -1,0 +1,7 @@
+// the map, the list and the front card at phone size
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const b=await PW.webkit.launch();const p=await(await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,hasTouch:true,isMobile:true})).newPage();p.on('pageerror',e=>console.log('PAGE',String(e).slice(0,200)));
+await p.goto('http://127.0.0.1:8789/mall/',{waitUntil:'commit'});await p.waitForFunction(()=>window.__mall?.all&&document.body.classList.contains('ready'),null,{timeout:60000});await p.screenshot({path:'build/shots_tmp/m0.png'});await p.evaluate(()=>document.querySelector('[data-door]').click());await p.waitForTimeout(500);
+await p.evaluate(()=>__mall.spawn('defender'));await p.waitForTimeout(1200);await p.locator('footer button',{hasText:'Map'}).click();await p.waitForTimeout(900);await p.screenshot({path:'build/shots_tmp/m1.png'});
+await p.evaluate(()=>{const s=document.querySelector('.sheet.on');s.scrollTo(0,520);});await p.waitForTimeout(300);await p.screenshot({path:'build/shots_tmp/m2.png'});await p.evaluate(()=>{const s=document.querySelector('.sheet.on');s.scrollTo(0,9999);});await p.waitForTimeout(300);await p.screenshot({path:'build/shots_tmp/m3.png'});
+console.log(await p.evaluate(()=>[...document.querySelectorAll('.sheet.on *')].filter(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).overflowX!=='visible').length+' things too wide; page '+document.documentElement.scrollWidth));await b.close();

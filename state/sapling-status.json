@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T19:00:01-05:00",
+  "updated": "2026-12-25T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
   "generation": 1712,
-  "ticks_today": 2147,
+  "ticks_today": 2223,
   "practice": {
-    "ok": 2184,
-    "total": 2184
+    "ok": 2388,
+    "total": 2388
   },
   "folds_today": 0,
   "new_facts_today": 0,
@@ -61,23 +61,23 @@
     }
   },
   "said": [
-    "means hold .",
-    "run .",
-    "trans vis ."
+    "inter bio .",
+    "the box .",
+    "black cup . zoe likes to play . zoe is at the farm ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
   "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 229,
+  "taken_in_today": 242,
   "stops_today": [
     {
-      "at": "06:28",
+      "at": "06:39",
       "by": "self",
-      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.224, \"rest\": 0.98, \"stop\": 0.32}"
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.38}"
     },
     {
-      "at": "04:04",
+      "at": "04:41",
       "by": "owner",
       "why": "stop file written by the owner"
     }

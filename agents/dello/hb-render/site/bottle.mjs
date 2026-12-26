@@ -1,0 +1,8 @@
+// The phone page's bottle, several pours: node bottle.mjs <base> <tag> <n>. Results post stubbed.
+import { createRequire } from 'node:module'; import fs from 'node:fs'; const pw = createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const [base, tag, n = 3, sceneFile = ''] = process.argv.slice(2); fs.mkdirSync('C:/Users/lilli/AI-Shared/agents/dello/hb-render/site/out/bottle', { recursive: true });
+const b = await pw.chromium.launch({ headless: true, executablePath: 'C:/Users/lilli/AppData/Local/ms-playwright/chromium-1234/chrome-win64/chrome.exe', args: ['--enable-unsafe-webgpu', '--ignore-gpu-blocklist', '--force_high_performance_gpu'] });
+const x = await b.newContext({ ...pw.devices['iPhone 15'], defaultBrowserType: undefined }); await x.route('**/phone-results', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"saved":"test"}' })); await x.route((u) => /supabase|vercel|insight|analytics/.test(u.href), (r) => r.abort());
+if (sceneFile) await x.route('**/bottle-sand-phone.json*', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(sceneFile, 'utf8') }));
+for (let i = 0; i < +n; i++) { const p = await x.newPage(); await p.goto(base + '/render/'); await p.tap('#quick'); await p.waitForFunction(() => document.getElementById('status').textContent === 'done', null, { timeout: 90000 }); fs.writeFileSync(`C:/Users/lilli/AI-Shared/agents/dello/hb-render/site/out/bottle/${tag}_${i}.png`, Buffer.from((await p.evaluate(() => document.getElementById('cv').toDataURL())).split(',')[1], 'base64')); console.log(tag, i, (await p.evaluate(() => document.querySelectorAll('#results tr')[2]?.innerText || '')).replace(/\s+/g, ' ')); await p.close(); }
+await b.close();

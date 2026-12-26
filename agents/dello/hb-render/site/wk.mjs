@@ -1,0 +1,5 @@
+import { createRequire } from 'node:module'; const pw = createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const b = await pw.webkit.launch(); const x = await b.newContext({ ...pw.devices['iPhone 15'], defaultBrowserType: undefined });
+await Promise.all(process.argv.slice(2).flatMap((h) => ['/render/', '/render/anything/'].map(async (u) => { const p = await x.newPage(), bad = []; p.on('pageerror', (e) => bad.push(e.message)); p.on('response', (r) => r.status() >= 400 && bad.push(r.status() + ' ' + r.url())); await p.goto(h + u, { waitUntil: 'load' }); await p.waitForTimeout(3000);
+  console.log(h.slice(-4), u, await p.evaluate(() => JSON.stringify({ gpu: !!navigator.gpu, status: document.getElementById('status')?.textContent, go: document.getElementById('go')?.disabled, quick: document.getElementById('quick')?.disabled, wide: document.documentElement.scrollWidth - innerWidth, body: document.body.innerText.replace(/\s+/g, ' ').slice(0, 260) })), bad.join(' ; ') || 'no problems'); })));
+await b.close();

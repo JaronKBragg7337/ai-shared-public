@@ -100,5 +100,8 @@ for i,t in {**PIN.get('turn',{}),**PIN.get('face',{})}.items():   # face: the mo
 FREE=json.load(open(H+'/free.json')) if os.path.exists(H+'/free.json') else []
 for i,q in IT.items():      # no ready-made iPhone file for this one? then the phone makes it itself (js/room.js)
     if q.get('share') and q.get('kind')!='person' and not os.path.exists(R+'/site/mall/get/%s.usdz'%(q.get('model') or i)) and os.path.exists(R+'/site/mall/get/%s.glb'%(q.get('model') or i)): q['ar']=1
+for g,q in json.load(open(H+'/also.json',encoding='utf8')).items():      # a thing of ours that a game uses again: no second copy, one line on its card (P-0240)
+    for i in q['ids']:
+        if i in IT: IT[i].setdefault('also',[]).append([g,q['url']])      # the rest are in the warehouse: ware.py does those
 for q in IT.values(): fix(q)
 json.dump(dict(items=list(IT.values()),place=place,free=[f for f in FREE if f[1] in IT]),open(C+'stock.json','w',encoding='utf8'),separators=(',',':'),ensure_ascii=False)

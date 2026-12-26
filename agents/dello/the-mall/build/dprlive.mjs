@@ -1,0 +1,5 @@
+import {createRequire} from 'module';const PW=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const b=await PW.chromium.launch({headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--headless=new']});const p=await(await b.newContext({viewport:{width:1120,height:700}})).newPage();await p.addInitScript(()=>{localStorage.setItem('hb.mall.q.pick','3');});
+await p.goto('https://heartbeatobservatory.com/mall/',{waitUntil:'commit'});await p.waitForFunction(()=>window.__mall?.all,{timeout:60000});await p.waitForTimeout(2500);
+const f=()=>p.evaluate(()=>{const M=__mall,c=M.st.r.domElement,v=M.st.r.getViewport(new M.THREE.Vector4());return{dpr:M.dpr,w:c.width,h:c.height,css:c.style.cssText,cw:c.clientWidth,v:[v.x,v.y,v.z,v.w],pr:M.st.r.getPixelRatio(),at:M.qual.at,now:M.qual.now,own:M.qual.own,sp:M.qual.speed,real:devicePixelRatio,gpu:(()=>{const g=M.st.r.getContext(),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)})()};});
+console.log(JSON.stringify(await f()));await b.close();

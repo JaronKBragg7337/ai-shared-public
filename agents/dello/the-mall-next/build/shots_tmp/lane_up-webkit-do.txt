@@ -1,0 +1,11 @@
+waiting for:  (5 in line)
+waiting for: dello: far pictures 2 since 20:18:34 (6 in line)
+waiting for: dello: share pictures since 20:19:39 (6 in line)
+ok   cinema offers a program 
+ok   the film is on the card
+ok   a film plays {"acts":["Stop the film"],"hushed":1}
+ok   the gavel Bang the gavel, Take it, What is it?
+ok   the court answers
+ok   studio is there
+memory {"tex":213,"geo":240,"stock":338}
+all good

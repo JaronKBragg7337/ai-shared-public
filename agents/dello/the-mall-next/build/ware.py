@@ -47,6 +47,12 @@ AISLE={'/lab/kingdom/':'castle','/games/the-cosmos/':'ships','/lab/syl/':'ships'
 for q in json.load(open(C+'stock.json',encoding='utf8'))['items']:
     a=next((v for k,v in AISLE.items() if (q.get('from_url') or '').startswith(k)),None)
     if a and q['id'] not in IT and q.get('kind') not in('person','link') and max(q['size'])<7: IT[q['id']]={**q,'shop':a,'world':q.get('from') or '','old':1}
+# things made for a newer floor that are too big for any shop there: they stand here as a model, and the download is full size
+_p=json.load(open(H+'/pins.json',encoding='utf8'))['slots']; _in={i for v in _p.values() for i in v if i}
+for f in glob.glob(R+'/stock/l[0-9]*.json'):
+    for q in json.load(open(f,encoding='utf8')):
+        if q['id'] in _in or q['id'] in IT: continue
+        m=json.load(open(H+'/meta/%s.json'%q['id'])); IT[q['id']]=dict(q,size=[round(v,3) for v in m['size']],ar=1,shop='fair',job='fair',world=q.get('from') or '',listed=1)
 place=[]; solid=[]; left=[]; G=.10
 YA=math.radians(info['ware']['a']-90) if 'ware' in info else 0
 def yard(x,y): return round(x*math.cos(YA)-y*math.sin(YA),3),round(x*math.sin(YA)+y*math.cos(YA),3)
@@ -176,8 +182,11 @@ for a in range(len(P)):
         if (abs((p[4]-q[4])%180)<1 or abs((p[4]-q[4])%180-90)<1) and u<(n(p,s)+n(q,t))/2-.03 and v<(s[1]+t[1])/2-.03: bad+=1; print('  OVERLAP',p[0],q[0],'by',round(min((n(p,s)+n(q,t))/2-u,(s[1]+t[1])/2-v),2),'at',p[1:5],q[1:5]) if bad<9 else 0
 print('placed',len(place),'of',len(IT),'· overlaps',bad)
 if not TRY:
-    keep='id name world shop what maker license license_url source notice from from_url share note ar kind size glow ride bb sit play screen spin swing scale big'.split()
+    keep='id name world shop what maker license license_url source notice from from_url share note ar kind size glow ride bb sit play screen spin swing scale big also'.split()
+    for g,q in json.load(open('build/also.json' if os.path.exists('build/also.json') else os.path.dirname(os.path.abspath(__file__))+'/also.json',encoding='utf8')).items():      # 'Also used in' (P-0240)
+        for i in q['ids']:
+            if i in IT and not IT[i].get('old'): IT[i].setdefault('also',[]).append([g,q['url']])
     for q in IT.values():
         fix(q)
         if not str(q.get('source')).startswith('http'): q.pop('source',None)      # only links are for visitors
-    json.dump(dict(items={i:{k:v for k,v in q.items() if k in keep and v not in(None,'')} for i,q in IT.items() if not q.get('old')},place=place),open(C+'ware.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); print(os.path.getsize(C+'ware.json')//1024,'KB')
+    json.dump(dict(items={i:{k:v for k,v in q.items() if k in keep and v not in(None,'')} for i,q in IT.items() if not q.get('old') and not q.get('listed')},place=place),open(C+'ware.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); print(os.path.getsize(C+'ware.json')//1024,'KB')

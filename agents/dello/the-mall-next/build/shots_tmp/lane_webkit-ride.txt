@@ -1,0 +1,19 @@
+waiting for:  (8 in line)
+waiting for: dello: close up again since 20:26:16 (6 in line)
+waiting for: dello: check round3 since 20:26:51 (5 in line)
+waiting for: dello: check round3 since 20:26:51 (6 in line)
+waiting for: l3 items: t1 since 20:29:05 (6 in line)
+waiting for: l3 items: g8 since 20:30:53 (6 in line)
+waiting for: l3 items: c1 since 20:31:52 (6 in line)
+ok   rides skateboard-doorway 5.8 m, 0.0,12.0,0.0,-2.5 to -4.6,8.4,0.0,-2.5
+ok     gets off 
+ok   rides city-bike 5.9 m, 0.0,12.0,0.0,-1.5 to 0.2,6.1,0.0,-1.5
+ok     gets off 
+ok   rides scooter-ember 5.5 m, 0.0,12.0,0.0,-2.5 to -4.3,8.6,0.0,-2.5
+ok     gets off 
+ok   Shift comes along 
+ok   Shift offers rides 10 choices
+ok   Shift turns into one 
+ok   and you can ride it 
+ok   and it melts back 
+ride all good 0 errors

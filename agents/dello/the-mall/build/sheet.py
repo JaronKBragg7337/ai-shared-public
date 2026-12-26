@@ -1,4 +1,6 @@
-import sys;from PIL import Image,ImageDraw
-out,h,*N=sys.argv[1:];h=int(h);I=[Image.open('build/shots_tmp/%s.png'%n).convert('RGB') for n in N];I=[i.resize((int(i.width*h/i.height),h),3) for i in I];S=Image.new('RGB',(sum(i.width+3 for i in I),h));x=0
-for i in I: S.paste(i,(x,0));x+=i.width+3
-S.save('build/shots_tmp/'+out,quality=90);print(S.size)
+import sys; from PIL import Image,ImageDraw
+n=sys.argv[2:]; k=int(len(n)>6)+1; c=(len(n)+k-1)//k; S=Image.new('RGB',(c*394,k*848)); D=ImageDraw.Draw(S)
+for i,a in enumerate(n):
+    try: S.paste(Image.open('build/shots_tmp/r5_%s.jpg'%a).convert('RGB'),(i%c*394,i//c*848)); D.text((i%c*394+8,i//c*848+100),a,fill=(255,60,60))
+    except Exception as e: print(a,e)
+S.save(sys.argv[1],quality=84)

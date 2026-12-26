@@ -1,0 +1,5 @@
+The resource http://127.0.0.1:8789/mall/assets/core/hall.glb was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it wasn't preloaded for n
+build/shots_tmp/film_webkit_3000.png { t: 1.9526253, w: 1280, r: 4, paused: false }
+build/shots_tmp/film_webkit_5000.png { t: 7.0245727, w: 1280, r: 4, paused: false }
+build/shots_tmp/film_webkit_4000.png { t: 11.0843026, w: 1280, r: 4, paused: false }
+0 things too wide; page 390

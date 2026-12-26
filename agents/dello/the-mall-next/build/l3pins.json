@@ -1,0 +1,43 @@
+{
+ "sit": {
+  "court-jury-chair": [
+   0.46
+  ],
+  "court-counsel-chair": [
+   0.47
+  ],
+  "court-judges-chair": [
+   0.5
+  ],
+  "court-gallery-pew": [
+   0.45
+  ],
+  "court-hall-bench": [
+   0.45
+  ],
+  "studio-chair": [
+   0.5
+  ],
+  "violin-stool": [
+   0.62
+  ],
+  "canal-armchair": [
+   0.45
+  ]
+ },
+ "turn": {
+  "violin/onbench0": 90
+ },
+ "pose": {
+  "violin/violins": "face",
+  "violin/hero": "face",
+  "coins/keypad": "face"
+ },
+ "slots": {
+  "violin/tools": [
+   "violin-varnish-jars",
+   "violin-bow",
+   "violin-hand-planes"
+  ]
+ }
+}

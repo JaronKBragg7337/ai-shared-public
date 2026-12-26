@@ -2,7 +2,7 @@
 #   node people_shots.mjs fits      then      python people_get.py <folder with road_<name>.png and fit_<name>.json>
 import sys,os,json,struct,math,io,numpy as np; HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE)
 from light import read,BONES,PAR,mq,measure; TMP=sys.argv[1]; SITE=HERE+'/../site/mall/'; os.makedirs(SITE+'get',exist_ok=True); from PIL import Image
-for n in 'feller operator trucker sawyer grader joiner maker seller clerk shopper guest elder buyer'.split():
+for n in (sys.argv[2].split(',') if len(sys.argv)>2 else 'feller operator trucker sawyer grader joiner maker seller clerk shopper guest elder buyer'.split()):
     A=read(SITE+'assets/people/'+n+'.glb'); F=json.load(open(TMP+'/fit_'+n+'.json')); out=bytearray(); V=[]; AC=[]; P,R=A['P'],A['R']; gy=P[BONES.index('foot_l')][1]+min(s[1] for s in measure(A)['sole_l']); P=P-np.array([0,gy,0]); pos=A['pos']-np.array([0,gy,0]); N=len(pos)
     def put(a,ct,ty,target=None,mm=False,**k):
         while len(out)%4: out.append(0)

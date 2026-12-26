@@ -1,5 +1,5 @@
 # Money desk - today
-Thu 12/24/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Fri 12/25/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -13,14 +13,15 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 - No ideas on the board yet.
 
 ## Scout
-- Newest: scout/2026-12-24.md, 6 items, 6 new.
+- Newest: scout/2026-12-24.md (not today's), 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/24 Soccer Action Jam - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/soccer-actionjam
-  - 12/24 YouthGames Christmas Jam 2026 - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/youthgames-christmas-jam-2026
   - 12/27 The World Has a Glitch - No cash or physical prizes are announced. The FAQ says no prizes are... - https://itch.io/jam/the-world-has-a-glitch
   - 1/10 Gamevision 2027.1 - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/gamevision-20271-
+  - 1/11 GoedWare Game Jam Cutscene Edition 3 - Jury: 1st a $100 Amazon gift card, 2nd $50, 3rd $25. Feedback Award... - https://itch.io/jam/goedware-game-jam-cutscene-3
+  - 1/13 12 days of AI - TBD. The rules page says the prizes are TBD. - https://12-days-of-ai.devpost.com/rules
 
-## Skeptic read (DeepSeek, 2026-12-24 9:15 AM)
-- What earned: nothing yet; outside money is $0.00 confirmed and no idea has earned outside money.
-- At its kill date: none; no ideas are on the Ideas board yet.
-- Fantasy: The World Has a Glitch; its FAQ says no prizes are announced and it pays nothing.
+## Desk problems
+- 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Error: Internal error: {   "message": "API error (status 402 Payment Required): Grok Build usage balance exhausted",   "http_status": 402 }. No scout file today; not retried.
+
+## Skeptic read
+Not yet today (tools/money_skeptic.py adds three lines at 9:15 AM).

@@ -1,0 +1,47 @@
+// The Mall as a vertical film, from the live page. Every frame is the page itself, stepped by hand.  node film.mjs <address> <shot|all> [every] [folder]
+import {createRequire} from 'module';import fs from 'fs';const{chromium}=createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core');
+const[H='http://127.0.0.1:8789',only='all',every='1',folder='film_l3']=process.argv.slice(2),out='C:/Users/lilli/AI-Shared/agents/dello/the-mall-next/looks/'+folder;fs.mkdirSync(out,{recursive:true});
+const SH={u:112,d:132,c:104,v:112,m:120,n:66},END=70,LASTSHOT='n';
+const b=await chromium.launch({headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist','--headless=new']});
+for(const id of only==='all'?Object.keys(SH):only.split(',')){const t0=Date.now();
+ const p=await b.newPage({viewport:{width:540,height:960},deviceScaleFactor:2});p.on('pageerror',e=>console.log('PAGE',String(e).slice(0,300)));
+ await p.addInitScript(()=>{localStorage.setItem('mall.friend','0');localStorage.setItem('mall.told','9');});/* nobody interrupts the film */await p.goto(H+'/mall/');await p.waitForFunction(()=>window.__mall?.all&&/ready/.test(document.body.className),null,{timeout:45000});await p.evaluate(()=>document.querySelector('[data-door]').click());await p.waitForTimeout(2500);
+ await p.evaluate(([id,N])=>{const LAST=N-1,M=window.__mall,me=M.me,S=M.stick,PI=Math.PI,wrap=a=>Math.atan2(Math.sin(a),Math.cos(a)),cl=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=(a,b,v)=>{v=cl((v-a)/(b-a),0,1);return v*v*(3-2*v);};
+  M.close();const T0=M.ms()+(+(window.HOUR||15.2)-M.hour())*36e5;let fr=0;M.ms=()=>T0+fr*1000/30;M.NOPERF=1;
+  M.st.r.setPixelRatio(2);M.st.r.setSize(540,960,false);M.dpr=2.5;for(const m of M.mods)m.size?.(540,960);
+  // walk along a line of points: look a little ahead, turn gently
+  const line=(P,n=12)=>{const o=[];for(let i=0;i<P.length-1;i++){const a=P[Math.max(0,i-1)],b=P[i],c=P[i+1],d=P[Math.min(P.length-1,i+2)];for(let k=0;k<n;k++){const t=k/n,q=[0,1].map(j=>.5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t));o.push(q);}}o.push(P.at(-1));return o;};
+  const nearest=(L,from)=>{let bi=from,bd=1e9;for(let i=from;i<Math.min(L.length,from+30);i++){const d=Math.hypot(L[i][0]-me.x,L[i][1]-me.y);if(d<bd){bd=d;bi=i;}}return bi;};
+  const aim=(L,st,far)=>{st.i=nearest(L,st.i||0);let i=st.i,s=0;while(i<L.length-1&&s<far){s+=Math.hypot(L[i+1][0]-L[i][0],L[i+1][1]-L[i][1]);i++;}return{h:Math.atan2(L[i][1]-me.y,L[i][0]-me.x),left:L.slice(st.i).reduce((s,q,k,A)=>k?s+Math.hypot(q[0]-A[k-1][0],q[1]-A[k-1][1]):0,0)};};
+  const go=(L,st,k,y,far=2.2)=>{const a=aim(L,st,far);if(a.left<.25)y=0;st.w=(st.w||0)+(wrap(a.h-me.h)*k-(st.w||0))*.25;me.h+=st.w/30;S.on=true;S.x=0;S.y=-y;return a;};
+  const X={},sp=M.info.spots,W=(id,x,y)=>{const s=sp[id],h=s[3]*PI/180,f=y+2.3;return[s[0]+Math.cos(h)*f+Math.sin(h)*x,s[1]+Math.sin(h)*f-Math.cos(h)*x];};
+  // a camera on a smooth line: P = [x,y,z] points, T = what it looks at, both spread evenly over the shot
+  const curve=(P,t)=>{const n=P.length-1,u=cl(t,0,1)*n,i=Math.min(n-1,Math.floor(u)),k=u-i,a=P[Math.max(0,i-1)],b=P[i],c=P[i+1],d=P[Math.min(n,i+2)];return[0,1,2].map(j=>.5*(2*b[j]+(c[j]-a[j])*k+(2*a[j]-5*b[j]+4*c[j]-d[j])*k*k+(3*b[j]-a[j]-3*c[j]+d[j])*k*k*k));};
+  const cam=(P,T,fl=11)=>({init(){this.step(0);},step(i){const t=i/(N-1),e=t*.78+.22*ease(0,1,t),a=curve(P,e),b=curve(T,e);S.on=false;S.x=S.y=0;me.x=a[0];me.y=a[1];me.z=fl;me.h=Math.atan2(b[1]-a[1],b[0]-a[0]);M.shot=[...a,...b];}});
+  const at=(id,L)=>L.map(q=>[...W(id,q[0],q[1]),11+q[2]]);
+  {const A=[15.36,-9.843],B=[18.305,-.78],len=Math.hypot(B[0]-A[0],B[1]-A[1]),p=u=>{const k=cl((u*len-1.2)/(len-2.4),0,1);return[A[0]+(B[0]-A[0])*u,A[1]+(B[1]-A[1])*u,5.5+5.5*k+1.62];};
+   X.u=cam([p(.30),p(.5),p(.7),p(.88),p(1.06),[19.2,1.2,12.66]],[[19.3,2.2,12.2],[19.6,3.2,13.6],[20.2,4.2,14.6],[21.4,5.2,14.3],[23.5,4.6,13.7],[26.5,1.0,13.2]]);const q=X.u.step;X.u.step=function(i){q.call(this,i);me.z=M.shot[2]-1.62;};}
+  X.d=cam(at('defender',[[-4.9,6.5,1.62],[-2.6,6.5,1.64],[.2,6.45,1.68],[2.6,6.2,1.66],[4.2,5.6,1.62]]),at('defender',[[6,5.8,1.8],[8,5.8,1.9],[9.6,5.85,1.9],[9.2,5.9,1.7],[8.4,5.9,1.55]]));
+  X.c=cam(at('coins',[[1.3,-2.9,1.62],[.7,-.6,1.62],[.35,1.6,1.6],[.05,3.3,1.55]]),at('coins',[[-.4,4,1.5],[-1.4,4.8,1.3],[-2.6,5.4,1.3],[-3.4,6.4,1.5]]));
+  X.v=cam(at('violin',[[1.5,-.7,1.6],[1.15,1.1,1.5],[.55,1.62,1.42],[-.35,1.72,1.38]]),at('violin',[[.1,4.5,1.4],[0,2.9,1.3],[0,2.7,1.26],[.05,2.7,1.26]]));
+  X.m=cam(at('cinema',[[1.2,1.0,1.55],[.4,2.0,1.6],[.15,3.4,1.7],[0,5.0,1.75]]),at('cinema',[[-5.0,1.9,1.35],[-3.0,6.0,1.6],[0,10.5,2.2],[0,11,2.35]]));
+  X.n=cam(at('next',[[.6,-2.6,1.62],[.5,-.4,1.62],[.5,1.8,1.62]]),at('next',[[1.8,5,1.7],[2.8,5.2,1.7],[3.6,5.0,1.75]]));
+  const c=document.createElement('canvas');c.width=1080;c.height=1920;const g=c.getContext('2d'),SC=X[id];M.pause=true;SC.init();
+  window.WARM=()=>{for(let k=0;k<3;k++){S.on=false;S.x=S.y=0;M.step(1/30);M.st.feed();}return M.settled();};
+  const keep=document.createElement('canvas');keep.width=1080;keep.height=1920;let was=location.pathname,flash=-99;
+  const SAY={u:['The Mall grew','a third floor'],d:['Walk into','our court game'],c:['Pick anything up','and take it home'],v:['Made here.','Yours for free.'],m:['A cinema for','our own films'],n:['An empty shop for','our next game']}[id];
+  const pill=(x,y,w,h,col)=>{g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,h/2);g.fill();},shade=(a)=>{const q=g.createLinearGradient(0,0,0,470);q.addColorStop(0,`rgba(12,26,21,${a})`);q.addColorStop(1,'rgba(12,26,21,0)');g.fillStyle=q;g.fillRect(0,0,1080,470);};
+  const words=i=>{const f=id==='u'?1:ease(2,12,i);g.save();shade(.62);g.textBaseline='alphabetic';g.textAlign='left';g.fillStyle='rgba(255,248,234,.92)';g.font='600 34px Barlow';g.fillText('Heartbeat Observatory',64,112);
+   g.globalAlpha=f;g.fillStyle='#fff8ea';if(id==='-'){g.font='700 150px "Barlow Condensed"';g.fillText(SAY[0],60,262);g.font='500 52px Barlow';g.fillText(SAY[1],64,336);}else{g.font='700 92px "Barlow Condensed"';g.fillText(SAY[0],62,224);g.fillText(SAY[1],62,316);}g.globalAlpha=1;
+   // the real address of the page, straight from the browser
+   const P=location.pathname;if(P!==was){was=P;flash=i;}const e=i-flash<34?1-ease(8,34,i-flash):0,A='heartbeatobservatory.com';g.font='500 40px Barlow';const a=g.measureText(A).width;g.font='700 46px Barlow';const b=g.measureText(P).width,w=a+b+92,s=1+.07*e;g.translate(540,1612);g.scale(s,s);pill(-w/2,-46,w,92,e>.02?`rgba(${Math.round(31+168*e)},${Math.round(61+93*e)},${Math.round(51+24*e)},.96)`:'rgba(31,61,51,.94)');g.textBaseline='middle';g.font='500 40px Barlow';g.fillStyle=e>.5?'#23180a':'rgba(255,248,234,.72)';g.fillText(A,-w/2+46,3);g.font='700 46px Barlow';g.fillStyle=e>.5?'#23180a':'#ffd9a0';g.fillText(P,-w/2+46+a,2);g.restore();};
+  const end=k=>{const f=ease(0,14,k);g.drawImage(keep,0,0);g.fillStyle=`rgba(16,34,28,${.80*f})`;g.fillRect(0,0,1080,1920);g.globalAlpha=ease(6,20,k);g.textAlign='center';g.textBaseline='alphabetic';g.fillStyle='#fff8ea';g.font='700 230px "Barlow Condensed"';g.fillText('The Mall',540,840);g.font='700 58px Barlow';g.fillStyle='#ffd9a0';g.fillText('heartbeatobservatory.com/mall',540,950);g.font='500 48px Barlow';g.fillStyle='#fff8ea';g.fillText('Free. No login.',540,1040);g.font='500 34px Barlow';g.fillStyle='rgba(255,248,234,.78)';g.fillText('The people inside are characters, not live visitors.',540,1500);g.globalAlpha=1;};
+  window.FR=async i=>{if(id==='m'){const v=M.filmVideo?.();if(v&&v.readyState>1){v.pause();await new Promise(r=>{const d=setTimeout(r,900);v.addEventListener('seeked',()=>{clearTimeout(d);r();},{once:true});v.currentTime=window.FT+i/30;});}}if(i>LAST){end(i-LAST);return[c.toDataURL('image/jpeg',.94).split(',')[1],location.pathname,'end',false];}fr++;SC.step(i);M.step(1/30);M.st.feed();
+   if(SC.off){/* glance at the car while walking past it */const y=M.cam.rotation.y;M.cam.rotation.y=y+SC.off;M.cam.updateMatrixWorld(true);M.st.r.render(M.st.s,M.cam);M.cam.rotation.y=y;}
+   g.drawImage(M.st.r.domElement,0,0,1080,1920);if(i===LAST)keep.getContext('2d').drawImage(c,0,0);words(i);return[c.toDataURL('image/jpeg',.94).split(',')[1],location.pathname,[me.x,me.y,me.h,M.riding()?.v||Math.hypot(me.vx,me.vy)].map(v=>+v.toFixed(2)).join(' '),!!SC.done];};
+ },[id,SH[id]]);
+ for(let k=0;k<40;k++){const ok=await p.evaluate(()=>WARM());if(ok&&k>8)break;await p.waitForTimeout(120);}
+ if(id==='m'){await p.evaluate(async n=>{const M=__mall;M.film(n);await new Promise(r=>setTimeout(r,2500));const v=M.filmVideo();window.FT=+(v?.currentTime||0)+(+n===0?6:6);console.log('film',v?.readyState,v?.videoWidth);},process.env.FILM||0);}
+ await p.evaluate(()=>Promise.all(['700 90px "Barlow Condensed"','500 40px Barlow','600 34px Barlow','700 46px Barlow'].map(f=>document.fonts.load(f))));await p.waitForTimeout(400);const log=[];for(let i=0;i<SH[id]+(id===LASTSHOT?END:0);i++){const[d,path,at,done]=await p.evaluate(i=>FR(i),i);if(i%+every===0)fs.writeFileSync(`${out}/${id}${String(i).padStart(4,'0')}.jpg`,Buffer.from(d,'base64'));log.push([i,path,at]);if(i%30===0)console.log(id,i,path,at);if(done){console.log(id,'reached the door at frame',i);break;}if(every!=='1')await p.waitForTimeout(8);}
+ fs.writeFileSync(`${out}/${id}.json`,JSON.stringify(log));console.log(id,'done',Math.round((Date.now()-t0)/1000)+' s');await p.close();}
+await b.close();
