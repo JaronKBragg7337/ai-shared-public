@@ -1,67 +1,5 @@
 {
- "_last_desk": "watchdesk",
- "2026-12-18": {
-  "epstein": {
-   "desk": "wiredesk",
-   "at": "2026-12-18 07:05"
-  },
-  "hormuz": {
-   "desk": "firstlight",
-   "at": "2026-12-18 08:05"
-  },
-  "carrier": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 09:05"
-  },
-  "ukraine": {
-   "desk": "firstlight",
-   "at": "2026-12-18 10:05"
-  },
-  "syria": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 11:05"
-  },
-  "markets": {
-   "desk": "wiredesk",
-   "at": "2026-12-18 12:05"
-  },
-  "lutnick": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 13:05"
-  },
-  "ai": {
-   "desk": "wiredesk",
-   "at": "2026-12-18 14:05"
-  },
-  "congress": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 15:05"
-  },
-  "israel": {
-   "desk": "firstlight",
-   "at": "2026-12-18 16:05"
-  },
-  "courts": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 17:05"
-  },
-  "asia": {
-   "desk": "firstlight",
-   "at": "2026-12-18 18:05"
-  },
-  "caribbean": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 19:05"
-  },
-  "india": {
-   "desk": "firstlight",
-   "at": "2026-12-18 20:05"
-  },
-  "europe": {
-   "desk": "watchdesk",
-   "at": "2026-12-18 21:05"
-  }
- },
+ "_last_desk": "firstlight",
  "2026-12-19": {
   "iran-threat": {
    "desk": "wiredesk",
@@ -490,6 +428,68 @@
   "around-us": {
    "desk": "watchdesk",
    "at": "2026-12-25 21:05"
+  }
+ },
+ "2026-12-26": {
+  "kyiv": {
+   "desk": "firstlight",
+   "at": "2026-12-26 07:05"
+  },
+  "cuba": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 08:05"
+  },
+  "finland": {
+   "desk": "firstlight",
+   "at": "2026-12-26 09:05"
+  },
+  "chips": {
+   "desk": "wiredesk",
+   "at": "2026-12-26 10:05"
+  },
+  "russia": {
+   "desk": "firstlight",
+   "at": "2026-12-26 11:05"
+  },
+  "pakistan-press": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 12:05"
+  },
+  "kuwait-iran": {
+   "desk": "firstlight",
+   "at": "2026-12-26 13:05"
+  },
+  "washington": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 14:05"
+  },
+  "hormuz": {
+   "desk": "firstlight",
+   "at": "2026-12-26 15:05"
+  },
+  "weather": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 16:05"
+  },
+  "mideast": {
+   "desk": "firstlight",
+   "at": "2026-12-26 17:05"
+  },
+  "disasters": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 18:05"
+  },
+  "africa": {
+   "desk": "firstlight",
+   "at": "2026-12-26 19:05"
+  },
+  "health": {
+   "desk": "watchdesk",
+   "at": "2026-12-26 20:05"
+  },
+  "asia": {
+   "desk": "firstlight",
+   "at": "2026-12-26 21:05"
   }
  }
 }

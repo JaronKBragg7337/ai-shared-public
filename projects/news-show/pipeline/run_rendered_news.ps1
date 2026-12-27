@@ -133,7 +133,13 @@ try {
   $sapOut = & $Py "$Sap\tools\gpu_yield.py" stop "news render (run_rendered_news.ps1)" 2>&1; Say "sapling: $sapOut"
   # 4c. the drawn show first: it is quick, and it is the day's show. Unreal waits for it, so the two never share the card.
   Publish-Drawn
-  if ($DrawnOnly) { & $Py "$Sap\tools\gpu_yield.py" start "drawn news finished (run_rendered_news.ps1)" --if-ours | Out-Null; if ($DrawnLive) { Publish-DrawnExtras; Say "PUBLISHED the drawn show (no Unreal this time)"; exit 0 }; exit 1 }
+  # UNREAL OFF from Sunday Dec 27, 2026 (Jaron 12/23). The drawn show is the whole night: a second try if the first one fails, and Unreal
+  # only if both did. Every night with Unreal again: make an empty file projects\news-show\UNREAL-ON.
+  $UnrealOff = ($Date -ge "2026-12-27") -and -not $RenderOnly -and -not (Test-Path $DrawnOff) -and -not (Test-Path "C:\Users\lilli\AI-Shared\projects\news-show\UNREAL-ON")
+  if ($UnrealOff -and -not $DrawnLive) { Say "drawn show did not make it - one more try before Unreal"; Rest 60; Publish-Drawn }
+  # the off-PC backup and the daily clean-up know a finished show by this name, so the drawn film stands there too
+  if ($UnrealOff -and $DrawnLive) { try { Copy-Item $DrawnFilm ("C:\Users\lilli\Projects\necklace-unreal\Saved\MovieRenders\Ep_" + ($Date -replace "-", "") + ".mp4") -Force } catch { Say "backup copy of the film failed (show is live): $_" } }
+  if ($DrawnOnly -or ($UnrealOff -and $DrawnLive)) { & $Py "$Sap\tools\gpu_yield.py" start "drawn news finished (run_rendered_news.ps1)" --if-ours | Out-Null; if ($DrawnLive) { Publish-DrawnExtras; Say "PUBLISHED the drawn show (no Unreal this time)"; exit 0 }; exit 1 }
   # 5. render in Unreal (the editor quits itself when Movie Render Queue finishes)
   $tag = $Date -replace "-", ""; $Frames = "C:\Users\lilli\Projects\necklace-unreal\Saved\MovieRenders\Ep_$tag"
   # 11/4: a crashed or failed run leaves its 50-60 GB of frames behind (10/31's sat there for 4 days and filled the disk,

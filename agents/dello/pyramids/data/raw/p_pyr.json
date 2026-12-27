@@ -1,0 +1,1437 @@
+{
+"Altun Ha": [
+"Altun Ha",
+17.76395,
+-88.34706111,
+"Q446176",
+false
+],
+"Cañada de la Virgen": [
+"Cañada de la Virgen",
+20.85805556,
+-100.92833333,
+"Q5055568",
+false
+],
+"Caracol": [
+"Caracol",
+16.76388889,
+-89.1175,
+"Q1035336",
+false
+],
+"Lamanai": [
+"Lamanai",
+17.7525,
+-88.65444444,
+"Q968562",
+false
+],
+"Lubaantun": [
+"Lubaantun",
+null,
+null,
+"Q529147",
+false
+],
+"Tula (Mesoamerican site)": [
+"Tula (Mesoamerican site)",
+20.06415556,
+-99.34080278,
+"Q568672",
+false
+],
+"Nim Li Punit": [
+"Nim Li Punit",
+16.3216,
+-88.8242,
+"Q1083004",
+false
+],
+"Xunantunich": [
+"Xunantunich",
+17.089059,
+-89.141427,
+"Q1646630",
+false
+],
+"San Andrés, El Salvador": [
+"San Andrés (El Salvador)",
+13.80055556,
+-89.38944444,
+"Q139853051",
+false
+],
+"Tazumal": [
+"Tazumal",
+null,
+null,
+"Q690372",
+false
+],
+"Aguateca": [
+"Aguateca",
+16.39497778,
+-90.20430278,
+"Q398094",
+false
+],
+"Dos Pilas": [
+"Dos Pilas",
+16.44583333,
+-90.29583333,
+"Q909286",
+false
+],
+"Kaminaljuyu": [
+"Kaminaljuyu",
+14.6328,
+-90.5491,
+"Q1081581",
+false
+],
+"La Danta": [
+"El Mirador",
+17.755,
+-89.92055556,
+"Q504904",
+false
+],
+"El Mirador": [
+"El Mirador",
+17.755,
+-89.92055556,
+"Q504904",
+false
+],
+"Mixco Viejo": [
+"Mixco Viejo",
+14.87166667,
+-90.66416667,
+"Q652792",
+false
+],
+"Tikal Temple I": [
+"Tikal Temple I",
+null,
+null,
+"Q2185890",
+false
+],
+"Tikal Temple II": [
+"Tikal Temple II",
+17.22222222,
+-89.62416667,
+"Q939961",
+false
+],
+"Tikal Temple III": [
+"Tikal Temple III",
+17.22208056,
+-89.62606667,
+"Q9085766",
+false
+],
+"Tikal Temple IV": [
+"Tikal Temple IV",
+17.22369167,
+-89.62990833,
+"Q7801881",
+false
+],
+"Tikal Temple V": [
+"Tikal Temple V",
+17.21965833,
+-89.62373333,
+"Q7801874",
+false
+],
+"Mundo Perdido, Tikal": [
+"Mundo Perdido, Tikal",
+17.22004722,
+-89.62793333,
+"Q6935864",
+false
+],
+"Copán": [
+"Copán",
+14.8375,
+-89.1425,
+"Q214827",
+false
+],
+"El Puente": [
+"El Puente",
+null,
+null,
+"Q568724",
+false
+],
+"Acanceh": [
+"Acanceh",
+20.813311,
+-89.452448,
+"Q8186545",
+false
+],
+"Becan": [
+"Becan",
+18.51666667,
+-89.46666667,
+"Q813784",
+false
+],
+"Bonampak": [
+"Bonampak",
+16.704,
+-91.065,
+"Q605455",
+false
+],
+"Calakmul": [
+"Calakmul",
+18.10539167,
+-89.81082778,
+"Q272771",
+false
+],
+"Castillo de Teayo": [
+"Castillo de Teayo",
+null,
+null,
+"Q5049940",
+false
+],
+"Chacchoben": [
+"Chacchoben",
+19.00081667,
+-88.23238056,
+"Q928886",
+false
+],
+"Chichen Itza": [
+"Chichen Itza",
+20.68305556,
+-88.56861111,
+"Q5859",
+false
+],
+"El Castillo, Chichen Itza": [
+"El Castillo, Chichen Itza",
+20.68288889,
+-88.56861111,
+"Q1128327",
+false
+],
+"Great Pyramid of Cholula": [
+"Great Pyramid of Cholula",
+19.0575,
+-98.30194444,
+"Q1417475",
+false
+],
+"Coba": [
+"Coba",
+20.49,
+-87.73194444,
+"Q1104936",
+false
+],
+"Comalcalco": [
+"Comalcalco",
+18.28008056,
+-93.20175278,
+"Q868423",
+false
+],
+"Cuicuilco": [
+"Cuicuilco",
+19.30166667,
+-99.18166667,
+"Q1143307",
+false
+],
+"Dzibanche": [
+"Dzibanche",
+18.63861111,
+-88.75916667,
+"Q847614",
+false
+],
+"Edzna": [
+"Edzna",
+19.5968,
+-90.2291,
+"Q774512",
+false
+],
+"El Cerrito (archaeological site)": [
+"El Cerrito (archaeological site)",
+20.55083333,
+-100.4425,
+"Q5350993",
+false
+],
+"El Tajín": [
+"El Tajín",
+20.44805833,
+-97.37824167,
+"Q753895",
+false
+],
+"Guachimontones": [
+"Guachimontones",
+null,
+null,
+"Q2989048",
+false
+],
+"Ichkabal": [
+"Ichkabal",
+null,
+null,
+"Q5908062",
+false
+],
+"Izamal": [
+"Izamal",
+20.93138889,
+-89.01777778,
+"Q1020762",
+false
+],
+"Kinich Kakmó": [
+"Kinich Kakmó",
+null,
+null,
+null,
+true
+],
+"La Venta": [
+"La Venta",
+18.103299,
+-94.04019217,
+"Q913166",
+false
+],
+"Mayapan": [
+"Mayapan",
+null,
+null,
+"Q567966",
+false
+],
+"Moral Reforma": [
+"Moral Reforma",
+null,
+null,
+"Q1234439",
+false
+],
+"Palenque": [
+"Palenque",
+17.48416667,
+-92.04638889,
+"Q181427",
+false
+],
+"Temple of the Inscriptions": [
+"Temple of the Inscriptions",
+17.4836,
+-92.0468,
+"Q2559153",
+false
+],
+"Santa Cecilia Acatitlan": [
+"Santa Cecilia Acatitlán",
+19.55258333,
+-99.17333333,
+"Q2725918",
+false
+],
+"Tenayuca": [
+"Tenayuca",
+19.53216667,
+-99.16847222,
+"Q647989",
+false
+],
+"Templo Mayor": [
+"Templo Mayor",
+19.4333,
+-99.13278,
+"Q774021",
+false
+],
+"Pyramid of the Sun": [
+"Pyramid of the Sun",
+19.693,
+-98.844,
+"Q29238",
+false
+],
+"Pyramid of the Moon": [
+"Pyramid of the Moon",
+19.6996,
+-98.844,
+"Q29240",
+false
+],
+"Temple of the Feathered Serpent, Teotihuacan": [
+"Temple of the Feathered Serpent, Teotihuacan",
+19.6818,
+-98.8461,
+"Q7698758",
+false
+],
+"Tepozteco": [
+"El Tepozteco",
+19.00091111,
+-99.10116389,
+"Q2352495",
+false
+],
+"Uxmal": [
+"Uxmal",
+20.35944444,
+-89.77138889,
+"Q213232",
+false
+],
+"Pyramid of the Magician": [
+"Pyramid of the Magician",
+20.35944444,
+-89.77138889,
+"Q3034708",
+false
+],
+"Xochicalco": [
+"Xochicalco",
+18.80388889,
+-99.29591667,
+"Q797120",
+false
+],
+"Xochitecatl": [
+"Xochitecatl",
+19.24483,
+-98.34939,
+"Q536787",
+false
+],
+"Yaxchilan": [
+"Yaxchilan",
+16.9,
+-90.96666667,
+"Q662263",
+false
+],
+"Yarumela": [
+"Yarumela",
+14.3636,
+-87.6476,
+"Q8049601",
+false
+],
+"Toniná": [
+"Toniná",
+16.90121944,
+-92.009675,
+"Q1042074",
+false
+],
+"Tzintzuntzan": [
+"Tzintzuntzan",
+null,
+null,
+"Q2463665",
+false
+],
+"Monte Albán": [
+"Monte Albán",
+17.04388889,
+-96.76777778,
+"Q464899",
+false
+],
+"Mitla": [
+"Mitla",
+16.92722222,
+-96.35944444,
+"Q1366027",
+false
+],
+"Cantona (Mesoamerican site)": [
+"Cantona (archaeological site)",
+19.55205833,
+-97.48781667,
+"Q388615",
+false
+],
+"Ek' Balam": [
+"Ekʼ Balam",
+20.89111111,
+-88.13638889,
+"Q988570",
+false
+],
+"Yaxha": [
+"Yaxha",
+17.0775,
+-89.4025,
+"Q1540906",
+false
+],
+"Uaxactun": [
+"Uaxactun",
+17.39356111,
+-89.63453333,
+"Q977738",
+false
+],
+"Nakbe": [
+"Nakbe",
+null,
+null,
+"Q1964016",
+false
+],
+"El Tintal": [
+"El Tintal",
+null,
+null,
+"Q3721023",
+false
+],
+"Quiriguá": [
+"Quiriguá",
+15.26944444,
+-89.04027778,
+"Q318422",
+false
+],
+"Iximche": [
+"Iximche",
+14.7358,
+-90.9962,
+"Q263509",
+false
+],
+"Zaculeu": [
+"Zaculeu",
+15.33379444,
+-91.49274444,
+"Q139979",
+false
+],
+"Joya de Cerén": [
+"Joya de Cerén",
+13.8275,
+-89.35611111,
+"Q27985",
+false
+],
+"Cihuatán": [
+"Cihuatán",
+13.981,
+-89.165,
+"Q5769252",
+false
+],
+"Ihuatzio (archaeological site)": [
+"Ihuatzio (archaeological site)",
+19.57805556,
+-101.62222222,
+"Q15228114",
+false
+],
+"Peralta (Mesoamerican site)": [
+"Peralta (Mesoamerican site)",
+20.47138889,
+-101.41638889,
+"Q7166897",
+false
+],
+"Plazuelas": [
+"Plazuelas",
+20.40333333,
+-101.82722222,
+"Q1504007",
+false
+],
+"La Quemada": [
+"La Quemada",
+null,
+null,
+"Q2112520",
+false
+],
+"Cempoala": [
+"Cempoala",
+19.445,
+-96.40888889,
+"Q1053364",
+false
+],
+"Cahuachi": [
+"Cahuachi",
+-14.81861111,
+-75.11666667,
+"Q1025802",
+false
+],
+"Caral": [
+"Caral",
+-10.89361111,
+-77.52027778,
+"Q219279",
+false
+],
+"Huaca del Sol": [
+"Huaca del Sol",
+-8.1322,
+-78.9947,
+"Q1632711",
+false
+],
+"Huaca de la Luna": [
+"Huaca de la Luna",
+-8.135,
+-78.9914,
+"Q1544441",
+false
+],
+"Huaca Pucllana": [
+"Huaca Pucllana",
+-12.11111111,
+-77.03388889,
+"Q677387",
+false
+],
+"Huaca Huallamarca": [
+"Huaca Huallamarca",
+-12.0974,
+-77.0405,
+"Q9005094",
+false
+],
+"Túcume": [
+"Túcume",
+-6.51583333,
+-79.84416667,
+"Q1677131",
+false
+],
+"Huaca Rajada": [
+"Huaca Rajada",
+-6.80138889,
+-79.60222222,
+"Q2716571",
+false
+],
+"Pachacamac": [
+"Pachacamac",
+-12.25666667,
+-76.90027778,
+"Q430563",
+false
+],
+"El Brujo": [
+"El Brujo",
+-7.91497778,
+-79.30548611,
+"Q2603112",
+false
+],
+"Batán Grande": [
+"Batán Grande",
+-6.47,
+-79.796,
+"Q13189531",
+false
+],
+"Sechin Bajo": [
+"Sechin Bajo",
+-9.46472222,
+-78.265,
+"Q6123107",
+false
+],
+"Chan Chan": [
+"Chan Chan",
+-8.10583333,
+-79.07444444,
+"Q277540",
+false
+],
+"Akapana": [
+"Akapana",
+-16.55626,
+-68.6728,
+"Q9060091",
+false
+],
+"Cochasquí": [
+"Cochasquí",
+0.05666667,
+-78.31027778,
+"Q5103621",
+false
+],
+"Pukara, Puno": [
+"Pucará, Puno",
+-15.04527778,
+-70.37277778,
+"Q11286696",
+false
+],
+"Monks Mound": [
+"Monks Mound",
+null,
+null,
+"Q280444",
+false
+],
+"Moundville Archaeological Site": [
+"Moundville Archaeological Site",
+33.00467,
+-87.63107,
+"Q1320821",
+false
+],
+"Etowah Indian Mounds": [
+"Etowah Indian Mounds",
+34.12513056,
+-84.80766389,
+"Q4533107",
+false
+],
+"Emerald Mound site": [
+"Emerald Mound site",
+31.63610556,
+-91.24722778,
+"Q5370466",
+false
+],
+"Poverty Point": [
+"Poverty Point",
+32.63666667,
+-91.41138889,
+"Q964745",
+false
+],
+"Kolomoki Mounds": [
+"Kolomoki Mounds",
+31.47146667,
+-84.92936667,
+"Q4228402",
+false
+],
+"Spiro Mounds": [
+"Spiro Mounds",
+35.31194444,
+-94.56861111,
+"Q2044290",
+false
+],
+"Angel Mounds": [
+"Angel Mounds",
+37.9425,
+-87.45722222,
+"Q4530064",
+false
+],
+"Ziggurat of Ur": [
+"Ziggurat of Ur",
+30.96277778,
+46.10305556,
+"Q202927",
+false
+],
+"Chogha Zanbil": [
+"Chogha Zanbil",
+32.00833333,
+48.52083333,
+"Q4523",
+false
+],
+"Dur-Kurigalzu": [
+"Dur-Kurigalzu",
+33.35361111,
+44.20222222,
+"Q622719",
+false
+],
+"Etemenanki": [
+"Etemenanki",
+32.536352,
+44.421102,
+"Q285788",
+false
+],
+"Borsippa": [
+"Borsippa",
+32.39199722,
+44.34168889,
+"Q625134",
+false
+],
+"Tepe Sialk": [
+"Tepe Sialk",
+33.96888889,
+51.40472222,
+"Q1581555",
+false
+],
+"Eridu": [
+"Eridu",
+30.81583333,
+45.99611111,
+"Q210065",
+false
+],
+"Nippur": [
+"Nippur",
+32.12644444,
+45.23338056,
+"Q188395",
+false
+],
+"Anu Ziggurat": [
+"Anu Ziggurat",
+null,
+null,
+null,
+true
+],
+"Uruk": [
+"Uruk",
+31.32416667,
+45.63722222,
+"Q168518",
+false
+],
+"Assur": [
+"Assur",
+35.45666667,
+43.2625,
+"Q200200",
+false
+],
+"Kish (Sumer)": [
+"Kish (Sumer)",
+32.54027778,
+44.60472222,
+"Q132272",
+false
+],
+"Nimrud": [
+"Nimrud",
+36.09805556,
+43.32888889,
+"Q237614",
+false
+],
+"Tell al-Rimah": [
+"Tell al-Rimah",
+36.25708611,
+42.44933611,
+"Q195286",
+false
+],
+"Haft Tepe": [
+"Haft Tepe",
+32.07888889,
+48.32638889,
+"Q1266141",
+false
+],
+"Mari, Syria": [
+"Mari, Syria",
+34.54944444,
+40.89,
+"Q244762",
+false
+],
+"Sippar": [
+"Sippar",
+33.058829,
+44.252153,
+"Q619707",
+false
+],
+"Monte d'Accoddi": [
+"Monte d'Accoddi",
+40.79111111,
+8.44888889,
+"Q1945976",
+false
+],
+"Pyramid of Cestius": [
+"Pyramid of Cestius",
+41.87638889,
+12.48083333,
+"Q725404",
+false
+],
+"Pyramid of Hellinikon": [
+"Greek pyramids",
+37.587271,
+22.671371,
+"Q493527",
+false
+],
+"Pyramids of Güímar": [
+"Pyramids of Güímar",
+28.32083333,
+-16.41361111,
+"Q619588",
+false
+],
+"Falicon pyramid": [
+"Falicon pyramid",
+43.7499,
+7.2604,
+"Q3411269",
+false
+],
+"Couhard Pyramid": [
+"Couhard Pyramid",
+null,
+null,
+null,
+true
+],
+"Louvre Pyramid": [
+"Louvre Pyramid",
+48.861,
+2.33586111,
+"Q13397",
+false
+],
+"Luxor Las Vegas": [
+"Luxor Las Vegas",
+36.0956,
+-115.1758,
+"Q637389",
+false
+],
+"Memphis Pyramid": [
+"Memphis Pyramid",
+35.15555556,
+-90.05194444,
+"Q2226897",
+false
+],
+"Transamerica Pyramid": [
+"Transamerica Pyramid",
+37.7952,
+-122.4028,
+"Q216865",
+false
+],
+"Walter Pyramid": [
+"LBS Financial Credit Union Pyramid",
+33.78722222,
+-118.11416667,
+"Q3565858",
+false
+],
+"Palace of Peace and Reconciliation": [
+"Palace of Peace and Reconciliation",
+null,
+null,
+"Q2119741",
+false
+],
+"Ryugyong Hotel": [
+"Ryugyong Hotel",
+39.03666667,
+125.73083333,
+"Q29272",
+false
+],
+"Pyramid of Tirana": [
+"Pyramid of Tirana",
+41.32305556,
+19.82138889,
+"Q177335",
+false
+],
+"Slovak Radio Building": [
+"Slovak Radio Building",
+48.15416667,
+17.11416667,
+"Q7541547",
+false
+],
+"Muttart Conservatory": [
+"Muttart Conservatory",
+null,
+null,
+"Q6944087",
+false
+],
+"Raffles Dubai": [
+"Raffles Dubai",
+null,
+null,
+null,
+true
+],
+"Pyramid Arena": [
+"Memphis Pyramid",
+35.15555556,
+-90.05194444,
+"Q2226897",
+false
+],
+"Summum": [
+"Summum",
+null,
+null,
+"Q7637931",
+false
+],
+"Pyramid of Austerlitz": [
+"Pyramid of Austerlitz",
+52.0903,
+5.3425,
+"Q1277901",
+false
+],
+"Branitz Park": [
+"Branitz Park",
+null,
+null,
+null,
+true
+],
+"Karlsruhe Pyramid": [
+"Karlsruhe Pyramid",
+49.00919444,
+8.40394444,
+"Q535937",
+false
+],
+"Ballandean Pyramid": [
+"Ballandean Pyramid",
+-28.81478889,
+151.851225,
+"Q4851426",
+false
+],
+"Hollywood Forever Cemetery": [
+"Hollywood Forever Cemetery",
+34.08861111,
+-118.31888889,
+"Q1624932",
+false
+],
+"Khafre Pyramid": [
+"Pyramid of Khafre",
+29.97611111,
+31.13083333,
+"Q208358",
+false
+],
+"Mausoleum of the First Qin Emperor": [
+"Mausoleum of Qin Shi Huang",
+34.38166667,
+109.25388889,
+"Q910180",
+false
+],
+"Maoling": [
+"Maoling",
+34.33585278,
+108.57032778,
+"Q1892008",
+false
+],
+"Qianling Mausoleum": [
+"Qianling Mausoleum",
+34.57444444,
+108.21416667,
+"Q950653",
+false
+],
+"Yangling Mausoleum": [
+"Yangling Mausoleum",
+null,
+null,
+null,
+true
+],
+"Tomb of the General (Goguryeo)": [
+"Tomb of the General (Goguryeo)",
+null,
+null,
+null,
+true
+],
+"Complex of Koguryo Tombs": [
+"Goguryeo tombs",
+38.86305556,
+125.415,
+"Q277525",
+false
+],
+"Tomb of King Tongmyong": [
+"Tomb of King Tongmyong",
+38.89532778,
+125.92303611,
+"Q710524",
+false
+],
+"Janggunchong": [
+"Janggunchong",
+null,
+null,
+null,
+true
+],
+"Seokchon-dong Ancient Tombs": [
+"Seokchon-dong Ancient Tombs",
+null,
+null,
+null,
+true
+],
+"Prasat Thom": [
+"Prasat Thom",
+null,
+null,
+null,
+true
+],
+"Koh Ker": [
+"Koh Ker",
+13.775,
+104.54722222,
+"Q1778458",
+false
+],
+"Baksei Chamkrong": [
+"Baksei Chamkrong",
+null,
+null,
+"Q111438630",
+false
+],
+"Phimeanakas": [
+"Phimeanakas",
+13.44555556,
+103.85583333,
+"Q584347",
+false
+],
+"Bakong": [
+"Bakong",
+13.335987,
+103.974116,
+"Q788982",
+false
+],
+"Phnom Bakheng": [
+"Phnom Bakheng",
+13.42418,
+103.85601,
+"Q578075",
+false
+],
+"Pre Rup": [
+"Pre Rup",
+13.435473,
+103.920452,
+"Q1075826",
+false
+],
+"Ta Keo": [
+"Ta Keo",
+13.4447,
+103.882,
+"Q430246",
+false
+],
+"Baphuon": [
+"Baphuon",
+13.44361111,
+103.85583333,
+"Q790118",
+false
+],
+"Borobudur": [
+"Borobudur",
+-7.608,
+110.204,
+"Q42798",
+false
+],
+"Candi Sukuh": [
+"Sukuh",
+-7.62722222,
+111.13111111,
+"Q3101506",
+false
+],
+"Mount Padang": [
+"Mount Padang",
+null,
+null,
+null,
+true
+],
+"Gunung Padang": [
+"Gunung Padang",
+-6.99388889,
+107.05638889,
+"Q3120910",
+false
+],
+"Brihadisvara Temple, Thanjavur": [
+"Brihadisvara Temple",
+10.78277778,
+79.13166667,
+"Q916943",
+false
+],
+"Zutō": [
+"Zutō",
+null,
+null,
+"Q11664929",
+false
+],
+"Doto, Sakai": [
+"Doto, Sakai",
+null,
+null,
+null,
+true
+],
+"Kofun": [
+"Kofun",
+null,
+null,
+"Q1141225",
+false
+],
+"Pulemelei mound": [
+"Pulemelei mound",
+null,
+null,
+null,
+true
+],
+"Marae of Mahaiatea": [
+"Marae of Mahaiatea",
+null,
+null,
+null,
+true
+],
+"Nan Madol": [
+"Nan Madol",
+6.84194444,
+158.33222222,
+"Q846967",
+false
+],
+"Tomb of Askia": [
+"Tomb of Askia",
+16.28972222,
+-0.04444444,
+"Q503823",
+false
+],
+"Nsude Pyramids": [
+"Nsude Pyramids",
+null,
+null,
+null,
+true
+],
+"Meroë": [
+"Meroë",
+16.93333333,
+33.72638889,
+"Q5780",
+false
+],
+"Nuri": [
+"Nuri",
+18.56444444,
+31.91638889,
+"Q2119839",
+false
+],
+"El-Kurru": [
+"El-Kurru",
+18.41,
+31.77138889,
+"Q2119834",
+false
+],
+"Jebel Barkal": [
+"Jebel Barkal",
+18.53666667,
+31.82833333,
+"Q499019",
+false
+],
+"Sedeinga pyramids": [
+"Sedeinga pyramids",
+20.55331111,
+30.29096667,
+"Q3954148",
+false
+],
+"Sai (island)": [
+"Saï",
+20.70833333,
+30.325,
+"Q1380487",
+false
+],
+"Kerma": [
+"Kerma",
+19.60080278,
+30.40973056,
+"Q1107569",
+false
+],
+"Deffufa": [
+"Nubian architecture",
+null,
+null,
+"Q7067847",
+false
+],
+"Kamouh el Hermel": [
+"Kamouh el Hermel",
+34.36433333,
+36.41583333,
+"Q6359032",
+false
+],
+"Nemrut (mountain)": [
+"Mount Nemrut",
+37.98055556,
+38.74083333,
+"Q207917",
+false
+],
+"Bosnian pyramid claims": [
+"Bosnian pyramid claims",
+43.97694444,
+18.17611111,
+"Q746765",
+false
+],
+"Yonaguni Monument": [
+"Yonaguni Monument",
+24.435833,
+123.011389,
+"Q995511",
+false
+],
+"Mount Shasta": [
+"Mount Shasta",
+41.40919603,
+-122.19488836,
+"Q748355",
+false
+],
+"Azores Plateau": [
+"Azores Plateau",
+null,
+null,
+"Q60755163",
+false
+],
+"Mount Kailash": [
+"Mount Kailash",
+31.06666667,
+81.3125,
+"Q229107",
+false
+],
+"Matterhorn": [
+"Matterhorn",
+45.97638889,
+7.65861111,
+"Q1374",
+false
+],
+"Pyramid Lake (Nevada)": [
+"Pyramid Lake (Nevada)",
+40.0625,
+-119.56361111,
+"Q761535",
+false
+],
+"Shiprock": [
+"Shiprock",
+36.6875,
+-108.83638889,
+"Q2208162",
+false
+],
+"Pyramid Mountain (Alberta)": [
+"Pyramid Mountain (Alberta)",
+52.95111111,
+-118.14916667,
+"Q7263263",
+false
+],
+"Mount Taranaki": [
+"Mount Taranaki",
+-39.29638889,
+174.06472222,
+"Q850051",
+false
+],
+"Cerro Tusa": [
+"Cerro Tusa",
+5.9643,
+-75.77043889,
+"Q5574405",
+false
+],
+"Beinn Eibhinn": [
+"Beinn Eibhinn",
+null,
+null,
+null,
+true
+],
+"Sugarloaf Mountain": [
+"Sugarloaf Mountain",
+-22.9494,
+-43.1567,
+"Q210722",
+false
+],
+"Pan de Azúcar": [
+"Pan de Azúcar",
+null,
+null,
+"Q413948",
+false
+],
+"Stac Lee": [
+"Stac Lee",
+57.8659,
+-8.5097,
+"Q738530",
+false
+],
+"Zhongnan Mountains": [
+"Zhongnan Mountains",
+33.933,
+108.999,
+"Q197873",
+false
+]
+}

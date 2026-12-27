@@ -1,0 +1,5202 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-26T22:33:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2591434810,
+  "lat": 52.7932234,
+  "lon": 17.2324213,
+  "tags": {
+    "access": "yes",
+    "description": "Grobowiec Franciszka Łakińskiego",
+    "historic": "tomb",
+    "name": "Piramida Łakińskiego",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "website": "https://regionwielkopolska.pl/katalog-obiektow/piramida-lakinskiego-w-wagrowcu/#:~:text=Tu%C5%BC%20przy%20drodze%20z%20W%C4%85growca%20do%20Gniezna%20przed,otrzyma%C5%82%20order%20Virtuti%20Militari%20i%20francusk%C4%85%20Legi%C4%99%20Honorow%C4%85."
+  }
+},
+{
+  "type": "node",
+  "id": 2744311837,
+  "lat": 49.5985013,
+  "lon": 22.1934800,
+  "tags": {
+    "historic": "tomb",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Pyramidal_tomb_of_Kulczycki_family_in_Mi%C4%99dzybrodzie_south-east.jpg",
+    "name": "Grobowiec rodu Kulczyckich i Dobrzańskich herbu Sas w kształcie piramidy",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 3201737402,
+  "lat": 20.5021424,
+  "lon": -86.8516786,
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Ka'na Nah",
+    "name:en": "Tall House",
+    "name:es": "Ka'na Nah",
+    "ruins": "building"
+  }
+},
+{
+  "type": "node",
+  "id": 3274319330,
+  "lat": 47.2373110,
+  "lon": 18.2880223,
+  "tags": {
+    "alt_name": "Piramita-hegyi kőpiramis",
+    "artist_name": "gróf Pappenheim Szigfrid",
+    "historic": "tomb",
+    "material": "stone",
+    "name": "Piramis",
+    "source": "https://csodalatosmagyarorszag.hu/hirek/itthon/10-felejthetetlen-es-kihagyhatatlan-latnivalo-a-bakonyban/",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 3335170889,
+  "lat": 17.6817561,
+  "lon": -89.8351525,
+  "tags": {
+    "historic": "tomb",
+    "historic:civilization": "mayan",
+    "name": "Temple 1",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 3340705475,
+  "lat": 17.6831659,
+  "lon": -89.8332984,
+  "tags": {
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 4883956801,
+  "lat": 29.8930600,
+  "lon": 31.2030600,
+  "tags": {
+    "alt_name:en": "Lepsius XXV",
+    "alt_name:ru": "Пирамида Лепсиуса XXV",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Double Pyramid",
+    "name:it": "Doppia piramide",
+    "name:ru": "Двойная пирамида",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "wikidata": "Q1377626",
+    "wikimedia_commons": "Category:Lepsius XXV Pyramid",
+    "wikipedia": "en:Double Pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 4883959140,
+  "lat": 29.8935280,
+  "lon": 31.2028610,
+  "tags": {
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Lepsius XXIV",
+    "name:ru": "Пирамида Лепсиуса XXIV",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "wikidata": "Q1820141",
+    "wikimedia_commons": "Category:Lepsius XXIV Pyramid",
+    "wikipedia": "en:Lepsius XXIV"
+  }
+},
+{
+  "type": "node",
+  "id": 4883959264,
+  "lat": 29.8941390,
+  "lon": 31.2025000,
+  "tags": {
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Khentkaus II",
+    "name:it": "Piramide di Khentkaus II",
+    "name:ru": "Пирамида Хенткауса II",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "wikidata": "Q1070133",
+    "wikimedia_commons": "Category:Pyramid of Khentkaus II",
+    "wikipedia": "en:Pyramid of Khentkaus II"
+  }
+},
+{
+  "type": "node",
+  "id": 5845822757,
+  "lat": 50.1639358,
+  "lon": 19.7549235,
+  "tags": {
+    "access": "yes",
+    "inscription": "Hiacent Janota-Bzowski 1750-1808, Kazimierz Janota-Bzowski 1792-1862, Założyciele Będkowic",
+    "name": "Kopiec Bzowskich",
+    "name:en": "Mound of Bzowski Family",
+    "name:pl": "Kopiec Bzowskich",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q16567807",
+    "wikipedia": "pl:Kopiec Bzowskich"
+  }
+},
+{
+  "type": "node",
+  "id": 6777176718,
+  "lat": 37.5025081,
+  "lon": 127.1022972,
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제2호분",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 8229157637,
+  "lat": 53.2607586,
+  "lon": 19.3922659,
+  "tags": {
+    "access": "yes",
+    "historic": "tomb",
+    "name": "Grób Leopolda Fryderyka Dittmera",
+    "name:en": "Pyramid tomb of Leopold Friedrich Dittmer",
+    "start_date": "1831",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 10538964846,
+  "lat": 38.5539459,
+  "lon": -8.0612829,
+  "tags": {
+    "description": "quite steep pyramid showing a cross, a double M and MCMXXVI",
+    "man_made": "pyramid",
+    "name": "Pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 11288638409,
+  "lat": 37.5030003,
+  "lon": 127.1021253,
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제4호분",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 11288638410,
+  "lat": 37.5037042,
+  "lon": 127.1021777,
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제3호분",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 13143947724,
+  "lat": 48.2582407,
+  "lon": 26.4551750,
+  "tags": {
+    "historic": "tomb",
+    "name": "Мовіла Туркулуй",
+    "name:ro": "Mojila Turcului",
+    "name:uk": "Скифський курган \"Турецька могила\"",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "node",
+  "id": 13483655447,
+  "lat": 49.9565609,
+  "lon": 9.5078240,
+  "tags": {
+    "man_made": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 4420396,
+  "bounds": {
+    "minlat": 29.9750386,
+    "minlon": 31.1296453,
+    "maxlat": 29.9769405,
+    "maxlon": 31.1318278
+  },
+  "geometry": [
+    { "lat": 29.9769333, "lon": 31.1296453 },
+    { "lat": 29.9769373, "lon": 31.1308637 },
+    { "lat": 29.9769405, "lon": 31.1318195 },
+    { "lat": 29.9750458, "lon": 31.1318278 },
+    { "lat": 29.9750386, "lon": 31.1296536 },
+    { "lat": 29.9750805, "lon": 31.1296534 },
+    { "lat": 29.9750979, "lon": 31.1296534 },
+    { "lat": 29.9768722, "lon": 31.1296456 },
+    { "lat": 29.9769333, "lon": 31.1296453 }
+  ],
+  "tags": {
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "building": "yes",
+    "charge": "1.1$",
+    "fee": "yes",
+    "height": "136",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "image": "https://photos.app.goo.gl/TrzoLH4G6qyi7Gq1A",
+    "int_name": "Pyramid of Khafre",
+    "landmark": "2",
+    "mapillary": "381050649968350",
+    "material": "stone",
+    "name": "هرم خفرع",
+    "name:ar": "هرم خفرع",
+    "name:cs": "Rachefova pyramida",
+    "name:de": "Chephren-Pyramide",
+    "name:el": "Πυραμίδα του Χεφρήνου",
+    "name:en": "Pyramid of Khafre",
+    "name:eo": "piramido de Ĥafra",
+    "name:es": "Pirámide de Kefrén",
+    "name:fa": "هرم خفرع",
+    "name:fr": "Pyramide de Khéphren",
+    "name:hi": "खाफ्रे का पिरामिड",
+    "name:hu": "Kefrén piramis, Hafré piramis",
+    "name:it": "Piramide di Chefren",
+    "name:ja": "カフラー王のピラミッド",
+    "name:ko": "카프레의 피라미드",
+    "name:ml": "ഖഫ്രെ പിരമിഡ്",
+    "name:nl": "Piramide van Chefren",
+    "name:pl": "Piramida Chefrena",
+    "name:pt": "Pirâmide de Quéfren",
+    "name:ru": "пирамида Хефрена",
+    "name:sk": "Rachefova pyramída",
+    "name:sv": "Chefrens pyramid",
+    "name:tt": "Хәфрә пирамидасы",
+    "name:uk": "Піраміда Хефрена",
+    "name:zh": "卡夫拉金字塔",
+    "roof:colour": "#F69B3C",
+    "roof:height": "136",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q208358",
+    "wikimedia_commons": "Category:Pyramid of Khafra",
+    "wikipedia": "en:Pyramid of Khafre"
+  }
+},
+{
+  "type": "way",
+  "id": 4420397,
+  "bounds": {
+    "minlat": 29.9781269,
+    "minlon": 31.1330464,
+    "maxlat": 29.9802131,
+    "maxlon": 31.1353780
+  },
+  "geometry": [
+    { "lat": 29.9801933, "lon": 31.1353780 },
+    { "lat": 29.9781419, "lon": 31.1353755 },
+    { "lat": 29.9781269, "lon": 31.1330532 },
+    { "lat": 29.9801874, "lon": 31.1330464 },
+    { "lat": 29.9802131, "lon": 31.1342464 },
+    { "lat": 29.9801933, "lon": 31.1353780 }
+  ],
+  "tags": {
+    "3dmr": "107",
+    "access": "permissive",
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "alt_name": "الهرم الأكبر",
+    "alt_name:cs": "Velká pyramida",
+    "alt_name:de": "Große Pyramide",
+    "alt_name:en": "Pyramid of Cheops",
+    "alt_name:eo": "granda piramido de Gizo",
+    "alt_name:es": "Gran Pirámide de Guiza",
+    "alt_name:ja": "ギザの大ピラミッド",
+    "alt_name:pl": "Wielka Piramida w Gizie",
+    "alt_name:tt": "Хеопс пирамидасы",
+    "alt_name:zh": "大金字塔",
+    "building": "yes",
+    "building:architecture": "Ancient Egyptian",
+    "building:levels": "40",
+    "charge": "Foreigner 1500 EGP and students 750 EGP, nationals 150 EGP and students 70 EGP",
+    "fee": "yes",
+    "height": "138.8",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "image": "https://photos.app.goo.gl/QsB8gaiFxXEsKHU4A",
+    "int_name": "Pyramid of Khufu",
+    "landmark": "2",
+    "mapillary": "479377339829019",
+    "material": "limestone;tora-limestone;granite",
+    "name": "هرم خوفو",
+    "name:ar": "هرم خوفو",
+    "name:cs": "Chufuova pyramida",
+    "name:da": "Den store pyramide i Giza",
+    "name:de": "Cheops-Pyramide",
+    "name:el": "Πυραμίδα του Χέοπα",
+    "name:en": "Great Pyramid of Giza",
+    "name:eo": "piramido de Keopso",
+    "name:es": "Pirámide de Keops",
+    "name:et": "Cheopsi püramiid",
+    "name:fa": "هرم بزرگ جیزه",
+    "name:fi": "Kheopsin pyramidi",
+    "name:fr": "Pyramide de Khéops",
+    "name:he": "הפירמידה הגדולה של גיזה",
+    "name:hi": "गीज़ा के महान पिरामिड",
+    "name:hu": "Gízai Nagy Piramis, Khufu - Keops piramis",
+    "name:it": "Piramide di Cheope",
+    "name:ja": "クフ王のピラミッド",
+    "name:ko": "기자의 대피라미드",
+    "name:ku": "Pîramîda Keops",
+    "name:ml": "ഗിസയിലെ ബൃഹത് പിരമിഡ്",
+    "name:nl": "Pyramide van Cheops",
+    "name:pl": "Piramida Cheopsa",
+    "name:pt": "Pirâmide de Quéops",
+    "name:ro": "Piramida lui Keops",
+    "name:ru": "Пирамида Хеопса",
+    "name:sk": "Chufuova pyramída",
+    "name:sv": "Cheopspyramiden",
+    "name:th": "พีระมิดคูฟู",
+    "name:tt": "Гизаның Бөек пирамидасы",
+    "name:uk": "піраміда Хеопса",
+    "name:vi": "Kim tự tháp Kheops",
+    "name:yue": "胡夫金字塔",
+    "name:zh": "胡夫金字塔",
+    "old_name": "Pyramid of Cheops",
+    "old_name:cs": "Cheopsova pyramida",
+    "old_name:de": "Horizont des Cheops",
+    "old_name:egy": "3ḫt ḫwfw",
+    "operator:website": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid",
+    "roof:colour": "#F69B3C",
+    "roof:height": "138",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q37200",
+    "wikimedia_commons": "Category:Great Pyramid of Giza",
+    "wikipedia": "en:Great Pyramid of Giza",
+    "wikipedia:de": "Cheops-Pyramide",
+    "wikipedia:en": "Great Pyramid of Giza"
+  }
+},
+{
+  "type": "way",
+  "id": 4420398,
+  "bounds": {
+    "minlat": 29.9720624,
+    "minlon": 31.1277662,
+    "maxlat": 29.9729567,
+    "maxlon": 31.1287557
+  },
+  "geometry": [
+    { "lat": 29.9729530, "lon": 31.1287557 },
+    { "lat": 29.9726608, "lon": 31.1287542 },
+    { "lat": 29.9724517, "lon": 31.1287532 },
+    { "lat": 29.9720624, "lon": 31.1287512 },
+    { "lat": 29.9720661, "lon": 31.1277662 },
+    { "lat": 29.9729567, "lon": 31.1277706 },
+    { "lat": 29.9729549, "lon": 31.1282538 },
+    { "lat": 29.9729530, "lon": 31.1287557 }
+  ],
+  "tags": {
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "building": "yes",
+    "height": "66",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "image": "https://photos.app.goo.gl/Di3WrTWcYykQpUKHA",
+    "int_name": "Pyramid of Menkaure",
+    "mapillary": "161964609138810",
+    "material": "stone",
+    "name": "هرم منقرع",
+    "name:ar": "هرم منقرع",
+    "name:cs": "Menkaureova pyramida",
+    "name:de": "Mykerinos-Pyramide",
+    "name:el": "Πυραμίδα του Μυκερίνου",
+    "name:en": "Pyramid of Menkaure",
+    "name:eo": "piramido de Menkaure",
+    "name:es": "Pirámide de Micerinos",
+    "name:fa": "هرم منکورع",
+    "name:fr": "Pyramide de Mykérinos",
+    "name:hi": "मेंकौरे का पिरामिड",
+    "name:hu": "Menkauré-piramis",
+    "name:it": "Piramide di Micerino",
+    "name:ko": "멘카우레의 피라미드",
+    "name:ml": "മെൻങ്കൗരെ പിരമിഡ്",
+    "name:pl": "Piramida Mykerinosa",
+    "name:pt": "Pirâmide de Miquerinos",
+    "name:ru": "пирамида Микерина",
+    "name:sk": "Menkaureova pyramída",
+    "name:sv": "Menkauras pyramid",
+    "name:tt": "Менкаур пирамидасы",
+    "name:uk": "піраміда Мікерина",
+    "name:zh-Hans": "孟卡拉金字塔",
+    "name:zh-Hant": "門卡拉金字塔",
+    "roof:colour": "#F69B3C",
+    "roof:height": "66",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q238623",
+    "wikimedia_commons": "Category:Pyramid of Menkaure",
+    "wikipedia": "en:Giza East Field"
+  }
+},
+{
+  "type": "way",
+  "id": 25416060,
+  "bounds": {
+    "minlat": 29.9714643,
+    "minlon": 31.1281233,
+    "maxlat": 29.9717803,
+    "maxlon": 31.1284820
+  },
+  "geometry": [
+    { "lat": 29.9717794, "lon": 31.1281233 },
+    { "lat": 29.9717803, "lon": 31.1284810 },
+    { "lat": 29.9714652, "lon": 31.1284820 },
+    { "lat": 29.9714643, "lon": 31.1281243 },
+    { "lat": 29.9717794, "lon": 31.1281233 }
+  ],
+  "tags": {
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "building": "yes",
+    "height": "21.2",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name": "هرم الملكة",
+    "name:ar": "هرم الملكة",
+    "name:en": "Queen's Pyramid, G III-A",
+    "name:es": "Pirámide de la Reina",
+    "name:fr": "Pyramides des reines",
+    "name:hu": "Királynők piramisai",
+    "name:it": "Piramide della regina, G III-A",
+    "name:ko": "여왕의 피라미드 (G III-A)",
+    "name:ru": "пирамида царицы",
+    "ref": "G3-a",
+    "roof:colour": "#F69B3C",
+    "roof:height": "21.2",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "wikidata": "Q25389687",
+    "wikimedia_commons": "Category:Pyramid G IIIa",
+    "wikipedia": "en:Pyramid G3-a"
+  }
+},
+{
+  "type": "way",
+  "id": 25416067,
+  "bounds": {
+    "minlat": 29.9714902,
+    "minlon": 31.1276453,
+    "maxlat": 29.9717709,
+    "maxlon": 31.1279731
+  },
+  "geometry": [
+    { "lat": 29.9714920, "lon": 31.1276453 },
+    { "lat": 29.9717709, "lon": 31.1276474 },
+    { "lat": 29.9717691, "lon": 31.1279731 },
+    { "lat": 29.9714902, "lon": 31.1279711 },
+    { "lat": 29.9714920, "lon": 31.1276453 }
+  ],
+  "tags": {
+    "building": "yes",
+    "height": "21.2",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name": "هرم الملكة",
+    "name:ar": "هرم الملكة",
+    "name:en": "Queen's Pyramid, G III-B",
+    "name:es": "Pirámide de la Reina",
+    "name:fr": "Pyramides des reines",
+    "name:hu": "Királynők piramisai",
+    "name:it": "Piramide della regina, G III-B",
+    "name:ko": "여왕의 피라미드 (G III-B)",
+    "name:ru": "пирамида царицы",
+    "ref": "G3-b",
+    "roof:colour": "#F69B3C",
+    "roof:height": "21.2",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "wikidata": "Q25389690",
+    "wikimedia_commons": "Category:Pyramid G IIIb",
+    "wikipedia": "en:Pyramid G3-b"
+  }
+},
+{
+  "type": "way",
+  "id": 25416093,
+  "bounds": {
+    "minlat": 29.9714902,
+    "minlon": 31.1271851,
+    "maxlat": 29.9717426,
+    "maxlon": 31.1274942
+  },
+  "geometry": [
+    { "lat": 29.9714902, "lon": 31.1271901 },
+    { "lat": 29.9717380, "lon": 31.1271851 },
+    { "lat": 29.9717426, "lon": 31.1274892 },
+    { "lat": 29.9714948, "lon": 31.1274942 },
+    { "lat": 29.9714902, "lon": 31.1271901 }
+  ],
+  "tags": {
+    "addr:city": "Giza",
+    "building": "yes",
+    "height": "21.2",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name": "هرم الملكة",
+    "name:ar": "هرم الملكة",
+    "name:en": "Queen's Pyramid, G III-C",
+    "name:es": "Pirámide de la Reina",
+    "name:fr": "Pyramides des reines",
+    "name:hu": "Királynők piramisai",
+    "name:it": "Piramide della regina, G III-C",
+    "name:ko": "여왕의 피라미드 (G III-C)",
+    "name:ru": "пирамида царицы",
+    "ref": "G3-c",
+    "roof:colour": "#F69B3C",
+    "roof:height": "21.2",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "wikidata": "Q25389709",
+    "wikimedia_commons": "Category:Pyramid G IIIc",
+    "wikipedia": "en:Pyramid G3-c"
+  }
+},
+{
+  "type": "way",
+  "id": 28275931,
+  "bounds": {
+    "minlat": 52.0901085,
+    "minlon": 5.3422885,
+    "maxlat": 52.0907269,
+    "maxlon": 5.3432896
+  },
+  "geometry": [
+    { "lat": 52.0907269, "lon": 5.3427037 },
+    { "lat": 52.0904792, "lon": 5.3432896 },
+    { "lat": 52.0901085, "lon": 5.3428744 },
+    { "lat": 52.0903562, "lon": 5.3422885 },
+    { "lat": 52.0907269, "lon": 5.3427037 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "height": "17",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "monument",
+    "layer": "1",
+    "name": "Pyramide van Austerlitz",
+    "name:de": "Pyramide von Austerlitz",
+    "name:en": "Pyramid of Austerlitz",
+    "name:fr": "Pyramide d'Austerlitz",
+    "name:nl": "Pyramide van Austerlitz",
+    "old_name": "Mont Marmont",
+    "ref:rce": "39543",
+    "roof:colour": "#567d46",
+    "roof:cover": "grass",
+    "roof:height": "17",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "start_date": "1804",
+    "surface": "grass",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q1277901",
+    "wikipedia": "nl:Pyramide van Austerlitz"
+  }
+},
+{
+  "type": "way",
+  "id": 33909574,
+  "bounds": {
+    "minlat": 29.8707092,
+    "minlon": 31.2159290,
+    "maxlat": 29.8717300,
+    "maxlon": 31.2172019
+  },
+  "geometry": [
+    { "lat": 29.8717300, "lon": 31.2160032 },
+    { "lat": 29.8707798, "lon": 31.2159290 },
+    { "lat": 29.8707438, "lon": 31.2165428 },
+    { "lat": 29.8707092, "lon": 31.2171315 },
+    { "lat": 29.8711162, "lon": 31.2171632 },
+    { "lat": 29.8712862, "lon": 31.2171765 },
+    { "lat": 29.8716115, "lon": 31.2172019 },
+    { "lat": 29.8716328, "lon": 31.2168380 },
+    { "lat": 29.8716808, "lon": 31.2168418 },
+    { "lat": 29.8716964, "lon": 31.2168430 },
+    { "lat": 29.8717042, "lon": 31.2167102 },
+    { "lat": 29.8716886, "lon": 31.2167090 },
+    { "lat": 29.8717073, "lon": 31.2163904 },
+    { "lat": 29.8717300, "lon": 31.2160032 }
+  ],
+  "tags": {
+    "alt_name": "هرم سقارة",
+    "alt_name:en": "Saqqara Pyramid",
+    "alt_name:hu": "Szakkarai lépcsős piramis;Dzsószer fáraó piramisa",
+    "building": "yes",
+    "building:colour": "#ffe385",
+    "building:material": "limestone",
+    "height": "0.1",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "level": "0",
+    "material": "stone",
+    "name": "هرم زوسر المدرج",
+    "name:ar": "هرم زوسر المدرج",
+    "name:cs": "Džoserova pyramida",
+    "name:de": "Djoser-Pyramide",
+    "name:en": "Pyramid of Djoser",
+    "name:es": "Pirámide escalonada de Zoser",
+    "name:fr": "Pyramide à degrés de Djéser",
+    "name:hu": "Dzsószer piramis",
+    "name:it": "Piramide di Djoser",
+    "name:pl": "Piramida Dżesera (schodkowa)",
+    "name:pt": "Pirâmide de Djoser",
+    "name:ru": "пирамида Джосера",
+    "name:zh": "阶梯金字塔 Djoser Pyramid",
+    "note": "height 62.5 m. Wide building:part in 3 D",
+    "roof:colour": "#ffe385",
+    "roof:material": "limestone",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q192418",
+    "wikimedia_commons": "Category:Pyramid of Djoser",
+    "wikipedia": "en:Pyramid of Djoser"
+  }
+},
+{
+  "type": "way",
+  "id": 39918834,
+  "bounds": {
+    "minlat": 29.7894262,
+    "minlon": 31.2085466,
+    "maxlat": 29.7910452,
+    "maxlon": 31.2103897
+  },
+  "geometry": [
+    { "lat": 29.7910452, "lon": 31.2085466 },
+    { "lat": 29.7894262, "lon": 31.2085466 },
+    { "lat": 29.7894262, "lon": 31.2103897 },
+    { "lat": 29.7910452, "lon": 31.2103897 },
+    { "lat": 29.7910452, "lon": 31.2085466 }
+  ],
+  "tags": {
+    "alt_name:pl": "Piramida Łamana w Dahszur",
+    "building": "yes",
+    "height": "101.1",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم سنفرو",
+    "name:ar": "هرم سنفرو",
+    "name:be": "Ламаная піраміда",
+    "name:bg": "Преходна пирамида",
+    "name:ca": "Piràmide encorbada",
+    "name:de": "Knickpyramide",
+    "name:el": "Ρομβοειδής Πυραμίδα",
+    "name:en": "Bent Pyramid",
+    "name:es": "Pirámide Acodada",
+    "name:eu": "Piramide Makurra",
+    "name:fa": "هرم خمیده",
+    "name:fi": "Taitettu pyramidi",
+    "name:fr": "Pyramide rhomboïdale",
+    "name:ga": "Pirimid lúbtha",
+    "name:gl": "Pirámide curvada",
+    "name:hr": "Savijena piramida",
+    "name:hu": "Tört falú piramis",
+    "name:it": "Piramide Romboidale",
+    "name:ja": "屈折ピラミッド",
+    "name:nl": "Knikpiramide van Snofroe",
+    "name:no": "Den bøyde pyramide",
+    "name:oc": "Piramida romboïdala",
+    "name:pl": "Piramida Łamana",
+    "name:pt": "Pirâmide Curvada",
+    "name:ru": "Ломаная пирамида",
+    "name:sk": "Lomená pyramída",
+    "name:sv": "Den böjda pyramiden",
+    "name:ur": "ہرم سنفرو",
+    "name:zh": "彎曲金字塔",
+    "roof:height": "101.1",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q459608",
+    "wikimedia_commons": "Category:Bent Pyramid",
+    "wikipedia": "en:Bent Pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 39918835,
+  "bounds": {
+    "minlat": 29.8076180,
+    "minlon": 31.2051372,
+    "maxlat": 29.8094846,
+    "maxlon": 31.2073517
+  },
+  "geometry": [
+    { "lat": 29.8094846, "lon": 31.2051430 },
+    { "lat": 29.8076232, "lon": 31.2051372 },
+    { "lat": 29.8076180, "lon": 31.2073459 },
+    { "lat": 29.8094794, "lon": 31.2073517 },
+    { "lat": 29.8094846, "lon": 31.2051430 }
+  ],
+  "tags": {
+    "alt_name:pl": "Czerwona Piramida w Dahszur;Północna Piramida w Dahszur",
+    "alt_name:ru": "Северная пирамида;Красная пирамида",
+    "building": "yes",
+    "height": "104",
+    "heritage": "1",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "الهرم الأحمر",
+    "name:ar": "الهرم الأحمر",
+    "name:de": "Rote Pyramide",
+    "name:en": "Red Pyramid",
+    "name:es": "Pirámide Roja",
+    "name:fr": "Pyramide rouge",
+    "name:hu": "Vörös Piramis",
+    "name:it": "Piramide rossa",
+    "name:pl": "Czerwona Piramida",
+    "name:pt": "Pirâmide Vermelha",
+    "name:ru": "Розовая пирамида",
+    "name:zh": "紅色金字塔 for Sneferu",
+    "roof:colour": "#ffe385",
+    "roof:height": "104",
+    "roof:material": "limestone",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q135332",
+    "wikimedia_commons": "Category:Red Pyramid",
+    "wikipedia": "en:Red Pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 39918837,
+  "bounds": {
+    "minlat": 29.7909281,
+    "minlon": 31.2229762,
+    "maxlat": 29.7925420,
+    "maxlon": 31.2248359
+  },
+  "geometry": [
+    { "lat": 29.7917428, "lon": 31.2248359 },
+    { "lat": 29.7915848, "lon": 31.2248197 },
+    { "lat": 29.7914326, "lon": 31.2247682 },
+    { "lat": 29.7912921, "lon": 31.2246834 },
+    { "lat": 29.7911687, "lon": 31.2245685 },
+    { "lat": 29.7910672, "lon": 31.2244281 },
+    { "lat": 29.7909915, "lon": 31.2242674 },
+    { "lat": 29.7909445, "lon": 31.2240928 },
+    { "lat": 29.7909281, "lon": 31.2239111 },
+    { "lat": 29.7909428, "lon": 31.2237291 },
+    { "lat": 29.7909882, "lon": 31.2235539 },
+    { "lat": 29.7910624, "lon": 31.2233924 },
+    { "lat": 29.7911626, "lon": 31.2232507 },
+    { "lat": 29.7912842, "lon": 31.2231348 },
+    { "lat": 29.7914230, "lon": 31.2230485 },
+    { "lat": 29.7915738, "lon": 31.2229949 },
+    { "lat": 29.7917307, "lon": 31.2229762 },
+    { "lat": 29.7918878, "lon": 31.2229930 },
+    { "lat": 29.7920391, "lon": 31.2230447 },
+    { "lat": 29.7921787, "lon": 31.2231293 },
+    { "lat": 29.7923014, "lon": 31.2232436 },
+    { "lat": 29.7924024, "lon": 31.2233833 },
+    { "lat": 29.7924779, "lon": 31.2235429 },
+    { "lat": 29.7925250, "lon": 31.2237164 },
+    { "lat": 29.7925420, "lon": 31.2238971 },
+    { "lat": 29.7925281, "lon": 31.2240782 },
+    { "lat": 29.7924839, "lon": 31.2242527 },
+    { "lat": 29.7924110, "lon": 31.2244140 },
+    { "lat": 29.7923123, "lon": 31.2245558 },
+    { "lat": 29.7921909, "lon": 31.2246734 },
+    { "lat": 29.7920518, "lon": 31.2247613 },
+    { "lat": 29.7919005, "lon": 31.2248162 },
+    { "lat": 29.7917428, "lon": 31.2248359 }
+  ],
+  "tags": {
+    "alt_name:ru": "пирамида Аменемхета III",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "الهرم الأسود",
+    "name:ar": "الهرم الأسود",
+    "name:de": "Amenemhet-III.-Pyramide",
+    "name:en": "Black Pyramid",
+    "name:fr": "Pyramide d'Amenemhat III",
+    "name:it": "Piramide di Amenemhat III",
+    "name:ru": "Чёрная пирамида",
+    "tomb": "pyramid",
+    "wikidata": "Q284794",
+    "wikimedia_commons": "Category:Black Pyramid of Amenemhat III",
+    "wikipedia": "en:Pyramid of Amenemhat III (Dahshur)"
+  }
+},
+{
+  "type": "way",
+  "id": 39918838,
+  "bounds": {
+    "minlat": 29.7884231,
+    "minlon": 31.2091945,
+    "maxlat": 29.7888939,
+    "maxlon": 31.2097377
+  },
+  "geometry": [
+    { "lat": 29.7888939, "lon": 31.2091945 },
+    { "lat": 29.7884231, "lon": 31.2091945 },
+    { "lat": 29.7884231, "lon": 31.2097377 },
+    { "lat": 29.7888939, "lon": 31.2097377 },
+    { "lat": 29.7888939, "lon": 31.2091945 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:material": "limestone",
+    "height": "26",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name:de": "Nebenpyramide",
+    "roof:colour": "#ffe385",
+    "roof:height": "26",
+    "roof:material": "limestone",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 41765792,
+  "bounds": {
+    "minlat": 29.8748913,
+    "minlon": 31.2214033,
+    "maxlat": 29.8755044,
+    "maxlon": 31.2221010
+  },
+  "geometry": [
+    { "lat": 29.8755044, "lon": 31.2219944 },
+    { "lat": 29.8754137, "lon": 31.2214033 },
+    { "lat": 29.8748913, "lon": 31.2215098 },
+    { "lat": 29.8749819, "lon": 31.2221010 },
+    { "lat": 29.8755044, "lon": 31.2219944 }
+  ],
+  "tags": {
+    "building": "yes",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم تتى",
+    "name:ar": "هرم تتى",
+    "name:de": "Titi Pyramide",
+    "name:en": "Pyramid of Teti",
+    "name:ru": "пирамида Тети",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1278166",
+    "wikimedia_commons": "Category:Pyramid of Teti",
+    "wikipedia": "en:Pyramid of Teti"
+  }
+},
+{
+  "type": "way",
+  "id": 45374845,
+  "bounds": {
+    "minlat": 52.0412100,
+    "minlon": -0.7560889,
+    "maxlat": 52.0418589,
+    "maxlon": -0.7550221
+  },
+  "geometry": [
+    { "lat": 52.0418589, "lon": -0.7554747 },
+    { "lat": 52.0415850, "lon": -0.7551690 },
+    { "lat": 52.0416241, "lon": -0.7550783 },
+    { "lat": 52.0415658, "lon": -0.7550221 },
+    { "lat": 52.0414775, "lon": -0.7550490 },
+    { "lat": 52.0413674, "lon": -0.7552955 },
+    { "lat": 52.0413388, "lon": -0.7553594 },
+    { "lat": 52.0412100, "lon": -0.7556477 },
+    { "lat": 52.0412243, "lon": -0.7557952 },
+    { "lat": 52.0412802, "lon": -0.7558690 },
+    { "lat": 52.0413211, "lon": -0.7557783 },
+    { "lat": 52.0415853, "lon": -0.7560889 },
+    { "lat": 52.0418589, "lon": -0.7554747 }
+  ],
+  "tags": {
+    "HE_ref": "1495772",
+    "addr:city": "Milton Keynes",
+    "addr:country": "GB",
+    "addr:housename": "The Point",
+    "addr:housenumber": "602",
+    "addr:postcode": "MK9 3NB",
+    "addr:street": "Midsummer Boulevard",
+    "addr:suburb": "Central Milton Keynes",
+    "amenity": "casino",
+    "building": "pyramid",
+    "fhrs:authority": "Milton Keynes",
+    "fhrs:id": "101401",
+    "fhrs:local_authority_id": "33137",
+    "heritage": "2",
+    "heritage:operator": "he",
+    "name": "Gala Club",
+    "smoking": "outside",
+    "wikidata": "Q7757591"
+  }
+},
+{
+  "type": "way",
+  "id": 48808492,
+  "bounds": {
+    "minlat": 29.8945183,
+    "minlon": 31.2018940,
+    "maxlat": 29.8954230,
+    "maxlon": 31.2029636
+  },
+  "geometry": [
+    { "lat": 29.8954210, "lon": 31.2018940 },
+    { "lat": 29.8954230, "lon": 31.2029613 },
+    { "lat": 29.8945203, "lon": 31.2029636 },
+    { "lat": 29.8945183, "lon": 31.2018963 },
+    { "lat": 29.8954210, "lon": 31.2018940 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Neferirkare",
+    "name:it": "Piramide di Neferirkare",
+    "name:ru": "пирамида Нефериркара",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1609149",
+    "wikimedia_commons": "Category:Pyramid of Neferirkare",
+    "wikipedia": "en:Pyramid of Neferirkare"
+  }
+},
+{
+  "type": "way",
+  "id": 48808533,
+  "bounds": {
+    "minlat": 29.8952317,
+    "minlon": 31.2032583,
+    "maxlat": 29.8958549,
+    "maxlon": 31.2040041
+  },
+  "geometry": [
+    { "lat": 29.8958549, "lon": 31.2032609 },
+    { "lat": 29.8958525, "lon": 31.2040041 },
+    { "lat": 29.8952317, "lon": 31.2040014 },
+    { "lat": 29.8952340, "lon": 31.2032583 },
+    { "lat": 29.8958549, "lon": 31.2032609 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Nyuserre",
+    "name:it": "Piramide di Nyuserre",
+    "name:ru": "пирамида Ниусерра Ини",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1751693",
+    "wikimedia_commons": "Category:Pyramid of Nyuserre Ini",
+    "wikipedia": "en:Pyramid of Nyuserre"
+  }
+},
+{
+  "type": "way",
+  "id": 48808535,
+  "bounds": {
+    "minlat": 29.8971638,
+    "minlon": 31.2029635,
+    "maxlat": 29.8979078,
+    "maxlon": 31.2038218
+  },
+  "geometry": [
+    { "lat": 29.8979078, "lon": 31.2029850 },
+    { "lat": 29.8978892, "lon": 31.2038218 },
+    { "lat": 29.8971638, "lon": 31.2038003 },
+    { "lat": 29.8971824, "lon": 31.2029635 },
+    { "lat": 29.8979078, "lon": 31.2029850 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم سهورة",
+    "name:ar": "هرم سهورة",
+    "name:en": "Pyramid of Sahure",
+    "name:it": "Piramide di Sahura",
+    "name:ru": "пирамида Сахура",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q131820",
+    "wikimedia_commons": "Category:Pyramid of Sahure",
+    "wikipedia": "en:Pyramid of Sahure"
+  }
+},
+{
+  "type": "way",
+  "id": 55106934,
+  "bounds": {
+    "minlat": 19.6983913,
+    "minlon": -98.8452361,
+    "maxlat": 19.6987360,
+    "maxlon": -98.8448700
+  },
+  "geometry": [
+    { "lat": 19.6987360, "lon": -98.8451542 },
+    { "lat": 19.6984669, "lon": -98.8452361 },
+    { "lat": 19.6983994, "lon": -98.8449858 },
+    { "lat": 19.6983913, "lon": -98.8449559 },
+    { "lat": 19.6984808, "lon": -98.8449286 },
+    { "lat": 19.6984715, "lon": -98.8448940 },
+    { "lat": 19.6985504, "lon": -98.8448700 },
+    { "lat": 19.6985597, "lon": -98.8449046 },
+    { "lat": 19.6986604, "lon": -98.8448740 },
+    { "lat": 19.6987360, "lon": -98.8451542 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 55120616,
+  "bounds": {
+    "minlat": 19.6976103,
+    "minlon": -98.8437890,
+    "maxlat": 19.6980108,
+    "maxlon": -98.8434184
+  },
+  "geometry": [
+    { "lat": 19.6980108, "lon": -98.8436820 },
+    { "lat": 19.6978956, "lon": -98.8437170 },
+    { "lat": 19.6979076, "lon": -98.8437615 },
+    { "lat": 19.6978170, "lon": -98.8437890 },
+    { "lat": 19.6978051, "lon": -98.8437446 },
+    { "lat": 19.6976814, "lon": -98.8437822 },
+    { "lat": 19.6976501, "lon": -98.8436661 },
+    { "lat": 19.6976103, "lon": -98.8435186 },
+    { "lat": 19.6979398, "lon": -98.8434184 },
+    { "lat": 19.6980108, "lon": -98.8436820 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 55120618,
+  "bounds": {
+    "minlat": 19.6968912,
+    "minlon": -98.8441335,
+    "maxlat": 19.6972259,
+    "maxlon": -98.8437771
+  },
+  "geometry": [
+    { "lat": 19.6972226, "lon": -98.8440555 },
+    { "lat": 19.6969663, "lon": -98.8441335 },
+    { "lat": 19.6968912, "lon": -98.8438550 },
+    { "lat": 19.6971475, "lon": -98.8437771 },
+    { "lat": 19.6971782, "lon": -98.8438907 },
+    { "lat": 19.6972065, "lon": -98.8438821 },
+    { "lat": 19.6972259, "lon": -98.8439538 },
+    { "lat": 19.6971975, "lon": -98.8439624 },
+    { "lat": 19.6972226, "lon": -98.8440555 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 55120619,
+  "bounds": {
+    "minlat": 19.6970153,
+    "minlon": -98.8444175,
+    "maxlat": 19.6973033,
+    "maxlon": -98.8440871
+  },
+  "geometry": [
+    { "lat": 19.6973033, "lon": -98.8443523 },
+    { "lat": 19.6970868, "lon": -98.8444175 },
+    { "lat": 19.6970292, "lon": -98.8442041 },
+    { "lat": 19.6970153, "lon": -98.8441527 },
+    { "lat": 19.6972311, "lon": -98.8440871 },
+    { "lat": 19.6972562, "lon": -98.8441801 },
+    { "lat": 19.6972780, "lon": -98.8441734 },
+    { "lat": 19.6972971, "lon": -98.8442442 },
+    { "lat": 19.6972753, "lon": -98.8442508 },
+    { "lat": 19.6973033, "lon": -98.8443523 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 55120622,
+  "bounds": {
+    "minlat": 19.6985855,
+    "minlon": -98.8448421,
+    "maxlat": 19.6989724,
+    "maxlon": -98.8444182
+  },
+  "geometry": [
+    { "lat": 19.6989724, "lon": -98.8447518 },
+    { "lat": 19.6988824, "lon": -98.8444182 },
+    { "lat": 19.6987688, "lon": -98.8444528 },
+    { "lat": 19.6987600, "lon": -98.8444203 },
+    { "lat": 19.6986847, "lon": -98.8444433 },
+    { "lat": 19.6986934, "lon": -98.8444758 },
+    { "lat": 19.6985855, "lon": -98.8445086 },
+    { "lat": 19.6986028, "lon": -98.8445724 },
+    { "lat": 19.6986577, "lon": -98.8447763 },
+    { "lat": 19.6986755, "lon": -98.8448421 },
+    { "lat": 19.6989724, "lon": -98.8447518 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 55120623,
+  "bounds": {
+    "minlat": 19.6983568,
+    "minlon": -98.8440028,
+    "maxlat": 19.6987460,
+    "maxlon": -98.8435700
+  },
+  "geometry": [
+    { "lat": 19.6984491, "lon": -98.8440028 },
+    { "lat": 19.6985570, "lon": -98.8439700 },
+    { "lat": 19.6985643, "lon": -98.8439971 },
+    { "lat": 19.6986397, "lon": -98.8439741 },
+    { "lat": 19.6986324, "lon": -98.8439470 },
+    { "lat": 19.6987460, "lon": -98.8439125 },
+    { "lat": 19.6986537, "lon": -98.8435700 },
+    { "lat": 19.6983568, "lon": -98.8436604 },
+    { "lat": 19.6984491, "lon": -98.8440028 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 58169337,
+  "bounds": {
+    "minlat": 29.8505940,
+    "minlon": 31.2205117,
+    "maxlat": 29.8513340,
+    "maxlon": 31.2213822
+  },
+  "geometry": [
+    { "lat": 29.8512971, "lon": 31.2205117 },
+    { "lat": 29.8513340, "lon": 31.2213406 },
+    { "lat": 29.8506309, "lon": 31.2213822 },
+    { "lat": 29.8505940, "lon": 31.2205533 },
+    { "lat": 29.8512971, "lon": 31.2205117 }
+  ],
+  "tags": {
+    "alt_name": "Haram el-Shawaf",
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم الشواف",
+    "name:ar": "هرم الشواف",
+    "name:cs": "Džedkareova pyramida",
+    "name:en": "Pyramid of Djedkare-Isesi",
+    "name:fr": "Pyramide de Djedkarê Isési",
+    "name:it": "Piramide di Djedkare Isesi",
+    "name:ru": "пирамида Джедкара",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1232134",
+    "wikimedia_commons": "Category:Pyramid of Djedkare Isesi",
+    "wikipedia": "en:Pyramid of Djedkare Isesi"
+  }
+},
+{
+  "type": "way",
+  "id": 73174154,
+  "bounds": {
+    "minlat": 29.9731622,
+    "minlon": 31.1352152,
+    "maxlat": 29.9736102,
+    "maxlon": 31.1357173
+  },
+  "geometry": [
+    { "lat": 29.9736102, "lon": 31.1356667 },
+    { "lat": 29.9732044, "lon": 31.1357173 },
+    { "lat": 29.9731622, "lon": 31.1352657 },
+    { "lat": 29.9735679, "lon": 31.1352152 },
+    { "lat": 29.9736102, "lon": 31.1356667 }
+  ],
+  "tags": {
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "alt_name:en": "Tomb of Queen Khentkawes",
+    "building": "yes",
+    "height": "18.5",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name": "هرم خنت كاوس 1",
+    "name:ar": "هرم خنت كاوس 1",
+    "name:de": "Grab der Chentkaus I.",
+    "name:en": "Pyramid of Khentkawes 1",
+    "name:es": "Pirámide de Jentkaus I",
+    "name:hu": "Khentkawes piramis",
+    "name:ko": "켄트카우스 1세의 피라미드",
+    "name:ru": "пирамида царицы Хенткаус I",
+    "roof:colour": "#F69B3C",
+    "roof:height": "18.5",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "wikidata": "Q838479",
+    "wikimedia_commons": "Category:Tomb of Khentkaus I",
+    "wikipedia": "de:Grab der Chentkaus I."
+  }
+},
+{
+  "type": "way",
+  "id": 73176950,
+  "bounds": {
+    "minlat": 29.8054857,
+    "minlon": 31.2229942,
+    "maxlat": 29.8059574,
+    "maxlon": 31.2235589
+  },
+  "geometry": [
+    { "lat": 29.8059237, "lon": 31.2235589 },
+    { "lat": 29.8054857, "lon": 31.2235219 },
+    { "lat": 29.8055194, "lon": 31.2229942 },
+    { "lat": 29.8059574, "lon": 31.2230313 },
+    { "lat": 29.8059237, "lon": 31.2235589 }
+  ],
+  "tags": {
+    "alt_name:ru": "пирамида Аменемхета II",
+    "building": "ruins",
+    "building:colour": "#ffe385",
+    "building:material": "limestone",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "White Pyramid",
+    "name:de": "Amenemhet-II.-Pyramide",
+    "name:en": "White Pyramid",
+    "name:it": "Piramide bianca",
+    "name:ru": "Белая пирамида",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "wikidata": "Q275666",
+    "wikimedia_commons": "Category:White Pyramid of Amenemhat II",
+    "wikipedia": "en:White Pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 73225566,
+  "bounds": {
+    "minlat": 29.7815762,
+    "minlon": 31.2212913,
+    "maxlat": 29.7821263,
+    "maxlon": 31.2219194
+  },
+  "geometry": [
+    { "lat": 29.7821263, "lon": 31.2213162 },
+    { "lat": 29.7821049, "lon": 31.2219194 },
+    { "lat": 29.7815762, "lon": 31.2218945 },
+    { "lat": 29.7815976, "lon": 31.2212913 },
+    { "lat": 29.7821263, "lon": 31.2213162 }
+  ],
+  "tags": {
+    "area": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Ameny Qemau",
+    "name:it": "Piramide di Ameny Qemau",
+    "name:ru": "пирамида Амени Кемау",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "wikidata": "Q462453",
+    "wikimedia_commons": "Category:Pyramid of Ameni Qemau",
+    "wikipedia": "en:Pyramid of Ameny Qemau"
+  }
+},
+{
+  "type": "way",
+  "id": 80373512,
+  "bounds": {
+    "minlat": 46.9431460,
+    "minlon": 4.3138823,
+    "maxlat": 46.9433966,
+    "maxlon": 4.3142491
+  },
+  "geometry": [
+    { "lat": 46.9432859, "lon": 4.3138823 },
+    { "lat": 46.9431460, "lon": 4.3140451 },
+    { "lat": 46.9432116, "lon": 4.3141660 },
+    { "lat": 46.9432567, "lon": 4.3142491 },
+    { "lat": 46.9433966, "lon": 4.3140863 },
+    { "lat": 46.9432859, "lon": 4.3138823 }
+  ],
+  "tags": {
+    "access": "yes",
+    "alt_name": "Pierre de Couhard",
+    "heritage": "2",
+    "heritage:operator": "mhs",
+    "historic": "tomb",
+    "historic:civilization": "ancient_roman",
+    "mhs:inscription_date": "1840",
+    "name": "Pyramide de Couhard",
+    "old_name": "Pierre de Couart",
+    "ref:mhs": "PA00113096",
+    "source:heritage": "data.gouv.fr, Ministère de la Culture - 2016",
+    "start_date": "C2",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q2119690",
+    "wikipedia": "fr:Pyramide de Couhard"
+  }
+},
+{
+  "type": "way",
+  "id": 90034221,
+  "bounds": {
+    "minlat": 49.0092024,
+    "minlon": 8.4038594,
+    "maxlat": 49.0092595,
+    "maxlon": 8.4039516
+  },
+  "geometry": [
+    { "lat": 49.0092559, "lon": 8.4039516 },
+    { "lat": 49.0092024, "lon": 8.4039465 },
+    { "lat": 49.0092060, "lon": 8.4038594 },
+    { "lat": 49.0092595, "lon": 8.4038645 },
+    { "lat": 49.0092559, "lon": 8.4039516 }
+  ],
+  "tags": {
+    "building": "yes",
+    "building:colour": "brown",
+    "building:material": "sandstone",
+    "building:shape": "pyramid",
+    "height": "7",
+    "heritage": "yes",
+    "historic": "tomb",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/d/da/Karlsruher_Pyramide.JPG",
+    "image:inscription": "http://de.wikipedia.org/wiki/Datei:Karlsruher_Pyramide_Tafel.JPG",
+    "inscription": "Markgraf Carl Wilhelm legte den ersten Grundstein zu seinem neuen Wohnsitz und dieser Stadt am 17. Juny 1713",
+    "name": "Pyramide",
+    "name:de": "Pyramide",
+    "name:en": "Pyramid",
+    "name:ru": "Пирамида Карлсруэ",
+    "roof:colour": "brown",
+    "roof:height": "7",
+    "roof:material": "sandstone",
+    "roof:shape": "pyramidal",
+    "start_date": "1825",
+    "tomb": "pyramid",
+    "website": "https://ka.stadtwiki.net/Pyramide",
+    "wikidata": "Q535937",
+    "wikipedia": "de:Karlsruher Pyramide"
+  }
+},
+{
+  "type": "way",
+  "id": 98441708,
+  "bounds": {
+    "minlat": 29.8731663,
+    "minlon": 31.2185903,
+    "maxlat": 29.8736742,
+    "maxlon": 31.2191708
+  },
+  "geometry": [
+    { "lat": 29.8736742, "lon": 31.2186161 },
+    { "lat": 29.8731868, "lon": 31.2185903 },
+    { "lat": 29.8731663, "lon": 31.2191451 },
+    { "lat": 29.8736537, "lon": 31.2191708 },
+    { "lat": 29.8736655, "lon": 31.2188528 },
+    { "lat": 29.8736742, "lon": 31.2186161 }
+  ],
+  "tags": {
+    "building": "yes",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم أوسركاف",
+    "name:ar": "هرم أوسركاف",
+    "name:en": "Pyramid of Userkaf",
+    "name:hu": "Userkaf piramisa",
+    "name:it": "Piramide di Userkaf",
+    "name:pt": "Pirâmide de Userquerés",
+    "name:ru": "пирамида Усеркафа",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1570082",
+    "wikimedia_commons": "Category:Pyramid of Userkaf",
+    "wikipedia": "en:Pyramid of Userkaf"
+  }
+},
+{
+  "type": "way",
+  "id": 98441709,
+  "bounds": {
+    "minlat": 29.8679424,
+    "minlon": 31.2146504,
+    "maxlat": 29.8684335,
+    "maxlon": 31.2152204
+  },
+  "geometry": [
+    { "lat": 29.8684335, "lon": 31.2146530 },
+    { "lat": 29.8679424, "lon": 31.2146504 },
+    { "lat": 29.8679425, "lon": 31.2152177 },
+    { "lat": 29.8684334, "lon": 31.2152204 },
+    { "lat": 29.8684335, "lon": 31.2146530 }
+  ],
+  "tags": {
+    "alt_name:ru": "Пирамида Унаса",
+    "building": "yes",
+    "building:colour": "#ffe385",
+    "building:material": "limestone",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم أوناس",
+    "name:ar": "هرم أوناس",
+    "name:de": "Unas-Pyramide",
+    "name:en": "Pyramid of Unas",
+    "name:fr": "Pyramide d’Ounas",
+    "name:hu": "Unasz piramis",
+    "name:it": "Piramide di Unas",
+    "name:pl": "Piramida Unisa",
+    "name:pt": "Pirâmide de Unas",
+    "name:ru": "Пирамида Униса",
+    "note": "height: original 42 m, currently 20 m",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1478801",
+    "wikimedia_commons": "Category:Pyramid of Unas",
+    "wikipedia": "en:Pyramid of Unas"
+  }
+},
+{
+  "type": "way",
+  "id": 98450488,
+  "bounds": {
+    "minlat": 29.8934167,
+    "minlon": 31.2013848,
+    "maxlat": 29.8940048,
+    "maxlon": 31.2020046
+  },
+  "geometry": [
+    { "lat": 29.8940026, "lon": 31.2013848 },
+    { "lat": 29.8934167, "lon": 31.2013876 },
+    { "lat": 29.8934189, "lon": 31.2020046 },
+    { "lat": 29.8940048, "lon": 31.2020018 },
+    { "lat": 29.8940026, "lon": 31.2013848 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Unfinished Pyramid of Neferefe",
+    "name:it": "Piramide incompiuta di Neferefre",
+    "name:ru": "пирамида Неферефры",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q240579",
+    "wikimedia_commons": "Category:Pyramid of Neferefre",
+    "wikipedia": "en:Pyramid of Neferefre"
+  }
+},
+{
+  "type": "way",
+  "id": 102555364,
+  "bounds": {
+    "minlat": 29.8657659,
+    "minlon": 31.2131538,
+    "maxlat": 29.8665400,
+    "maxlon": 31.2141440
+  },
+  "geometry": [
+    { "lat": 29.8664683, "lon": 31.2131538 },
+    { "lat": 29.8657659, "lon": 31.2132268 },
+    { "lat": 29.8658376, "lon": 31.2141440 },
+    { "lat": 29.8659904, "lon": 31.2141281 },
+    { "lat": 29.8665400, "lon": 31.2140709 },
+    { "lat": 29.8664683, "lon": 31.2131538 }
+  ],
+  "tags": {
+    "alt_name": "هرم سخم خت",
+    "alt_name:en": "Pyramid of Sekhemkhet",
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "الهرم المدفون",
+    "name:ar": "الهرم المدفون",
+    "name:en": "Buried Pyramid",
+    "name:pt": "Pirâmide de Sequenquete",
+    "name:ru": "пирамида Сехемхета",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q135318",
+    "wikimedia_commons": "Category:Pyramid of Sekhemkhet",
+    "wikipedia": "en:Buried Pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 102555366,
+  "bounds": {
+    "minlat": 29.8505616,
+    "minlon": 31.2152384,
+    "maxlat": 29.8507768,
+    "maxlon": 31.2154879
+  },
+  "geometry": [
+    { "lat": 29.8507684, "lon": 31.2152384 },
+    { "lat": 29.8505616, "lon": 31.2152480 },
+    { "lat": 29.8505700, "lon": 31.2154879 },
+    { "lat": 29.8507768, "lon": 31.2154783 },
+    { "lat": 29.8507684, "lon": 31.2152384 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "هرم مرن رع الاول",
+    "name:ar": "هرم مرن رع الاول",
+    "name:en": "Pyramid of Merenre I",
+    "name:ru": "пирамида Меренра",
+    "tomb": "pyramid",
+    "wikidata": "Q629240",
+    "wikimedia_commons": "Category:Pyramid of Merenre Nemtyemsaf I",
+    "wikipedia": "en:Pyramid of Merenre"
+  }
+},
+{
+  "type": "way",
+  "id": 102555367,
+  "bounds": {
+    "minlat": 29.8541034,
+    "minlon": 31.2186043,
+    "maxlat": 29.8547601,
+    "maxlon": 31.2193755
+  },
+  "geometry": [
+    { "lat": 29.8547523, "lon": 31.2186043 },
+    { "lat": 29.8541034, "lon": 31.2186131 },
+    { "lat": 29.8541111, "lon": 31.2193755 },
+    { "lat": 29.8547053, "lon": 31.2193675 },
+    { "lat": 29.8547601, "lon": 31.2193668 },
+    { "lat": 29.8547523, "lon": 31.2186043 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Pepi I",
+    "name:en": "Pyramid of Pepi I",
+    "name:it": "Piramide di Pepi I",
+    "name:ru": "пирамида Пепи I",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1536118",
+    "wikimedia_commons": "Category:Pyramid of Pepi I",
+    "wikipedia": "en:Pyramid of Pepi I"
+  }
+},
+{
+  "type": "way",
+  "id": 148392309,
+  "bounds": {
+    "minlat": 51.7433714,
+    "minlon": 14.3564753,
+    "maxlat": 51.7437866,
+    "maxlon": 14.3571404
+  },
+  "geometry": [
+    { "lat": 51.7436681, "lon": 14.3564753 },
+    { "lat": 51.7433714, "lon": 14.3566686 },
+    { "lat": 51.7434899, "lon": 14.3571404 },
+    { "lat": 51.7437866, "lon": 14.3569471 },
+    { "lat": 51.7436681, "lon": 14.3564753 }
+  ],
+  "tags": {
+    "access": "no",
+    "alt_name": "Seepyramide",
+    "building": "yes",
+    "height": "15",
+    "historic": "tomb",
+    "image": "https://commons.wikimedia.org/wiki/File:Cottbus_Branitzer_Park_02.jpg",
+    "image:0": "https://photos.app.goo.gl/ULGR5hZCpz9gJoVS8",
+    "name": "Wasserpyramide",
+    "name:hsb": "Wódna pyramida",
+    "roof:colour": "#138D17",
+    "roof:height": "15",
+    "roof:material": "grass",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q127268643"
+  }
+},
+{
+  "type": "way",
+  "id": 148480246,
+  "bounds": {
+    "minlat": 19.6988071,
+    "minlon": -98.8447291,
+    "maxlat": 19.7003499,
+    "maxlon": -98.8432087
+  },
+  "geometry": [
+    { "lat": 19.7003499, "lon": -98.8443316 },
+    { "lat": 19.7000471, "lon": -98.8432087 },
+    { "lat": 19.6994166, "lon": -98.8434005 },
+    { "lat": 19.6993859, "lon": -98.8432865 },
+    { "lat": 19.6990015, "lon": -98.8434034 },
+    { "lat": 19.6990575, "lon": -98.8436109 },
+    { "lat": 19.6990250, "lon": -98.8436208 },
+    { "lat": 19.6990765, "lon": -98.8438119 },
+    { "lat": 19.6988071, "lon": -98.8438939 },
+    { "lat": 19.6988593, "lon": -98.8440874 },
+    { "lat": 19.6988215, "lon": -98.8440989 },
+    { "lat": 19.6988383, "lon": -98.8441613 },
+    { "lat": 19.6988547, "lon": -98.8442220 },
+    { "lat": 19.6988925, "lon": -98.8442105 },
+    { "lat": 19.6989435, "lon": -98.8443997 },
+    { "lat": 19.6992131, "lon": -98.8443177 },
+    { "lat": 19.6992691, "lon": -98.8445254 },
+    { "lat": 19.6993017, "lon": -98.8445155 },
+    { "lat": 19.6993593, "lon": -98.8447291 },
+    { "lat": 19.6999118, "lon": -98.8445610 },
+    { "lat": 19.6998878, "lon": -98.8444722 },
+    { "lat": 19.7003499, "lon": -98.8443316 }
+  ],
+  "tags": {
+    "access": "yes",
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Pirámide de la Luna",
+    "name:en": "Pyramid of the Moon",
+    "name:it": "Piramide della luna",
+    "name:ja": "月のピラミッド",
+    "name:ru": "Пирамида Луны",
+    "name:uk": "Піраміда Місяця",
+    "tourism": "attraction",
+    "wikidata": "Q29240",
+    "wikimedia_commons": "Category:Pirámide de la Luna",
+    "wikipedia": "en:Pyramid of the Moon"
+  }
+},
+{
+  "type": "way",
+  "id": 148586195,
+  "bounds": {
+    "minlat": 19.6972776,
+    "minlon": -98.8439320,
+    "maxlat": 19.6976382,
+    "maxlon": -98.8435930
+  },
+  "geometry": [
+    { "lat": 19.6976382, "lon": -98.8438342 },
+    { "lat": 19.6975972, "lon": -98.8436822 },
+    { "lat": 19.6975732, "lon": -98.8435930 },
+    { "lat": 19.6972776, "lon": -98.8436830 },
+    { "lat": 19.6972911, "lon": -98.8437334 },
+    { "lat": 19.6973426, "lon": -98.8439241 },
+    { "lat": 19.6974523, "lon": -98.8438908 },
+    { "lat": 19.6974634, "lon": -98.8439320 },
+    { "lat": 19.6975460, "lon": -98.8439069 },
+    { "lat": 19.6975349, "lon": -98.8438656 },
+    { "lat": 19.6976382, "lon": -98.8438342 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 148586196,
+  "bounds": {
+    "minlat": 19.6979720,
+    "minlon": -98.8437072,
+    "maxlat": 19.6983075,
+    "maxlon": -98.8433782
+  },
+  "geometry": [
+    { "lat": 19.6983075, "lon": -98.8436199 },
+    { "lat": 19.6982204, "lon": -98.8436465 },
+    { "lat": 19.6982303, "lon": -98.8436833 },
+    { "lat": 19.6981515, "lon": -98.8437072 },
+    { "lat": 19.6981416, "lon": -98.8436704 },
+    { "lat": 19.6980371, "lon": -98.8437022 },
+    { "lat": 19.6980301, "lon": -98.8436761 },
+    { "lat": 19.6979720, "lon": -98.8434605 },
+    { "lat": 19.6982423, "lon": -98.8433782 },
+    { "lat": 19.6983075, "lon": -98.8436199 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 149307460,
+  "bounds": {
+    "minlat": 45.1883450,
+    "minlon": 9.2055728,
+    "maxlat": 45.1887968,
+    "maxlon": 9.2062117
+  },
+  "geometry": [
+    { "lat": 45.1884152, "lon": 9.2055728 },
+    { "lat": 45.1887968, "lon": 9.2056706 },
+    { "lat": 45.1887286, "lon": 9.2062117 },
+    { "lat": 45.1885576, "lon": 9.2061668 },
+    { "lat": 45.1885059, "lon": 9.2061532 },
+    { "lat": 45.1883450, "lon": 9.2061110 },
+    { "lat": 45.1883569, "lon": 9.2060201 },
+    { "lat": 45.1884152, "lon": 9.2055728 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "height": "15",
+    "source": "Comune di Pavia - CC-BY 3.0"
+  }
+},
+{
+  "type": "way",
+  "id": 157388999,
+  "bounds": {
+    "minlat": 19.6980476,
+    "minlon": -98.8453896,
+    "maxlat": 19.6984384,
+    "maxlon": -98.8449935
+  },
+  "geometry": [
+    { "lat": 19.6984384, "lon": -98.8452950 },
+    { "lat": 19.6981276, "lon": -98.8453896 },
+    { "lat": 19.6980476, "lon": -98.8450928 },
+    { "lat": 19.6981595, "lon": -98.8450588 },
+    { "lat": 19.6981493, "lon": -98.8450210 },
+    { "lat": 19.6982398, "lon": -98.8449935 },
+    { "lat": 19.6982500, "lon": -98.8450312 },
+    { "lat": 19.6983584, "lon": -98.8449983 },
+    { "lat": 19.6984384, "lon": -98.8452950 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 160632738,
+  "bounds": {
+    "minlat": 20.4943540,
+    "minlon": -87.7205833,
+    "maxlat": 20.4949585,
+    "maxlon": -87.7199785
+  },
+  "geometry": [
+    { "lat": 20.4945941, "lon": -87.7205833 },
+    { "lat": 20.4944918, "lon": -87.7204731 },
+    { "lat": 20.4943540, "lon": -87.7203252 },
+    { "lat": 20.4945532, "lon": -87.7201037 },
+    { "lat": 20.4946067, "lon": -87.7201359 },
+    { "lat": 20.4948697, "lon": -87.7199785 },
+    { "lat": 20.4949585, "lon": -87.7200808 },
+    { "lat": 20.4947275, "lon": -87.7203404 },
+    { "lat": 20.4947778, "lon": -87.7204011 },
+    { "lat": 20.4945941, "lon": -87.7205833 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "historic:civilization": "mayan",
+    "name": "Nohoch Mul",
+    "ruins": "building"
+  }
+},
+{
+  "type": "way",
+  "id": 168955532,
+  "bounds": {
+    "minlat": 51.0534004,
+    "minlon": 18.1418075,
+    "maxlat": 51.0534869,
+    "maxlon": 18.1419060
+  },
+  "geometry": [
+    { "lat": 51.0534860, "lon": 18.1419060 },
+    { "lat": 51.0534869, "lon": 18.1418096 },
+    { "lat": 51.0534013, "lon": 18.1418075 },
+    { "lat": 51.0534004, "lon": 18.1419039 },
+    { "lat": 51.0534860, "lon": 18.1419060 }
+  ],
+  "tags": {
+    "building": "yes",
+    "height": "9",
+    "heritage": "2",
+    "heritage:operator": "nid",
+    "historic": "tomb",
+    "name": "Grobowiec rodzin Eben i Mohring",
+    "ref:nid": "A-25/2003",
+    "roof:height": "8.9",
+    "roof:shape": "pyramidal",
+    "start_date": "1780",
+    "tomb": "pyramid",
+    "tourism": "yes",
+    "wikidata": "Q15125647",
+    "wikipedia": "de:Pyramidengrab (Ober-Rosen)"
+  }
+},
+{
+  "type": "way",
+  "id": 177665006,
+  "bounds": {
+    "minlat": 41.5454975,
+    "minlon": 45.0034192,
+    "maxlat": 41.5456975,
+    "maxlon": 45.0036956
+  },
+  "geometry": [
+    { "lat": 41.5456975, "lon": 45.0035081 },
+    { "lat": 41.5456232, "lon": 45.0036956 },
+    { "lat": 41.5454975, "lon": 45.0036068 },
+    { "lat": 41.5455717, "lon": 45.0034192 },
+    { "lat": 41.5456975, "lon": 45.0035081 }
+  ],
+  "tags": {
+    "man_made": "pyramid",
+    "name": "პირამიდა",
+    "tourism": "artwork"
+  }
+},
+{
+  "type": "way",
+  "id": 184350531,
+  "bounds": {
+    "minlat": -10.8939000,
+    "minlon": -77.5198391,
+    "maxlat": -10.8930696,
+    "maxlon": -77.5189895
+  },
+  "geometry": [
+    { "lat": -10.8936482, "lon": -77.5198391 },
+    { "lat": -10.8939000, "lon": -77.5192401 },
+    { "lat": -10.8933340, "lon": -77.5189895 },
+    { "lat": -10.8930696, "lon": -77.5195864 },
+    { "lat": -10.8936482, "lon": -77.5198391 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Piramide La Galeria"
+  }
+},
+{
+  "type": "way",
+  "id": 184350532,
+  "bounds": {
+    "minlat": -10.8923197,
+    "minlon": -77.5239127,
+    "maxlat": -10.8916117,
+    "maxlon": -77.5230836
+  },
+  "geometry": [
+    { "lat": -10.8916117, "lon": -77.5236887 },
+    { "lat": -10.8919305, "lon": -77.5230836 },
+    { "lat": -10.8923197, "lon": -77.5233076 },
+    { "lat": -10.8920072, "lon": -77.5239127 },
+    { "lat": -10.8916117, "lon": -77.5236887 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Piramide La Cantera"
+  }
+},
+{
+  "type": "way",
+  "id": 184350533,
+  "bounds": {
+    "minlat": -10.8920969,
+    "minlon": -77.5205550,
+    "maxlat": -10.8915809,
+    "maxlon": -77.5200230
+  },
+  "geometry": [
+    { "lat": -10.8917475, "lon": -77.5200230 },
+    { "lat": -10.8920969, "lon": -77.5201813 },
+    { "lat": -10.8919386, "lon": -77.5205550 },
+    { "lat": -10.8915809, "lon": -77.5204031 },
+    { "lat": -10.8917475, "lon": -77.5200230 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Piramide Menor"
+  }
+},
+{
+  "type": "way",
+  "id": 184350534,
+  "bounds": {
+    "minlat": -10.8938996,
+    "minlon": -77.5207441,
+    "maxlat": -10.8933046,
+    "maxlon": -77.5201141
+  },
+  "geometry": [
+    { "lat": -10.8938996, "lon": -77.5202807 },
+    { "lat": -10.8934889, "lon": -77.5201141 },
+    { "lat": -10.8933046, "lon": -77.5205645 },
+    { "lat": -10.8937047, "lon": -77.5207441 },
+    { "lat": -10.8938996, "lon": -77.5202807 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "name": "Piramde La Huanca"
+  }
+},
+{
+  "type": "way",
+  "id": 184350535,
+  "bounds": {
+    "minlat": -10.8908478,
+    "minlon": -77.5223886,
+    "maxlat": -10.8898363,
+    "maxlon": -77.5208000
+  },
+  "geometry": [
+    { "lat": -10.8908478, "lon": -77.5209677 },
+    { "lat": -10.8906886, "lon": -77.5212985 },
+    { "lat": -10.8908414, "lon": -77.5213748 },
+    { "lat": -10.8905563, "lon": -77.5219522 },
+    { "lat": -10.8904433, "lon": -77.5218991 },
+    { "lat": -10.8902775, "lon": -77.5222437 },
+    { "lat": -10.8902077, "lon": -77.5223886 },
+    { "lat": -10.8898363, "lon": -77.5222032 },
+    { "lat": -10.8900831, "lon": -77.5216861 },
+    { "lat": -10.8899263, "lon": -77.5216121 },
+    { "lat": -10.8900607, "lon": -77.5213165 },
+    { "lat": -10.8902246, "lon": -77.5213879 },
+    { "lat": -10.8905118, "lon": -77.5208000 },
+    { "lat": -10.8908478, "lon": -77.5209677 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Piramide Mayor"
+  }
+},
+{
+  "type": "way",
+  "id": 191757894,
+  "bounds": {
+    "minlat": 34.3793910,
+    "minlon": 108.7040864,
+    "maxlat": 34.3802088,
+    "maxlon": 108.7050259
+  },
+  "geometry": [
+    { "lat": 34.3801162, "lon": 108.7040864 },
+    { "lat": 34.3793910, "lon": 108.7042289 },
+    { "lat": 34.3795154, "lon": 108.7050259 },
+    { "lat": 34.3802088, "lon": 108.7048895 },
+    { "lat": 34.3801162, "lon": 108.7040864 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 191757895,
+  "bounds": {
+    "minlat": 34.3740508,
+    "minlon": 108.6970046,
+    "maxlat": 34.3757112,
+    "maxlon": 108.6989992
+  },
+  "geometry": [
+    { "lat": 34.3754801, "lon": 108.6970046 },
+    { "lat": 34.3757112, "lon": 108.6987159 },
+    { "lat": 34.3742818, "lon": 108.6989992 },
+    { "lat": 34.3740508, "lon": 108.6972880 },
+    { "lat": 34.3754801, "lon": 108.6970046 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "汉成帝延陵",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 191757896,
+  "bounds": {
+    "minlat": 34.3897182,
+    "minlon": 108.7382256,
+    "maxlat": 34.3912196,
+    "maxlon": 108.7399832
+  },
+  "geometry": [
+    { "lat": 34.3912195, "lon": 108.7382256 },
+    { "lat": 34.3912196, "lon": 108.7399831 },
+    { "lat": 34.3897183, "lon": 108.7399832 },
+    { "lat": 34.3897182, "lon": 108.7382257 },
+    { "lat": 34.3912195, "lon": 108.7382256 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 191757901,
+  "bounds": {
+    "minlat": 34.3968894,
+    "minlon": 108.7111991,
+    "maxlat": 34.3990462,
+    "maxlon": 108.7135805
+  },
+  "geometry": [
+    { "lat": 34.3990338, "lon": 108.7111991 },
+    { "lat": 34.3990462, "lon": 108.7135641 },
+    { "lat": 34.3969017, "lon": 108.7135805 },
+    { "lat": 34.3968894, "lon": 108.7112155 },
+    { "lat": 34.3990338, "lon": 108.7111991 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 191757902,
+  "bounds": {
+    "minlat": 34.3929366,
+    "minlon": 108.7334763,
+    "maxlat": 34.3937113,
+    "maxlon": 108.7344391
+  },
+  "geometry": [
+    { "lat": 34.3929367, "lon": 108.7334763 },
+    { "lat": 34.3929366, "lon": 108.7344390 },
+    { "lat": 34.3937112, "lon": 108.7344391 },
+    { "lat": 34.3937113, "lon": 108.7334763 },
+    { "lat": 34.3929367, "lon": 108.7334763 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 191757903,
+  "bounds": {
+    "minlat": 34.4001715,
+    "minlon": 108.7637561,
+    "maxlat": 34.4016739,
+    "maxlon": 108.7655755
+  },
+  "geometry": [
+    { "lat": 34.4016739, "lon": 108.7637620 },
+    { "lat": 34.4001781, "lon": 108.7637561 },
+    { "lat": 34.4001715, "lon": 108.7655652 },
+    { "lat": 34.4016739, "lon": 108.7655755 },
+    { "lat": 34.4016739, "lon": 108.7637620 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 193240932,
+  "bounds": {
+    "minlat": 16.9389521,
+    "minlon": 33.7493688,
+    "maxlat": 16.9391153,
+    "maxlon": 33.7495431
+  },
+  "geometry": [
+    { "lat": 16.9391153, "lon": 33.7494158 },
+    { "lat": 16.9390681, "lon": 33.7495431 },
+    { "lat": 16.9389521, "lon": 33.7494962 },
+    { "lat": 16.9389993, "lon": 33.7493688 },
+    { "lat": 16.9391153, "lon": 33.7494158 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240933,
+  "bounds": {
+    "minlat": 16.9378335,
+    "minlon": 33.7485876,
+    "maxlat": 16.9380094,
+    "maxlon": 33.7487773
+  },
+  "geometry": [
+    { "lat": 16.9380094, "lon": 33.7486279 },
+    { "lat": 16.9379686, "lon": 33.7487773 },
+    { "lat": 16.9378335, "lon": 33.7487370 },
+    { "lat": 16.9378743, "lon": 33.7485876 },
+    { "lat": 16.9380094, "lon": 33.7486279 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240934,
+  "bounds": {
+    "minlat": 16.9389374,
+    "minlon": 33.7489805,
+    "maxlat": 16.9391220,
+    "maxlon": 33.7491784
+  },
+  "geometry": [
+    { "lat": 16.9391220, "lon": 33.7490335 },
+    { "lat": 16.9390684, "lon": 33.7491784 },
+    { "lat": 16.9389374, "lon": 33.7491254 },
+    { "lat": 16.9389910, "lon": 33.7489805 },
+    { "lat": 16.9391220, "lon": 33.7490335 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240935,
+  "bounds": {
+    "minlat": 16.9380381,
+    "minlon": 33.7486578,
+    "maxlat": 16.9382274,
+    "maxlon": 33.7488535
+  },
+  "geometry": [
+    { "lat": 16.9382274, "lon": 33.7486863 },
+    { "lat": 16.9382007, "lon": 33.7488535 },
+    { "lat": 16.9380381, "lon": 33.7488250 },
+    { "lat": 16.9380648, "lon": 33.7486578 },
+    { "lat": 16.9382274, "lon": 33.7486863 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240936,
+  "bounds": {
+    "minlat": 16.9387778,
+    "minlon": 33.7489182,
+    "maxlat": 16.9389625,
+    "maxlon": 33.7491161
+  },
+  "geometry": [
+    { "lat": 16.9389625, "lon": 33.7489712 },
+    { "lat": 16.9389088, "lon": 33.7491161 },
+    { "lat": 16.9387778, "lon": 33.7490631 },
+    { "lat": 16.9388314, "lon": 33.7489182 },
+    { "lat": 16.9389625, "lon": 33.7489712 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240937,
+  "bounds": {
+    "minlat": 16.9385557,
+    "minlon": 33.7488457,
+    "maxlat": 16.9387404,
+    "maxlon": 33.7490436
+  },
+  "geometry": [
+    { "lat": 16.9387404, "lon": 33.7488987 },
+    { "lat": 16.9386867, "lon": 33.7490436 },
+    { "lat": 16.9385557, "lon": 33.7489906 },
+    { "lat": 16.9386093, "lon": 33.7488457 },
+    { "lat": 16.9387404, "lon": 33.7488987 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240938,
+  "bounds": {
+    "minlat": 16.9374239,
+    "minlon": 33.7486018,
+    "maxlat": 16.9375632,
+    "maxlon": 33.7487457
+  },
+  "geometry": [
+    { "lat": 16.9375454, "lon": 33.7486018 },
+    { "lat": 16.9375632, "lon": 33.7487268 },
+    { "lat": 16.9374417, "lon": 33.7487457 },
+    { "lat": 16.9374239, "lon": 33.7486208 },
+    { "lat": 16.9375454, "lon": 33.7486018 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 193240939,
+  "bounds": {
+    "minlat": 16.9391526,
+    "minlon": 33.7488711,
+    "maxlat": 16.9392389,
+    "maxlon": 33.7489644
+  },
+  "geometry": [
+    { "lat": 16.9392193, "lon": 33.7488711 },
+    { "lat": 16.9392389, "lon": 33.7489451 },
+    { "lat": 16.9391722, "lon": 33.7489644 },
+    { "lat": 16.9391526, "lon": 33.7488904 },
+    { "lat": 16.9392193, "lon": 33.7488711 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 198032492,
+  "bounds": {
+    "minlat": 29.9786673,
+    "minlon": 31.1359860,
+    "maxlat": 29.9790682,
+    "maxlon": 31.1364385
+  },
+  "geometry": [
+    { "lat": 29.9790682, "lon": 31.1359886 },
+    { "lat": 29.9786695, "lon": 31.1359860 },
+    { "lat": 29.9786673, "lon": 31.1364359 },
+    { "lat": 29.9790660, "lon": 31.1364385 },
+    { "lat": 29.9790682, "lon": 31.1359886 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Giza",
+    "addr:country": "EG",
+    "alt_name:en": "Queen Hetepheres' tomb",
+    "building": "yes",
+    "description": "King's wife, king's daughter: Wife of Sneferu and mother of Khufu.",
+    "height": "30.25",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name:en": "Pyramid of Hetepheres I",
+    "name:es": "Tumba de Hetepheres I",
+    "name:fr": "Tombe de la Reine Hétep-Hérès Ire",
+    "name:hu": "I. Hetepheres királynő piramisa",
+    "name:ko": "헤테페레스 1세의 무덤",
+    "name:ru": "пирамида царицы Хетепхерес I",
+    "place": "locality",
+    "ref": "G1a",
+    "roof:colour": "#F69B3C",
+    "roof:height": "30.25",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "start_date": "4th dynasty (time of Sneferu to Khufu)",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q3411252",
+    "wikimedia_commons": "Category:Pyramid G Ia",
+    "wikipedia": "en:Pyramid G1-a"
+  }
+},
+{
+  "type": "way",
+  "id": 202129904,
+  "bounds": {
+    "minlat": 29.9978446,
+    "minlon": 31.2174643,
+    "maxlat": 29.9980845,
+    "maxlon": 31.2177419
+  },
+  "geometry": [
+    { "lat": 29.9978446, "lon": 31.2176838 },
+    { "lat": 29.9978951, "lon": 31.2174643 },
+    { "lat": 29.9980845, "lon": 31.2175224 },
+    { "lat": 29.9980340, "lon": 31.2177419 },
+    { "lat": 29.9978446, "lon": 31.2176838 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 205079885,
+  "bounds": {
+    "minlat": 18.9301886,
+    "minlon": -99.2222332,
+    "maxlat": 18.9306489,
+    "maxlon": -99.2218604
+  },
+  "geometry": [
+    { "lat": 18.9306489, "lon": -99.2221734 },
+    { "lat": 18.9306382, "lon": -99.2218604 },
+    { "lat": 18.9301886, "lon": -99.2218661 },
+    { "lat": 18.9301967, "lon": -99.2221678 },
+    { "lat": 18.9302721, "lon": -99.2221678 },
+    { "lat": 18.9302748, "lon": -99.2222304 },
+    { "lat": 18.9305574, "lon": -99.2222332 },
+    { "lat": 18.9305628, "lon": -99.2221706 },
+    { "lat": 18.9306489, "lon": -99.2221734 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079886,
+  "bounds": {
+    "minlat": 18.9300487,
+    "minlon": -99.2225633,
+    "maxlat": 18.9301967,
+    "maxlon": -99.2222930
+  },
+  "geometry": [
+    { "lat": 18.9301967, "lon": -99.2225604 },
+    { "lat": 18.9300998, "lon": -99.2225633 },
+    { "lat": 18.9301025, "lon": -99.2224808 },
+    { "lat": 18.9300514, "lon": -99.2224836 },
+    { "lat": 18.9300487, "lon": -99.2223755 },
+    { "lat": 18.9300864, "lon": -99.2223755 },
+    { "lat": 18.9300864, "lon": -99.2222930 },
+    { "lat": 18.9301967, "lon": -99.2222930 },
+    { "lat": 18.9301967, "lon": -99.2225604 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079887,
+  "bounds": {
+    "minlat": 18.9303151,
+    "minlon": -99.2216129,
+    "maxlat": 18.9306005,
+    "maxlon": -99.2213909
+  },
+  "geometry": [
+    { "lat": 18.9306005, "lon": -99.2215759 },
+    { "lat": 18.9305439, "lon": -99.2215759 },
+    { "lat": 18.9305359, "lon": -99.2216072 },
+    { "lat": 18.9303798, "lon": -99.2216129 },
+    { "lat": 18.9303771, "lon": -99.2215816 },
+    { "lat": 18.9303151, "lon": -99.2215816 },
+    { "lat": 18.9303151, "lon": -99.2215047 },
+    { "lat": 18.9303528, "lon": -99.2214990 },
+    { "lat": 18.9303528, "lon": -99.2214023 },
+    { "lat": 18.9305305, "lon": -99.2213909 },
+    { "lat": 18.9305386, "lon": -99.2214848 },
+    { "lat": 18.9305951, "lon": -99.2214848 },
+    { "lat": 18.9306005, "lon": -99.2215759 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079890,
+  "bounds": {
+    "minlat": 18.9303818,
+    "minlon": -99.2227428,
+    "maxlat": 18.9304771,
+    "maxlon": -99.2226892
+  },
+  "geometry": [
+    { "lat": 18.9304771, "lon": -99.2227428 },
+    { "lat": 18.9303818, "lon": -99.2227379 },
+    { "lat": 18.9303833, "lon": -99.2226924 },
+    { "lat": 18.9304755, "lon": -99.2226892 },
+    { "lat": 18.9304771, "lon": -99.2227428 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079894,
+  "bounds": {
+    "minlat": 18.9305001,
+    "minlon": -99.2227526,
+    "maxlat": 18.9305877,
+    "maxlon": -99.2226908
+  },
+  "geometry": [
+    { "lat": 18.9305862, "lon": -99.2227526 },
+    { "lat": 18.9305001, "lon": -99.2227461 },
+    { "lat": 18.9305001, "lon": -99.2226908 },
+    { "lat": 18.9305877, "lon": -99.2226908 },
+    { "lat": 18.9305862, "lon": -99.2227526 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079901,
+  "bounds": {
+    "minlat": 18.9306185,
+    "minlon": -99.2227493,
+    "maxlat": 18.9306953,
+    "maxlon": -99.2226437
+  },
+  "geometry": [
+    { "lat": 18.9306953, "lon": -99.2227493 },
+    { "lat": 18.9306185, "lon": -99.2227493 },
+    { "lat": 18.9306185, "lon": -99.2226908 },
+    { "lat": 18.9306292, "lon": -99.2226908 },
+    { "lat": 18.9306277, "lon": -99.2226616 },
+    { "lat": 18.9306529, "lon": -99.2226437 },
+    { "lat": 18.9306815, "lon": -99.2226632 },
+    { "lat": 18.9306830, "lon": -99.2226892 },
+    { "lat": 18.9306938, "lon": -99.2226876 },
+    { "lat": 18.9306953, "lon": -99.2227493 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 205079915,
+  "bounds": {
+    "minlat": 18.9307274,
+    "minlon": -99.2227528,
+    "maxlat": 18.9308072,
+    "maxlon": -99.2226563
+  },
+  "geometry": [
+    { "lat": 18.9307922, "lon": -99.2226697 },
+    { "lat": 18.9307910, "lon": -99.2226563 },
+    { "lat": 18.9307436, "lon": -99.2226587 },
+    { "lat": 18.9307436, "lon": -99.2226722 },
+    { "lat": 18.9307367, "lon": -99.2226819 },
+    { "lat": 18.9307321, "lon": -99.2226942 },
+    { "lat": 18.9307274, "lon": -99.2227137 },
+    { "lat": 18.9307274, "lon": -99.2227210 },
+    { "lat": 18.9307286, "lon": -99.2227296 },
+    { "lat": 18.9307344, "lon": -99.2227406 },
+    { "lat": 18.9307436, "lon": -99.2227504 },
+    { "lat": 18.9307540, "lon": -99.2227528 },
+    { "lat": 18.9307644, "lon": -99.2227528 },
+    { "lat": 18.9307737, "lon": -99.2227528 },
+    { "lat": 18.9307818, "lon": -99.2227504 },
+    { "lat": 18.9307956, "lon": -99.2227418 },
+    { "lat": 18.9307991, "lon": -99.2227333 },
+    { "lat": 18.9308049, "lon": -99.2227210 },
+    { "lat": 18.9308072, "lon": -99.2227125 },
+    { "lat": 18.9308060, "lon": -99.2226978 },
+    { "lat": 18.9308003, "lon": -99.2226929 },
+    { "lat": 18.9307945, "lon": -99.2226868 },
+    { "lat": 18.9307922, "lon": -99.2226697 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 219797724,
+  "bounds": {
+    "minlat": 29.9781304,
+    "minlon": 31.1359764,
+    "maxlat": 29.9785537,
+    "maxlon": 31.1364525
+  },
+  "geometry": [
+    { "lat": 29.9785537, "lon": 31.1359796 },
+    { "lat": 29.9785509, "lon": 31.1364525 },
+    { "lat": 29.9781304, "lon": 31.1364493 },
+    { "lat": 29.9781331, "lon": 31.1359764 },
+    { "lat": 29.9785537, "lon": 31.1359796 }
+  ],
+  "tags": {
+    "building": "yes",
+    "description": "King's wife: Wife of Khufu",
+    "height": "30",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name": "Pyramid of Meritites I",
+    "name:hu": "I. Meritetis királynő piramisa",
+    "name:ko": "메리티테스 1세의 무덤",
+    "name:ru": "пирамида царицы Мерититес",
+    "ref": "G1b",
+    "roof:colour": "#F69B3C",
+    "roof:height": "30",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "start_date": "4th dynasty (time of Sneferu to Khufu)",
+    "tomb": "pyramid",
+    "wikidata": "Q587347",
+    "wikimedia_commons": "Category:Pyramid G Ib",
+    "wikipedia": "en:Pyramid G1-b"
+  }
+},
+{
+  "type": "way",
+  "id": 219797726,
+  "bounds": {
+    "minlat": 29.9776637,
+    "minlon": 31.1359661,
+    "maxlat": 29.9780917,
+    "maxlon": 31.1364424
+  },
+  "geometry": [
+    { "lat": 29.9776637, "lon": 31.1359662 },
+    { "lat": 29.9780916, "lon": 31.1359661 },
+    { "lat": 29.9780917, "lon": 31.1364423 },
+    { "lat": 29.9776638, "lon": 31.1364424 },
+    { "lat": 29.9776637, "lon": 31.1359662 }
+  ],
+  "tags": {
+    "building": "yes",
+    "description": "King's daughter: Said to be a daughter of Khufu on a stela placed in the temple during the 26th dynasty, but more likely to be a wife.",
+    "height": "29.6",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "material": "stone",
+    "name:en": "Pyramid of Henutsen princess",
+    "name:hu": "Henutsen hercegnő piramisa",
+    "name:ko": "헤누트센 공주의 피라미드",
+    "name:ru": "пирамида царицы Хенутсен",
+    "ref": "G1c",
+    "roof:colour": "#F69B3C",
+    "roof:height": "29.6",
+    "roof:material": "brick",
+    "roof:shape": "pyramidal",
+    "start_date": "4th dynasty (time of Sneferu to Khufu)",
+    "tomb": "pyramid",
+    "wikidata": "Q3411256",
+    "wikimedia_commons": "Category:Pyramid G Ic",
+    "wikipedia": "en:Pyramid G1-c"
+  }
+},
+{
+  "type": "way",
+  "id": 220732080,
+  "bounds": {
+    "minlat": 34.3831074,
+    "minlon": 108.6941259,
+    "maxlat": 34.3833169,
+    "maxlon": 108.6943719
+  },
+  "geometry": [
+    { "lat": 34.3832858, "lon": 108.6941259 },
+    { "lat": 34.3833169, "lon": 108.6943325 },
+    { "lat": 34.3831385, "lon": 108.6943719 },
+    { "lat": 34.3831074, "lon": 108.6941653 },
+    { "lat": 34.3832858, "lon": 108.6941259 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732081,
+  "bounds": {
+    "minlat": 34.3767130,
+    "minlon": 108.6854548,
+    "maxlat": 34.3773187,
+    "maxlon": 108.6861779
+  },
+  "geometry": [
+    { "lat": 34.3772243, "lon": 108.6854548 },
+    { "lat": 34.3773187, "lon": 108.6860610 },
+    { "lat": 34.3768075, "lon": 108.6861779 },
+    { "lat": 34.3767130, "lon": 108.6855717 },
+    { "lat": 34.3772243, "lon": 108.6854548 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732084,
+  "bounds": {
+    "minlat": 34.3831942,
+    "minlon": 108.6949075,
+    "maxlat": 34.3834350,
+    "maxlon": 108.6952031
+  },
+  "geometry": [
+    { "lat": 34.3833919, "lon": 108.6949075 },
+    { "lat": 34.3834350, "lon": 108.6951520 },
+    { "lat": 34.3832372, "lon": 108.6952031 },
+    { "lat": 34.3831942, "lon": 108.6949586 },
+    { "lat": 34.3833919, "lon": 108.6949075 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732090,
+  "bounds": {
+    "minlat": 34.3770195,
+    "minlon": 108.6873270,
+    "maxlat": 34.3776357,
+    "maxlon": 108.6881195
+  },
+  "geometry": [
+    { "lat": 34.3775265, "lon": 108.6873270 },
+    { "lat": 34.3776357, "lon": 108.6879985 },
+    { "lat": 34.3771287, "lon": 108.6881195 },
+    { "lat": 34.3770195, "lon": 108.6874480 },
+    { "lat": 34.3775265, "lon": 108.6873270 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732095,
+  "bounds": {
+    "minlat": 34.3796734,
+    "minlon": 108.6864717,
+    "maxlat": 34.3799911,
+    "maxlon": 108.6868850
+  },
+  "geometry": [
+    { "lat": 34.3799343, "lon": 108.6864717 },
+    { "lat": 34.3799911, "lon": 108.6868231 },
+    { "lat": 34.3797302, "lon": 108.6868850 },
+    { "lat": 34.3796734, "lon": 108.6865337 },
+    { "lat": 34.3799343, "lon": 108.6864717 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732096,
+  "bounds": {
+    "minlat": 34.3780244,
+    "minlon": 108.6841928,
+    "maxlat": 34.3785405,
+    "maxlon": 108.6848325
+  },
+  "geometry": [
+    { "lat": 34.3784559, "lon": 108.6841928 },
+    { "lat": 34.3785405, "lon": 108.6847333 },
+    { "lat": 34.3781091, "lon": 108.6848325 },
+    { "lat": 34.3780244, "lon": 108.6842919 },
+    { "lat": 34.3784559, "lon": 108.6841928 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732102,
+  "bounds": {
+    "minlat": 34.3763923,
+    "minlon": 108.6834737,
+    "maxlat": 34.3770279,
+    "maxlon": 108.6841686
+  },
+  "geometry": [
+    { "lat": 34.3769446, "lon": 108.6834737 },
+    { "lat": 34.3770279, "lon": 108.6840518 },
+    { "lat": 34.3764756, "lon": 108.6841686 },
+    { "lat": 34.3763923, "lon": 108.6835906 },
+    { "lat": 34.3769446, "lon": 108.6834737 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732103,
+  "bounds": {
+    "minlat": 34.3743931,
+    "minlon": 108.6843620,
+    "maxlat": 34.3752262,
+    "maxlon": 108.6854456
+  },
+  "geometry": [
+    { "lat": 34.3750900, "lon": 108.6843620 },
+    { "lat": 34.3752262, "lon": 108.6852966 },
+    { "lat": 34.3745292, "lon": 108.6854456 },
+    { "lat": 34.3743931, "lon": 108.6845110 },
+    { "lat": 34.3750900, "lon": 108.6843620 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732104,
+  "bounds": {
+    "minlat": 34.3829796,
+    "minlon": 108.6931164,
+    "maxlat": 34.3831371,
+    "maxlon": 108.6933047
+  },
+  "geometry": [
+    { "lat": 34.3831134, "lon": 108.6931164 },
+    { "lat": 34.3831371, "lon": 108.6932755 },
+    { "lat": 34.3830032, "lon": 108.6933047 },
+    { "lat": 34.3829796, "lon": 108.6931456 },
+    { "lat": 34.3831134, "lon": 108.6931164 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732125,
+  "bounds": {
+    "minlat": 34.3797429,
+    "minlon": 108.6854474,
+    "maxlat": 34.3802766,
+    "maxlon": 108.6860840
+  },
+  "geometry": [
+    { "lat": 34.3801999, "lon": 108.6854474 },
+    { "lat": 34.3802766, "lon": 108.6859890 },
+    { "lat": 34.3798196, "lon": 108.6860840 },
+    { "lat": 34.3797429, "lon": 108.6855424 },
+    { "lat": 34.3801999, "lon": 108.6854474 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 220732130,
+  "bounds": {
+    "minlat": 34.3765683,
+    "minlon": 108.6844321,
+    "maxlat": 34.3772096,
+    "maxlon": 108.6851889
+  },
+  "geometry": [
+    { "lat": 34.3770989, "lon": 108.6844321 },
+    { "lat": 34.3772096, "lon": 108.6850881 },
+    { "lat": 34.3767926, "lon": 108.6851889 },
+    { "lat": 34.3766335, "lon": 108.6850077 },
+    { "lat": 34.3765683, "lon": 108.6845636 },
+    { "lat": 34.3770989, "lon": 108.6844321 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 226699243,
+  "bounds": {
+    "minlat": 51.0634787,
+    "minlon": 23.2458460,
+    "maxlat": 51.0635791,
+    "maxlon": 23.2460056
+  },
+  "geometry": [
+    { "lat": 51.0635791, "lon": 23.2459278 },
+    { "lat": 51.0635264, "lon": 23.2460056 },
+    { "lat": 51.0634787, "lon": 23.2459238 },
+    { "lat": 51.0635314, "lon": 23.2458460 },
+    { "lat": 51.0635791, "lon": 23.2459278 }
+  ],
+  "tags": {
+    "alt_name": "Grobisko ariańskie",
+    "amenity": "crypt",
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Grobisko Wieża Ariańska",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q24944075",
+    "wikipedia": "pl:Grobisko_ariańskie_w_Krynicy"
+  }
+},
+{
+  "type": "way",
+  "id": 234136688,
+  "bounds": {
+    "minlat": 43.0399711,
+    "minlon": -3.8782679,
+    "maxlat": 43.0401792,
+    "maxlon": -3.8779827
+  },
+  "geometry": [
+    { "lat": 43.0400653, "lon": -3.8782679 },
+    { "lat": 43.0399711, "lon": -3.8781093 },
+    { "lat": 43.0400850, "lon": -3.8779827 },
+    { "lat": 43.0401792, "lon": -3.8781413 },
+    { "lat": 43.0400653, "lon": -3.8782679 }
+  ],
+  "tags": {
+    "alt_name": "Pirámide de los Italianos",
+    "building": "yes",
+    "buried:wikidata": "Q798836",
+    "height": "20",
+    "historic": "tomb",
+    "name": "Mausoleo a los soldados italianos",
+    "source": "http://www.elcorreo.com/bizkaia/planes/excursiones/excursiones-cantabria/201409/26/piramide-italianos-aguila-columna-20140923081557.html",
+    "start_date": "1939-08-26",
+    "tomb": "pyramid",
+    "wikidata": "Q48493624",
+    "wikimedia_commons": "Category:Pyramid of Puerto del Escudo",
+    "wikipedia": "es:Pirámide de los italianos"
+  }
+},
+{
+  "type": "way",
+  "id": 244850246,
+  "bounds": {
+    "minlat": 29.8385184,
+    "minlon": 31.2149037,
+    "maxlat": 29.8393567,
+    "maxlon": 31.2156476
+  },
+  "geometry": [
+    { "lat": 29.8393475, "lon": 31.2149037 },
+    { "lat": 29.8385184, "lon": 31.2149177 },
+    { "lat": 29.8385276, "lon": 31.2156476 },
+    { "lat": 29.8393567, "lon": 31.2156337 },
+    { "lat": 29.8393475, "lon": 31.2149037 }
+  ],
+  "tags": {
+    "alt_name:es": "Mastaba el-Faraun",
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Mastabat al-Fir’aun",
+    "name:ru": "мастаба Шепсешкафа",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1004589",
+    "wikimedia_commons": "Category:Mastabat al-Fir'aun",
+    "wikipedia": "en:Mastabat al-Fir'aun"
+  }
+},
+{
+  "type": "way",
+  "id": 244850247,
+  "bounds": {
+    "minlat": 29.8399965,
+    "minlon": 31.2131543,
+    "maxlat": 29.8405815,
+    "maxlon": 31.2138756
+  },
+  "geometry": [
+    { "lat": 29.8405815, "lon": 31.2131604 },
+    { "lat": 29.8400021, "lon": 31.2131543 },
+    { "lat": 29.8399965, "lon": 31.2138695 },
+    { "lat": 29.8405758, "lon": 31.2138756 },
+    { "lat": 29.8405815, "lon": 31.2131604 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Pepi II",
+    "name:it": "Piramide di Pepi II",
+    "name:ru": "пирамида Пепи II",
+    "source": "wikipedia",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1478835",
+    "wikimedia_commons": "Category:Pyramid of Pepi II",
+    "wikipedia": "en:Pyramid of Pepi II"
+  }
+},
+{
+  "type": "way",
+  "id": 249585692,
+  "bounds": {
+    "minlat": 41.1574996,
+    "minlon": 126.2260171,
+    "maxlat": 41.1579238,
+    "maxlon": 126.2265814
+  },
+  "geometry": [
+    { "lat": 41.1577000, "lon": 126.2260171 },
+    { "lat": 41.1579238, "lon": 126.2262769 },
+    { "lat": 41.1577235, "lon": 126.2265814 },
+    { "lat": 41.1574996, "lon": 126.2263215 },
+    { "lat": 41.1577000, "lon": 126.2260171 }
+  ],
+  "tags": {
+    "archaeological_site": "tumulus",
+    "building": "pyramid",
+    "height": "11",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1135",
+    "historic": "archaeological_site",
+    "name": "長壽王陵",
+    "name:en": "Tomb of the General",
+    "name:ko": "長壽王陵",
+    "name:ru": "Гробница генерала Чаншоувана",
+    "ref:whc": "1135",
+    "roof:shape": "pyramidal",
+    "source": "Bing",
+    "whc:criteria": "(i)(ii)(iii)(iv)(v)",
+    "whc:inscription_date": "2004",
+    "wikidata": "Q840771",
+    "wikipedia": "zh:长寿王陵"
+  }
+},
+{
+  "type": "way",
+  "id": 263967606,
+  "bounds": {
+    "minlat": 21.0109937,
+    "minlon": -88.3809888,
+    "maxlat": 21.0115850,
+    "maxlon": -88.3803395
+  },
+  "geometry": [
+    { "lat": 21.0115850, "lon": -88.3809356 },
+    { "lat": 21.0115339, "lon": -88.3803395 },
+    { "lat": 21.0109937, "lon": -88.3803929 },
+    { "lat": 21.0110448, "lon": -88.3809888 },
+    { "lat": 21.0115850, "lon": -88.3809356 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "monument",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 265767519,
+  "bounds": {
+    "minlat": 51.7421394,
+    "minlon": 14.3589298,
+    "maxlat": 51.7424035,
+    "maxlon": 14.3593555
+  },
+  "geometry": [
+    { "lat": 51.7422217, "lon": 14.3589298 },
+    { "lat": 51.7424035, "lon": 14.3590634 },
+    { "lat": 51.7423212, "lon": 14.3593555 },
+    { "lat": 51.7421394, "lon": 14.3592219 },
+    { "lat": 51.7422217, "lon": 14.3589298 }
+  ],
+  "tags": {
+    "building": "yes",
+    "height": "15",
+    "historic": "building",
+    "image": "http://commons.wikimedia.org/wiki/File:Cottbus_Branitzer_Park_10.jpg",
+    "image:0": "https://photos.app.goo.gl/AFuen8CA4ahUk6kj8",
+    "name": "Landpyramide",
+    "name:hsb": "Krajna pyramida",
+    "roof:colour": "#138D17",
+    "roof:height": "15",
+    "roof:material": "grass",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 285384117,
+  "bounds": {
+    "minlat": 47.8765961,
+    "minlon": 16.4525014,
+    "maxlat": 47.8766399,
+    "maxlon": 16.4525745
+  },
+  "geometry": [
+    { "lat": 47.8766285, "lon": 16.4525014 },
+    { "lat": 47.8766399, "lon": 16.4525614 },
+    { "lat": 47.8766048, "lon": 16.4525745 },
+    { "lat": 47.8765961, "lon": 16.4525262 },
+    { "lat": 47.8766285, "lon": 16.4525014 }
+  ],
+  "tags": {
+    "man_made": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 301191493,
+  "bounds": {
+    "minlat": 34.3353613,
+    "minlon": 108.5664589,
+    "maxlat": 34.3405231,
+    "maxlon": 108.5721544
+  },
+  "geometry": [
+    { "lat": 34.3401765, "lon": 108.5664589 },
+    { "lat": 34.3405231, "lon": 108.5689826 },
+    { "lat": 34.3402579, "lon": 108.5692241 },
+    { "lat": 34.3405101, "lon": 108.5713680 },
+    { "lat": 34.3370187, "lon": 108.5721288 },
+    { "lat": 34.3369012, "lon": 108.5721544 },
+    { "lat": 34.3367248, "lon": 108.5720928 },
+    { "lat": 34.3358485, "lon": 108.5711540 },
+    { "lat": 34.3357245, "lon": 108.5701682 },
+    { "lat": 34.3356851, "lon": 108.5698548 },
+    { "lat": 34.3353613, "lon": 108.5672806 },
+    { "lat": 34.3401765, "lon": 108.5664589 }
+  ],
+  "tags": {
+    "alt_name": "汉茂陵",
+    "alt_name:en": "Maoling Mausoleum",
+    "historic": "tomb",
+    "name": "汉武帝茂陵",
+    "name:en": "Mausoleum of Emperor Wu of the Han Dynasty",
+    "name:ru": "Мавзолей Маолин императора У из династии Хань",
+    "name:zh": "汉茂陵",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1892008",
+    "wikipedia": "zh:汉茂陵"
+  }
+},
+{
+  "type": "way",
+  "id": 345464317,
+  "bounds": {
+    "minlat": 27.8229926,
+    "minlon": 86.7103382,
+    "maxlat": 27.8230531,
+    "maxlon": 86.7104039
+  },
+  "geometry": [
+    { "lat": 27.8229926, "lon": 86.7103868 },
+    { "lat": 27.8230392, "lon": 86.7104039 },
+    { "lat": 27.8230531, "lon": 86.7103553 },
+    { "lat": 27.8230066, "lon": 86.7103382 },
+    { "lat": 27.8229926, "lon": 86.7103868 }
+  ],
+  "tags": {
+    "building": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 345626860,
+  "bounds": {
+    "minlat": 27.6101621,
+    "minlon": 84.4479994,
+    "maxlat": 27.6101943,
+    "maxlon": 84.4480381
+  },
+  "geometry": [
+    { "lat": 27.6101639, "lon": 84.4479994 },
+    { "lat": 27.6101621, "lon": 84.4480362 },
+    { "lat": 27.6101925, "lon": 84.4480381 },
+    { "lat": 27.6101943, "lon": 84.4480013 },
+    { "lat": 27.6101639, "lon": 84.4479994 }
+  ],
+  "tags": {
+    "building": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 376616258,
+  "bounds": {
+    "minlat": 13.9891960,
+    "minlon": -89.6727646,
+    "maxlat": 13.9896448,
+    "maxlon": -89.6722967
+  },
+  "geometry": [
+    { "lat": 13.9896448, "lon": -89.6726599 },
+    { "lat": 13.9895409, "lon": -89.6722967 },
+    { "lat": 13.9891960, "lon": -89.6724015 },
+    { "lat": 13.9892999, "lon": -89.6727646 },
+    { "lat": 13.9896448, "lon": -89.6726599 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 5",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 376616259,
+  "bounds": {
+    "minlat": 13.9881470,
+    "minlon": -89.6734631,
+    "maxlat": 13.9885672,
+    "maxlon": -89.6730237
+  },
+  "geometry": [
+    { "lat": 13.9885672, "lon": -89.6733961 },
+    { "lat": 13.9885007, "lon": -89.6730237 },
+    { "lat": 13.9881470, "lon": -89.6730908 },
+    { "lat": 13.9882135, "lon": -89.6734631 },
+    { "lat": 13.9885672, "lon": -89.6733961 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 1",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 376616260,
+  "bounds": {
+    "minlat": 13.9880443,
+    "minlon": -89.6727094,
+    "maxlat": 13.9883648,
+    "maxlon": -89.6723781
+  },
+  "geometry": [
+    { "lat": 13.9883648, "lon": -89.6726504 },
+    { "lat": 13.9883073, "lon": -89.6723781 },
+    { "lat": 13.9880443, "lon": -89.6724371 },
+    { "lat": 13.9881019, "lon": -89.6727094 },
+    { "lat": 13.9883648, "lon": -89.6726504 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 2",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 376616261,
+  "bounds": {
+    "minlat": 13.9897232,
+    "minlon": -89.6720095,
+    "maxlat": 13.9900437,
+    "maxlon": -89.6716782
+  },
+  "geometry": [
+    { "lat": 13.9900437, "lon": -89.6719505 },
+    { "lat": 13.9899862, "lon": -89.6716782 },
+    { "lat": 13.9897232, "lon": -89.6717373 },
+    { "lat": 13.9897807, "lon": -89.6720095 },
+    { "lat": 13.9900437, "lon": -89.6719505 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 6",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 376616262,
+  "bounds": {
+    "minlat": 13.9884578,
+    "minlon": -89.6726132,
+    "maxlat": 13.9887783,
+    "maxlon": -89.6722820
+  },
+  "geometry": [
+    { "lat": 13.9887783, "lon": -89.6725542 },
+    { "lat": 13.9887208, "lon": -89.6722820 },
+    { "lat": 13.9884578, "lon": -89.6723410 },
+    { "lat": 13.9885153, "lon": -89.6726132 },
+    { "lat": 13.9887783, "lon": -89.6725542 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 3",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 376760822,
+  "bounds": {
+    "minlat": 13.9882574,
+    "minlon": -89.6720331,
+    "maxlat": 13.9885368,
+    "maxlon": -89.6717440
+  },
+  "geometry": [
+    { "lat": 13.9885368, "lon": -89.6720224 },
+    { "lat": 13.9885263, "lon": -89.6717440 },
+    { "lat": 13.9882574, "lon": -89.6717547 },
+    { "lat": 13.9882678, "lon": -89.6720331 },
+    { "lat": 13.9885368, "lon": -89.6720224 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "pyramid",
+    "historic_1": "civilization=mayan",
+    "name": "Estructura 4",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 391101936,
+  "bounds": {
+    "minlat": 16.9393204,
+    "minlon": 33.7511235,
+    "maxlat": 16.9394278,
+    "maxlon": 33.7512360
+  },
+  "geometry": [
+    { "lat": 16.9394278, "lon": 33.7511756 },
+    { "lat": 16.9393755, "lon": 33.7512360 },
+    { "lat": 16.9393204, "lon": 33.7511839 },
+    { "lat": 16.9393728, "lon": 33.7511235 },
+    { "lat": 16.9394278, "lon": 33.7511756 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name:pl": "Król Natakamani",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 391101937,
+  "bounds": {
+    "minlat": 16.9389558,
+    "minlon": 33.7501935,
+    "maxlat": 16.9391190,
+    "maxlon": 33.7503678
+  },
+  "geometry": [
+    { "lat": 16.9391190, "lon": 33.7502405 },
+    { "lat": 16.9390718, "lon": 33.7503678 },
+    { "lat": 16.9389558, "lon": 33.7503209 },
+    { "lat": 16.9390030, "lon": 33.7501935 },
+    { "lat": 16.9391190, "lon": 33.7502405 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 425907910,
+  "bounds": {
+    "minlat": 17.7510423,
+    "minlon": -89.9061413,
+    "maxlat": 17.7512676,
+    "maxlon": -89.9059085
+  },
+  "geometry": [
+    { "lat": 17.7512676, "lon": -89.9059907 },
+    { "lat": 17.7511167, "lon": -89.9059085 },
+    { "lat": 17.7510423, "lon": -89.9060593 },
+    { "lat": 17.7511932, "lon": -89.9061413 },
+    { "lat": 17.7512676, "lon": -89.9059907 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Pava",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 432946457,
+  "bounds": {
+    "minlat": 41.8762720,
+    "minlon": 12.4806170,
+    "maxlat": 41.8766252,
+    "maxlon": 12.4810909
+  },
+  "geometry": [
+    { "lat": 41.8762720, "lon": 12.4809426 },
+    { "lat": 41.8765150, "lon": 12.4810909 },
+    { "lat": 41.8765489, "lon": 12.4809903 },
+    { "lat": 41.8765543, "lon": 12.4809744 },
+    { "lat": 41.8766252, "lon": 12.4807653 },
+    { "lat": 41.8763822, "lon": 12.4806170 },
+    { "lat": 41.8763529, "lon": 12.4807036 },
+    { "lat": 41.8762720, "lon": 12.4809426 }
+  ],
+  "tags": {
+    "addr:postcode": "00153",
+    "addr:street": "Via Raffaele Persichetti",
+    "building": "pyramid",
+    "building:colour": "lightgrey",
+    "building:levels": "1",
+    "building:levels:underground": "1",
+    "charge": "5.50 EUR",
+    "height": "36.4",
+    "historic": "tomb",
+    "historic:civilization": "ancient_roman",
+    "material": "bricks",
+    "name": "Piramide di Caio Cestio",
+    "name:cs": "Cestiova pyramida",
+    "name:de": "Cestius-Pyramide",
+    "name:en": "Pyramid of Cestius",
+    "name:fr": "Pyramide de Cestius",
+    "name:it": "Piramide di Caio Cestio",
+    "name:nl": "Piramide van Cestius",
+    "name:ru": "пирамида Цестия",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-17:00; Sa 09:00-14:00",
+    "openplaques:id": "51259",
+    "operator": "Ministero dei beni e delle attività culturali e del turismo",
+    "roof:height": "36.4",
+    "roof:shape": "pyramidal",
+    "start_date": "-12",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "website": "https://www.coopculture.it/heritage.cfm?id=59#",
+    "wikidata": "Q725404",
+    "wikimedia_commons": "Category:Pyramid of Caius Cestius (Rome)",
+    "wikipedia": "it:Piramide Cestia"
+  }
+},
+{
+  "type": "way",
+  "id": 476181298,
+  "bounds": {
+    "minlat": 37.8320628,
+    "minlon": -122.2410332,
+    "maxlat": 37.8321384,
+    "maxlon": -122.2409372
+  },
+  "geometry": [
+    { "lat": 37.8321152, "lon": -122.2410332 },
+    { "lat": 37.8321384, "lon": -122.2409672 },
+    { "lat": 37.8320859, "lon": -122.2409372 },
+    { "lat": 37.8320628, "lon": -122.2410032 },
+    { "lat": 37.8321152, "lon": -122.2410332 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 476189021,
+  "bounds": {
+    "minlat": 18.9302236,
+    "minlon": -99.2227521,
+    "maxlat": 18.9303073,
+    "maxlon": -99.2226979
+  },
+  "geometry": [
+    { "lat": 18.9303073, "lon": -99.2227516 },
+    { "lat": 18.9302297, "lon": -99.2227521 },
+    { "lat": 18.9302236, "lon": -99.2226979 },
+    { "lat": 18.9303057, "lon": -99.2226980 },
+    { "lat": 18.9303073, "lon": -99.2227516 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 480076606,
+  "bounds": {
+    "minlat": 43.6598343,
+    "minlon": 2.3625642,
+    "maxlat": 43.6600972,
+    "maxlon": 2.3629317
+  },
+  "geometry": [
+    { "lat": 43.6599370, "lon": 2.3625642 },
+    { "lat": 43.6598343, "lon": 2.3627751 },
+    { "lat": 43.6599286, "lon": 2.3628596 },
+    { "lat": 43.6600025, "lon": 2.3629317 },
+    { "lat": 43.6600972, "lon": 2.3627139 },
+    { "lat": 43.6599370, "lon": 2.3625642 }
+  ],
+  "tags": {
+    "building": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 495661844,
+  "bounds": {
+    "minlat": -20.4329199,
+    "minlon": 57.6430940,
+    "maxlat": -20.4326798,
+    "maxlon": 57.6433511
+  },
+  "geometry": [
+    { "lat": -20.4328160, "lon": 57.6430940 },
+    { "lat": -20.4326798, "lon": 57.6432021 },
+    { "lat": -20.4327819, "lon": 57.6433511 },
+    { "lat": -20.4329199, "lon": 57.6432475 },
+    { "lat": -20.4328160, "lon": 57.6430940 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 503473342,
+  "bounds": {
+    "minlat": -12.2083932,
+    "minlon": -76.8359384,
+    "maxlat": -12.2082160,
+    "maxlon": -76.8357746
+  },
+  "geometry": [
+    { "lat": -12.2082168, "lon": -76.8359384 },
+    { "lat": -12.2082160, "lon": -76.8357756 },
+    { "lat": -12.2083924, "lon": -76.8357746 },
+    { "lat": -12.2083932, "lon": -76.8359374 },
+    { "lat": -12.2082168, "lon": -76.8359384 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "height": "11",
+    "roof:colour": "white",
+    "roof:height": "11",
+    "roof:shape": "pyramidal"
+  }
+},
+{
+  "type": "way",
+  "id": 507914815,
+  "bounds": {
+    "minlat": 20.0787344,
+    "minlon": -87.6114305,
+    "maxlat": 20.0789137,
+    "maxlon": -87.6112297
+  },
+  "geometry": [
+    { "lat": 20.0789137, "lon": -87.6113819 },
+    { "lat": 20.0787845, "lon": -87.6114305 },
+    { "lat": 20.0787344, "lon": -87.6112760 },
+    { "lat": 20.0788648, "lon": -87.6112297 },
+    { "lat": 20.0789137, "lon": -87.6113819 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "historic:civilization": "mayan",
+    "name": "La pirámide",
+    "ruins": "building"
+  }
+},
+{
+  "type": "way",
+  "id": 510732344,
+  "bounds": {
+    "minlat": 29.9745651,
+    "minlon": 31.1306404,
+    "maxlat": 29.9747938,
+    "maxlon": 31.1308622
+  },
+  "geometry": [
+    { "lat": 29.9747938, "lon": 31.1306979 },
+    { "lat": 29.9747921, "lon": 31.1308622 },
+    { "lat": 29.9745651, "lon": 31.1308584 },
+    { "lat": 29.9745673, "lon": 31.1306404 },
+    { "lat": 29.9747620, "lon": 31.1306431 },
+    { "lat": 29.9747614, "lon": 31.1306968 },
+    { "lat": 29.9747938, "lon": 31.1306979 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "int_name": "Subsidiary pyramid",
+    "material": "stone",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 547328046,
+  "bounds": {
+    "minlat": 33.0553697,
+    "minlon": -111.4089136,
+    "maxlat": 33.0554154,
+    "maxlon": -111.4088584
+  },
+  "geometry": [
+    { "lat": 33.0554154, "lon": -111.4089129 },
+    { "lat": 33.0553704, "lon": -111.4089136 },
+    { "lat": 33.0553700, "lon": -111.4088823 },
+    { "lat": 33.0553697, "lon": -111.4088591 },
+    { "lat": 33.0554148, "lon": -111.4088584 },
+    { "lat": 33.0554154, "lon": -111.4089129 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "inscription": "Charles D. Poston Erected by the Territory 1907",
+    "name": "Tomb of Charles Poston",
+    "tomb": "pyramid",
+    "wikipedia": "en:Poston Butte"
+  }
+},
+{
+  "type": "way",
+  "id": 551337979,
+  "bounds": {
+    "minlat": -10.8917266,
+    "minlon": -77.5237809,
+    "maxlat": -10.8905462,
+    "maxlon": -77.5221883
+  },
+  "geometry": [
+    { "lat": -10.8912193, "lon": -77.5221883 },
+    { "lat": -10.8916097, "lon": -77.5223990 },
+    { "lat": -10.8914122, "lon": -77.5227606 },
+    { "lat": -10.8914648, "lon": -77.5227882 },
+    { "lat": -10.8915195, "lon": -77.5227388 },
+    { "lat": -10.8915869, "lon": -77.5227161 },
+    { "lat": -10.8916710, "lon": -77.5227532 },
+    { "lat": -10.8917148, "lon": -77.5228113 },
+    { "lat": -10.8917266, "lon": -77.5229168 },
+    { "lat": -10.8916701, "lon": -77.5230055 },
+    { "lat": -10.8915803, "lon": -77.5230306 },
+    { "lat": -10.8914935, "lon": -77.5229969 },
+    { "lat": -10.8914548, "lon": -77.5229511 },
+    { "lat": -10.8914310, "lon": -77.5228713 },
+    { "lat": -10.8914556, "lon": -77.5228044 },
+    { "lat": -10.8914055, "lon": -77.5227729 },
+    { "lat": -10.8912829, "lon": -77.5230116 },
+    { "lat": -10.8915111, "lon": -77.5231355 },
+    { "lat": -10.8911768, "lon": -77.5237809 },
+    { "lat": -10.8905462, "lon": -77.5234371 },
+    { "lat": -10.8908533, "lon": -77.5228900 },
+    { "lat": -10.8906549, "lon": -77.5227687 },
+    { "lat": -10.8906817, "lon": -77.5227095 },
+    { "lat": -10.8905655, "lon": -77.5226466 },
+    { "lat": -10.8907561, "lon": -77.5223051 },
+    { "lat": -10.8908556, "lon": -77.5223628 },
+    { "lat": -10.8909340, "lon": -77.5222275 },
+    { "lat": -10.8911357, "lon": -77.5223345 },
+    { "lat": -10.8912193, "lon": -77.5221883 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Piramide Central"
+  }
+},
+{
+  "type": "way",
+  "id": 551501225,
+  "bounds": {
+    "minlat": -10.8759740,
+    "minlon": -77.5524251,
+    "maxlat": -10.8753495,
+    "maxlon": -77.5517322
+  },
+  "geometry": [
+    { "lat": -10.8753495, "lon": -77.5522547 },
+    { "lat": -10.8755736, "lon": -77.5517322 },
+    { "lat": -10.8759740, "lon": -77.5519026 },
+    { "lat": -10.8757478, "lon": -77.5524251 },
+    { "lat": -10.8753495, "lon": -77.5522547 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 553333205,
+  "bounds": {
+    "minlat": -9.5129753,
+    "minlon": -78.2331805,
+    "maxlat": -9.5110313,
+    "maxlon": -78.2312119
+  },
+  "geometry": [
+    { "lat": -9.5110313, "lon": -78.2321759 },
+    { "lat": -9.5119506, "lon": -78.2331805 },
+    { "lat": -9.5129753, "lon": -78.2322165 },
+    { "lat": -9.5120561, "lon": -78.2312119 },
+    { "lat": -9.5110313, "lon": -78.2321759 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 553341822,
+  "bounds": {
+    "minlat": -9.5036768,
+    "minlon": -78.2234451,
+    "maxlat": -9.5020279,
+    "maxlon": -78.2217749
+  },
+  "geometry": [
+    { "lat": -9.5028972, "lon": -78.2234451 },
+    { "lat": -9.5036768, "lon": -78.2226353 },
+    { "lat": -9.5028075, "lon": -78.2217749 },
+    { "lat": -9.5020279, "lon": -78.2225847 },
+    { "lat": -9.5028972, "lon": -78.2234451 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site"
+  }
+},
+{
+  "type": "way",
+  "id": 554848964,
+  "bounds": {
+    "minlat": 24.0855648,
+    "minlon": 32.8854713,
+    "maxlat": 24.0857646,
+    "maxlon": 32.8856830
+  },
+  "geometry": [
+    { "lat": 24.0857122, "lon": 32.8854713 },
+    { "lat": 24.0855648, "lon": 32.8855332 },
+    { "lat": 24.0856173, "lon": 32.8856830 },
+    { "lat": 24.0857646, "lon": 32.8856211 },
+    { "lat": 24.0857122, "lon": 32.8854713 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "height": "5.10",
+    "historic": "archaeological_site",
+    "historic:civilization": "ancient_egyptian",
+    "historic:era": "dynasty_III",
+    "historic:period": "old_kingdom",
+    "material": "granite",
+    "name": "هرم الفنتين",
+    "name:ar": "هرم الفنتين",
+    "name:de": "Pyramide von Elephantine",
+    "name:en": "Pyramid of Elefantine",
+    "name:es": "Pirámide de Elefantina",
+    "name:it": "Piramide di Elefantina",
+    "tourism": "attraction",
+    "wikidata": "Q569832",
+    "wikipedia": "en:Pyramid of Elephantine"
+  }
+},
+{
+  "type": "way",
+  "id": 586102544,
+  "bounds": {
+    "minlat": -20.4329590,
+    "minlon": 57.6496278,
+    "maxlat": -20.4326553,
+    "maxlon": 57.6499266
+  },
+  "geometry": [
+    { "lat": -20.4326553, "lon": 57.6497591 },
+    { "lat": -20.4328684, "lon": 57.6496278 },
+    { "lat": -20.4329590, "lon": 57.6497953 },
+    { "lat": -20.4327458, "lon": 57.6499266 },
+    { "lat": -20.4326553, "lon": 57.6497591 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 586102545,
+  "bounds": {
+    "minlat": -20.4335934,
+    "minlon": 57.6510419,
+    "maxlat": -20.4333274,
+    "maxlon": 57.6513508
+  },
+  "geometry": [
+    { "lat": -20.4333274, "lon": 57.6511301 },
+    { "lat": -20.4334850, "lon": 57.6510419 },
+    { "lat": -20.4335934, "lon": 57.6512626 },
+    { "lat": -20.4334357, "lon": 57.6513508 },
+    { "lat": -20.4333274, "lon": 57.6511301 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 586102546,
+  "bounds": {
+    "minlat": -20.4342212,
+    "minlon": 57.6506222,
+    "maxlat": -20.4339604,
+    "maxlon": 57.6508951
+  },
+  "geometry": [
+    { "lat": -20.4339604, "lon": 57.6507125 },
+    { "lat": -20.4341412, "lon": 57.6506222 },
+    { "lat": -20.4342212, "lon": 57.6508048 },
+    { "lat": -20.4340404, "lon": 57.6508951 },
+    { "lat": -20.4339604, "lon": 57.6507125 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 586102547,
+  "bounds": {
+    "minlat": -20.4348428,
+    "minlon": 57.6501815,
+    "maxlat": -20.4345820,
+    "maxlon": 57.6504772
+  },
+  "geometry": [
+    { "lat": -20.4345820, "lon": 57.6502759 },
+    { "lat": -20.4347302, "lon": 57.6501815 },
+    { "lat": -20.4348428, "lon": 57.6503827 },
+    { "lat": -20.4346946, "lon": 57.6504772 },
+    { "lat": -20.4345820, "lon": 57.6502759 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 616219960,
+  "bounds": {
+    "minlat": 21.2126685,
+    "minlon": 72.8287679,
+    "maxlat": 21.2127047,
+    "maxlon": 72.8288055
+  },
+  "geometry": [
+    { "lat": 21.2127047, "lon": 72.8287700 },
+    { "lat": 21.2126703, "lon": 72.8287679 },
+    { "lat": 21.2126685, "lon": 72.8288034 },
+    { "lat": 21.2127028, "lon": 72.8288055 },
+    { "lat": 21.2127047, "lon": 72.8287700 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "inscription": "William Forbes, died 1811",
+    "name": "Tomb 8",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 622394475,
+  "bounds": {
+    "minlat": 50.8910953,
+    "minlon": 34.7814797,
+    "maxlat": 50.8911802,
+    "maxlon": 34.7816144
+  },
+  "geometry": [
+    { "lat": 50.8910953, "lon": 34.7815448 },
+    { "lat": 50.8911377, "lon": 34.7816144 },
+    { "lat": 50.8911802, "lon": 34.7815493 },
+    { "lat": 50.8911378, "lon": 34.7814797 },
+    { "lat": 50.8910953, "lon": 34.7815448 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Піраміда",
+    "name:uk": "Піраміда",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikimedia_commons": "File:Піраміда 2.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 624731281,
+  "bounds": {
+    "minlat": -20.4327144,
+    "minlon": 57.6367560,
+    "maxlat": -20.4324415,
+    "maxlon": 57.6370470
+  },
+  "geometry": [
+    { "lat": -20.4325845, "lon": 57.6367560 },
+    { "lat": -20.4324415, "lon": 57.6369063 },
+    { "lat": -20.4325714, "lon": 57.6370470 },
+    { "lat": -20.4327144, "lon": 57.6368968 },
+    { "lat": -20.4325845, "lon": 57.6367560 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 624731282,
+  "bounds": {
+    "minlat": -20.4320635,
+    "minlon": 57.6376231,
+    "maxlat": -20.4318217,
+    "maxlon": 57.6378780
+  },
+  "geometry": [
+    { "lat": -20.4319622, "lon": 57.6376231 },
+    { "lat": -20.4318217, "lon": 57.6377438 },
+    { "lat": -20.4319230, "lon": 57.6378780 },
+    { "lat": -20.4320635, "lon": 57.6377574 },
+    { "lat": -20.4319622, "lon": 57.6376231 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "archaeological_site",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 769473255,
+  "bounds": {
+    "minlat": 52.6724328,
+    "minlon": -7.5691890,
+    "maxlat": 52.6724699,
+    "maxlon": -7.5691336
+  },
+  "geometry": [
+    { "lat": 52.6724699, "lon": -7.5691376 },
+    { "lat": 52.6724349, "lon": -7.5691336 },
+    { "lat": 52.6724328, "lon": -7.5691851 },
+    { "lat": 52.6724678, "lon": -7.5691890 },
+    { "lat": 52.6724699, "lon": -7.5691376 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "material": "stone",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 773648937,
+  "bounds": {
+    "minlat": 53.0961042,
+    "minlon": -7.7200610,
+    "maxlat": 53.0961903,
+    "maxlon": -7.7199174
+  },
+  "geometry": [
+    { "lat": 53.0961455, "lon": -7.7199174 },
+    { "lat": 53.0961042, "lon": -7.7199931 },
+    { "lat": 53.0961489, "lon": -7.7200610 },
+    { "lat": 53.0961903, "lon": -7.7199853 },
+    { "lat": 53.0961455, "lon": -7.7199174 }
+  ],
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "height": "9",
+    "historic": "tomb",
+    "historic:period": "1820 - 1840",
+    "material": "stone",
+    "name": "Bernard Family Mausoleum",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 777546764,
+  "bounds": {
+    "minlat": 38.8259128,
+    "minlon": -121.2467005,
+    "maxlat": 38.8259515,
+    "maxlon": -121.2466499
+  },
+  "geometry": [
+    { "lat": 38.8259515, "lon": -121.2466507 },
+    { "lat": 38.8259135, "lon": -121.2466499 },
+    { "lat": 38.8259128, "lon": -121.2466997 },
+    { "lat": 38.8259318, "lon": -121.2467001 },
+    { "lat": 38.8259508, "lon": -121.2467005 },
+    { "lat": 38.8259515, "lon": -121.2466507 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "description": "Joel Parker Whitney’s tomb",
+    "historic": "tomb",
+    "start_date": "1913",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 779239546,
+  "bounds": {
+    "minlat": 19.4251726,
+    "minlon": -99.1327814,
+    "maxlat": 19.4253237,
+    "maxlon": -99.1326485
+  },
+  "geometry": [
+    { "lat": 19.4253237, "lon": -99.1327693 },
+    { "lat": 19.4253146, "lon": -99.1326485 },
+    { "lat": 19.4251726, "lon": -99.1326605 },
+    { "lat": 19.4251817, "lon": -99.1327814 },
+    { "lat": 19.4253237, "lon": -99.1327693 }
+  ],
+  "tags": {
+    "archaeological_site": "pyramid",
+    "historic": "archaeological_site",
+    "historic:civilization": "prehispanic",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 799146212,
+  "bounds": {
+    "minlat": 17.7510366,
+    "minlon": -89.9034003,
+    "maxlat": 17.7519869,
+    "maxlon": -89.9024025
+  },
+  "geometry": [
+    { "lat": 17.7510366, "lon": -89.9025073 },
+    { "lat": 17.7518872, "lon": -89.9024025 },
+    { "lat": 17.7519869, "lon": -89.9032955 },
+    { "lat": 17.7511364, "lon": -89.9034003 },
+    { "lat": 17.7510366, "lon": -89.9025073 }
+  ],
+  "tags": {
+    "access": "yes",
+    "height": "72",
+    "historic": "tomb",
+    "historic:civilization": "mayan",
+    "name": "Pyramid of La Danta",
+    "name:es": "Pirámide de La Danta",
+    "roof:height": "72",
+    "roof:shape": "pyramidal",
+    "ruins": "yes",
+    "tomb": "pyramid",
+    "wikidata": "Q6076801",
+    "wikipedia": "es:Pirámide de La Danta"
+  }
+},
+{
+  "type": "way",
+  "id": 836353082,
+  "bounds": {
+    "minlat": 29.8754830,
+    "minlon": 31.2228223,
+    "maxlat": 29.8756445,
+    "maxlon": 31.2230287
+  },
+  "geometry": [
+    { "lat": 29.8756222, "lon": 31.2228223 },
+    { "lat": 29.8756445, "lon": 31.2230063 },
+    { "lat": 29.8755053, "lon": 31.2230287 },
+    { "lat": 29.8754830, "lon": 31.2228447 },
+    { "lat": 29.8756222, "lon": 31.2228223 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "الهرم مقطوع الرأس",
+    "name:ar": "الهرم مقطوع الرأس",
+    "name:en": "Headless Pyramid",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q821146",
+    "wikipedia": "en:Headless Pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 917636205,
+  "bounds": {
+    "minlat": -3.6148091,
+    "minlon": -39.3447647,
+    "maxlat": -3.6146408,
+    "maxlon": -39.3445881
+  },
+  "geometry": [
+    { "lat": -3.6148091, "lon": -39.3446223 },
+    { "lat": -3.6146776, "lon": -39.3445881 },
+    { "lat": -3.6146408, "lon": -39.3447306 },
+    { "lat": -3.6147722, "lon": -39.3447647 },
+    { "lat": -3.6148091, "lon": -39.3446223 }
+  ],
+  "tags": {
+    "addr:country": "BR",
+    "alt_name": "Akhenaton",
+    "historic": "monument",
+    "name": "Ordem dos Guardiões dos Faraós",
+    "tomb": "pyramid",
+    "wikidata": "Q107022989"
+  }
+},
+{
+  "type": "way",
+  "id": 923374348,
+  "bounds": {
+    "minlat": 45.4567622,
+    "minlon": 10.7141775,
+    "maxlat": 45.4569708,
+    "maxlon": 10.7144867
+  },
+  "geometry": [
+    { "lat": 45.4568484, "lon": 10.7141775 },
+    { "lat": 45.4567622, "lon": 10.7143817 },
+    { "lat": 45.4568845, "lon": 10.7144867 },
+    { "lat": 45.4569708, "lon": 10.7142826 },
+    { "lat": 45.4569154, "lon": 10.7142351 },
+    { "lat": 45.4568484, "lon": 10.7141775 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "name": "Piramide Birmana"
+  }
+},
+{
+  "type": "way",
+  "id": 969311637,
+  "bounds": {
+    "minlat": 52.8119352,
+    "minlon": -6.1631537,
+    "maxlat": 52.8120403,
+    "maxlon": -6.1629814
+  },
+  "geometry": [
+    { "lat": 52.8119352, "lon": -6.1630806 },
+    { "lat": 52.8119981, "lon": -6.1631537 },
+    { "lat": 52.8120403, "lon": -6.1630545 },
+    { "lat": 52.8119774, "lon": -6.1629814 },
+    { "lat": 52.8119352, "lon": -6.1630806 }
+  ],
+  "tags": {
+    "alt_name": "The Arklow Pyramid",
+    "building": "yes",
+    "historic": "tomb",
+    "name": "The Howard Mausoleum",
+    "tomb": "pyramid",
+    "wikidata": "Q31798175"
+  }
+},
+{
+  "type": "way",
+  "id": 978802011,
+  "bounds": {
+    "minlat": 42.4610976,
+    "minlon": 13.5502718,
+    "maxlat": 42.4611370,
+    "maxlon": 13.5503255
+  },
+  "geometry": [
+    { "lat": 42.4611370, "lon": 13.5503060 },
+    { "lat": 42.4611123, "lon": 13.5503255 },
+    { "lat": 42.4610976, "lon": 13.5502913 },
+    { "lat": 42.4611224, "lon": 13.5502718 },
+    { "lat": 42.4611370, "lon": 13.5503060 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Piramide Edoardo Martinori",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 991787521,
+  "bounds": {
+    "minlat": 20.6826448,
+    "minlon": -88.5690107,
+    "maxlat": 20.6833325,
+    "maxlon": -88.5682716
+  },
+  "geometry": [
+    { "lat": 20.6833325, "lon": -88.5687876 },
+    { "lat": 20.6831208, "lon": -88.5682716 },
+    { "lat": 20.6826448, "lon": -88.5684947 },
+    { "lat": 20.6828565, "lon": -88.5690107 },
+    { "lat": 20.6833325, "lon": -88.5687876 }
+  ],
+  "tags": {
+    "historic": "ruins",
+    "image": "https://photos.app.goo.gl/jqNJ86TgMvJp1H1BA",
+    "name": "Templo de Kukulkán",
+    "name:en": "Temple of Kukulcan",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1014594115,
+  "bounds": {
+    "minlat": 29.8302854,
+    "minlon": 31.2220019,
+    "maxlat": 29.8310056,
+    "maxlon": 31.2228125
+  },
+  "geometry": [
+    { "lat": 29.8309625, "lon": 31.2220019 },
+    { "lat": 29.8310056, "lon": 31.2227615 },
+    { "lat": 29.8303284, "lon": 31.2228125 },
+    { "lat": 29.8302854, "lon": 31.2220529 },
+    { "lat": 29.8309625, "lon": 31.2220019 }
+  ],
+  "tags": {
+    "alt_name": "Unfinished Pyramid at South Saqqara",
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Southern South Saqqara pyramid",
+    "name:it": "Piramide di Saqqara sud",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1694723",
+    "wikimedia_commons": "Category:Unfinished Pyramid of Saqqara South",
+    "wikipedia": "en:Southern South Saqqara pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1014594116,
+  "bounds": {
+    "minlat": 29.8321678,
+    "minlon": 31.2237319,
+    "maxlat": 29.8325744,
+    "maxlon": 31.2241637
+  },
+  "geometry": [
+    { "lat": 29.8325680, "lon": 31.2237319 },
+    { "lat": 29.8325744, "lon": 31.2241556 },
+    { "lat": 29.8321742, "lon": 31.2241637 },
+    { "lat": 29.8321678, "lon": 31.2237400 },
+    { "lat": 29.8325680, "lon": 31.2237319 }
+  ],
+  "tags": {
+    "building": "ruins",
+    "heritage": "yes",
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Khendjer",
+    "name:it": "Piramide di Khendjer",
+    "tomb": "pyramid",
+    "tourism": "attraction",
+    "wikidata": "Q1069846",
+    "wikimedia_commons": "Category:Pyramid of Khendjer",
+    "wikipedia": "en:Pyramid of Khendjer"
+  }
+},
+{
+  "type": "way",
+  "id": 1015596232,
+  "bounds": {
+    "minlat": 34.3411749,
+    "minlon": 108.5824692,
+    "maxlat": 34.3416539,
+    "maxlon": 108.5829788
+  },
+  "geometry": [
+    { "lat": 34.3416166, "lon": 108.5824692 },
+    { "lat": 34.3416539, "lon": 108.5829259 },
+    { "lat": 34.3412122, "lon": 108.5829788 },
+    { "lat": 34.3411749, "lon": 108.5825221 },
+    { "lat": 34.3416166, "lon": 108.5824692 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name:de": "Grab von Jin Midi",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1020853847,
+  "bounds": {
+    "minlat": 17.6823842,
+    "minlon": -89.8340983,
+    "maxlat": 17.6824427,
+    "maxlon": -89.8340181
+  },
+  "geometry": [
+    { "lat": 17.6824427, "lon": -89.8340979 },
+    { "lat": 17.6824422, "lon": -89.8340181 },
+    { "lat": 17.6823842, "lon": -89.8340185 },
+    { "lat": 17.6823848, "lon": -89.8340983 },
+    { "lat": 17.6824427, "lon": -89.8340979 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1029157250,
+  "bounds": {
+    "minlat": 52.3259705,
+    "minlon": 9.0520546,
+    "maxlat": 52.3260552,
+    "maxlon": 9.0521854
+  },
+  "geometry": [
+    { "lat": 52.3260538, "lon": 9.0521854 },
+    { "lat": 52.3259705, "lon": 9.0521830 },
+    { "lat": 52.3259719, "lon": 9.0520546 },
+    { "lat": 52.3260552, "lon": 9.0520571 },
+    { "lat": 52.3260538, "lon": 9.0521854 }
+  ],
+  "tags": {
+    "building": "yes",
+    "heritage": "4",
+    "heritage:operator": "nld",
+    "heritage:ref": "36817572",
+    "historic": "tomb",
+    "image": "https://de.wikipedia.org/wiki/Datei:Mausoleum_Graf_Wilhelm_Friedrich_Ernst_zu_Schaumburg-Lippe.jpg",
+    "inscription": "Heilige Hoffnung! Ausflus göttlicher Kraft, Quelle des beglückenden Gedanken, dass Verbindungen, welche den erkenntnisfähigen Theil unserer Wesen vereinigen, allen Umbildungen des Wandelbaren ohngeachtet unzerstörbar bestehen. (1776)",
+    "name": "Grabpyramide Graf Wilhelm zu Schaumburg-Lippe",
+    "tomb": "pyramid",
+    "website": "https://www.ir-graf-wilhelm.de/index.php/geschichte/geschichte-4/geschichte-9"
+  }
+},
+{
+  "type": "way",
+  "id": 1036994952,
+  "bounds": {
+    "minlat": 46.0412611,
+    "minlon": 122.2516000,
+    "maxlat": 46.0443442,
+    "maxlon": 122.2561973
+  },
+  "geometry": [
+    { "lat": 46.0416149, "lon": 122.2516000 },
+    { "lat": 46.0443442, "lon": 122.2523510 },
+    { "lat": 46.0439421, "lon": 122.2561973 },
+    { "lat": 46.0412611, "lon": 122.2555000 },
+    { "lat": 46.0416149, "lon": 122.2516000 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1073687069,
+  "bounds": {
+    "minlat": 19.6996260,
+    "minlon": -98.8467918,
+    "maxlat": 19.6999224,
+    "maxlon": -98.8464777
+  },
+  "geometry": [
+    { "lat": 19.6999224, "lon": -98.8467276 },
+    { "lat": 19.6998621, "lon": -98.8464777 },
+    { "lat": 19.6996260, "lon": -98.8465420 },
+    { "lat": 19.6996863, "lon": -98.8467918 },
+    { "lat": 19.6999224, "lon": -98.8467276 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 1073687070,
+  "bounds": {
+    "minlat": 19.7002219,
+    "minlon": -98.8466296,
+    "maxlat": 19.7005183,
+    "maxlon": -98.8463154
+  },
+  "geometry": [
+    { "lat": 19.7005183, "lon": -98.8465653 },
+    { "lat": 19.7004581, "lon": -98.8463154 },
+    { "lat": 19.7002219, "lon": -98.8463797 },
+    { "lat": 19.7002822, "lon": -98.8466296 },
+    { "lat": 19.7005183, "lon": -98.8465653 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 1108083866,
+  "bounds": {
+    "minlat": 37.5034897,
+    "minlon": 127.1018826,
+    "maxlat": 37.5039549,
+    "maxlon": 127.1024689
+  },
+  "geometry": [
+    { "lat": 37.5039470, "lon": 127.1018826 },
+    { "lat": 37.5034897, "lon": 127.1018926 },
+    { "lat": 37.5034976, "lon": 127.1024689 },
+    { "lat": 37.5039549, "lon": 127.1024588 },
+    { "lat": 37.5039470, "lon": 127.1018826 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제3호분",
+    "name:en": "Seokchon-dong Tomb No.3",
+    "name:ja": "石村洞 第3号墳",
+    "name:ko": "석촌동 제3호분",
+    "name:ko-Hani": "石村洞 第3號墳",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1108083868,
+  "bounds": {
+    "minlat": 37.5029285,
+    "minlon": 127.1020170,
+    "maxlat": 37.5030990,
+    "maxlon": 127.1022298
+  },
+  "geometry": [
+    { "lat": 37.5030869, "lon": 127.1020170 },
+    { "lat": 37.5030990, "lon": 127.1022143 },
+    { "lat": 37.5029407, "lon": 127.1022298 },
+    { "lat": 37.5029285, "lon": 127.1020325 },
+    { "lat": 37.5030869, "lon": 127.1020170 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제4호분",
+    "name:en": "Seokchon-dong Tomb No.4",
+    "name:ja": "石村洞 第4号墳",
+    "name:ko": "석촌동 제4호분",
+    "name:ko-Hani": "石村洞 第4號墳",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1154391768,
+  "bounds": {
+    "minlat": 40.6574576,
+    "minlon": -73.9913166,
+    "maxlat": 40.6575365,
+    "maxlon": -73.9912172
+  },
+  "geometry": [
+    { "lat": 40.6575163, "lon": -73.9913166 },
+    { "lat": 40.6575365, "lon": -73.9912467 },
+    { "lat": 40.6574779, "lon": -73.9912172 },
+    { "lat": 40.6574576, "lon": -73.9912870 },
+    { "lat": 40.6575163, "lon": -73.9913166 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Van Ness-Parsons Mausoleum",
+    "start_date": "1931",
+    "tomb": "pyramid",
+    "wikimedia_commons": "Category:Van Ness–Parsons Mausoleum"
+  }
+},
+{
+  "type": "way",
+  "id": 1201143817,
+  "bounds": {
+    "minlat": 37.5024130,
+    "minlon": 127.1021693,
+    "maxlat": 37.5026112,
+    "maxlon": 127.1024201
+  },
+  "geometry": [
+    { "lat": 37.5026112, "lon": 127.1022380 },
+    { "lat": 37.5025563, "lon": 127.1024201 },
+    { "lat": 37.5024130, "lon": 127.1023514 },
+    { "lat": 37.5024680, "lon": 127.1021693 },
+    { "lat": 37.5026112, "lon": 127.1022380 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "석촌동 제2호분",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1212111588,
+  "bounds": {
+    "minlat": 43.3092871,
+    "minlon": 11.3380220,
+    "maxlat": 43.3093783,
+    "maxlon": 11.3381492
+  },
+  "geometry": [
+    { "lat": 43.3093756, "lon": 11.3380220 },
+    { "lat": 43.3093783, "lon": 11.3381456 },
+    { "lat": 43.3092898, "lon": 11.3381492 },
+    { "lat": 43.3092871, "lon": 11.3380257 },
+    { "lat": 43.3093756, "lon": 11.3380220 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Villa Il Pavone - Pyramid",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1212188383,
+  "bounds": {
+    "minlat": 34.5689663,
+    "minlon": 108.5080810,
+    "maxlat": 34.5692770,
+    "maxlon": 108.5084600
+  },
+  "geometry": [
+    { "lat": 34.5691740, "lon": 108.5080810 },
+    { "lat": 34.5689663, "lon": 108.5082045 },
+    { "lat": 34.5690694, "lon": 108.5084600 },
+    { "lat": 34.5692770, "lon": 108.5083366 },
+    { "lat": 34.5691740, "lon": 108.5080810 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1212188384,
+  "bounds": {
+    "minlat": 34.5670832,
+    "minlon": 108.5063279,
+    "maxlat": 34.5672922,
+    "maxlon": 108.5065881
+  },
+  "geometry": [
+    { "lat": 34.5672207, "lon": 108.5063279 },
+    { "lat": 34.5670832, "lon": 108.5064085 },
+    { "lat": 34.5671546, "lon": 108.5065881 },
+    { "lat": 34.5672922, "lon": 108.5065075 },
+    { "lat": 34.5672207, "lon": 108.5063279 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1212525721,
+  "bounds": {
+    "minlat": 50.3177865,
+    "minlon": 32.2389724,
+    "maxlat": 50.3178414,
+    "maxlon": 32.2390599
+  },
+  "geometry": [
+    { "lat": 50.3178414, "lon": 32.2390436 },
+    { "lat": 50.3177969, "lon": 32.2390599 },
+    { "lat": 50.3177865, "lon": 32.2389888 },
+    { "lat": 50.3178310, "lon": 32.2389724 },
+    { "lat": 50.3178414, "lon": 32.2390436 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "Усипальниця Закревських (кам)",
+    "name:uk": "Усипальниця Закревських (кам)",
+    "tomb": "pyramid",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 1213135158,
+  "bounds": {
+    "minlat": 43.9209302,
+    "minlon": 15.1737391,
+    "maxlat": 43.9210282,
+    "maxlon": 15.1738687
+  },
+  "geometry": [
+    { "lat": 43.9210282, "lon": 15.1738024 },
+    { "lat": 43.9209802, "lon": 15.1737391 },
+    { "lat": 43.9209302, "lon": 15.1738033 },
+    { "lat": 43.9209806, "lon": 15.1738687 },
+    { "lat": 43.9210282, "lon": 15.1738024 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1304540623,
+  "bounds": {
+    "minlat": 52.0473532,
+    "minlon": -0.7437672,
+    "maxlat": 52.0473820,
+    "maxlon": -0.7437194
+  },
+  "geometry": [
+    { "lat": 52.0473820, "lon": -0.7437393 },
+    { "lat": 52.0473681, "lon": -0.7437453 },
+    { "lat": 52.0473819, "lon": -0.7437426 },
+    { "lat": 52.0473756, "lon": -0.7437655 },
+    { "lat": 52.0473674, "lon": -0.7437470 },
+    { "lat": 52.0473741, "lon": -0.7437672 },
+    { "lat": 52.0473544, "lon": -0.7437611 },
+    { "lat": 52.0473659, "lon": -0.7437466 },
+    { "lat": 52.0473532, "lon": -0.7437587 },
+    { "lat": 52.0473534, "lon": -0.7437311 },
+    { "lat": 52.0473657, "lon": -0.7437442 },
+    { "lat": 52.0473538, "lon": -0.7437301 },
+    { "lat": 52.0473698, "lon": -0.7437194 },
+    { "lat": 52.0473672, "lon": -0.7437433 },
+    { "lat": 52.0473713, "lon": -0.7437206 },
+    { "lat": 52.0473820, "lon": -0.7437393 }
+  ],
+  "tags": {
+    "area": "yes",
+    "artwork_type": "sculpture",
+    "building": "pyramid",
+    "height": "6",
+    "mapillary": "306471657671018",
+    "name": "Light Pyramid",
+    "survey:date": "2019-02-24",
+    "tourism": "artwork",
+    "wikidata": "Q132409698"
+  }
+},
+{
+  "type": "way",
+  "id": 1338271039,
+  "bounds": {
+    "minlat": 28.0457360,
+    "minlon": 30.8286105,
+    "maxlat": 28.0459995,
+    "maxlon": 30.8289086
+  },
+  "geometry": [
+    { "lat": 28.0459337, "lon": 30.8286105 },
+    { "lat": 28.0459995, "lon": 30.8288337 },
+    { "lat": 28.0458018, "lon": 30.8289086 },
+    { "lat": 28.0457360, "lon": 30.8286853 },
+    { "lat": 28.0459337, "lon": 30.8286105 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "Zawyet Sultan",
+    "tomb": "pyramid",
+    "website": "https://www.zawyet-el-sultan.com/",
+    "wikidata": "Q4894815",
+    "wikimedia_commons": "Category:Zawyet el-Maiyitin",
+    "wikipedia": "en:Zawyet el-Maiyitin"
+  }
+},
+{
+  "type": "way",
+  "id": 1348023283,
+  "bounds": {
+    "minlat": 50.8513897,
+    "minlon": 0.5520327,
+    "maxlat": 50.8514244,
+    "maxlon": 0.5520934
+  },
+  "geometry": [
+    { "lat": 50.8514244, "lon": 0.5520327 },
+    { "lat": 50.8514244, "lon": 0.5520934 },
+    { "lat": 50.8513897, "lon": 0.5520934 },
+    { "lat": 50.8513897, "lon": 0.5520327 },
+    { "lat": 50.8514244, "lon": 0.5520327 }
+  ],
+  "tags": {
+    "access": "no",
+    "buried:wikidata": "Q6130562",
+    "historic": "tomb",
+    "inscription": "In Memory of James Burton Esq, Founder of St Leonards\nJuly 29th 1761\nDied March 31st 1837",
+    "name": "Burton Family Tomb",
+    "tomb": "pyramid",
+    "wikidata": "Q26636189",
+    "wikimedia_commons": "File:2nd_photograph_of_Tomb_of_James_Burton_(1761-1837)_at_St_Leonards-on-Sea.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 1350130079,
+  "bounds": {
+    "minlat": 17.7553466,
+    "minlon": -89.9215794,
+    "maxlat": 17.7565658,
+    "maxlon": -89.9202732
+  },
+  "geometry": [
+    { "lat": 17.7565658, "lon": -89.9213366 },
+    { "lat": 17.7563269, "lon": -89.9202732 },
+    { "lat": 17.7553466, "lon": -89.9205161 },
+    { "lat": 17.7555855, "lon": -89.9215794 },
+    { "lat": 17.7565658, "lon": -89.9213366 }
+  ],
+  "tags": {
+    "building": "yes",
+    "height": "55",
+    "historic": "tomb",
+    "historic:civilization": "mayan",
+    "name": "El Tigre Pyramid",
+    "name:es": "Pirámide El Tigre",
+    "roof:height": "55",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid",
+    "wikidata": "Q20938719"
+  }
+},
+{
+  "type": "way",
+  "id": 1350130679,
+  "bounds": {
+    "minlat": 17.7517691,
+    "minlon": -89.9218744,
+    "maxlat": 17.7522886,
+    "maxlon": -89.9211321
+  },
+  "geometry": [
+    { "lat": 17.7522886, "lon": -89.9218129 },
+    { "lat": 17.7522006, "lon": -89.9211321 },
+    { "lat": 17.7517691, "lon": -89.9211937 },
+    { "lat": 17.7518572, "lon": -89.9218744 },
+    { "lat": 17.7522886, "lon": -89.9218129 }
+  ],
+  "tags": {
+    "building": "yes",
+    "height": "48",
+    "historic": "tomb",
+    "historic:civilization": "mayan",
+    "name": "Los Monos Pyramid",
+    "name:es": "Pirámide los Monos",
+    "roof:height": "48",
+    "roof:shape": "pyramidal",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1350818448,
+  "bounds": {
+    "minlat": 17.7500109,
+    "minlon": -89.9159700,
+    "maxlat": 17.7505628,
+    "maxlon": -89.9150643
+  },
+  "geometry": [
+    { "lat": 17.7504671, "lon": -89.9150643 },
+    { "lat": 17.7500109, "lon": -89.9151211 },
+    { "lat": 17.7501068, "lon": -89.9159700 },
+    { "lat": 17.7505628, "lon": -89.9159132 },
+    { "lat": 17.7504671, "lon": -89.9150643 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "Three Monkeys",
+    "name:es": "Tres Micos",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1387646545,
+  "bounds": {
+    "minlat": 50.3236924,
+    "minlon": 8.8064190,
+    "maxlat": 50.3237690,
+    "maxlon": 8.8065544
+  },
+  "geometry": [
+    { "lat": 50.3236924, "lon": 8.8064190 },
+    { "lat": 50.3237690, "lon": 8.8064357 },
+    { "lat": 50.3237270, "lon": 8.8065544 },
+    { "lat": 50.3236924, "lon": 8.8064190 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "heritage": "4",
+    "heritage:operator": "LfDH",
+    "historic": "monument",
+    "inscription": "Unsern Opfern zum Gedächtnis 1914-1918 Turngau Wetterau",
+    "name": "Turnerdenkmal",
+    "ref:LfDH": "5913"
+  }
+},
+{
+  "type": "way",
+  "id": 1457041317,
+  "bounds": {
+    "minlat": 46.8326104,
+    "minlon": 29.7928396,
+    "maxlat": 46.8327145,
+    "maxlon": 29.7929931
+  },
+  "geometry": [
+    { "lat": 46.8327145, "lon": 29.7928518 },
+    { "lat": 46.8327060, "lon": 29.7929931 },
+    { "lat": 46.8326104, "lon": 29.7929808 },
+    { "lat": 46.8326188, "lon": 29.7928396 },
+    { "lat": 46.8327145, "lon": 29.7928518 }
+  ],
+  "tags": {
+    "building": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1457041318,
+  "bounds": {
+    "minlat": 46.8322740,
+    "minlon": 29.7922422,
+    "maxlat": 46.8326029,
+    "maxlon": 29.7927171
+  },
+  "geometry": [
+    { "lat": 46.8326029, "lon": 29.7922981 },
+    { "lat": 46.8325653, "lon": 29.7927171 },
+    { "lat": 46.8322740, "lon": 29.7926613 },
+    { "lat": 46.8323116, "lon": 29.7922422 },
+    { "lat": 46.8326029, "lon": 29.7922981 }
+  ],
+  "tags": {
+    "building": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1537827403,
+  "bounds": {
+    "minlat": 23.1235510,
+    "minlon": -82.3990391,
+    "maxlat": 23.1236236,
+    "maxlon": -82.3989700
+  },
+  "geometry": [
+    { "lat": 23.1236236, "lon": -82.3990336 },
+    { "lat": 23.1236193, "lon": -82.3989700 },
+    { "lat": 23.1235510, "lon": -82.3989755 },
+    { "lat": 23.1235553, "lon": -82.3990391 },
+    { "lat": 23.1236236, "lon": -82.3990336 }
+  ],
+  "tags": {
+    "building": "yes",
+    "historic": "tomb",
+    "name": "María Teresa Falla Bonet",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1563332059,
+  "bounds": {
+    "minlat": 20.6729197,
+    "minlon": -87.1058749,
+    "maxlat": 20.6731656,
+    "maxlon": -87.1056113
+  },
+  "geometry": [
+    { "lat": 20.6730522, "lon": -87.1056113 },
+    { "lat": 20.6729197, "lon": -87.1057285 },
+    { "lat": 20.6730331, "lon": -87.1058749 },
+    { "lat": 20.6731656, "lon": -87.1057577 },
+    { "lat": 20.6730522, "lon": -87.1056113 }
+  ],
+  "tags": {
+    "building": "pyramid",
+    "source:geometry": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 1571586711,
+  "bounds": {
+    "minlat": 25.7370196,
+    "minlon": 32.6239607,
+    "maxlat": 25.7371263,
+    "maxlon": 32.6240799
+  },
+  "geometry": [
+    { "lat": 25.7370753, "lon": 32.6239607 },
+    { "lat": 25.7371263, "lon": 32.6240113 },
+    { "lat": 25.7370815, "lon": 32.6240799 },
+    { "lat": 25.7370196, "lon": 32.6240121 },
+    { "lat": 25.7370753, "lon": 32.6239607 }
+  ],
+  "tags": {
+    "archaeological_site": "pyramid",
+    "building": "yes",
+    "historic": "archaeological_site",
+    "historic:civilization": "ancient_egyptian",
+    "name": "Pyramid of Nubkheperre Intef",
+    "wikidata": "Q141244668",
+    "wikimedia_commons": "Category:Pyramid of Nubkheperre Intef",
+    "wikipedia": "fr:Pyramide de Noubkheperrê Antef"
+  }
+},
+{
+  "type": "way",
+  "id": 1588476307,
+  "bounds": {
+    "minlat": 20.9759313,
+    "minlon": -98.3924548,
+    "maxlat": 20.9760975,
+    "maxlon": -98.3922868
+  },
+  "geometry": [
+    { "lat": 20.9759313, "lon": -98.3924106 },
+    { "lat": 20.9759683, "lon": -98.3922868 },
+    { "lat": 20.9760975, "lon": -98.3923311 },
+    { "lat": 20.9760605, "lon": -98.3924548 },
+    { "lat": 20.9759313, "lon": -98.3924106 }
+  ],
+  "tags": {
+    "historic": "tomb",
+    "name": "Piramide de Tlalchiyahaulica",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "way",
+  "id": 1594815284,
+  "bounds": {
+    "minlat": 51.3591705,
+    "minlon": 12.4089316,
+    "maxlat": 51.3592880,
+    "maxlon": 12.4091584
+  },
+  "geometry": [
+    { "lat": 51.3592871, "lon": 12.4089640 },
+    { "lat": 51.3592880, "lon": 12.4091304 },
+    { "lat": 51.3592115, "lon": 12.4091314 },
+    { "lat": 51.3591926, "lon": 12.4091584 },
+    { "lat": 51.3591705, "lon": 12.4091188 },
+    { "lat": 51.3591893, "lon": 12.4090921 },
+    { "lat": 51.3591888, "lon": 12.4089996 },
+    { "lat": 51.3591706, "lon": 12.4089671 },
+    { "lat": 51.3591955, "lon": 12.4089316 },
+    { "lat": 51.3592141, "lon": 12.4089650 },
+    { "lat": 51.3592871, "lon": 12.4089640 }
+  ],
+  "tags": {
+    "building": "yes",
+    "cemetery": "grave",
+    "historic": "tomb",
+    "image": "https://de.wikipedia.org/wiki/Datei:Eberstein-Grabpyramide.JPG",
+    "name": "Grab der Familie von Eberstein",
+    "start_date": "1883",
+    "tomb": "pyramid"
+  }
+},
+{
+  "type": "relation",
+  "id": 3370923,
+  "bounds": {
+    "minlat": 20.6826578,
+    "minlon": -88.5689979,
+    "maxlat": 20.6833215,
+    "maxlon": -88.5682852
+  },
+  "tags": {
+    "alt_name": "Pirámide de Kukulcán;El Castillo",
+    "alt_name:cs": "Kukulkánův chrám",
+    "alt_name:de": "Tempel des Kukulcán",
+    "alt_name:en": "Pyramid of Kukulcán",
+    "alt_name:es": "Pirámide de Kukulcán",
+    "building": "pyramid",
+    "height": "30",
+    "historic": "ruins",
+    "image": "https://photos.app.goo.gl/jqNJ86TgMvJp1H1BA",
+    "name": "Templo de Kukulkán",
+    "name:cs": "Kukulkánova pyramida",
+    "name:de": "Pyramide des Kukulcán",
+    "name:en": "Temple of Kukulcán",
+    "name:es": "Templo de Kukulcán",
+    "name:fr": "Temple de Kukulcan",
+    "name:pl": "Piramida Kukulkana",
+    "name:ru": "Храм Кукулкана (Кетцалькоатля)",
+    "note": "Chichén Itzá Archaeological Site, Tinum",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1128327",
+    "wikipedia": "en:El Castillo, Chichen Itza"
+  }
+},
+{
+  "type": "relation",
+  "id": 3373254,
+  "bounds": {
+    "minlat": 19.6911761,
+    "minlon": -98.8448585,
+    "maxlat": 19.6936385,
+    "maxlon": -98.8422232
+  },
+  "tags": {
+    "building": "pyramid",
+    "historic": "ruins",
+    "name": "Pirámide del Sol",
+    "name:en": "Pyramid of the Sun",
+    "name:fr": "Pyramide du Soleil",
+    "name:it": "Piramide del sole",
+    "name:ru": "Пирамида Солнца",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q29238",
+    "wikipedia": "es:Pirámide del Sol"
+  }
+},
+{
+  "type": "relation",
+  "id": 7604503,
+  "bounds": {
+    "minlat": 29.9714643,
+    "minlon": 31.1271851,
+    "maxlat": 29.9717803,
+    "maxlon": 31.1284820
+  },
+  "tags": {
+    "historic": "tomb",
+    "historic:civilization": "ancient_egyptian",
+    "name": "أهرامات الملكات",
+    "name:ar": "أهرامات الملكات",
+    "name:en": "Pyramids of Queens",
+    "name:es": "Pirámides de las Reinas",
+    "name:ko": "여왕의 피라미드",
+    "tomb": "pyramid",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

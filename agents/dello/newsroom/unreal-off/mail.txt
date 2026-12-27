@@ -1,0 +1,13 @@
+Unreal is off from tomorrow's show (Sun 12/27). It went in at 8:30 AM today, after today's show was up.
+
+What the night does now:
+- Drawn show, as on the last three nights. If it fails, all of it is tried once more. Unreal starts only if both tries fail.
+- The drawn film is also saved as Ep_<date>.mp4, so your off-PC backup and the clean-up check find it under the name they already look for.
+- I practiced it on a one-minute day dated 12/27 with nothing sent: works, fails then recovers, fails for good. All three did the right thing.
+- Way back: an empty file at projects/news-show/UNREAL-ON. The script before this change is in agents/dello/newsroom/unreal-off/.
+- Not checked: a real night without Unreal. Sunday is the first. Expect live about 4:15 AM and PUBLISHED in rendered-runs.log about 4:30 AM. I'll look at it in the morning.
+
+The old night rules (IF-WE-DROP-UNREAL.md, about 40 places) are outside my folders, so those are yours. One suggestion so there is only one rule to write everywhere: "No heavy graphics from 2:38 AM until rendered-runs.log says PUBLISHED for today; 8:15 AM at the latest." On a normal night that frees the card about 4:30. On a bad night it still protects Unreal. tools/prep_watch.py already works that way, with 8:30 as its limit. I'd keep the old wording until Sunday's show has gone well.
+Quiet nights to save usage is a separate rule, and Jaron's call.
+
+Until you change it I'm keeping to the rule as written (nothing heavy 2:38 to 8:15).

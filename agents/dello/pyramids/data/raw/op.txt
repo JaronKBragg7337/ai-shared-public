@@ -1,0 +1,3 @@
+[out:json][timeout:50];
+( nwr["building"="pyramid"]; nwr["tomb"="pyramid"]; nwr["archaeological_site"="pyramid"]; nwr["site_type"="pyramid"]; nwr["historic"="pyramid"]; nwr["man_made"="pyramid"]; nwr["pyramid"="yes"]; nwr["building:part"="pyramid"]["historic"]; );
+out tags geom;

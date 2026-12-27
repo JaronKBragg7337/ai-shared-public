@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-25 09:05 EST)
+# News PAPER book (updated 2026-12-26 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 44. Passes: 1. Declined for account limit: 22. Settled: 71. Wins: 39. Hit rate: 54.9%.
+Runs: 45. Passes: 1. Declined for account limit: 22. Settled: 71. Wins: 39. Hit rate: 54.9%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -15,6 +15,9 @@ Open paper P&L: $-28.06; matched SPY: $+67.53.
 |---|---|---|---|---|---|
 | 2026-12-25 | USO | short | 1 week | 3% | Iran said two more oil tankers caught fire after striking naval mines east of the Strait of Hormuz, while the United States disputed the account: Escalation in the Strait of Hormuz via mine strikes on tankers threatens global supply chains and could spike crude prices, but geopolitical uncertainty often leads to short-term volatility that favors hedging or positioning against immediate spikes if tensions are contained. |
 | 2026-12-25 | TLT | long | 1 month | 2% | The United States and China agreed to extend their trade truce for six months: A renewed trade truce between major economies reduces immediate geopolitical risk premiums and supports a stable macro environment conducive to lower yields and higher bond prices. |
+| 2026-12-26 | XLE | short | 1 week | 8% | Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy: Escalating attacks on shipping lanes near the Strait of Hormuz threaten crude supply chains and could spike prices, creating a short opportunity for energy ETFs if geopolitical tensions worsen. |
+| 2026-12-26 | GLD | long | 1 week | 6% | Russian army confirms launching nuclear-capable Oreshnik missile at Ukraine: The explicit confirmation of a nuclear-capable strike and the safety word 'nuclear' signal extreme geopolitical risk, which typically drives investors toward safe-haven assets like gold. |
+| 2026-12-26 | TLT | long | 1 week | 5% | US intelligence chief Jay Clayton said the federal government would intervene in New York City if local officials could not ensure public safety: Federal intervention threats and broader instability often correlate with flight-to-quality flows into long-duration Treasuries as investors seek safety amidst domestic and global uncertainty. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |

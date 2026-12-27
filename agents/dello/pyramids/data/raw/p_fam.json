@@ -1,0 +1,835 @@
+{
+"Stonehenge": [
+"Stonehenge",
+51.17888889,
+-1.82611111,
+"Q39671",
+false
+],
+"Göbekli Tepe": [
+"Göbekli Tepe",
+37.22361111,
+38.92166667,
+"Q214944",
+false
+],
+"Machu Picchu": [
+"Machu Picchu",
+-13.16333333,
+-72.54555556,
+"Q676203",
+false
+],
+"Nazca lines": [
+"Nazca lines",
+-14.6975,
+-75.135,
+"Q2620036",
+false
+],
+"Easter Island": [
+"Easter Island",
+-27.12,
+-109.35,
+"Q14452",
+false
+],
+"Ahu Tongariki": [
+"Ahu Tongariki",
+-27.12583333,
+-109.27694444,
+"Q3448354",
+false
+],
+"Angkor Wat": [
+"Angkor Wat",
+13.4125,
+103.86666667,
+"Q43473",
+false
+],
+"Baalbek": [
+"Baalbek",
+34.00633611,
+36.20732222,
+"Q178835",
+false
+],
+"Petra": [
+"Petra",
+null,
+null,
+"Q5788",
+false
+],
+"Newgrange": [
+"Newgrange",
+53.6947251,
+-6.4755655,
+"Q339503",
+false
+],
+"Carnac stones": [
+"Carnac stones",
+47.59722222,
+-3.06388889,
+"Q833850",
+false
+],
+"Puma Punku": [
+"Pumapunku",
+-16.56169,
+-68.67993,
+"Q665223",
+false
+],
+"Sacsayhuamán": [
+"Sacsayhuamán",
+-13.50777778,
+-71.98222222,
+"Q828336",
+false
+],
+"Ollantaytambo": [
+"Ollantaytambo",
+-13.25805556,
+-72.26333333,
+"Q916382",
+false
+],
+"Mohenjo-daro": [
+"Mohenjo-daro",
+27.32916667,
+68.13888889,
+"Q5725",
+false
+],
+"Great Zimbabwe": [
+"Great Zimbabwe",
+-20.26666667,
+30.93333333,
+"Q209217",
+false
+],
+"Delphi": [
+"Delphi",
+38.4823,
+22.5013,
+"Q75459",
+false
+],
+"Knossos": [
+"Knossos",
+35.29805556,
+25.16305556,
+"Q173527",
+false
+],
+"Troy": [
+"Troy",
+39.9575,
+26.23888889,
+"Q22647",
+false
+],
+"Persepolis": [
+"Persepolis",
+29.935,
+52.89,
+"Q129072",
+false
+],
+"Derinkuyu underground city": [
+"Derinkuyu underground city",
+38.3735,
+34.7351,
+"Q1328958",
+false
+],
+"Coral Castle": [
+"Coral Castle",
+25.50055556,
+-80.44444444,
+"Q129809",
+false
+],
+"Mystery Hill, New Hampshire": [
+"Mystery Hill, New Hampshire",
+null,
+null,
+null,
+true
+],
+"Serpent Mound": [
+"Serpent Mound",
+39.02638889,
+-83.43083333,
+"Q968802",
+false
+],
+"Chaco Canyon": [
+"Chaco Culture National Historical Park",
+36.06,
+-107.96,
+"Q732463",
+false
+],
+"Mesa Verde National Park": [
+"Mesa Verde National Park",
+37.1838,
+-108.4887,
+"Q237128",
+false
+],
+"Avebury": [
+"Avebury",
+51.42861111,
+-1.85416667,
+"Q661855",
+false
+],
+"Callanish Stones": [
+"Callanish Stones",
+58.197541,
+-6.7451448,
+"Q3242938",
+false
+],
+"Skara Brae": [
+"Skara Brae",
+59.0487138,
+-3.3417499,
+"Q816437",
+false
+],
+"Ring of Brodgar": [
+"Ring of Brodgar",
+59.0014818,
+-3.2297227,
+"Q643631",
+false
+],
+"Ħaġar Qim": [
+"Ħaġar Qim",
+35.82777778,
+14.44222222,
+"Q343053",
+false
+],
+"Hypogeum of Ħal Saflieni": [
+"Ħal Saflieni Hypogeum",
+35.86958333,
+14.50680556,
+"Q755514",
+false
+],
+"Mnajdra": [
+"Mnajdra",
+35.82666667,
+14.43638889,
+"Q584366",
+false
+],
+"Lalibela": [
+"Lalibela",
+12.03166667,
+39.04111111,
+"Q207590",
+false
+],
+"Axum": [
+"Axum",
+14.12083333,
+38.72777778,
+"Q5832",
+false
+],
+"Karnak": [
+"Karnak",
+25.7183,
+32.6583,
+"Q522862",
+false
+],
+"Abu Simbel": [
+"Abu Simbel",
+22.33694444,
+31.62555556,
+"Q134140",
+false
+],
+"Abydos, Egypt": [
+"Abydos, Egypt",
+26.185,
+31.91888889,
+"Q192268",
+false
+],
+"Dendera Temple complex": [
+"Dendera temple complex",
+26.14166667,
+32.67027778,
+"Q735254",
+false
+],
+"Great Sphinx of Giza": [
+"Great Sphinx of Giza",
+29.97526,
+31.13758,
+"Q130958",
+false
+],
+"Longyou Caves": [
+"Longyou Caves",
+29.06157,
+119.18403,
+"Q16894311",
+false
+],
+"Yangshan Quarry": [
+"Yangshan Quarry",
+32.06833333,
+119.00055556,
+"Q986628",
+false
+],
+"Sigiriya": [
+"Sigiriya",
+7.95694444,
+80.75972222,
+"Q272153",
+false
+],
+"Ellora Caves": [
+"Ellora Caves",
+20.0268,
+75.1771,
+"Q189616",
+false
+],
+"Kailasa Temple, Ellora": [
+"Kailasa Temple, Ellora",
+20.02388889,
+75.17916667,
+"Q1268562",
+false
+],
+"Hampi": [
+"Hampi",
+15.33444444,
+76.46222222,
+"Q26732",
+false
+],
+"Khajuraho Group of Monuments": [
+"Khajuraho Group of Monuments",
+24.854422,
+79.921427,
+"Q167298",
+false
+],
+"Sanchi": [
+"Sanchi Stupa",
+23.479223,
+77.739683,
+"Q181123",
+false
+],
+"Konark Sun Temple": [
+"Konark Sun Temple",
+19.8875,
+86.09472222,
+"Q752091",
+false
+],
+"Lepakshi": [
+"Lepakshi",
+13.81,
+77.6,
+"Q2350184",
+false
+],
+"Mahabalipuram": [
+"Mamallapuram",
+12.61972222,
+80.19444444,
+"Q208000",
+false
+],
+"Dholavira": [
+"Dholavira",
+23.88860556,
+70.21363611,
+"Q9468",
+false
+],
+"Harappa": [
+"Harappa",
+30.62888889,
+72.86388889,
+"Q185562",
+false
+],
+"Bagan": [
+"Bagan",
+21.1725,
+94.86,
+"Q29317",
+false
+],
+"Borobudur": [
+"Borobudur",
+-7.608,
+110.204,
+"Q42798",
+false
+],
+"Plain of Jars": [
+"Plain of Jars",
+19.4311,
+103.1525,
+"Q870258",
+false
+],
+"Nan Madol": [
+"Nan Madol",
+6.84194444,
+158.33222222,
+"Q846967",
+false
+],
+"Ha'amonga 'a Maui": [
+"Haʻamonga ʻa Maui",
+-21.13666667,
+-175.04805556,
+"Q1433433",
+false
+],
+"Uluru": [
+"Uluru",
+-25.345,
+131.03611111,
+"Q33910",
+false
+],
+"Bimini Road": [
+"Bimini Road",
+25.766967,
+-79.278826,
+"Q2734050",
+false
+],
+"Mount Ararat": [
+"Mount Ararat",
+39.7019,
+44.2983,
+"Q72303",
+false
+],
+"Mount Kailash": [
+"Mount Kailash",
+31.06666667,
+81.3125,
+"Q229107",
+false
+],
+"Mount Shasta": [
+"Mount Shasta",
+41.40919603,
+-122.19488836,
+"Q748355",
+false
+],
+"Yonaguni Monument": [
+"Yonaguni Monument",
+24.435833,
+123.011389,
+"Q995511",
+false
+],
+"Richat Structure": [
+"Richat Structure",
+21.1147,
+-11.3943,
+"Q744591",
+false
+],
+"Tiwanaku": [
+"Tiwanaku",
+-16.55472222,
+-68.67333333,
+"Q61750",
+false
+],
+"Chavín de Huántar": [
+"Chavín de Huántar",
+-9.592775,
+-77.17845278,
+"Q732554",
+false
+],
+"Kuélap": [
+"Kuélap",
+-6.426295,
+-77.9271134,
+"Q1361820",
+false
+],
+"Teotihuacan": [
+"Teotihuacan",
+19.6925,
+-98.84388889,
+"Q172613",
+false
+],
+"Palenque": [
+"Palenque",
+17.48416667,
+-92.04638889,
+"Q181427",
+false
+],
+"Chichen Itza": [
+"Chichen Itza",
+20.68305556,
+-88.56861111,
+"Q5859",
+false
+],
+"Tikal": [
+"Tikal",
+17.22194444,
+-89.62361111,
+"Q181172",
+false
+],
+"Copán": [
+"Copán",
+14.8375,
+-89.1425,
+"Q214827",
+false
+],
+"La Venta": [
+"La Venta",
+18.103299,
+-94.04019217,
+"Q913166",
+false
+],
+"Cahokia": [
+"Cahokia",
+38.65388889,
+-90.06444444,
+"Q333661",
+false
+],
+"Giza pyramid complex": [
+"Giza pyramid complex",
+29.97611111,
+31.13277778,
+"Q12508",
+false
+],
+"Meroë": [
+"Meroë",
+16.93333333,
+33.72638889,
+"Q5780",
+false
+],
+"Great Pyramid of Cholula": [
+"Great Pyramid of Cholula",
+19.0575,
+-98.30194444,
+"Q1417475",
+false
+],
+"Ziggurat of Ur": [
+"Ziggurat of Ur",
+30.96277778,
+46.10305556,
+"Q202927",
+false
+],
+"Chogha Zanbil": [
+"Chogha Zanbil",
+32.00833333,
+48.52083333,
+"Q4523",
+false
+],
+"Babylon": [
+"Babylon",
+32.5425,
+44.42111111,
+"Q5684",
+false
+],
+"Çatalhöyük": [
+"Çatalhöyük",
+37.66666667,
+32.82805556,
+"Q192522",
+false
+],
+"Jericho": [
+"Jericho",
+31.85611111,
+35.46,
+"Q5687",
+false
+],
+"Mount Nemrut": [
+"Mount Nemrut",
+37.98055556,
+38.74083333,
+"Q207917",
+false
+],
+"Terracotta Army": [
+"Terracotta Army",
+34.385,
+109.273056,
+"Q47672",
+false
+],
+"Sanxingdui": [
+"Sanxingdui",
+30.993,
+104.2,
+"Q929072",
+false
+],
+"Bosnian pyramid claims": [
+"Bosnian pyramid claims",
+43.97694444,
+18.17611111,
+"Q746765",
+false
+],
+"Gunung Padang": [
+"Gunung Padang",
+-6.99388889,
+107.05638889,
+"Q3120910",
+false
+],
+"Pyramids of Güímar": [
+"Pyramids of Güímar",
+28.32083333,
+-16.41361111,
+"Q619588",
+false
+],
+"Monte d'Accoddi": [
+"Monte d'Accoddi",
+40.79111111,
+8.44888889,
+"Q1945976",
+false
+],
+"Almendres Cromlech": [
+"Almendres Cromlech",
+38.55749,
+-8.0611872,
+"Q1969432",
+false
+],
+"Antequera Dolmens Site": [
+"Antequera Dolmens Site",
+null,
+null,
+"Q97633694",
+false
+],
+"Externsteine": [
+"Externsteine",
+51.869,
+8.9173,
+"Q319172",
+false
+],
+"Nebra sky disc": [
+"Nebra sky disc",
+51.28388889,
+11.52,
+"Q157094",
+false
+],
+"Arkaim": [
+"Arkaim",
+52.64926111,
+59.57144278,
+"Q672602",
+false
+],
+"Solovetsky Islands": [
+"Solovetsky Islands",
+65.08333333,
+35.88333333,
+"Q205711",
+false
+],
+"Carahunge": [
+"Carahunge",
+39.5507,
+46.0286,
+"Q2479712",
+false
+],
+"Senegambian stone circles": [
+"Senegambian stone circles",
+13.69111111,
+-15.5225,
+"Q846901",
+false
+],
+"Nabta Playa": [
+"Nabta Playa",
+22.507967,
+30.7256,
+"Q1535226",
+false
+],
+"Olduvai Gorge": [
+"Olduvai Gorge",
+-2.993613,
+35.35115,
+"Q217043",
+false
+],
+"Adam's Calendar": [
+"Blaauboschkraal stone ruins",
+-25.5947,
+30.2888,
+"Q4920004",
+false
+],
+"Ggantija": [
+"Ġgantija",
+36.04722222,
+14.26916667,
+"Q216862",
+false
+],
+"Acropolis of Athens": [
+"Acropolis of Athens",
+37.97166667,
+23.72611111,
+"Q131013",
+false
+],
+"Mycenae": [
+"Mycenae",
+37.73027778,
+22.7575,
+"Q132564",
+false
+],
+"Stone spheres of Costa Rica": [
+"Stone spheres of Costa Rica",
+null,
+null,
+"Q282275",
+false
+],
+"Ciudad Perdida": [
+"Ciudad Perdida",
+11.03799722,
+-73.92519167,
+"Q1094367",
+false
+],
+"San Agustín Archaeological Park": [
+"San Agustín Archaeological Park",
+1.91666667,
+-76.23333333,
+"Q2887224",
+false
+],
+"Pedra Furada": [
+"Pedra Furada",
+-8.83333333,
+-42.55333333,
+"Q2473573",
+false
+],
+"Rock-Hewn Churches, Lalibela": [
+"Rock-Hewn Churches, Lalibela",
+12.0325,
+39.04333333,
+"Q642979",
+false
+],
+"Tanis": [
+"Tanis",
+30.97694444,
+31.88,
+"Q210598",
+false
+],
+"Rapa Nui National Park": [
+"Rapa Nui National Park",
+-27.15,
+-109.45,
+"Q1763364",
+false
+],
+"Pohnpei": [
+"Pohnpei",
+6.9,
+158.225,
+"Q319836",
+false
+],
+"Lascaux": [
+"Lascaux",
+45.05361111,
+1.17,
+"Q172125",
+false
+],
+"Pyramid of Cestius": [
+"Pyramid of Cestius",
+41.87638889,
+12.48083333,
+"Q725404",
+false
+],
+"Stone Mountain": [
+"Stone Mountain",
+33.80594444,
+-84.14542222,
+"Q609700",
+false
+],
+"Sedona, Arizona": [
+"Sedona, Arizona",
+34.86972222,
+-111.76111111,
+"Q80041",
+false
+],
+"Devils Tower": [
+"Devils Tower",
+44.59055556,
+-104.71527778,
+"Q306201",
+false
+],
+"Newark Earthworks": [
+"Newark Earthworks",
+40.04216667,
+-82.43011111,
+"Q7016678",
+false
+],
+"Poverty Point": [
+"Poverty Point",
+32.63666667,
+-91.41138889,
+"Q964745",
+false
+]
+}

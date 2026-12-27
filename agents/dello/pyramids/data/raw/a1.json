@@ -1,0 +1,3816 @@
+{
+  "head" : {
+    "vars" : [ "i", "c", "t" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1569654"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.074722 30.032222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q511686"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q499019"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.8276 18.5368)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1820141"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20286111 29.89352778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1278166"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22161111 29.87527778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q284794"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22361111 29.79166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411252"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1363 29.9788)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649679"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.96611111 26.15777778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1649679"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.96611111 26.15777778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411274"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2132 29.841)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q121843323"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.217949 29.854172)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q240579"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.201666666 29.893805555)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411254"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1358 29.978)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478835"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21667 29.83333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q688720"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.053580555 29.382588888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q688720"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.053580555 29.382588888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1752090"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.225556 29.818889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838236"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.09444444 30.04083333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1603917"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.841944444 24.943611111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1603917"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.841944444 24.943611111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q246799"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21750006 29.84166697)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q71990805"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(33.749271 16.938292)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1570082"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218901 29.873453)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q462453"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22138889 29.78166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411256"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1363 29.9778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q390212"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21222222 29.81083333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141865494"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2189 29.8537)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141865497"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2189 29.8537)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838479"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13549 29.97347)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838479"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13549 29.97347)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411263"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2188 29.8537)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25389687"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.128358 29.971588)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q402041"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.937782 26.175717)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25389690"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.127835 29.971609)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1544441"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-78.991388888 -8.135)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411264"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218 29.8542)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2380546"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22416667 29.78666667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774021"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-99.131389 19.435)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478801"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.214722 29.868333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q587347"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.136251 29.978441)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1694723"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22222222 29.83055556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25389709"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.12733 29.97163)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411261"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2222 29.8766)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29240"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-98.844 19.6996)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119717"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1858 30.46949)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141865477"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2132 29.8409)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q821146"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22277835 29.87611084)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23939130"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.216666666 29.833333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q785696"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.15155556 29.94012222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1232134"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083 29.85111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135318"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21302778 29.86644444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381000"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083333 29.76166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23949564"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2 29.783333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23955049"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2 29.783333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1609149"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20244444 29.89502778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1609149"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20244444 29.89502778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838479"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13536111 29.97329167)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838479"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13536111 29.97329167)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478835"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.213333 29.840278)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1698602"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.97055556 29.23611111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q459608"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.209166666 29.790277777)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1974158"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2186 29.87275)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23932424"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.15 29.933333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q462160"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2253 29.5749)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275666"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22277778 29.80555556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q247189"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.223775 29.83397222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13444093"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.15694444 29.38833333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1698602"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.970833333 29.236388888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411276"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218 29.8533)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119728"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.732983055 25.976553888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192418"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.216666666 29.871111111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25389686"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13099 29.97474)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1069846"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.223775 29.83235278)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751693"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20355556 29.89566667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23937663"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.216666666 29.816666666)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q569832"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.88527778 24.08555556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q569832"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.88527778 24.08555556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q740691"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.161111 29.932778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q740691"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.161111 29.932778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11818430"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.89888889 29.27416667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23952102"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.212222222 29.8025)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1273879"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.828611111 28.045833333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1273879"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.828611111 28.045833333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141244668"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.624021452 25.737035725)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1536118"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218889 29.854444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1377626"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20305556 29.89305556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411270"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2222 29.8763)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238623"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.128333 29.9725)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1430459"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.77138889 18.41)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411262"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.213 29.841)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2138962"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21777778 29.85388889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23937066"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.216666666 29.85)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23944839"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2 29.9)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119744"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.733455555 25.133425)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1574230"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20166667 29.89861111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2006734"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083333 29.7675)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1070133"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2025 29.89413889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q629240"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.215 29.85055556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1569654"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.074722 30.032222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1820141"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20286111 29.89352778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1278166"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22161111 29.87527778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q939961"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6242 17.2222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q284794"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22361111 29.79166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411252"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1363 29.9788)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127268604"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(14.35912 51.74227)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411274"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2132 29.841)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q121843323"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.217949 29.854172)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q240579"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.201666666 29.893805555)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411254"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1358 29.978)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132838964"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-87.720328 20.494571)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478835"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21667 29.83333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131601662"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-92.045886899 17.482784459)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1752090"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.225556 29.818889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q838236"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.09444444 30.04083333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2185890"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6231 17.2221)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q246799"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21750006 29.84166697)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137397517"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.810505 18.105032)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1570082"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218901 29.873453)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q462453"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22138889 29.78166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18351990"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3177458"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(2.334111111 48.861416666)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411256"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1363 29.9778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q390212"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21222222 29.81083333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139568785"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.590329 21.091087)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131837610"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-88.759414 18.638752)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411263"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2188 29.8537)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q402041"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.937782 26.175717)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411264"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218 29.8542)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125569458"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(44.578635991 40.038087065)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16243140"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6235 17.2225)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478801"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.214722 29.868333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q587347"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.136251 29.978441)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1694723"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22222222 29.83055556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411261"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2222 29.8766)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119717"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.1858 30.46949)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q821146"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22277835 29.87611084)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135332"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.205833333 29.808333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7698758"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-98.8461 19.6818)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q785696"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.15155556 29.94012222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1232134"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083 29.85111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381000"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083333 29.76166667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1478835"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.213333 29.840278)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1698602"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.97055556 29.23611111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q459608"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.209166666 29.790277777)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11423145"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(135.508861 34.532222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1974158"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2186 29.87275)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q462160"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2253 29.5749)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2559153"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-92.0468 17.4836)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275666"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22277778 29.80555556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13444093"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.15694444 29.38833333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1698602"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.970833333 29.236388888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411276"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218 29.8533)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119728"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.732983055 25.976553888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37200"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13422 29.97915)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1069846"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.223775 29.83235278)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1751693"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20355556 29.89566667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206610"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.220944444 29.560011111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134570334"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-88.7587 18.6384)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208358"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.130972 29.976)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18412881"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q740691"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.161111 29.932778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11818430"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.89888889 29.27416667)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7801881"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6299 17.2237)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9085766"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6261 17.2221)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7801874"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6237 17.2197)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1536118"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.218889 29.854444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1377626"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20305556 29.89305556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411270"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2222 29.8763)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238623"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.128333 29.9725)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131820"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.203333333 29.897777777)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411262"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.213 29.841)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2138962"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21777778 29.85388889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119744"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.733455555 25.133425)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1574230"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.20166667 29.89861111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2006734"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22083333 29.7675)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2358890"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(15.0615 48.576)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110966257"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.46077 20.62931)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q166248"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.87166667 27.30777778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1070133"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2025 29.89413889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q629240"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.215 29.85055556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2185890"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.6230584 17.2220533)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7698418"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-92.046416666 17.482111111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11664929"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(135.838833 34.677194)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111694690"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-58.389678 -34.610167)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4851426"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(151.851 -28.8148)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13397"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(2.335861111 48.861)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19691968"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(5.889881 50.810997)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6359032"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(36.415833333 34.364333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126480974"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.772 20.35836)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275666"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.22277778 29.80555556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3348560"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(2.39447 48.8769)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1030434"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-97.63333333 20.74972222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22960768"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(3.422032 50.318095)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6076801"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.902689 17.751701)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q746765"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(18.176111111 43.976944444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208358"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.130972 29.976)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3034708"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.76964 20.36082)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137324878"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(13.22765 49.01596)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1417475"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-98.301944 19.0575)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22916272"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(5.1187 43.6202)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2716571"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-79.601904 -6.801305)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142259372"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(13.8342 44.8461)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126177868"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-87.721715 20.493288)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2358810"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(10.7008 50.9453)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29238"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-98.8438 19.6925)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5959871"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.01666667 20.93694444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q165815"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(12.4636 41.90266)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7757591"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-0.7553773 52.0413547)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114773163"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(12.546460582 41.82930999)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q127268643"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(14.35681 51.74357)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20938719"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.921057 17.756161)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56340467"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(21.1845 49.6975)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48493624"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-3.878055555 43.040166666)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110835590"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(9.370106415 45.728371653)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110747893"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-3.756937 40.400687)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116680823"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-9.22377 53.57423)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110966257"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.46077 20.62931)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q118296188"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(43.261059 35.459724)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12884011"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(23.0308 37.6169)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1277901"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(5.3425 52.09028)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136258408"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(45.851475 31.2845)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135332"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.205833333 29.808333333)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1128327"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-88.568611111 20.682888888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132409698"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-0.743743 52.047368)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135318"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.21302778 29.86644444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142309321"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(8.548898 47.35807)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63975145"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(1.73668 47.36775)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116968508"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-4.5176608 48.4065446)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27967072"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(5.867056 50.492746)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31798175"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-6.163041456 52.81198588)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725404"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(12.480898 41.876489)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q503823"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-0.044444 16.289722)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1337675"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(108.569722 34.338056)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8343401"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-4.45229 36.7067)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52386527"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-3.704271 40.400362)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37200"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.13422 29.97915)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16713788"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(32.24166667 50.31722222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192418"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.216666666 29.871111111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q177335"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(19.82156667 41.32302222)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24192027"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-111.94436111 33.45188889)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206610"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.220944444 29.560011111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208358"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.130972 29.976)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363257"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(49.103367 55.79483)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22986463"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(5.5144 43.2813)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411269"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(7.26037 43.7499)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q725404"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(12.480833333 41.876388888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q82074486"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(48.521614 32.00901)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7637934"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-111.911 40.7507)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q285788"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(44.420833333 32.536388888)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9005094"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.0403 -12.0972)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26299603"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-1.139433453 51.74811326)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126599053"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(77.512727777 12.926594444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124356253"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(45.232857925 32.129094368)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126490118"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-89.015825 20.933714)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119726"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.2248 29.804)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q82074049"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(48.328445 32.079865)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131820"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.203333333 29.897777777)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q493527"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(22.671371 37.587271)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1544441"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-78.991388888 -8.135)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3411281"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-70.8582 48.3154)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7757591"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-0.7556 52.0415)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125569458"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(44.578635991 40.038087065)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8343401"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-4.4527 36.70586)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774021"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-99.131389 19.435)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202927"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(46.1025 30.9625)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9060091"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-68.6728 -16.556)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117111130"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(13.0384881 52.4096414)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202900"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(45.635 31.31694444)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141870106"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(31.220833333 29.851111111)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29240"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-98.844 19.6996)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8343401"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-4.452316666 36.706441666)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q535937"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(8.40394 49.0092)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q166248"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(30.87166667 27.30777778)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2358810"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(10.701075 50.945122)"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "i" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119690"
+      },
+      "c" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(4.31405556 46.94327778)"
+      }
+    } ]
+  }
+}

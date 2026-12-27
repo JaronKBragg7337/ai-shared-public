@@ -1,0 +1,158 @@
+{
+  "head" : {
+    "vars" : [ "t", "tLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12516"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pyramid"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q175582"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Egyptian pyramids"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1456099"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "step pyramid"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1791565"
+      },
+      "tLabel" : {
+        "xml:lang" : "de",
+        "type" : "literal",
+        "value" : "Kultpyramide"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2119803"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pyramid roof"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4363262"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "smooth-sided pyramid"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4879969"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Beer can pyramid"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18351990"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "inverted pyramid"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18412881"
+      },
+      "tLabel" : {
+        "xml:lang" : "de",
+        "type" : "literal",
+        "value" : "Schichtpyramide"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q109607777"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pyramids in the Americas"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q139782741"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pyramid of glasses"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q511686"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Nubian pyramids"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3954148"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sedeinga"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q170153"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ziggurat"
+      }
+    }, {
+      "t" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2270185"
+      },
+      "tLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mesoamerican pyramid"
+      }
+    } ]
+  }
+}

@@ -16,7 +16,8 @@ as the backup; it is off from Sunday Dec 27's show (Jaron's plan, state/timeline
 
 ## Not checked yet
 - [ ] The whole show on Jaron's real iPhone (heat, battery, sound).
-- [ ] A real night: the writer, the voices, the drawn show, then the real Unreal, in one run. First time is Thu Dec 24, 3:50 AM.
+- [x] A real night: the writer, the voices, the drawn show, then the real Unreal, in one run. Three in a row, Dec 24, 25 and 26.
+- [x] Unreal off from Sun Dec 27 (put in Sat Dec 26 8:30 AM, rehearsed three ways).
 - [ ] Posting the drawn film to YouTube and TikTok.
 
 ## For Sunday Dec 27 (Unreal off)

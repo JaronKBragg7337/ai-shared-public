@@ -1,5 +1,5 @@
 # Money desk - today
-Fri 12/25/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Sat 12/26/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -23,5 +23,7 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 ## Desk problems
 - 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Error: Internal error: {   "message": "API error (status 402 Payment Required): Grok Build usage balance exhausted",   "http_status": 402 }. No scout file today; not retried.
 
-## Skeptic read
-Not yet today (tools/money_skeptic.py adds three lines at 9:15 AM).
+## Skeptic read (DeepSeek, 2026-12-26 9:15 AM)
+- What earned: nothing yet; confirmed outside money is $0.00, December revenue is $0.00, and owner money in is not revenue.
+- At its kill date: none; the Ideas board has no ideas on it yet.
+- Fantasy: The World Has a Glitch; it announces no cash or physical prizes and its FAQ says no prizes, so it cannot pay us.

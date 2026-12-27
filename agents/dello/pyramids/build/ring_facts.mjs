@@ -1,0 +1,5 @@
+import fs from 'fs';const B='../site/lab/pyramids/js/';const G=await import(B+'geo.js'),L=await import(B+'patterns.js');const d=JSON.parse(fs.readFileSync(new URL('../site/lab/pyramids/data.json',import.meta.url)));
+const V=p=>({...p,v:G.vec(p.la,p.lo)}),all=[...d.list,...d.old].map(V),c=[-79.9775,-81.95889];const nat=all.filter(p=>p.g!=='XX');
+console.log('within 60 km of the ring:',nat.map(p=>[p.n,(G.far(...c,p.la,p.lo)/1000-13707)]).filter(q=>Math.abs(q[1])<60).sort((a,b)=>Math.abs(a[1])-Math.abs(b[1])).map(q=>q[0]+' '+q[1].toFixed(0)).join(', '));
+console.log('India:',all.filter(p=>p.c==='India').map(p=>p.n+' '+(G.far(...c,p.la,p.lo)/1000-13707).toFixed(0)).join(', '));
+const r=L.rng(11);for(const [n,P] of [['pyramids and natural ones',L.gather(all.filter(p=>p.g!=='OLD'),1)],['with other ancient places',L.gather(all,1)]]){const H={},N=20000;for(let i=0;i<N;i++){const k=L.bestRing(P,G.ll(L.spot(r)),7.6,500,false).on.length;H[k]=(H[k]||0)+1;}const up=k=>Object.entries(H).reduce((a,[x,q])=>a+(+x>=k?q:0),0);console.log(n,P.length,'places; 3+ : 1 in',(N/up(3)).toFixed(1),' 4+ : 1 in',(N/up(4)).toFixed(1),' 5+ : 1 in',(N/up(5)).toFixed(0));}

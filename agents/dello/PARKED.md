@@ -15,8 +15,7 @@ Newest state on top of each item. When one is picked up, move it out of here.
 - Not on a news night without a rehearsal. The show must be live by 8 AM.
 
 ## 3. News: decide by Sat 12/26
-- Off switch for the Unreal part of `run_rendered_news.ps1` for Sunday 12/27's show, and what the backup is if a film fails. Unreal still renders as backup 12/25 and 12/26.
-- **Ready, not in yet (12/25 7:50 PM):** `newsroom/unreal-off/apply.py --go`, to run Saturday after the show is up (never before a news night without a rehearsal). Drawn show = the whole night; a second try if it fails; Unreal only if both failed. After `--go`: rehearse with `run_rendered_news.ps1 -Date <a past day> -DrawnOnly` is NOT the same path, so rehearse with a one-minute stand-in like on 12/23, both ways (drawn works / drawn fails). Way back: empty file `projects/news-show/UNREAL-ON`. Tell Claude.
+- **DONE Sat 12/26 8:30 AM:** Unreal is off from Sun 12/27's show. Drawn show, one more full try if it fails, Unreal only if both fail. Rehearsed all three ways (`S/reh/off`). Way back: empty file `projects/news-show/UNREAL-ON`; the script before it is `newsroom/unreal-off/run_rendered_news.before.ps1`. Look at the log Sunday morning: it should say PUBLISHED about 4:30 AM with "no Unreal this time".
 - Undo a drawn day: `python publish_video.py --undraw <date>`. Joe's mouth: `joe-mouth/switch.py on|off|state`.
 
 ## 4. The Defender

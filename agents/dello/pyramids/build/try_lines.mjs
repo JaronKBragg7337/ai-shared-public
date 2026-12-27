@@ -1,0 +1,12 @@
+import fs from 'fs';const B='../site/lab/pyramids/js/';const G=await import(B+'geo.js'),L=await import(B+'patterns.js');
+const d=JSON.parse(fs.readFileSync(new URL('../site/data.json',import.meta.url)));const nm=Object.fromEntries(d.old.map(o=>[o[0],o]));
+const pts=d.list.filter(p=>p.g!=='NT').map(p=>({...p,v:G.vec(p.la,p.lo)}));const P=L.gather(pts);
+const old=d.old.map(o=>({n:o[0],la:o[1],lo:o[2],v:G.vec(o[1],o[2]),g:'o'}));const A=L.gather([...pts,...old]);console.log('pyramids',pts.length,'places',P.length,'with old',A.length);
+const T=(n,f)=>{const t=performance.now(),r=f();console.log(n,(performance.now()-t).toFixed(0)+'ms');return r;};
+const N=T('nearest',()=>L.nearest(P)),lone=N.reduce((a,b)=>b[2]>a[2]?b:a);console.log(' loneliest',P[lone[0]].n,'->',P[lone[1]].n,(lone[2]*6371).toFixed(0)+'km');
+console.log(' web',T('web',()=>L.web(A)).length);const t=T('tree',()=>L.tree(P));console.log(' tree km',(t.reduce((s,x)=>s+x[2],0)*6371).toFixed(0),t.length);const m=T('mesh',()=>L.mesh(P));console.log(' mesh edges',m.length,'want',3*P.length-6);
+for(const [k,Q] of [['pyr',P],['all',A]]){for(const s of T('straight '+k,()=>L.straight(Q)))console.log('  ',s.on.length,s.on.map(i=>Q[i].n).join(', ').slice(0,170));const h=T('shapes '+k,()=>L.shapes(Q));console.log('  found',h.found);for(const s of h.slice(0,5))console.log('  ',s.kind,(s.off*100).toFixed(2)+'%',(s.side*6371).toFixed(0)+'km',s.at.map(i=>Q[i].n).join(', '));}
+const c=[-79.97750,-81.95889];for(const [k,Q] of [['pyr',P],['all',A]]){const b=L.bestRing(Q,c);console.log('best ring from the peak',k,b.on.length,b.r.toFixed(0),b.on.map(o=>Q[o.i].n+' '+o.d.toFixed(1)).join(', '));}
+console.log('post ring +-25km',A.map(p=>({n:p.n,d:G.far(c[0],c[1],p.la,p.lo)/1000})).filter(q=>Math.abs(q.d-13707)<25).map(q=>q.n+' '+q.d.toFixed(1)).join(', '));
+const r=L.rng(7);for(const [k,Q] of [['pyr',P],['all',A]]){const H={},t=performance.now();for(let i=0;i<2000;i++){const v=G.ll(L.spot(r));const b=L.bestRing(Q,v,7.6,500,false);H[b.on.length]=(H[b.on.length]||0)+1;}console.log('2000 random middles',k,H,(performance.now()-t).toFixed(0)+'ms');}
+const ch=(n,f,k,Q)=>{const t=performance.now(),x=[];for(let i=0;i<k;i++)x.push(f(L.shuffle(Q,r)));x.sort((a,b)=>a-b);console.log('chance',n,'real',f(Q),'middle',x[k>>1],'range',x[0],x[k-1],(performance.now()-t).toFixed(0)+'ms');};ch('straight',q=>L.straightTop(q),60,P);ch('straight all',q=>L.straightTop(q),40,A);ch('shapes',q=>L.shapeCount(q),60,P);
