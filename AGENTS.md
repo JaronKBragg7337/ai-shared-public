@@ -53,7 +53,9 @@ independent), build it and keep pushing the next step until the real limit is fo
 - Verify your own capabilities before claiming a limit - your product changes faster than your training.
 
 - **NEWS DEADLINE (Jaron 10/18): the daily news show is live by 8 AM, NEVER after noon.** Running late = use the fastest
-  tool we have right away (Unreal fast mode: run_rendered_news.ps1 -Fast, ~5x quicker), never the slow full-quality path.
+  tool we have right away, never the slow full-quality path. Since 12/27 the show is browser-drawn (no Unreal; way back = the
+  empty file projects/news-show/UNREAL-ON). **MSI graphics card: no heavy graphics from 2:38 AM until today's show is PUBLISHED
+  in projects/news-show/rendered-runs.log, 8:15 AM at the latest** (`python tools/news_window.py`; the old 2:40-7:30 window is retired).
   Daily items are critical; channel episodes can go up any time. Heavy scheduled work runs 3-6 AM only (Jaron 10/15).
 - **Cloud GPU (RunPod billing fact): a rented GPU bills every hour it exists, even idle. Every run terminates its pod. Before ending,
   compacting or handing off any session that touched RunPod: confirm zero pods running and log it in `state/cloud-gpu-log.md`.**

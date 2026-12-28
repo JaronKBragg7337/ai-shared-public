@@ -7,13 +7,15 @@ INTRO, BUMP, OUTRO = 10.4, 2.35, 9.0; by = {(v['seg'], v['li']): v for v in V}; 
 def loud(f):          # how strong the voice is, 20 times a second, for nods and hands
     w = wave.open(f); a = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype('f4') / 32768; h = w.getframerate() // 20; n = len(a) // h; e = np.sqrt((a[:n * h].reshape(n, h) ** 2).mean(1)); e = np.clip(e / (np.percentile(e, 95) + 1e-6), 0, 1); return ''.join('0123456789abcdefghijklmnopqrstuvwxyz'[int(x * 35)] for x in e), e
 norm = lambda s: re.sub(r'[^a-z0-9 ]', '', s.lower().replace('-', ' '))
-NUM = {'$240,000': 'two hundred', '500': 'five hundred', '8,000+ lb': 'eight thousand', '1,200+': 'thousand', '5,112': 'five thousand', '1 km': 'largest', '3.7 billion': 'says', '60 meters': 'sixty', '150 sq m': 'hundred'}
+NUM = {} if S.get('checked') else {'$240,000': 'two hundred', '500': 'five hundred', '8,000+ lb': 'eight thousand', '1,200+': 'thousand', '5,112': 'five thousand', '1 km': 'largest', '3.7 billion': 'says', '60 meters': 'sixty', '150 sq m': 'hundred'}
 def said(v, phrase):          # when a word of this phrase is spoken in the line
     want = [w for w in norm(phrase).split() if len(w) > 3 and w not in ('with', 'from', 'that', 'over', 'your', 'about', 'what', 'would', 'every')]; ws = [(a, norm(w)) for a, b, w in v['words']]
     for q in want:
         for a, w in ws:
             if w and (w.startswith(q[:5]) or q.startswith(w[:5]) and len(w) > 4): return a
     return None
+def word(v, w):          # the moment one exact word is spoken
+    w = norm(w).strip(); return next((a for a, b, q in v['words'] if norm(q).strip() == w), None)
 last3d = 'two'
 def shot(at, **k):
     if shots and at - shots[-1]['at'] < .25: shots.pop()
@@ -23,7 +25,7 @@ for si, seg in enumerate(S['segments']):
     sid = seg['id']; art = seg['id']; L = seg['lines']; n = len(L)
     if sid == 'open': start = T; marks.append(dict(at=0, id=sid, title='Opening', part=seg['part']))
     else:
-        start = T + .55; marks.append(dict(at=round(start - .1, 3), id=sid, title=seg['title'], kicker=seg['kicker'], part=seg['part'], town=seg.get('town'))); stings.append(dict(at=round(start - .12, 3), k=dict(weather=0, good=1, curiosity=2, check=3, talk=1, close=0).get(sid, (si % 3)))); shot(start - .1, cam=last3d, full='art', art=art, title=1); T = start + BUMP
+        start = T + .55; marks.append(dict(at=round(start - .1, 3), id=sid, title=seg['title'], kicker=seg['kicker'], part=seg['part'], town=seg.get('town'))); stings.append(dict(at=round(start - .12, 3), k=dict(weather=0, good=1, curiosity=2, science=2, check=3, talk=1, close=0).get(sid, (si % 3)))); shot(start - .1, cam=last3d, full='art', art=art, title=1); T = start + BUMP
     scr = {}
     for x in seg['screen']: scr.setdefault(x['at'], []).append(x)
     segcam = None
@@ -38,7 +40,7 @@ for si, seg in enumerate(S['segments']):
         if sid == 'open' and i == 0: shot(t0 + 2.9, cam='two'); shot(t0 + dur - 1.55, cam='nora')
         for x in scr.get(i, []):
             k = x['kind']; c = dict(x); c.pop('at'); c['seg'] = sid; ci = len(cards); a = t0 + (.35 if hold == 0 else hold + 1.5)
-            if k == 'number': w = said(v, NUM.get(x['big'], x['big'])) or 1.2; a = max(a, t0 + w - .5); c['hit'] = round(max(.25, t0 + w - a), 2); b = a + 5.2
+            if k == 'number': w = (word(v, x['say']) if x.get('say') else said(v, NUM.get(x['big'], x['big']))) or 1.2; a = max(a, t0 + w - .5); c['hit'] = round(max(.25, t0 + w - a), 2); b = a + 5.2
             elif k == 'facts':
                 hits = []; pos = .5
                 for j, p in enumerate(x['points']): w = said(v, p); hits.append(w)
@@ -49,7 +51,12 @@ for si, seg in enumerate(S['segments']):
             elif k == 'timeline': c['hits'] = [round(.4 + 1.0 * j, 2) for j in range(len(x['points']))]; b = a + 3.0 + 1.5 * len(x['points'])
             elif k == 'map': b = a + 6.2
             elif k == 'weather': b = 0
-            if sid == 'open': a = by[('open', 1)] and t0 + 1.35; w1 = by[('open', 1)]; w2 = by[('open', 2)]; t2 = t0 + w1['dur'] + .34; c['hits'] = [round(t0 + (said(w1, 'rover') or 2) - a, 2), round(t0 + (said(w1, 'holiday') or 4) - a, 2), round(t2 + (said(w2, 'giant') or .4) - a, 2), round(t2 + (said(w2, 'towns') or 4) - a, 2)]; b = t2 + w2['dur'] - 1.9
+            if sid == 'open' and S.get('checked'):          # the daily shows: each promise appears as it is said, over lines one and two
+                w1, w2 = by[('open', 1)], by[('open', 2)]; a = t0 + 1.35; t2 = t0 + w1['dur'] + .34; h = []; m = len(x['points'])
+                for j, p in enumerate(x['points']):
+                    first = [(w1, t0), (w2, t2)] if j < 2 else [(w2, t2), (w1, t0)]; q = next((tt + s_ for v_, tt in first if (s_ := said(v_, p)) is not None and tt + s_ - .1 > a + (h[-1] + .5 if h else .15)), None); h.append(round(max(q - .1 - a if q else 0, h[-1] + .9 if h else .3, 0 if q else (t0 + w1['dur'] * (.35 + .4 * j) - a if j < 2 else t2 + w2['dur'] * (.15 + .4 * (j - 2)) - a)), 2))
+                b = t2 + w2['dur'] - .2; c['hits'] = [min(q, round(b - a - 1.6 + .3 * j, 2)) for j, q in enumerate(h)]
+            elif sid == 'open': a = by[('open', 1)] and t0 + 1.35; w1 = by[('open', 1)]; w2 = by[('open', 2)]; t2 = t0 + w1['dur'] + .34; c['hits'] = [round(t0 + (said(w1, 'rover') or 2) - a, 2), round(t0 + (said(w1, 'holiday') or 4) - a, 2), round(t2 + (said(w2, 'giant') or .4) - a, 2), round(t2 + (said(w2, 'towns') or 4) - a, 2)]; b = t2 + w2['dur'] - 1.9
             c['a'], c['b'] = round(a, 3), round(b, 3); cards.append(c)
         lines.append(dict(n=v['n'], who=who, at=round(t0, 3), dur=dur, text=l['text'], seg=sid, words=[[round(a, 2), round(b, 2), w] for a, b, w in v['words']], loud=e_s))
         # ---- hands: on strong words, never two at once, more when explaining
@@ -134,7 +141,7 @@ for who in ('nora', 'miles'):          # their names, the first time each is alo
     isfull = lambda t: [s for s in out if s['at'] <= t + 1e-6][-1].get('full'); sees = [a for a, b in zip(cams, cams[1:]) if a['cam'].startswith(who) and b['at'] - a['at'] > 3.8 and not any(isfull(a['at'] + q_ / 4) for q_ in range(16))]
     for q in ([sees[0]] if sees else []) + [a for a in sees if a['at'] > length * .5][:1]: straps.append(dict(at=round(q['at'] + .5, 2), dur=3.0, name=who.capitalize()))
 straps.sort(key=lambda q: q['at'])
-NAME = open(R + '/show/NAME.txt', encoding='utf8').read().strip(); day = dict(date=D, name=NAME, length=round(length, 2), talk=[INTRO, round(END, 2)], marks=marks, lines=lines, shots=out, cams=cams, cards=cards, gest=gest, looks=looks, stings=stings, straps=straps, segs=[dict(id=s['id'], title=s['title'], kicker=s['kicker'], part=s['part'], town=s.get('town'), status=s.get('status'), sources=src[s['id']], art=s['art']) for s in S['segments']], questions=S['questions'], words=S['words_to_know'])
+NAME = open(R + '/show/NAME.txt', encoding='utf8').read().strip(); day = dict(date=D, name=NAME, length=round(length, 2), talk=[INTRO, round(END, 2)], marks=marks, lines=lines, shots=out, cams=cams, cards=cards, gest=gest, looks=looks, stings=stings, straps=straps, segs=[dict(id=s['id'], title=s['title'], kicker=s['kicker'], part=s['part'], town=s.get('town'), status=s.get('status'), sources=src[s['id']], art=s.get('art') or s.get('picture')) for s in S['segments']], down=S.get('down', []), questions=S['questions'], words=S['words_to_know'])
 json.dump(day, open(O + 'day.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':')); print('length %d:%02d' % divmod(length, 60), len(out), 'shots, shortest %.2f longest %.1f middle %.1f' % (min(sh), max(sh), sorted(sh)[len(sh) // 2]), len(cards), 'pictures', len(gest), 'hand moves', os.path.getsize(O + 'day.json') // 1024, 'KB'); 
 if 'list' in sys.argv:
     for s in out: print('%6.1f' % s['at'], {k: v for k, v in s.items() if k != 'at'})

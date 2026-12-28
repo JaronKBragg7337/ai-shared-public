@@ -86,7 +86,7 @@ is too dark. KEEP the day/night, lit windows, lamps and fireflies. It confirms t
 
 ## Oct 31 - Nov 1 builds (see handoffs/2026-11-01-games-night.md)
 - **Rocket** (games/rocket/): kid Kerbal for phones, Anthropic/Opus only. **The Hedge** (games/hedge-maze/): Halloween maze; traps are data in traps.json (TRAPS.md) so any AI can add one.
-- **Trailers:** a game with a `?director=1` mode can film itself: `python tools/game_reel.py` (headed browser on the MSI GPU; never 2:40-7:30 AM).
+- **Trailers:** a game with a `?director=1` mode can film itself: `python tools/game_reel.py` (headed browser on the MSI GPU; never from 2:38 AM until today's news is PUBLISHED, 8:15 AM latest).
 
 ## Stamp it as ours (Jaron 12/15/2026, P-0225, always, no reminder needed)
 Every build carries its makers wherever it ends up (our site, Netlify, a store, a video):

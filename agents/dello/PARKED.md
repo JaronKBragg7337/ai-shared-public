@@ -1,4 +1,5 @@
 # Parked, with enough here to pick each one back up (Dello)
+- **Robo-dino Look Lab (12/27):** live, waiting for Jaron to say which look and which world feel right. Then: the look rules get written down from Jaron's picks, wing paint per armor level, sound, robots into the mall (P-0240) once Jaron says the look is right. Notes: robo-dinos/README.md
 Jaron, 12/24 6:35 PM: "finish the mall's picture settings first and if there is something else pending, just write handoff for it for when you can come back to it ... we kind of just rotate around to things while making new things at the same time."
 Newest state on top of each item. When one is picked up, move it out of here.
 
@@ -22,7 +23,7 @@ Newest state on top of each item. When one is picked up, move it out of here.
 - Live at the main address since 12/24 5:09 PM. State: `defender/STATE.md`. Waiting: Jaron's notes, Showpiece on a real iPhone, then cases 2 and 3 and other seats when Jaron says.
 
 ## 5. Near and Far
-- Live but hidden. Jaron watches again, then says public or not. `near-and-far/NOTES.md`.
+- **Daily since 12/27**, private. How it runs: `near-and-far/DAILY.md`. Jaron watches a stretch of days, then says public or not. Before it runs for good: a home for the sound files (6.5 MB a day in the site repo), and seasons for the studio windows.
 
 ## 6. The Mall, small leftovers
 - **Third floor live 12/25 (9:10 PM, second part 9:34 PM).** How to add a shop or a floor: `the-mall-next/NEW-FLOOR.md`; state: `the-mall-next/LEVEL3.md`. Leftovers: reporter's desk is the plainest thing up there; lower floors draw a little more than before (`under()` in stage.js takes most of it back, speed not measured again after that); never tried on a real iPhone. `build/reachall.mjs` checks that every shrunken model can be picked up: run it after adding things to the warehouse.

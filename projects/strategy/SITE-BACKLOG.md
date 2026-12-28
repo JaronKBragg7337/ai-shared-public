@@ -113,7 +113,7 @@ Index: /games/ (17 tiles) + /PCGames/. Rule (projects/games/README.md 9/22): a g
   - [S] G-02 | Retire the "Halloween, new" / "New tonight (working title)" tile wording; ask Jaron for the permanent name | source: site:games/index.html (2026-11-01) | fits: chore: Luna 6 | blocked_by: Jaron picks the name
   - [S] G-03 | Add a trap: one JSON entry per TRAPS.md, merged with projects/games/hedge-maze/merge_traps.py (only Jaron's loop runs; other loops become signs) | source: site:games/hedge-maze/TRAPS.md, handoffs/2026-11-01-games-night.md (11/1) | fits: chore: Luna 6 or any AI | blocked_by: -
   - [S] G-04 | "Taste of the Eye" intro tuning (Eye finds you early, backs off ~20 s). HOLD until Jaron re-tests | source: state/open-list.md (11/1 12:53 AM) | fits: Opus | blocked_by: HOLD, Jaron re-test
-  - [M] G-05 | Re-cut a director-mode reel when a new post is wanted: python tools/game_reel.py on the MSI GPU, never 2:40 to 7:30 AM | source: handoffs/2026-11-01-games-night.md (11/1) | fits: chore: Luna 6 (MSI) | blocked_by: -
+  - [M] G-05 | Re-cut a director-mode reel when a new post is wanted: python tools/game_reel.py on the MSI GPU, never from 2:38 AM until the news is PUBLISHED (8:15 AM latest) | source: handoffs/2026-11-01-games-night.md (11/1) | fits: chore: Luna 6 (MSI) | blocked_by: -
 - Notes: game audio is not captured in reels (ambience bed is generated).
 
 ### Rocket (/games/rocket/)   RULE: Anthropic models only, Opus-led (Jaron 10/31 10:40 AM)

@@ -1,5 +1,5 @@
 """News GPU guard (Jaron 11/1: "as long as Kimi doesn't mess up the news").
-The news render owns the MSI GPU from 2:40 to 7:30 AM. The pipeline already stops the Sapling heartbeat itself (gpu_yield),
+The news render owns the MSI GPU from 2:38 AM until today's show is PUBLISHED (8:15 AM at the latest; tools/news_window.py). The pipeline already stops the Sapling heartbeat itself (gpu_yield),
 but a side job (a Kimi training run on a copied checkpoint, any other python on the GPU) would not be stopped.
 Runs as Windows task "HB News GPU Guard" at 2:38 AM daily: ends every python process on the GPU EXCEPT the heartbeat,
 killed by PID only, logged to state/news-gpu-guard.log, and a mailbox note to its owner (kimi) so it knows why.
@@ -47,8 +47,8 @@ def main(dry):
     if stopped and not dry:
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "mailbox.py"), "send", "--from", "news-gpu-guard",
                         "--to", "kimi", "--subject", "GPU job stopped for the news render",
-                        "--body", "2:38 AM guard: the news render owns the GPU 2:40-7:30 AM, so these were stopped (by PID): "
-                        + " | ".join(stopped) + ". Resume after 7:30 AM from your last checkpoint."],
+                        "--body", "2:38 AM guard: the news render owns the GPU until today's show is PUBLISHED (8:15 AM at the latest), so these were stopped (by PID): "
+                        + " | ".join(stopped) + ". Resume from your last checkpoint once the news is published (check: python tools/news_window.py)."],
                        capture_output=True)
 
 

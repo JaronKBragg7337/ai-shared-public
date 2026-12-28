@@ -49,4 +49,4 @@ g = np.empty_like(e); c = 0.
 for i, v in enumerate(e): c += (v - c) * (.09 if v > c else .035); g[i] = c
 duck = np.interp(np.arange(N) / 441, np.arange(len(g)), 1 - .80 * g); mix = voice[:, None] * 1.0 + mus * duck[:, None] * .92; pk = np.abs(mix).max(); mix = np.tanh(mix / max(pk, .9) * 1.05) * .93; o = R + '/out/%s/mix.wav' % D
 w = wave.open(o, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32000).astype('<i2').tobytes()); w.close()
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', o, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '44100', '-c:a', 'aac', '-b:a', '88k', '-movflags', '+faststart', P + 'show.m4a'], check=True); print('sound %.1f s, %.2f MB, peak before %.2f' % (N / SR, os.path.getsize(P + 'show.m4a') / 1e6, pk))
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', o, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '44100', '-c:a', 'aac', '-b:a', '72k', '-movflags', '+faststart', P + 'show.m4a'], check=True); print('sound %.1f s, %.2f MB, peak before %.2f' % (N / SR, os.path.getsize(P + 'show.m4a') / 1e6, pk))

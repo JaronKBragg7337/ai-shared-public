@@ -1,0 +1,4 @@
+from nat import *
+def build(C):
+    C.name = 'nb'; C.target = .2; rng = R_(5); mesh('g', [(-300, -300, 0), (300, -300, 0), (300, 300, 0), (-300, 300, 0)], [(0, 1, 2, 3)], flat('g', (.16, .15, .13), .8), 'GROUND'); sun(215, 45, 3.5, (1, .95, .87), 1.0); world(lambda g, d, D: g.com(.5, .6, .8)); C.haze = dict(density=.01, height=40, color=(.2, .2, .2)); br = m_bark('bark')
+    (V, F, U), ends, top = trunk(rng, .95, 16, nth=60, nz=30); o = mesh('tr', V + np.array([0, 18, 0]), F, br, 'NEAR', True, uv=U); o['rect'] = (0, 0, .5, 1); V, F = rock(rng, 4); mesh('rk', V + np.array([6, 18, .4]), F, m_rock('rk'), 'NEAR', True); st = m_plain('stem', (.06, .05, .025), (.14, .11, .05)); fern(rng, 9, 1.2, 2).obj('f', [m_leaf('fern', (.045, .11, .018), (.12, .19, .035)), st], 'NEAR')['vc'] = 1; bpy.data.objects['f'].location = (-5, 17, 0); C.free_rect = (.5, 0, 1, 1); C.near_size = 512; C.near_spp = 32

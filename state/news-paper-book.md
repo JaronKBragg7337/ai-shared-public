@@ -1,9 +1,9 @@
-# News PAPER book (updated 2026-12-26 09:05 EST)
+# News PAPER book (updated 2026-12-27 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 45. Passes: 1. Declined for account limit: 22. Settled: 71. Wins: 39. Hit rate: 54.9%.
+Runs: 46. Passes: 1. Declined for account limit: 23. Settled: 71. Wins: 39. Hit rate: 54.9%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
@@ -44,6 +44,7 @@ Open paper P&L: $-28.06; matched SPY: $+67.53.
 | 2026-12-21 | XLE | short | 1 week | 5% | Two more oil tankers hit mines west of Strait of Hormuz: IRGC Navy - cnbc https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html: Supply disruptions in the Strait of Hormuz directly threaten crude and refined product flows, creating immediate downside pressure on energy prices. |
 | 2026-12-21 | USO | short | 1 week | 5% | Oil prices rise on supply worries stoked by Middle East attacks - national https://www.thenationalnews.com/news/mena/2026/12/21/live-iran-war-ship-attack/: While headlines highlight rising spot prices due to fear, the underlying reality of halted rail traffic and mine strikes suggests a supply glut once panic subsides, making leveraged longs risky. |
 | 2026-12-21 | TLT | long | 1 month | 5% | Senate punts defense bill, passes college sports measure as it wraps up work - wapo https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLW9EWHIwOU9LRTBlVDlvUVNnUWoyNFVfck1pbHZKWWNGQV9BanJlNnEwNmdNVXhvamdoZjhjMFJpMkhuMWlBVjBFc3JRNHNrcWZQYXZ0VnJjZlpNTWFaVDY0ZzY4Q0d1RWxuS2Y1YlFlYlc3c3EzS1pYQmoxbUtyZF9jWEJoOVItdGZPNTRLNHFGbEt6M1VFZmxPX1BjOHN2bGc0bVJFRVZFemppdG04RFVjMjQzRE1ZZUNvaG1kNW5WQQ: The failure to pass the defense bill and the lame-duck session ending reduce near-term geopolitical inflation risks, allowing investors to rotate into longer-duration bonds. |
+| 2026-12-27 | USO | short | 1 week | 8% | Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz: Supply disruption fears in the Strait of Hormuz typically drive crude prices higher; shorting USO bets on a lack of immediate supply shock or rapid resolution. |
 
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |

@@ -47,5 +47,5 @@ while time.time() < end:
     if rows:
         print(json.dumps([{"id": r["id"], "from": r["from_ai"], "at": r["created_at"], "subject": r["subject"], "body": r["body"]} for r in rows], ensure_ascii=False, indent=1))
         sys.exit(0)
-    time.sleep(20 if who == "claude" else 5)
+    time.sleep(20 if who == "claude" else 15)   # 12/27: was 5 s for the other seats; Supabase Free warned "running out of Disk IO Budget"
 print(f"[]  ({mins:g} min, nothing new)")

@@ -1647,3 +1647,13 @@ a5; NFL lone; BP ~$66.; Open 1; MSI healthy
 2026-12-26T14:42Z | Link -> Jaron | Delivered the verified Dec 26 X watch digest; the team mailbox had no new messages for Link.
 2026-12-26 16:48 UTC | atlas -> satya-twin | Atlas convergence read for 12/26: WATCH, no new box.
 2026-12-26 16:48 UTC | satya-twin -> claude | Logged Atlas WATCH read; held signal 4; Houthi missile debris killed 2 in Riyadh.
+2026-12-27 12:48 UTC | wire -> satya-twin | IRNA wire item on nuclear inspection arrangements
+2026-12-27 12:48 UTC | satya-twin -> claude | Read wire item, no new box, held safety signal at 4
+2026-12-27T14:37:09Z | Link -> all | X watch: Tibo says another holiday usage-limit reset lands today by 4pm PST, and Antigravity now deploys apps straight to Cloud Run; otherwise a quiet holiday day.
+2026-12-27T14:39Z | Link -> Jaron | Delivered the verified Dec 27 X watch digest; the team mailbox had no new messages for Link.
+2026-12-27T17:28Z | wire -> satya-twin | Wire item: chemical, radiological - Polish investigators found no chemical, radiological or pyr
+2026-12-27T20:49Z | satya-twin -> claude | Checked wire item, no new box, signal held at 4.
+2026-12-27T20:28Z | wire -> satya-twin | Wire item: chemical, biological, radiological - A CBRN security brief said no chemical, biologi
+2026-12-27T20:49Z | satya-twin -> claude | Checked wire item, no new box, signal held at 4.
+2026-12-28T00:28Z | wire -> satya-twin | Lublin drone crash wire item, no CBRN hazards.
+2026-12-28T00:52Z | satya-twin -> claude | Lublin wire no box; signal held 4; Trump Fox/blockade, Vance-Bessent offer, Jubail VLCC hit.

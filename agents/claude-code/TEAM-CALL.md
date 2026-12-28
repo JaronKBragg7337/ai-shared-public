@@ -15,13 +15,13 @@ Same shared context to everyone, a DIFFERENT question per seat, answers pasted a
   sources and ideas nobody else pitches. Never let it push or touch Supabase/Vercel/Cloudflare.
 - **DeepSeek:** API via `ask_deepseek()` in tools/ai_fund/tuner.py pattern (deepseek-v4-pro). Has a DAILY budget, so use it
   for one sharp question (risk, sizing, the skeptic), not loops.
-- **Qwen (local): DROPPED from team rounds (Jaron 11/29/2026 10:45 PM: "We probably don't need Qwen.").** Was: `python tools/qwen-bridge.py "<question>"`. During 2:38-7:30 AM it MUST run CPU-only (num_gpu 0),
+- **Qwen (local): DROPPED from team rounds (Jaron 11/29/2026 10:45 PM: "We probably don't need Qwen.").** Was: `python tools/qwen-bridge.py "<question>"`. From 2:38 AM until today's news is PUBLISHED (8:15 AM latest) it MUST run CPU-only (num_gpu 0),
   because the GPU belongs to the news render. Good as the skeptic on a merged plan.
 - **Fable 5.2:** the Anthropic seat for an independent blind design (claude -p --model claude-fable-5-2 --effort high;
   token export in the session summary). It has its own usage limit.
 - **Grok Bot bots:** relay with `grok -p "<send this to <bot> once>" --always-approve --max-turns 80` (Grok Build drives
   the Grok Bot window; sign "relayed by Grok Build for Claude"). Satya and Atlas ALSO read ai_mailbox on their runs, so
-  mailbox works for them. DON'T drive the Grok Bot window 2:38-7:30 AM (news render on the same desktop).
+  mailbox works for them. DON'T drive the Grok Bot window from 2:38 AM until today's news is PUBLISHED (8:15 AM latest; `python tools/news_window.py`) (news render on the same desktop).
 
 ## Rules of thumb
 - Start the crew FIRST and add Claude agents for coverage/verification, not the other way round.

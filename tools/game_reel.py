@@ -16,8 +16,8 @@ What it does:
    ambience + heartbeat bed (browser audio can't be captured this way), H.264 CRF 18, faststart.
 5. Writes <out>/<name>.mp4 + <name>-1..3.jpg stills and a <name>.json with the scene timeline; checks for black frames.
 
-GPU time rule (AGENTS.md): the MSI GPU belongs to the news from 2:45 AM. This script refuses to start a recording
-between 2:40 AM and 7:30 AM local unless --force-time is passed.
+GPU time rule (AGENTS.md, tools/news_window.py): no heavy graphics from 2:38 AM until today's news is PUBLISHED
+(8:15 AM at the latest). This script refuses to start a recording in that window unless --force-time is passed.
 """
 import argparse, base64, datetime as dt, functools, http.server, json, os, shutil, socketserver, subprocess, sys, threading, time
 from pathlib import Path
@@ -48,10 +48,10 @@ def serve(root, port):
 
 
 def time_ok(force):
-    now = dt.datetime.now().time()
-    blocked = dt.time(2, 40) <= now < dt.time(7, 30)
-    if blocked and not force:
-        sys.exit(f"{now:%H:%M} is inside the GPU news window (2:40-7:30 AM). Run after 7:30 AM (or --force-time).")
+    from news_window import news_window_active
+    now = dt.datetime.now()
+    if news_window_active(now) and not force:
+        sys.exit(f"{now:%H:%M}: the news is not published yet (window 2:38 AM until PUBLISHED, 8:15 AM latest). Try again after it publishes (or --force-time).")
 
 
 def record(args, workdir):

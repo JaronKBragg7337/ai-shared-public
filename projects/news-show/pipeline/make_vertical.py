@@ -11,6 +11,10 @@ os.makedirs(out, exist_ok=True)
 plan = json.load(open(os.path.join(epdir, "plan.json")))
 script = json.load(open(os.path.join(epdir, "script.json"), encoding="utf-8"))
 fps = plan["fps"]
+try:   # which AIs did not report for this show (Jaron 12/27); no answer = no line, never a failed cut
+    from missing_line import missing_line
+    MISS = missing_line(script.get("date") or plan["date"])
+except Exception: MISS = ""
 W, H = 1080, 1920
 
 
@@ -49,7 +53,7 @@ def ass(lines, offset=0.0, end=None, endcard=None, cut=None):
             "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n") % (W, H)
     ev = []
     total = end if end is not None else plan["frames"] / fps
-    ev.append("Dialogue: 0,%s,%s,Top,,0,0,0,,HEARTBEAT NEWS\\N{\\fs40\\b0}%s" % (t(0), t(total), script.get("date", plan["date"])))
+    ev.append("Dialogue: 0,%s,%s,Top,,0,0,0,,HEARTBEAT NEWS\\N{\\fs40\\b0}%s%s" % (t(0), t(total), script.get("date", plan["date"]), "\\N{\\fs46\\b1\\c&H3CB4F2&}" + MISS if MISS else ""))
     for l in lines:
         st = l["start"] / fps - offset; du = l["frames"] / fps
         if st + du <= 0.05: continue   # before the cut point (the short starts mid-show)
@@ -165,7 +169,13 @@ logo_card(1920, 1080, os.path.join(tmp, "logo_h.png")); still(os.path.join(tmp, 
 ec = Image.open(BRAND + "/vertical/endcard-vertical-cream.png").convert("RGB").resize((608, 1080)); bg = Image.new("RGB", (1920, 1080), CREAM)
 bg.paste(ec, (656, 0)); bg.save(os.path.join(tmp, "end_h.png")); still(os.path.join(tmp, "end_h.png"), END_S, 1920, 1080, os.path.join(tmp, "end_h.mp4"))
 mainh = os.path.join(tmp, "main_h.mp4")
-run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", "scale=1920:1080,fps=24,format=yuv420p", "-af", "aresample=48000",
+yv = "scale=1920:1080,fps=24,format=yuv420p"
+if MISS:   # top left, the whole show: this cut has no other words on it
+    ay = os.path.join(out, "youtube.ass"); open(ay, "w", encoding="utf-8").write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n[V4+ Styles]\n"
+        "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
+        "Style: M,Arial,34,&H0005141D,&H003CB4F2,&H003CB4F2,1,3,10,0,7,44,44,40\n\n[Events]\nFormat: Layer, Start, End, Style, Text\nDialogue: 0,0:00:00.00,9:00:00.00,M,%s\n" % MISS)
+    yv = "scale=1920:1080,fps=24,subtitles='%s',format=yuv420p" % ay.replace("\\", "/").replace(":", "\\:")
+run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp4, "-vf", yv, "-af", "aresample=48000",
      "-c:v", "libx264", "-crf", "21", "-preset", "medium", "-c:a", "aac", "-ar", "48000", "-ac", "2", mainh])
 concat([os.path.join(tmp, "logo_h.mp4"), mainh, os.path.join(tmp, "end_h.mp4")], os.path.join(out, "youtube.mp4"))
 import shutil; shutil.rmtree(tmp, ignore_errors=True)

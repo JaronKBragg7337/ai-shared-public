@@ -34,12 +34,20 @@ https://heartbeatobservatory.com/lab/pyramids/explore/ (noindex). Jaron, 12/26, 
 
 - **Inside the Great Pyramid** (`js/inside.js`): Petrie's 1880s measurements in inches. See it through the stone, or walk in by the old doorway or the tunnel visitors use. "Walk me to" takes the shortest way through the passages. No loading, nothing to download: all shapes. Its light is worked out once when it's built.
 - **The ice age**: ice outlines every 2,500 years (Gowan 2021), smoothed between steps into one small picture (`img/ice.png`: red = how many hundreds of years ago the ice left, green = low land that isn't ocean). Sea level rounded from Lambeck 2014.
-- **Drain the ocean**: sea floor heights from the same free tiles (ETOPO1). At real height; the shadows are stretched.
+- **Drain the ocean**: sea floor heights from the same free tiles (ETOPO1). At real height; the shadows are stretched. The tiles stop at 85 degrees, so `js/pole.js` puts a round lid on each pole: real sea floor in the north (`img/pole.png`, made by `build/explore/pole.py` from NOAA CoastWatch's ETOPO1 copy), solid ground in the south.
 - **Rewind the continents** (`js/drift.js`): 210 pieces of land moved along the paths from Mueller 2019, checked against GPlates (Giza at 100 million years: 2.24, 19.73, same as theirs).
 - **Has moved** on each card: how far the ground carried a place since it was built (ITRF2020 and NNR-MORVEL56). Great Pyramid: about 430 feet northeast.
 
-**Change it:** pages and code are in `site/lab/pyramids/explore/`. It reads version 1's `data.json` and pictures but has its own code. Data was made by `build/explore/` (margins.py, ice.py, plates.py, extra.py, run in one scratch folder; they fetch what they need). Test: `node build/test2.mjs chromium|webkit <address>` (38 checks), `node build/test.mjs` (the first globe's 33 also pass on it), `node build/walks.mjs <address>` (rides every route inside). Pictures: `build/inlook.sh`, `build/og2.mjs`. Live: `bash build/push2.sh "what changed"`; it stops if version 1 would change.
+**Change it:** pages and code are in `site/lab/pyramids/explore/`. It reads version 1's `data.json` and pictures but has its own code. Data was made by `build/explore/` (margins.py, ice.py, plates.py, extra.py, run in one scratch folder; they fetch what they need). Test: `node build/test2.mjs chromium|webkit <address>` (45 checks), `node build/test.mjs` (the first globe's 33 also pass on it), `node build/walks.mjs <address>` (rides every route inside). Pictures: `build/inlook.sh`, `build/og2.mjs`. Live: `bash build/push2.sh "what changed"`; it stops if version 1 would change.
 
-**Not there yet:** not tried on a real iPhone, no sound. The rubble, rough tunnel and lamps are our drawing. The big empty space is a rough guess at shape and spot. Sea level is one number for the whole Earth, so coasts near the old ice are off. Rewinding is a best guess that gets looser the further back you go.
+**Tried on Jaron's real iPhone 12/26, 11:17 PM:** rewind, ice age and drain all work ("Okay that's lowkey kinda crazy"). The inside of the pyramid hasn't been reported yet.
+
+**Not there yet:** no sound. The rubble, rough tunnel and lamps are our drawing. The big empty space is a rough guess at shape and spot. Sea level is one number for the whole Earth, so coasts near the old ice are off. Rewinding is a best guess that gets looser the further back you go.
 
 **Ideas waiting:** write down a guess before adding places, then test it (Vex); when were chosen places most lined up (they drift about an inch a year, so 5 miles takes hundreds of thousands of years); a trip planner; old rivers; the Sphinx.
+
+## The robot ride (12/27, Jaron: "Only add what's confirmed")
+- `explore/js/finds.js`: the south shaft of the Queen's Chamber at its measured size (1.96 m level, then 39.6078 degrees, 63.6 m to the stone, stone 60 mm, space 190 x 230 x 230 mm), the drilled hole, two copper pins, red floor marks, and the ride. The shaft is part of the walkable inside, so you can also peek into it from the room.
+- Start it from Explore > Inside the Great Pyramid > The little door > Ride up with the robot, or stand in the Queen's Chamber and tap Ride with the robot.
+- Honest labels: the shapes of the red signs and the upper north shaft are our drawing (it says so on the page). The 2025 radar claim under Khafre's pyramid is NOT in, on Jaron's word.
+- `node build/ride.mjs <address> [chromium|webkit] [wide]` rides it and takes pictures; `python build/ridesheet.py [w]` puts them on one sheet.

@@ -2,6 +2,13 @@
 # One heavy job at a time on the MSI (it lost power on Dec 23 with three at once). Every Blender run and every 3D browser test goes through this:
 #   bash C:/Users/lilli/AI-Shared/agents/dello/defender/build/heavy.sh "who: what" command args...
 # First come, first served. A name in heavy.first (one word, like "house") goes ahead once.
+# News first (Claude's one rule, 12/27): nothing heavy from 2:38 AM until rendered-runs.log says PUBLISHED for today, 8:15 AM at the latest.
+# HEAVY_NOW="2026-12-28 03:00" pretends it is that time (for testing this gate).
+python -c "
+import sys, os, datetime; sys.path.insert(0, 'C:/Users/lilli/AI-Shared/tools')
+from news_window import news_window_active as a
+n = os.environ.get('HEAVY_NOW'); sys.exit(9 if a(datetime.datetime.fromisoformat(n) if n else None) else 0)"
+[ $? = 9 ] && { echo "NOT NOW: the news is being made. Try again once it is published (python tools/news_window.py)"; exit 75; }
 B=C:/Users/lilli/AppData/Local/Temp/claude/s/317588541935/scratchpad; L=$B/heavy.lock; Q=$B/heavy.q; mkdir -p "$Q"; W="$1"; shift; n=0; T="$Q/$(date +%s%N)_$$"; echo "$W" > "$T"; trap 'rm -f "$T"' EXIT
 first() { local now=$(date +%s) f o best= pri=$(cat "$B/heavy.first" 2>/dev/null); for f in $(ls "$Q" | sort); do o=$(stat -c %Y "$Q/$f" 2>/dev/null) || continue; [ $((now-o)) -gt 25 ] && { rm -f "$Q/$f"; continue; }; [ -z "$best" ] && best=$f; [ -n "$pri" ] && grep -q "^$pri" "$Q/$f" 2>/dev/null && { best=$f; break; }; done; [ "$Q/$best" = "$T" ]; }
 until first && mkdir "$L" 2>/dev/null; do n=$((n+1)); # a run that was cut off can leave an empty lock behind (12/25): nobody inside for 20 seconds = open it again

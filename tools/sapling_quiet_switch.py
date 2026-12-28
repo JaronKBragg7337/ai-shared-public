@@ -36,7 +36,7 @@ JARON'S THREE PAUSE RULES (must be built in, not just remembered):
    heavy process, and stop cleanly when one appears.
 2. Mind Kimi usage: you also run the 3 AM First Light news desk, so this training must not use the Kimi meter the news needs.
    Run the training as a local Python job; don't keep a Kimi session open for it.
-3. Never during the news: the GPU belongs to the news render 2:40-7:30 AM (Sapling already yields via tools/gpu_yield.py; keep that).
+3. Never during the news: the GPU belongs to the news render from 2:38 AM until today's show is PUBLISHED (8:15 AM latest; tools/news_window.py) (Sapling already yields via tools/gpu_yield.py; keep that).
 
 HOW: set up the training as a resumable local job with checkpoints (8-bit optimizer / gradient checkpointing as needed to fit 8 GB),
 run by a Windows scheduled task that resumes from the last checkpoint, plus exams and the fixed ~20-prompt conversation test at each

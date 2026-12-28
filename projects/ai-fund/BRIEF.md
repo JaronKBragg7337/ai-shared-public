@@ -11,7 +11,7 @@ And: this is a FULL AI design. Jaron's own trading rules, picks and calls are NO
 - Polymarket stays DOWN for money (company policy P-0112: no earning from others' losses). Prediction-market PRICES may be read as public data and paper forecasts are fine.
 - Free data only unless costs are tiny and logged (Yahoo chart API, Coinbase/Kraken public, FRED, news feeds already on the MSI). Respect rate limits.
 - Site repo C:\Users\lilli\Projects\heartbeat-observatory: never git reset --hard / git clean; stage only your files; pull --rebase --autostash; push to main is fine; verify live at phone width (Playwright WebKit 390x844 is installed).
-- No MSI GPU use 2:40-7:30 AM (news render). Never print secret values.
+- No MSI GPU use from 2:38 AM until today's news is PUBLISHED, 8:15 AM latest (tools/news_window.py; old 2:40-7:30 window retired 12/27). Never print secret values.
 
 ## Steps
 1. TEAM IDEAS (do this first, ~20-30 min). Commands are in C:\Users\lilli\Projects\watch\CLI-SEATS.md and AGENTS.md ("Reaching the others"). Ask EACH a different question so you get different views, short answers, paper-only:

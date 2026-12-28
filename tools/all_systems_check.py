@@ -737,8 +737,8 @@ JOBS = [
 GROUPS = [   # (row name, purpose, every N minutes, [tasks])
     ("Hourly helpers", "live readings, news desks, rolling wire, prep watch", 60,
      ["HB Live Readings", "HB News Desks", "Watch Rolling Wire", "HB Prep Watch"]),
-    ("Nightly news pipeline", "GPU guard 2:38, render 3:50, writer 4:20, paper book 9:05, socials 7:15/8:45/5 PM", 1560,
-     ["HB News GPU Guard", "HB Rendered News", "Heartbeat News Writer", "HB News Paper Book", "HB Socials News", "HB Socials News Retry", "HB Socials Show"]),
+    ("Nightly news pipeline", "GPU guard 2:38, render 3:50, writer 4:20, Near and Far 4:35 (after PUBLISHED), paper book 9:05, socials 7:15/8:45/5 PM", 1560,
+     ["HB News GPU Guard", "HB Rendered News", "Heartbeat News Writer", "HB Near and Far", "HB News Paper Book", "HB Socials News", "HB Socials News Retry", "HB Socials Show"]),
     ("Nightly news collectors", "the Watch ... collectors and What's New scouts", 1560,
      ["Watch Claude Desk", "Watch Codex Writer", "Watch Funding Lane", "Watch MSI Reader", "Watch Kimi First Light", "Watch Grok Meridian",
       "Watch Grok Blind Spots", "Watch DeepSeek Reader", "Watch Perplexity Scout", "Watch Missed Story Check", "Watch Source Gate",

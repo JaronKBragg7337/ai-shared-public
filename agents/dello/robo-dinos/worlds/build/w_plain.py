@@ -1,0 +1,48 @@
+from nat import *
+def build(C):
+    C.name = 'Dry plain'; C.target = .205; C.dome = 400; C.wide = 160; C.tall = ('trees',); C.lift = [90, 240]; C.wet = 0; C.cut = .6; C.q = 90; C.noring = 1; C.note = 'Hard noon sun and an open sky. Real metal looks great, but every smooth fake surface and every missing scratch shows.'
+    rng = R_(8); sd = sun(215, 58, 5.0, (1, .955, .88), .53); pic_ = skypic('plain'); C.haze = dict(density=.000085, height=900, color=tuple(v * .92 for v in pic_.hor), glow=(.12, .10, .07), gpow=5, nosky=1)
+    def sky(g, d, D):
+        x, y, z = g.sep(d); c = pic_(g, d); k = g.m('EXPONENT', g.mul(g.m('MAXIMUM', z, 0), -13)); return g.mix(g.mul(k, .62), c, haze_color(g, d))
+    world(sky)
+    cols = dict(a=(.235, .150, .086), b=(.315, .218, .132), c=(.150, .092, .054), d=(.385, .290, .188))
+    hf = lambda x, y, r: .14 * fbm(P2(x, y), .11, 4, seed=2) + sm(r, 40, 400) * 2.2 * fbm(P2(x, y), .006, 4, seed=5) + sm(r, 2600, 9000) * (760 * np.maximum(fbm(P2(x, y), .00032, 6, seed=9, ridged=True) + .12, 0) ** 1.25 * (.6 + .8 * fbm(P2(x, y), .00011, 2, seed=3)) + 0)
+    def dirt(g):
+        P = g.pos(); x, y, z = g.sep(P); r = g.m('SQRT', g.add(g.mul(x, x), g.mul(y, y))); f = g.com(x, y, 0); wn = g.noise(f, 1.6, 4, .6, out=1); w1 = g.vm('ADD', f, g.vm('SCALE', wn, scale=.32)); e1 = g.voro(w1, 1.75, 'DISTANCE_TO_EDGE', dims='2D'); id1 = g.voro(w1, 1.75, 'F1', out='Color', dims='2D'); w2 = g.vm('ADD', f, g.vm('SCALE', g.noise(f, 5, 3, .6, out=1), scale=.10)); e2 = g.voro(w2, 5.2, 'DISTANCE_TO_EDGE', dims='2D'); id2 = g.voro(w2, 5.2, 'F1', out='Color', dims='2D')
+        mud = g.mr(g.add(g.noise(f, .085, 5, .6), g.mul(g.sub(g.noise(f, .9, 4, .6), .5), .22)), .43, .53); wd = g.add(.022, g.mul(g.noise(f, .6, 3), .03)); c1 = g.mr(e1, g.mul(wd, .45), g.mul(wd, 1.3), 1, 0); c2 = g.mul(g.mr(e2, .012, .05, 1, 0), g.mr(g.noise(f, .5, 2), .42, .6)); ck = g.mul(g.m('MAXIMUM', c1, g.mul(c2, .7)), mud)
+        big = g.noise(f, .05, 6, .62); md = g.noise(f, .7, 6, .65); fn = g.noise(f, 14, 6, .72); gr = g.noise(f, 95, 3, .8); base = g.mix(g.mr(big, .33, .67), cols['a'], cols['b']); base = g.mix(g.mul(g.mr(md, .45, .7), .5), base, cols['d']); base = g.mix(g.mul(g.mr(g.noise(f, .21, 5, .6), .52, .68), .55), base, cols['c']); tone = g.add(.80, g.mul(g.sep(id1)[0], .30)); base = g.vm('SCALE', base, scale=g.mixf(mud, 1.0, g.mul(tone, g.add(.93, g.mul(g.sep(id2)[1], .14))))); base = g.vm('SCALE', base, scale=g.add(.70, g.mul(fn, .60))); base = g.vm('SCALE', base, scale=g.add(.80, g.mul(gr, .40)))
+        base = g.mix(g.mul(ck, .92), base, (.055, .036, .022)); peb = g.voro(f, 30, 'F1', dims='2D'); pid = g.sep(g.voro(f, 30, 'F1', out='Color', dims='2D')); pm = g.mul(g.mr(peb, .22, .32, 1, 0), g.mr(pid[0], .72, .74)); pm = g.mul(pm, g.sub(1, g.mul(mud, .75))); base = g.mix(g.mul(pm, .8), base, g.mix(pid[1], (.20, .15, .11), (.48, .42, .35)))
+        # far off: grass and scrub read as colour and speckle
+        fg = g.mr(r, 90, 420); gp = g.add(g.mul(g.noise(f, .012, 6, .68), .65), g.mul(g.noise(f, .09, 5, .7), .35)); gc = g.mix(g.mr(gp, .38, .62), (.30, .215, .11), (.19, .150, .065)); gc = g.mix(g.mul(g.mr(g.noise(f, .035, 6, .75), .56, .66), .8), gc, (.10, .095, .045)); base = g.mix(g.mul(fg, .88), base, gc); st = g.sep(g.nor())[2]; rockc = g.mix(g.noise(P, .012, 6, .7), (.22, .15, .105), (.36, .27, .19)); base = g.mix(g.mr(z, 25, 90), base, g.mix(g.mr(st, .80, .95), rockc, (.23, .19, .10)))
+        cup = g.mul(g.mr(e1, 0, .22, .55, 0), mud); h = g.add(g.add(g.mul(cup, 1.0), g.mul(ck, -2.4)), g.add(g.mul(fn, .55), g.add(g.mul(gr, .12), g.mul(pm, .55)))); return g.bsdf(col=base, rough=.92, spec=.25, normal=g.bump(h, .028, .9))
+    sheet('ground', mat('dirt', dirt), hf, 16000); Z = lambda x, y: height_at(hf, x, y)
+    gm = m_leaf('dry', (.42, .32, .15), (.60, .49, .27), .6, .3, 0, 0, .3, sat=.25, val=.25, hue=.02, light=(.75, .6, .3)); gm2 = m_leaf('dry2', (.30, .235, .11), (.46, .375, .19), .6, .3, 0, 0, .3, hue=.02, light=(.6, .5, .25)); tw = m_plain('twig', (.13, .10, .075), (.30, .25, .20)); rk = m_rock('stone', (.13, .085, .058), (.33, .24, .165), dust=(.34, .24, .155), scale=1.0, lich=.15); pbm = mat('peb', lambda g: g.bsdf(col=g.vm('SCALE', g.ramp(g.rnd(), [(0, (.20, .14, .10)), (.35, (.36, .27, .19)), (.6, (.50, .43, .35)), (.8, (.26, .22, .19)), (1, (.42, .30, .20))]), scale=g.add(.7, g.mul(g.noise(g.obj(), 3, 5, .7), .6))), rough=.85, normal=g.bump(g.noise(g.obj(), 4, 5, .7), .2, .6)))
+    # pebbles, clods, twigs
+    pk = [rockobj('p%d' % i, rng, pbm, 'KIT', sub=3, sq=(1, rng.uniform(.65, 1), rng.uniform(.45, .8)), rough=.25) for i in range(9)]; n = 60000; x, y = ringpts(rng, n, 0, 47); k = fbm(P2(x, y), .12, 4, seed=12) + rng.normal(0, .22, n) > .02; x, y = x[k], y[k]; n = len(x); s = .006 * (1 + 5 * rng.random(n) ** 5 + 9 * (rng.random(n) < .004)); s = np.where(np.hypot(x, y) < 13, np.minimum(s, .05), s); scatter('pebbles', pk, np.stack([x, y, Z(x, y) + s * .15], 1), rng.uniform(0, 6.28, (n, 3)) * (.12, .12, 1), s, where='GROUND')
+    b = MB()
+    for i in range(520):
+        x, y = [float(v[0]) for v in ringpts(rng, 1, 0, 46)]; a = rng.uniform(0, 6.28); L = rng.uniform(.06, .5) * (1 + 1.6 * (rng.random() < .06)); r = .0015 + .008 * L; P, D = wander((x, y, float(Z(np.array([x]), np.array([y]))[0]) + r), (math.cos(a), math.sin(a), 0), L, 7, .16, rng); P[:, 2] = P[0, 2] + np.abs(P[:, 2] - P[0, 2]) * .4; b.add(*tube(P, r * np.linspace(1, .4, 8), 5), r=rng.random())
+    b.obj('twigs', [tw], 'GROUND')
+    # grass: short stubble close, tufts farther, bushes and flat trees far
+    sk = [tuft(rng, 34, .16, .0032, 1.0, .9, .035, 4).obj('g%d' % i, [gm], 'KIT') for i in range(6)] + [tuft(rng, 18, .10, .003, 1.25, 1.2, .03, 4).obj('gg%d' % i, [gm2], 'KIT') for i in range(3)]; n = 17000; x, y = ringpts(rng, n, 1.5, 47); r = np.hypot(x, y); k = fbm(P2(x, y), .16, 4, seed=22) + .30 * sm(r, 6, 34) + rng.normal(0, .10, n) > .10; x, y, r = x[k], y[k], r[k]; scatter('stubble', sk, np.stack([x, y, Z(x, y)], 1), S=rng.uniform(.5, 1.35, len(x)), where='GROUND')
+    tk = [tuft(rng, 150, rng.uniform(.45, .8), .005, .75, 1.0, .09, 5).obj('t%d' % i, [gm if i % 3 else gm2], 'KIT') for i in range(9)]; n = 30000; x, y = ringpts(rng, n, 30.5, 260, 1.7); r = np.hypot(x, y); k = fbm(P2(x, y), .03, 5, seed=23) + .22 * sm(r, 40, 160) + rng.normal(0, .13, n) > .02; x, y = x[k], y[k]; scatter('tufts', tk, np.stack([x, y, Z(x, y)], 1), S=rng.uniform(.45, 1.35, len(x)), where='FAR')
+    lm = m_leaf('scrub', (.095, .105, .040), (.19, .185, .075), .55, .2, 0, 0, .3); bk = [shrub(rng, 1.3, 13, 6, .06, .024, 'ovate', 12).obj('b%d' % i, [lm, tw], 'KIT') for i in range(5)] + [shrub(rng, 1.1, 15, 4, .03, .01, 'lance', 6).obj('bd%d' % i, [gm2, tw], 'KIT') for i in range(3)]; n = 1700; x, y = ringpts(rng, n, 34, 900, 2.0); k = fbm(P2(x, y), .012, 4, seed=25) + rng.normal(0, .15, n) > .02; x, y = x[k], y[k]; scatter('bushes', bk, np.stack([x, y, Z(x, y)], 1), S=rng.uniform(.4, 1.6, len(x)), where='FAR')
+    tr = []; 
+    for i in range(4):
+        b = MB(); tips = []; P, D = wander((0, 0, -.2), (rng.normal(0, .15), rng.normal(0, .15), 1), 2.6, 7, .10, rng); b.add(*tube(P, .20 * np.linspace(1.35, .75, 8), 9), m=1)
+        for j in range(6): a = j * 1.05 + rng.uniform(-.3, .3); limbs(b, P[-1 - (j % 3)], (math.cos(a), math.sin(a), rng.uniform(.55, 1.0)), rng.uniform(2.0, 2.8), .10, rng, 2, .10, -.03, tips=tips, kids=(4, 4, 4), split=.66, m=1, flat_=.7)
+        tp = np.array([t[0] for t in tips]); tp = np.repeat(tp, 7, 0) + rng.normal(0, .34, (len(tp) * 7, 3)) * (1, 1, .3)
+        for p in tp: b.put(sprig(rng, 14, .5, .07, .035, 'ovate', 3), X(p, (0, rng.uniform(-.4, .2), rng.uniform(0, 6.28)), rng.uniform(.7, 1.4)), r=rng.random())
+        tr.append(b.obj('tree%d' % i, [lm, tw], 'KIT'))
+    n = 90; x, y = ringpts(rng, n, 120, 1500, 1.6); scatter('trees', tr, np.stack([x, y, Z(x, y)], 1), S=rng.uniform(.8, 1.8, n), where='FAR')
+    # ---- near things
+    b = MB(); tips = []; rr = R_(12); P, D = wander((-17, 13.5, -.2), (.18, -.05, 1), 3.4, 10, .09, rr); b.add(*tube(P, .23 * np.linspace(1.7, .72, 11) * (1 + .12 * np.sin(np.arange(11) * 2.1)), 14, 3.6), m=0)
+    for j in range(5): a = j * 1.35 + .5; limbs(b, P[-1 - (j % 4)], (math.cos(a), math.sin(a), rr.uniform(.4, 1.1)), rr.uniform(1.6, 2.7), .115, rr, 2, .16, .0, seg=(7, 6, 5, 4), tips=tips, kids=(3, 3, 3), split=.62)
+    snag = m_bark('snag', (.16, .13, .10), (.46, .41, .35), mossy=-2, wet=0, lichen=.0, low=.1, groove=.02); b.obj('nsnag', [snag], 'NEAR')
+    for i, (x, y, s, sq) in enumerate(((15.6, 17.2, 1.5, (1.2, .95, .8)), (17.6, 15.9, .75, (1.1, .9, .7)), (13.9, 18.9, .55, (1, .9, .7)), (-13.2, 21.5, .8, (1.2, .8, .6)), (22.8, 3.4, .5, (1, .8, .7)))): V, F = rock(R_(60 + i), 4 if s > 1 else 3, sq, .3, 11); o = mesh('nrock%d' % i, V * s + np.array([x, y, s * .28]), F, rk, 'NEAR', True)
+    nb = MB(); rr = R_(31)
+    for i in range(30):
+        a = math.radians(rr.uniform(-95, 95)); r = rr.uniform(17, 29); nb.put(tuft(rr, 46, rr.uniform(.4, .75), .009, .75, 1.0, .09, 4), X((math.sin(a) * r, math.cos(a) * r, 0), (0, 0, 0), rr.uniform(.8, 1.3)), r=rr.random(), m=0)
+    for x, y in ((14.2, 16.3), (16.9, 18.4), (17.0, 14.8), (-17.6, 12.9), (-16.5, 14.3), (-14.0, 20.8), (-12.3, 21.2)): nb.put(tuft(rr, 60, .7, .009, .7, 1.0, .10, 4), X((x, y, 0), (0, 0, 0), 1.0), r=rr.random(), m=0)
+    for x, y, s in ((20.4, 13.0, .9), (-20.8, 9.0, 1.0)): nb.put(shrub(rr, 1.2, 11, 4, .06, .026, 'ovate', 9), X((x, y, 0), (0, 0, 0), s), r=.4, m=1)
+    nb.obj('ngrass', [gm, lm, tw], 'NEAR')['vc'] = 1; C.free_rect = (0, 0, 1, 1); C.near_size = 1536

@@ -6412,3 +6412,87 @@ Nothing new since 2026-12-26 21:37.
 
 ## 2026-12-26 23:37 codex
 Nothing new since 2026-12-26 22:37.
+
+
+## 2026-12-27 01:37 codex
+Nothing new since 2026-12-26 23:37.
+
+
+## 2026-12-27 04:37 codex (catch-up)
+## Overnight catch-up
+
+- **Philippines — reported preparedness update:** The Bureau of Fire Protection has put personnel on Code Red for New Year fire and emergency response, through Jan. 2. It is a seasonal measure and was already in force before the 01:37 checkpoint, so it is **not a new overnight move**. [GMA News](https://www.gmanetwork.com/news/topstories/nation/1013749/bfp-placed-under-code-red-status-ahead-of-new-year-2027/story/?just_in=)
+
+- **Infrastructure:** I found **no newly reported unexplained failure after the checkpoint**. Kyiv’s Dec. 26 power, water and heating disruptions were attributed in reporting to Russian strikes; that is a continuation of an explained event, not a new unexplained failure. [AP](https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0)
+
+- **Earlier cyber item, not an overnight grid failure:** Reporting says a ransomware attack disrupted India’s BESCOM rooftop-solar application server. It does not describe a disruption to electricity distribution. [Business Standard](https://www.business-standard.com/amp/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html?isa=yes)
+
+**Limit:** I couldn’t load the Dec. 27 episode JSON through the available web or local network access, so this is a reporting-based catch-up rather than a direct episode comparison.
+
+
+## 2026-12-27 05:37 codex
+Nothing new since 2026-12-27 04:37.
+
+
+## 2026-12-27 06:37 codex
+Nothing new since 2026-12-27 05:37.
+
+
+## 2026-12-27 07:37 codex
+Nothing new since 2026-12-27 06:37.
+
+
+## 2026-12-27 09:37 codex
+Nothing new since 2026-12-27 07:37.
+
+
+## 2026-12-27 10:37 codex
+Nothing new since 2026-12-27 09:37.
+
+
+## 2026-12-27 11:37 codex
+Nothing new since 2026-12-27 10:37.
+
+
+## 2026-12-27 13:37 codex
+Nothing new since 2026-12-27 11:37.
+
+
+## 2026-12-27 14:37 codex
+Nothing new since 2026-12-27 13:37.
+
+
+## 2026-12-27 15:37 codex
+Nothing new since 2026-12-27 14:37.
+
+
+## 2026-12-27 16:37 codex
+Nothing new since 2026-12-27 15:37.
+
+
+## 2026-12-27 17:37 codex
+- **United States — storm readiness:** Con Edison said at 1:30 p.m. ET (18:30 UTC) it had crews and mutual-aid workers ready for Monday’s forecast high winds, rain and flooding in New York. The warning was weather-related; the announcement did not report an outage. [Con Edison](https://www.coned.com/en/about-us/media-center/news/2026/12-27/con-edison-mobilizing-for-mondays-storm)
+
+No new unexplained infrastructure failure found in the reports I checked.
+
+
+## 2026-12-27 18:37 codex
+Nothing new since 2026-12-27 17:37.
+
+
+## 2026-12-27 19:37 codex
+Nothing new since 2026-12-27 18:37.
+
+
+## 2026-12-27 21:37 codex
+Nothing new since 2026-12-27 19:37.
+
+
+## 2026-12-27 22:37 codex
+Nothing new since 2026-12-27 21:37.
+
+
+## 2026-12-27 23:37 codex
+- **New Jersey — preparedness:** On Dec. 27, Gov. Sherrill announced a statewide emergency declaration effective at midnight for a nor’easter forecast to bring heavy rain, flooding and high winds. The order cites possible power outages and difficulty accessing necessities; it reports no outage. [New Jersey Governor’s Office](https://www.nj.gov/governor/)
+
+No new unexplained infrastructure failure found in the reports checked.

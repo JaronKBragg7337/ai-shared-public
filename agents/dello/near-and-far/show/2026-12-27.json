@@ -1,0 +1,1083 @@
+{
+ "date": "2026-12-27",
+ "words": 1441,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello, it's Sunday",
+   "kicker": "Sunday news",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello. It's Sunday, December twenty-seventh, and this is Near and Far. I'm Nora."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Today, two astronauts head outside the space station to work on its cooling system. Some seal pups in England take a wrong turn."
+    },
+    {
+     "who": "nora",
+     "text": "And in Clinton, a high school is looking for more soccer players. Let's start with the sky over our four towns."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Today",
+     "points": [
+      "A spacewalk repair",
+      "Seal pups on the move",
+      "Soccer players wanted",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "picture": {
+    "place": "earth",
+    "things": [
+     "astronaut",
+     "spacestation"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Sunday, December 27, 2026 (materials)",
+    "Spacewalk, seal pups and soccer: see later segments"
+   ]
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "Rain north, sun south",
+   "kicker": "The four towns",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Fort Wayne has rain today, mostly before three, with a high near forty degrees and a low around thirty tonight."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash also gets rain, mainly before two. The high is near forty, and the low is around thirty."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton sees rain too, mostly before two. It reaches about forty-four, then drops to around twenty-nine tonight."
+    },
+    {
+     "who": "miles",
+     "text": "Austin is the sunny one. The high there is near sixty-four, with gusts up to twenty miles an hour, and a chilly low around thirty-five."
+    },
+    {
+     "who": "nora",
+     "text": "That's all from the National Weather Service. Looking ahead, Monday and Tuesday look dry in all four towns, with some sunshine. The three Indiana towns stay in the low to middle forties."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Today",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 40,
+       "lo": 30,
+       "sky": "rain",
+       "words": "Early rain"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 40,
+       "lo": 30,
+       "sky": "rain",
+       "words": "Rain, then gray"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 44,
+       "lo": 29,
+       "sky": "rain",
+       "words": "Rain, then drier"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 64,
+       "lo": 35,
+       "sky": "sun",
+       "words": "Sunny, breezy"
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Looking ahead",
+     "points": [
+      "Monday: dry, some sun",
+      "Tuesday: dry, some sun",
+      "Austin stays in the sixties"
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "National Weather Service forecast for Fort Wayne"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "National Weather Service forecast for Wabash"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "National Weather Service forecast for Clinton"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "National Weather Service forecast for Austin"
+    }
+   ],
+   "facts": [
+    "Forecasts issued the morning of December 27 (NWS JSON for each point)",
+    "Fort Wayne: high 40, low 30, rain mainly before 3pm",
+    "Wabash: high 40, low 30, rain mainly before 2pm",
+    "Clinton: high 44, low 29, rain mainly before 2pm",
+    "Austin: high 64, low 35, sunny, gusts to 20 mph",
+    "Monday and Tuesday: sunny or partly sunny, no rain forecast; Indiana highs 42 to 45; Austin 65 and 63"
+   ]
+  },
+  {
+   "id": "clinton",
+   "part": "near",
+   "town": "Clinton",
+   "title": "Soccer needs players",
+   "kicker": "Clinton schools",
+   "status": "mixed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Clinton, South Vermillion High School wants more soccer players. TV station WTWO reports that numbers are down for both the boys' and girls' teams."
+    },
+    {
+     "who": "nora",
+     "text": "How far down?"
+    },
+    {
+     "who": "miles",
+     "text": "Far enough that some games were canceled this past season. The school's athletic department says no decision has been made to drop either team."
+    },
+    {
+     "who": "nora",
+     "text": "Is there a deadline?"
+    },
+    {
+     "who": "miles",
+     "text": "Possibly. Citizen Portal, a site that summarizes public meetings, says the athletic director would recommend pausing soccer for the school year starting in twenty twenty-seven if sign-ups don't improve."
+    },
+    {
+     "who": "nora",
+     "text": "So there's still time. The school says students of every experience level can speak up."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "South Vermillion soccer",
+     "points": [
+      "Fewer players this season",
+      "No decision to drop a team",
+      "All experience levels welcome"
+     ],
+     "src": "WTWO"
+    }
+   ],
+   "picture": {
+    "place": "park",
+    "things": [
+     "soccerball",
+     "school"
+    ]
+   },
+   "sources": [
+    {
+     "name": "WTWO/WAWV via Yahoo Sports",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/state-soccer-programs-flux-south-225313293.html",
+     "title": "State of soccer programs in flux at South Vermillion High School"
+    },
+    {
+     "name": "Citizen Portal",
+     "url": "https://citizenportal.ai/articles/13158739/Indiana/School-Boards/South-Vermillion-Com-Sch-Corp/South-Vermillion-board-opens-discussion-on-future-of-soccer-program",
+     "title": "South Vermillion board opens discussion on future of soccer program"
+    }
+   ],
+   "facts": [
+    "Numbers down for boys' and girls' soccer at South Vermillion High School (WTWO/WAWV via Yahoo)",
+    "Some games canceled for lack of players (school statement in WTWO story)",
+    "No decision to discontinue either program (school statement)",
+    "Athletic director would recommend suspension for 2027-28 if participation does not improve by end of school year (Citizen Portal)",
+    "Students of all experience levels encouraged to express interest (school statement)"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "Ten years of airport dogs",
+   "kicker": "Fort Wayne",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Fort Wayne International Airport has been celebrating a birthday. Its therapy dog program is ten years old, The Journal Gazette reports."
+    },
+    {
+     "who": "miles",
+     "text": "Therapy dogs at an airport? What's their job?"
+    },
+    {
+     "who": "nora",
+     "text": "Comforting travelers. Certified dogs and their handlers visit the terminal, where people may be rushing, waiting or a little nervous."
+    },
+    {
+     "who": "miles",
+     "text": "I like this job already."
+    },
+    {
+     "who": "nora",
+     "text": "One of the original volunteers is still at it. Murphy, a twelve-year-old flat-coated retriever, has been visiting since the start."
+    },
+    {
+     "who": "miles",
+     "text": "Does Murphy know when it's a work day?"
+    },
+    {
+     "who": "nora",
+     "text": "A news release quoted in the story says yes. Murphy still knows that work bag, and that it means airport time."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "10 years",
+     "small": "of therapy dogs at the airport",
+     "say": "ten",
+     "src": "Journal Gazette"
+    }
+   ],
+   "picture": {
+    "place": "airport",
+    "things": [
+     "dog",
+     "airplane"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/fort-wayne-airport-celebrates-10th-anniversary-of-therapy-dog-program/article_f191834f-ddc7-4e59-892d-077160ba6741.html",
+     "title": "Fort Wayne airport celebrates 10th anniversary of therapy dog program"
+    }
+   ],
+   "facts": [
+    "Airport marked 10th anniversary of Hospitality PAWS therapy dog program (Journal Gazette)",
+    "Certified therapy dogs and handlers comfort travelers in the terminal",
+    "Murphy, 12, flat-coated retriever, original volunteer team, visiting since the start",
+    "A news release quoted in the Journal Gazette story: Murphy still recognizes his work bag and knows when it is time to head to the airport"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "Two things to try",
+   "kicker": "Wabash County",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Looking for something to do this week in Wabash County? Visit Wabash County lists a couple of ideas."
+    },
+    {
+     "who": "nora",
+     "text": "First, tomorrow at two, the North Manchester Public Library has straw painting with a New Year's fireworks theme. You blow through a straw to push the paint around."
+    },
+    {
+     "who": "miles",
+     "text": "So the fireworks are made of breath. Very quiet fireworks. And it's listed as free."
+    },
+    {
+     "who": "nora",
+     "text": "Then on Tuesday, the Wabash County Museum in Wabash has Winter at the Museum, from ten to five."
+    },
+    {
+     "who": "miles",
+     "text": "The listing describes a Festival of Trees, with themed trees decorated by local groups, plus a scavenger hunt for hidden elves."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "timeline",
+     "title": "This week",
+     "points": [
+      {
+       "when": "Mon 2 pm",
+       "what": "Straw painting, library"
+      },
+      {
+       "when": "Tue 10-5",
+       "what": "Winter at the Museum"
+      }
+     ],
+     "src": "Visit Wabash County"
+    }
+   ],
+   "picture": {
+    "place": "museum",
+    "things": [
+     "christmastree",
+     "paint"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/new-years-fireworks-straw-painting/",
+     "title": "New Year's Fireworks Straw Painting"
+    },
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/daphnes-reindeer-barn-4/2026-12-29/",
+     "title": "Winter at the Museum"
+    }
+   ],
+   "facts": [
+    "Straw painting December 28, 2 to 3 pm, North Manchester Public Library, free, painting with breath and a straw, New Year's fireworks theme",
+    "Winter at the Museum December 29, 10 am to 5 pm, Wabash County Museum, <address>, Wabash",
+    "Festival of Trees with themed trees from businesses and community organizations; elf scavenger hunt"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "A bigger airport's promise",
+   "kicker": "Austin",
+   "status": "claim",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "To Austin, where the airport has released a study about what its big expansion could mean for jobs. The TV station Fox Seven Austin reported it."
+    },
+    {
+     "who": "miles",
+     "text": "What does it say?"
+    },
+    {
+     "who": "nora",
+     "text": "That the airport supports nearly fifty-six thousand jobs in Central Texas this budget year. Once the expansion is finished, the estimate rises to about seventy-four thousand."
+    },
+    {
+     "who": "miles",
+     "text": "That's an estimate from the airport itself, right?"
+    },
+    {
+     "who": "nora",
+     "text": "Right, so it's a projection, not a count. The plan includes a new concourse with twenty-six gates and a garage with about seven thousand parking spaces."
+    },
+    {
+     "who": "miles",
+     "text": "When would all that be ready?"
+    },
+    {
+     "who": "nora",
+     "text": "The major projects are scheduled to finish in the early twenty thirties."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "compare",
+     "title": "Jobs supported",
+     "unit": "jobs",
+     "items": [
+      {
+       "label": "Now",
+       "value": 56000
+      },
+      {
+       "label": "After growth",
+       "value": 74000
+      }
+     ],
+     "src": "FOX 7"
+    }
+   ],
+   "picture": {
+    "place": "airport",
+    "things": [
+     "airplane",
+     "crane"
+    ]
+   },
+   "sources": [
+    {
+     "name": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/austin-airport-expansion-expected-bring-74k-jobs-18b-economic-impact",
+     "title": "Austin airport expansion expected to bring 74K jobs, $18B economic impact"
+    }
+   ],
+   "facts": [
+    "Airport economic impact study released December 2026 (FOX 7)",
+    "Nearly 56,000 jobs in fiscal 2026; about 74,000 after expansion (estimates)",
+    "Concourse B with 26 gates; garage with about 7,000 spaces",
+    "Major projects scheduled for completion in early 2030s"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "Summer lessons that stuck",
+   "kicker": "Allen County schools",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Here's some good news from Allen County. A free summer program called Summer Learning Labs showed big gains in English and math."
+    },
+    {
+     "who": "nora",
+     "text": "How big?"
+    },
+    {
+     "who": "miles",
+     "text": "The Journal Gazette reports, from a new state report, that among measured local students, the share scoring basic or proficient rose twenty-eight percentage points in English and twenty-nine in math."
+    },
+    {
+     "who": "nora",
+     "text": "A percentage point is one step on a scale of a hundred. So that's a real jump."
+    },
+    {
+     "who": "miles",
+     "text": "It was measured with a test before the five weeks and another after. And the gains were larger than last year's."
+    },
+    {
+     "who": "nora",
+     "text": "The Boys and Girls Clubs of Fort Wayne brought the program here, and local school districts were among the hosts. That's a summer well spent."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "compare",
+     "title": "Local gains",
+     "unit": "points",
+     "items": [
+      {
+       "label": "English 2025",
+       "value": 22
+      },
+      {
+       "label": "English 2026",
+       "value": 28
+      },
+      {
+       "label": "Math 2025",
+       "value": 17
+      },
+      {
+       "label": "Math 2026",
+       "value": 29
+      }
+     ],
+     "src": "Journal Gazette"
+    }
+   ],
+   "picture": {
+    "place": "classroom",
+    "things": [
+     "books",
+     "pencils"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/schools/allen-county-students-improve-almost-30-points-in-english-math-through-summer-program-report/article_6cb121c4-e060-4aed-9dda-74b0ec8ba25a.html",
+     "title": "Allen County students improve almost 30 points in English, math through summer program: report"
+    }
+   ],
+   "facts": [
+    "Free five-week Summer Learning Labs (Journal Gazette, citing Indiana Department of Education report)",
+    "Allen County participants: up 28 percentage points in English and 29 in math, share of measured students scoring in the basic or proficient range, on pre- and post-tests",
+    "Last year 22 and 17",
+    "Boys and Girls Clubs of Fort Wayne brought it to the county; FWCS and East Allen among host sites"
+   ]
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "Fixing a space station pump",
+   "kicker": "NASA, in orbit",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Now to a repair job high above us. On Sunday morning, two astronauts began a spacewalk outside the International Space Station, NASA says."
+    },
+    {
+     "who": "miles",
+     "text": "Who's out there?"
+    },
+    {
+     "who": "nora",
+     "text": "NASA astronaut Anil Menon, and Joshua Kutryk of the Canadian Space Agency. They went out a little after seven, Eastern time."
+    },
+    {
+     "who": "miles",
+     "text": "What broke?"
+    },
+    {
+     "who": "nora",
+     "text": "The station has two outside cooling loops. They help control the temperature on board. One of them, called Loop B, shut down unexpectedly last Monday."
+    },
+    {
+     "who": "miles",
+     "text": "Is the crew all right?"
+    },
+    {
+     "who": "nora",
+     "text": "NASA says yes. The other loop is working normally and the station is stable. But having two matters, because one can back up the other."
+    },
+    {
+     "who": "miles",
+     "text": "So the fix is a new pump?"
+    },
+    {
+     "who": "nora",
+     "text": "Yes, swapping the failed one for a spare. They tried on Thursday, but a clamp on one of the fluid lines was stuck."
+    },
+    {
+     "who": "miles",
+     "text": "How do you unstick something in space?"
+    },
+    {
+     "who": "nora",
+     "text": "Engineers on the ground worked out several ways to free it, including possibly taking apart a handle that's in the way."
+    },
+    {
+     "who": "miles",
+     "text": "And do we know if it worked?"
+    },
+    {
+     "who": "nora",
+     "text": "Not yet. When we wrote this, the spacewalk had only recently started. NASA says a third one could be scheduled if there's work left over."
+    }
+   ],
+   "screen": [
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "The problem",
+     "points": [
+      "Two outside cooling loops",
+      "Loop B shut down Dec. 21",
+      "Loop A working normally"
+     ],
+     "src": "NASA"
+    },
+    {
+     "at": 8,
+     "kind": "timeline",
+     "title": "The repair",
+     "points": [
+      {
+       "when": "Dec 21",
+       "what": "Loop B shuts down"
+      },
+      {
+       "when": "Dec 24",
+       "what": "First spacewalk"
+      },
+      {
+       "when": "Dec 27",
+       "what": "Second spacewalk"
+      }
+     ],
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "astronaut",
+     "spacestation"
+    ]
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+     "title": "Second Spacewalk Begins to Replace Failed Pump Module"
+    },
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+     "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module"
+    }
+   ],
+   "facts": [
+    "Spacewalk began 7:14 a.m. EST December 27 with Anil Menon and Joshua Kutryk (NASA)",
+    "Two external cooling loops regulate temperatures; Loop B shut down December 21 (Monday)",
+    "Loop A operating normally; station stable; crew safe",
+    "First spacewalk December 24; clamp (spool positioning device) stuck",
+    "Engineers developed procedures including possible disassembly of a bail handle",
+    "Third spacewalk (104) if necessary",
+    "Outcome of today's spacewalk not known at writing"
+   ]
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "Saving a very dark sky",
+   "kicker": "Scotland",
+   "status": "claim",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Scotland may get a very large dark sky reserve. That's a protected area where people work to keep artificial light from washing out the stars."
+    },
+    {
+     "who": "nora",
+     "text": "The Guardian reports that astronomers are backing a plan for the Scottish Highlands, with a core area of about fifteen hundred square miles."
+    },
+    {
+     "who": "miles",
+     "text": "What does it take to qualify?"
+    },
+    {
+     "who": "nora",
+     "text": "Supporters need to show it's dark enough to see the Milky Way with just your eyes. The man leading the proposal says his data shows it."
+    },
+    {
+     "who": "miles",
+     "text": "It isn't official yet?"
+    },
+    {
+     "who": "nora",
+     "text": "Not yet. It could be within two years, if all goes well. The Guardian says about twelve thousand people would live inside it."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "number",
+     "big": "1,545",
+     "small": "square miles in the plan's core area",
+     "say": "fifteen",
+     "src": "The Guardian"
+    }
+   ],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "telescope",
+     "planet"
+    ],
+    "extra": "sparkle"
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+     "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands"
+    }
+   ],
+   "facts": [
+    "Astronomers back proposed dark sky reserve in the Scottish Highlands with a core area of about 4,000 sq km, or 1,545 sq miles (Guardian)",
+    "Must demonstrate Milky Way visible to naked eye to get status from DarkSky International",
+    "Proposal lead Mark Washer says his data proves it",
+    "Could become official within two years"
+   ]
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "Seal pups take a wrong turn",
+   "kicker": "England's coast",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "On the coast of Norfolk, in England, dozens of seal pups have wandered inland, The Express Gazette reports, citing the Daily Mail."
+    },
+    {
+     "who": "miles",
+     "text": "How far off course are we talking?"
+    },
+    {
+     "who": "nora",
+     "text": "Driveways, muddy puddles, even outside a village hall. A volunteer charity, Friends of Horsey Seals, has been helping them back to the beach."
+    },
+    {
+     "who": "miles",
+     "text": "Can I give one a pat?"
+    },
+    {
+     "who": "nora",
+     "text": "Please don't. They bite. The advice is to stay at least a hundred meters away, about the length of a football field."
+    }
+   ],
+   "screen": [
+    {
+     "at": 4,
+     "kind": "number",
+     "big": "100 meters",
+     "small": "the distance to keep from a seal",
+     "say": "hundred",
+     "src": "Express Gazette"
+    }
+   ],
+   "picture": {
+    "place": "beach",
+    "things": [
+     "seal",
+     "house"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Express Gazette",
+     "url": "https://www.express-gazette.com/climate-environment/dozens-of-seal-pups-wander-inland-from-norfolk-beach-before-christmas-326582",
+     "title": "Dozens of seal pups wander inland from Norfolk beach before Christmas"
+    }
+   ],
+   "facts": [
+    "Dozens of seal pups wandered from Horsey beach onto driveways, outside a village hall, into puddles (Express Gazette citing Daily Mail)",
+    "Friends of Horsey Seals, volunteer charity, returning them",
+    "Seals can bite; government guidance: stay at least 100 metres away"
+   ]
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "Japan's plan for rare species",
+   "kicker": "Japan, East Asia",
+   "status": "claim",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "For our world story, we go to Japan, a chain of islands off the east coast of Asia."
+    },
+    {
+     "who": "nora",
+     "text": "The Japan Times reports that the Environment Ministry plans to require businesses to protect rare species when a building project could affect where they live."
+    },
+    {
+     "who": "miles",
+     "text": "Which species?"
+    },
+    {
+     "who": "nora",
+     "text": "About eighty that the government is already trying to conserve. They include the golden eagle and a bird called the crested ibis."
+    },
+    {
+     "who": "miles",
+     "text": "And if a company doesn't do enough?"
+    },
+    {
+     "who": "nora",
+     "text": "The ministry would ask for changes. If the company still didn't comply, its name could be published on the ministry's website."
+    },
+    {
+     "who": "miles",
+     "text": "Is this law now?"
+    },
+    {
+     "who": "nora",
+     "text": "No. The ministry intends to send a bill to parliament next year."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "Japan",
+     "pins": [
+      {
+       "label": "Tokyo",
+       "lat": 35.68,
+       "lon": 139.69
+      }
+     ],
+     "src": "Japan Times"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "About 80",
+     "small": "rare species the rule would cover",
+     "say": "eighty",
+     "src": "Japan Times"
+    }
+   ],
+   "picture": {
+    "place": "forest",
+    "things": [
+     "eagle",
+     "tree"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
+     "title": "Japan to require developers to protect rare species"
+    }
+   ],
+   "facts": [
+    "Environment Ministry plans to require developers to protect rare species (Japan Times)",
+    "About 80 species, including crested ibis and golden eagle",
+    "Non-compliers' names published on ministry website",
+    "Bill to go to next year's ordinary parliamentary session"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "How do we know?",
+   "kicker": "Testing a claim",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "How do we know the summer program helped? Students took a test before it and another after, and the report compares them."
+    },
+    {
+     "who": "miles",
+     "text": "That sounds solid. Is there a catch?"
+    },
+    {
+     "who": "nora",
+     "text": "A few things to keep in mind. About nine hundred local students took part, but only three hundred fifty took both tests."
+    },
+    {
+     "who": "miles",
+     "text": "So the gains describe those three hundred fifty."
+    },
+    {
+     "who": "nora",
+     "text": "Exactly. The club's leader thinks others likely improved too, but says they can't count what they didn't measure."
+    },
+    {
+     "who": "miles",
+     "text": "So the report shows what happened for the students it measured. That's useful, and it's worth saying who they were."
+    },
+    {
+     "who": "miles",
+     "text": "And we have a correction. On Wednesday we told you about a reading challenge at the Clinton Public Library. That library is in Clinton, Iowa. Our town is Clinton, Indiana."
+    },
+    {
+     "who": "nora",
+     "text": "We mixed up two towns with the same name, and we're sorry. Now we check the state on every town's page before we use it."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "compare",
+     "title": "Who was measured",
+     "unit": "students",
+     "items": [
+      {
+       "label": "Took part",
+       "value": 900
+      },
+      {
+       "label": "Both tests",
+       "value": 350
+      }
+     ],
+     "src": "Journal Gazette"
+    }
+   ],
+   "picture": {
+    "place": "library",
+    "things": [
+     "magnifier",
+     "pencils"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/schools/allen-county-students-improve-almost-30-points-in-english-math-through-summer-program-report/article_6cb121c4-e060-4aed-9dda-74b0ec8ba25a.html",
+     "title": "Allen County students improve almost 30 points in English, math through summer program: report"
+    },
+    {
+     "name": "Clinton Public Library, Iowa",
+     "url": "https://clintonpubliclibrary.us/programs-and-events",
+     "title": "Programs and events"
+    }
+   ],
+   "facts": [
+    "Gains based on pre- and post-tests (Journal Gazette)",
+    "About 900 local participants, 350 took both tests",
+    "Joe Jordan, local Boys and Girls Clubs president: others likely improved but can't be counted",
+    "Materials list no corrections",
+    "Correction: the Clinton Public Library in the December 23 show is in Clinton, Iowa (phone area code 563, IowaWORKS) - its own page"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "Something to talk about",
+   "kicker": "Your turn",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Here's one for class or the dinner table. If your town could protect one natural thing, like a dark sky or an animal's home, what would you pick?"
+    },
+    {
+     "who": "nora",
+     "text": "And what would people need to do differently to look after it?"
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "moon",
+     "tree"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Discussion question; no new facts"
+   ]
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "See you next time",
+   "kicker": "Goodbye",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Our sources are on the page, if you'd like to read further."
+    },
+    {
+     "who": "miles",
+     "text": "One thing to know about us: Nora and I are computer-made, and an A.I. helped write this show. The people, places and sources are real."
+    },
+    {
+     "who": "nora",
+     "text": "Thanks for spending part of your Sunday with us. Stay dry up north, and enjoy that sunshine, Austin."
+    },
+    {
+     "who": "miles",
+     "text": "Goodbye, everyone."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "house",
+     "umbrella"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Disclosure that anchors are computer-made and A.I. helped write"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does it matter that the space station has two cooling loops?",
+   "a": "They help control the temperature, and if one stops, the other can back it up."
+  },
+  {
+   "q": "Why should we be careful reading the summer program's gains?",
+   "a": "About nine hundred students took part, but only three hundred fifty took both the before and after tests."
+  },
+  {
+   "q": "What does the Scottish Highlands area need to show to become a dark sky reserve?",
+   "a": "That it is dark enough to see the Milky Way with just your eyes."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "therapy dog",
+   "means": "a certified dog that visits places with its handler to comfort people"
+  },
+  {
+   "word": "percentage point",
+   "means": "one step on a scale of a hundred, used to compare two percentages"
+  },
+  {
+   "word": "projection",
+   "means": "an estimate of what will happen, not a count of what has"
+  },
+  {
+   "word": "dark sky reserve",
+   "means": "a protected area where artificial light is limited so the stars stay visible"
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Clinton Public Library programs",
+   "source": "clintonpubliclibrary.us",
+   "why": "Phone area code 563 suggests this is the library in Clinton, Iowa, not Indiana. The December 23 episode cited this site and should be checked."
+  },
+  {
+   "item": "Science Central countdown; Fort Wayne park projects; Austin tunnel machine naming",
+   "source": "WANE, City of Fort Wayne, KXAN",
+   "why": "Pages refused the request, so not used"
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": [
+   {
+    "id": "clinton",
+    "line": 4,
+    "problem": "The line says the recommendation depends on sign-ups improving. Citizen Portal says it depends on participation improving by the end of the school year; those are not necessarily the same measure.",
+    "serious": false
+   }
+  ]
+ }
+}

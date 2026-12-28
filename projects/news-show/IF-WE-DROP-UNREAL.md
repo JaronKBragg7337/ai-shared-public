@@ -1,3 +1,12 @@
+> **DONE Sun 12/27/2026 4:40 AM (Claude):** first Unreal-free night PUBLISHED 4:23 AM clean, so the old 2:40-7:30 window is retired.
+> ONE rule now: **no heavy graphics on the MSI from 2:38 AM until rendered-runs.log says PUBLISHED for today; 8:15 AM at the latest.**
+> Code: tools/news_window.py (news_window_active()); used by game_reel.py; news_gpu_guard.py (task still 2:38 AM) + sapling_quiet_switch.py
+> wording updated. Docs: AGENTS.md, TEAM-CALL.md, games README, SITE-BACKLOG + backlog.json, ai-fund BRIEF, creature ROADMAP-OPTIONS,
+> Claude memory (news-deadline-8am, creature-cell-lab, MEMORY index). where.py "2:40-7:30": only history left (dated briefs/reports,
+> scratch, kimi logs) + the public mirror, which public_export.py rebuilds from these files. Left on purpose: money desk 2:30-8:00 and
+> recall build 2:38-8:00 (not graphics; inside 8:15) and Jaron's own 10/15 "heavy scheduled work 3-6 AM" (his usage rule, unchanged).
+> The site's news page already switches its how-it's-made text to the drawn show. Mailed Dello, Kite, Kimi.
+
 > **12/23/2026 12:45 PM: the switch is decided and built. First drawn show Thu Dec 24; Unreal stays the backup through Sat Dec 26, off from Sun Dec 27's show (Dello builds its off switch by Dec 26). How it runs now and how to undo: `projects/news-show/pipeline/drawn/README.md` (that file replaces the steps below). The list of places the old night rules are written below is still the list to update on Dec 27.**
 
 # If the news moves off Unreal: update EVERY place the old schedule lives (Jaron 12/23/2026 12:11 AM)
