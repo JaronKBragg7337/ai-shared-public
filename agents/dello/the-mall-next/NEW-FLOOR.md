@@ -12,6 +12,13 @@ escalators, shoppers and the way between two places from `mall.json`. Nothing in
 4. `bash level.sh 3 fast` (about a minute, rough light), then in `the-mall-next`: `python build/addfloor.py 3`, `node build/pages.mjs`,
    `node build/l3look.mjs <shot>` and look at it. When it's right: `bash level.sh 3` (full light) and join again.
 
+## The Robot Yard (12/28), and things that stand outside
+- Shop: `with side(3)` block 'robots' in `level3.py`. Things: `the-mall-l3/items/build/i_robots.py` (one moment of one move, frozen; hidden faces dropped, armor kept, machine parts thinned).
+- Full-size robots are not in a shop: `addfloor.py` adds their places by hand (Rex in the lot, Trike on Main Street, the Flyer over the fountain, tag `sky` = seen from every floor), `takel3.py` says who stands there.
+- `feet` on an item = you can walk between its legs. `nofine` = in your hands it keeps the light file. `moves` = its own page gets a button for each move in the download.
+- The wall picture and the plan: `assets/up/robotyard.webp`, `robotplan.webp` (`i_plan.py` + `i_planart.py`).
+- Check: `node build/robotest.mjs webkit|chromium [address]`, `node build/shopmem.mjs <address> <shops>`.
+
 ## The floor is full: add another
 1. Copy `level3.py` to `level4.py`, change `HOLD`, `WIDE` and the shops.
 2. `bash level.sh 4 fast`, `python build/addfloor.py 4`. The walkway, escalators, outside bricks and the raised roof come from `mall_level.py`.

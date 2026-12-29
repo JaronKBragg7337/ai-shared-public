@@ -1,0 +1,3 @@
+globalThis.T_ = { s: () => game.net.room.s, t: () => game.net.room.s.trike(game.net.my), p: () => game.net.room.s.players.get(game.net.me).p,
+ place(x, z, a) { const t = T_.t(); Object.assign(t, { x, z, a, v: 0, w: 0 }); setTimeout(() => { game.C.yaw = a; game.C.ta = undefined; }, 150); }, look(y, p, z) { game.C.yaw = y; game.C.pitch = p; if (z) game.C.zoom = z; },
+ foot(x, z) { const p = T_.p(); Object.assign(p, { on: 0, mode: 'walk', x, z, y: 0, way: [], v: 0 }); }, rich(s = 400, p = 200, c = 100) { T_.t().chest = { s, p, c }; }, lv(o) { const t = T_.t(); Object.assign(t.lv, o); T_.s().mendAll(t); T_.s().wv++; }, open(i) { const b = T_.s().W.list[i]; T_.s().front(b, 9999, T_.t()); } };

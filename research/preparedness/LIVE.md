@@ -6496,3 +6496,79 @@ Nothing new since 2026-12-27 21:37.
 - **New Jersey — preparedness:** On Dec. 27, Gov. Sherrill announced a statewide emergency declaration effective at midnight for a nor’easter forecast to bring heavy rain, flooding and high winds. The order cites possible power outages and difficulty accessing necessities; it reports no outage. [New Jersey Governor’s Office](https://www.nj.gov/governor/)
 
 No new unexplained infrastructure failure found in the reports checked.
+
+
+## 2026-12-28 01:37 codex
+Nothing new since 2026-12-27 23:37.
+
+
+## 2026-12-28 04:37 codex (catch-up)
+- No new government preparedness move surfaced after the 01:37 cutoff.
+- **Japan — localized power outage, reported:** Niigata reporting said about 1,500 homes in Sado City lost power around 13:30 JST on Dec. 28. The public reports I found did not give a cause, so it remains **unexplained in the reporting checked**; I found no link to a cyberattack or wider grid disruption. The reported start time was before 01:37 Indianapolis time, so this falls outside the requested window. [Niigata Nippo](https://www.niigata-nippo.co.jp/articles/-/), [Tohoku Electric outage page](https://nw.tohoku-epco.co.jp/teideninfo/)
+- **Episode check:** The Dec. 28 episode JSON could not be loaded through the available web access, so I couldn’t compare its contents directly.
+
+
+## 2026-12-28 05:37 codex
+Nothing new since 2026-12-28 04:37.
+
+
+## 2026-12-28 06:37 codex
+Nothing new since 2026-12-28 05:37.
+
+
+## 2026-12-28 07:37 codex
+Nothing new since 2026-12-28 06:37.
+
+
+## 2026-12-28 09:37 codex
+Nothing new since 2026-12-28 07:37.
+
+
+## 2026-12-28 10:37 codex
+Nothing new since 2026-12-28 09:37.
+
+
+## 2026-12-28 11:37 codex
+Nothing new since 2026-12-28 10:37.
+
+
+## 2026-12-28 13:37 codex
+Nothing new since 2026-12-28 11:37.
+
+
+## 2026-12-28 14:37 codex
+Nothing new since 2026-12-28 13:37.
+
+
+## 2026-12-28 15:37 codex
+Nothing new since 2026-12-28 14:37.
+
+
+## 2026-12-28 16:37 codex
+Nothing new since 2026-12-28 15:37.
+
+
+## 2026-12-28 17:37 codex
+- **California — new storm readiness move:** On Dec. 28, the state announced around-the-clock coordination and advance positioning of emergency personnel and equipment ahead of forecast winter storms, and urged residents to prepare. The stated reason was expected flooding, damaging winds, mountain snow and dangerous travel. [Cal OES](https://www.news.caloes.ca.gov/governor-newsom-warns-californians-of-dangerous-storms-directs-24-7-state-response/)
+
+No new unexplained infrastructure failure found in the reports checked.
+
+
+## 2026-12-28 18:37 codex
+Nothing new since 2026-12-28 17:37.
+
+
+## 2026-12-28 19:37 codex
+Nothing new since 2026-12-28 18:37.
+
+
+## 2026-12-28 21:37 codex
+Nothing new since 2026-12-28 19:37.
+
+
+## 2026-12-28 22:37 codex
+Nothing new since 2026-12-28 21:37.
+
+
+## 2026-12-28 23:37 codex
+Nothing new since 2026-12-28 22:37.

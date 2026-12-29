@@ -8,6 +8,9 @@ for f in('mall.json','probes.bin'):
     if not os.path.exists(base+'before%d_%s'%(n,f)): shutil.copy2(C+f,base+'before%d_%s'%(n,f))
 m=json.load(open(base+'before%d_mall.json'%n,encoding='utf8')); L=json.load(open(W+'level%d.json'%n)); UP=5.5
 if n==3 and not any(q.get('tag')=='street' and q['x']==19.7 for q in m['slots']): m['slots'].append({'s':'hall','x':19.7,'y':48.75,'z':-.055,'h':90.0,'w':2.3,'d':5.75,'t':2.6,'tag':'street','on':'floor'})      # one more parking place on Main Street, for the van from Canal Street
+if n==3:      # the full-size robots (12/28): Rex in the parking lot, Trike on Main Street, the Flyer over the fountain. Which one stands where: takel3.py
+    for tag,x,y,z,h in(('lot',36.6,-51.4,-.05,216.),('lot',9.5,53.9,-.05,90.),('sky',0.,-.6,11.7,180.)): m['slots'].append({'s':'hall','x':x,'y':y,'z':z,'h':h,'w':3.2,'d':13.5,'t':6.5,'tag':tag,'on':'hang' if tag=='sky' else 'floor'})
+if n==3: L['spots']['rex']=[41.6,-58.3,-.05,126.]
 assert m.get('levels',2)==n-1,'floor %d goes on top of floor %d'%(n,n-1)
 for k in('slots','seats','posts','signs','zones','esc','edges','solid'): m[k]=m[k]+L[k]
 m['spots'].update(L['spots']); m['levels']=n; m.setdefault('open_',{})[str(n)]=L['hole']; m.setdefault('windows',{})[str(n)]=L['holes']
@@ -19,7 +22,7 @@ if os.path.exists(W+'probes%d.bin'%n):
     # a few places were added by hand later and never got a light point of their own: give them the one the page would mix for them
     G={(round(a[0]/2.2),round(a[1]/2.2),int((a[2]+1.5)//5.5) if a[2]>4 else 0):i for i,a in enumerate(p0) if i>=s0}; hp,hv=[],[]
     for q in m['slots'][s0:old]:
-        gx,gy=q['x']/2.2,q['y']/2.2; ix,iy=int(np.floor(gx)),int(np.floor(gy)); lv=int((q['z']+1.5)//5.5) if q['z']>4 else 0; L=[(G.get((ix+a,iy+b,lv)),(gx-ix if a else 1-gx+ix)*(gy-iy if b else 1-gy+iy)+.02) for a in(0,1) for b in(0,1)]; L=[(i,w) for i,w in L if i is not None]; t=sum(w for _,w in L); assert L,q
+        gx,gy=q['x']/2.2,q['y']/2.2; ix,iy=int(np.floor(gx)),int(np.floor(gy)); lv=int((q['z']+1.5)//5.5) if q['z']>4 and q['tag']!='sky' else 0; L=[(G.get((ix+a,iy+b,lv)),(gx-ix if a else 1-gx+ix)*(gy-iy if b else 1-gy+iy)+.02) for a in(0,1) for b in(0,1)]; L=[(i,w) for i,w in L if i is not None]; t=sum(w for _,w in L); assert L,q
         hp.append((q['x'],q['y'],q['z'])); hv.append(np.sqrt(sum((v0[i]/255.)**2*w for i,w in L)/t)*255)
     if hp: p0=np.concatenate([p0[:s0],np.array(hp,np.float32),p0[s0:]]); v0=np.concatenate([v0[:s0],np.array(hv).round().astype(np.uint8),v0[s0:]]); s0=old
     P=np.concatenate([p0[:s0],p1[:s1],p0[s0:],p1[s1:]]); V=np.concatenate([v0[:s0],v1[:s1],v0[s0:],v1[s1:]]); open(C+'probes.bin','wb').write(struct.pack('<II',len(P),s0+s1)+P.astype(np.float32).tobytes()+V.tobytes()); print('light points',len(P),'shelves',s0+s1)

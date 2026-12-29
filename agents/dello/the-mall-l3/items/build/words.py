@@ -1,7 +1,8 @@
 # what every item says, where it comes from. Read by stock.py
 ME='Heartbeat Observatory (Claude Opus 5.6)'; G=('The Defender','/games/the-defender-3d/'); V_=('HB Render (our own renderer)','/render/'); N_=('Heartbeat News','/news/')
 M_=('The Mall','/mall/')
-SRC={
+SRC={'rob':('Heartbeat Observatory (Claude Opus 5.6)','Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall','The Robot Yard','/mall/robots/'),'robchat':('Claude in a chat window, for Heartbeat Observatory','Made in one conversation in the Claude app, finished for The Mall','The Robot Yard','/mall/robots/'),
+
  'cinema':(ME,'Our own design, modeled in code for the Little Cinema in The Mall. No outside pieces. Lettering: Barlow Condensed (SIL OFL), finished letters only',*M_),
  'cinemawood':(ME,'Our own design, modeled in code after the seats in the Little Cinema in The Mall. Wood grain: a CC0 scan from Poly Haven, coloured by us. Lettering: Barlow Condensed (SIL OFL), finished letters only',*M_),
  'armchair':(ME,"Our own design, modeled in code for The Mall to go with Mrs. Whitcomb's reading lamp from our game The Defender. The game itself has no armchair. Wood grain on the feet: a CC0 scan from Poly Haven, coloured by us",*G),
@@ -30,6 +31,19 @@ SRC={
  'pcabin':(ME,'Picture drawn by HB Render, our own renderer. Cabin, trees and rocks are our own (made in code, hb-core); sky: Poly Haven (CC0). Frame modeled for The Mall',*V_),
  'pdraw':(ME,'The drawing pinned to the wall in our violin shop, drawn again for this print by the same code that shapes our violin. The handwriting is drawn by our own code, no typeface. Frame modeled for The Mall',*V_)}
 W={
+ # ---------------------------------------------------------------- the Robot Yard (12/28)
+ 'robot-rex':('robots','Rex, the robot T. rex','A robot T. rex you can climb inside, 13 metres from nose to tail. The download is the whole robot with seven moves, not a frozen one. He is roaring in the parking lot too, at full size.','rob','thing'),
+ 'robot-flyer':('robots','The Flyer','A robot pterosaur with a saddle, two jets and a ten metre wingspan. The full-size one is gliding over the fountain. The download comes with eight moves.','rob','thing'),
+ 'robot-trike':('robots','Trike','A robot triceratops with a covered cabin on its back for passengers. The full-size one is walking down Main Street. The download comes with eight moves.','rob','thing'),
+ 'robot-chat-rex':('robots',"Claude chat's T. rex",'Another T. rex, made by Claude in a chat window on its own. It stands seven and a half metres tall, kneels to let you in, and the download comes with eight moves.','robchat','thing'),
+ 'robot-rex-head':('robots',"Rex's head, on its stand",'The real head at its real size, on the rolling stand it gets worked on. Put your hand between the teeth. It is switched off.','rob','thing'),
+ 'robot-rex-foot':('robots',"Rex's foot",'His left foot at its real size, bolted to a plate. Stand yours next to it.','rob','thing'),
+ 'robot-armor-scrap':('robots','Scrap armor','Three plates from his thigh, cut from whatever was lying around. Rusty, dented, and still on.','rob','thing'),
+ 'robot-armor-field':('robots','Field armor','The same three plates, painted in his tiger stripes and scratched from use.','rob','thing'),
+ 'robot-armor-heavy':('robots','Heavy armor','The same three plates in black, thicker, with brass around every edge.','rob','thing'),
+ 'yard-barrel':('robots','Blue barrel','A dusty blue barrel from the Robot Yard. Out there they go up in flames when a robot steps on one. This one is empty.','rob','thing'),
+ 'yard-crate':('robots','Wooden crate','A crate from the Robot Yard, before a robot has walked through it.','rob','thing'),
+ 'yard-drone':('robots','Practice drone','A flying target from the Robot Yard, with a ring of light around it. It holds still for you here.','rob','thing'),
  'court-judges-bench':('defender',"Judge's bench",'The big oak bench from the courtroom in The Defender, with brass scales on the front. Walk around the back and climb the two steps to see what the judge sees.','court','thing'),
  'court-judges-chair':('defender',"Judge's chair",'A tall red leather chair with buttons down the back, bent wood arms and five wheels. It makes anybody sit up a little straighter.','courtnew','thing'),
  'court-witness-stand':('defender','Witness stand','Step up, sit down, and tell the truth. It comes with the chair, the microphone and a box of tissues for the hard parts.','court','thing'),
@@ -105,3 +119,4 @@ W={
  'violin-drawing':('violin','Print: How to draw a violin','A framed plan of a violin with its real sizes in millimetres. The violin in this shop was made from the same numbers.','pdraw','thing')}
 HOLD=set(); EST={}      # first Harlow version had gaps in the green posts
 NOTE={'court-judges-bench':"Judge's bench with its raised floor (0.60 m) and two steps at the back left. Open at the back",'court-witness-stand':'Witness stand with floor 0.30 m, step at the side, chair, microphone','court-reporters-desk':"Reporter's machine on three legs in front, chair behind it",'court-bar-gate':'A length of the bar with both gates, front and back the same','court-chandelier':'Hangs from its top','court-wall-clock':'Hang it: back is flat at +y','violin':'Lies on its back, scroll toward +y (use pose face or lean to stand it up)','violin-before-varnish':'Lies on its back, scroll toward +y','violin-bow':'Lies on its side, tip toward +y','violin-in-the-making':'Lies flat','violin-cello':'Stands on its stand, strings toward -y','violin-shop-lamp':'Hangs from its top, short cord','violin-workbench':'Vise at the front left; shorter than in the picture (2.0 m)'}
+EXTRA={'robot-rex':dict(feet=[[1.03,-.10,.62],[-1.03,-.10,.62]],nofine=1,moves=7),'robot-trike':dict(feet=[[.85,-1.2,.5],[-1.05,-2.0,.5],[.83,.05,.55],[-1.03,1.15,.55]],nofine=1,moves=8),'robot-flyer':dict(nofine=1,moves=8),'robot-chat-rex':dict(nofine=1,moves=8,feet=[[1.2,-.5,.8],[-1.2,-.5,.8]])}

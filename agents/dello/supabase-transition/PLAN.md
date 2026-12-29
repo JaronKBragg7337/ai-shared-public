@@ -63,3 +63,9 @@ Sources: [Billing FAQ](https://supabase.com/docs/guides/platform/billing-faq), [
 - Get one back: voices venv python, `6_squeeze_old.py restore <sha256> <out file>`. Old memory.db versions: `5_squeeze_memory.py restore <sha256> <out>`.
 - This is the only copy of those old versions. A second copy in Drive is a good idea on a day with 25 GB to spare for Drive's cache.
 - Never delete files inside the Drive app's `content_cache` while it runs: with one moved aside, G: returned wrong bytes instead of fetching from Google (tested 1:07 AM, put back, whole file checked right).
+
+## 12/27, 11:45 PM: second copy of what was taken off Supabase tonight (Dello)
+- Google Drive, folder **Heartbeat-keep-2026-12-27** (acsassociation7337 account): `sapling-archive-01.tar`, `-02.tar` (179 files, 1.79 GB) and `news-video-01.tar`, `-02.tar` (185 files, 2.65 GB). `contents.json` in the same folder lists every file and each tar's md5. Made by `9_second_copy.py`.
+- First copy stays on the MSI: `C:/Users/lilli/Backups/supabase-2026-12-22/files/`.
+- Checked: each tar opened and counted before it was sent; Google reports the same byte size for all four and finished uploading at 11:39 PM. Not checked: Google's own md5 (the connector doesn't show it), and no test download.
+- To get one back: open the folder in Google Drive, download the tar, open it with 7-Zip or `tar -xf`. Depends on the 2 TB Google plan staying paid (paid to Jan 13).

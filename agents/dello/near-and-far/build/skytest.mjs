@@ -1,0 +1,3 @@
+// the weather picture in a few mixes: node skytest.mjs  -> out/skytest.png
+import { createRequire } from 'module'; const { chromium } = createRequire('C:/Users/lilli/AI-Shared/tools/site-reel/package.json')('playwright-core'); import { skies } from './scenes.mjs';
+const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1220, height: 700 } }); await p.setContent('<body style="margin:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px">' + [['sun', 'sun'], ['partly', 'sun'], ['cloud', 'sun'], ['snow', 'sun'], ['sun', 'rain'], ['partly', 'partly']].map(([x, y]) => `<svg viewBox="0 0 1600 900" width="400">${skies(x, y).join('')}</svg>`).join('')); await p.screenshot({ path: '../out/skytest.png' }); await b.close(); console.log('ok');

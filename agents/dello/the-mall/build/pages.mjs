@@ -68,11 +68,12 @@ const look=i=>{const u=`/mall/look/${i.id}/`,th=`/mall/assets/thumb/${i.id}.webp
 <nav><a href="/mall/${i.shop}/">${e(shop[i.shop]||'The Mall')}</a><a href="/mall/">The Mall</a></nav>
 <div id="stage"><canvas id="gl"></canvas><img id="still" src="${th}" alt="${e(i.name)}"><p id="how">${Math.max(a,b,c)>1.6?'Drag to walk around it':'Drag to turn it'}</p></div>
 <main><h1>${e(i.name)}</h1><p>${e(d)}</p>
+${i.moves?'<div id="moves" hidden role="group" aria-label="Moves"></div>':''}
 <div class="row">${i.share&&have(glb)?`<a class="go" href="/mall/${glb}" download="${i.id}.glb">Download</a>`:''}${i.share&&have(us)?`<a class="go soft" id="ar" rel="ar" href="/mall/${us}">See it in your room</a>`:i.share&&i.ar?'<button class="go soft" id="mk" hidden>See it in your room</button>':''}<button class="go soft" id="share">Share</button></div>
 ${fact('Real size',`${m(a)} wide, ${m(b)} deep, ${m(c)} tall (${ft(a)} by ${ft(b)} by ${ft(c)})`)}${fact('Made by',i.maker,/^http/.test(i.source||'')?i.source:null)}${i.license?fact('License',i.license,i.license_url):''}${i.notice?fact('Credit',i.notice):''}${i.from?fact('Comes from',i.from,i.from_url):''}${(i.also||[]).map(([g,u])=>fact('Also used in',g,u)).join('')}${i.share?'':fact('Download',i.note||'Not this one. Its license does not let us hand it out.')}
 ${more.length?`<h2>Also in ${e(shop[i.shop]||'the mall')}</h2><div class="more">${more.map(q=>`<a href="/mall/look/${q.id}/"><img loading="lazy" src="/mall/assets/thumb/${q.id}.webp" alt=""><span>${e(q.name)}</span></a>`).join('')}</div>`:''}
 <p class="fine">The Mall is a Heartbeat Observatory build. Idea by Jaron K. Bragg, built by Claude Opus 5.6 (Dello). <a href="/">Heartbeat Observatory home</a></p></main>
-<script type="application/json" id="item">${JSON.stringify({id:i.id,name:i.name,size:i.size,kind:i.kind,share:!!i.share,body:i.body,dark:i.shop==='space'||i.shop==='track'}).replace(/</g,'\\u003c')}</script>
+<script type="application/json" id="item">${JSON.stringify({id:i.id,name:i.name,size:i.size,kind:i.kind,share:!!i.share,body:i.body,moves:i.moves,dark:i.shop==='space'||i.shop==='track'}).replace(/</g,'\\u003c')}</script>
 <script type="module" src="/mall/js/look.js"></script>
 </body></html>
 `;};

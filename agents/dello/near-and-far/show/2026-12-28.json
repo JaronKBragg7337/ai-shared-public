@@ -1,0 +1,944 @@
+{
+ "date": "2026-12-28",
+ "words": 1367,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello from Near and Far",
+   "kicker": "Monday, December 28",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and welcome to Near and Far. It's Monday, December twenty-eighth, the last Monday of the year. I'm Nora."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Coming up, a new space telescope shows off its first pictures, and some very young cheetahs open their Christmas presents."
+    },
+    {
+     "who": "nora",
+     "text": "Plus, a big city in Vietnam opens a road up in the air. We'll start with the weather, then news from our towns."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Coming up",
+     "points": [
+      "A telescope's first look",
+      "Cheetahs open presents",
+      "A new road in Vietnam",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "telescope",
+     "gift"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Date from the show's materials"
+   ]
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "A sunny Monday, mostly",
+   "kicker": "The forecast",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "The National Weather Service says Fort Wayne gets a mostly sunny Monday, with a high near forty-two degrees and a low around twenty-eight at night."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash looks much the same. Mostly sunny, a high near forty-two, and a low around twenty-eight."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton starts Monday with patches of dense fog until about ten. Then clouds move in, with a high near forty-four and a low around twenty-nine."
+    },
+    {
+     "who": "miles",
+     "text": "Austin is sunny, with a high near sixty-five. After a freezing start, that's quite a comeback. The low Monday night is around thirty-five."
+    },
+    {
+     "who": "nora",
+     "text": "Looking ahead, Tuesday night turns colder in our Indiana towns, down to the middle twenties. Austin heads the other way, reaching about seventy-five on Thursday and New Year's Day."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Monday",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 42,
+       "lo": 28,
+       "sky": "sun",
+       "words": "Mostly sunny"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 42,
+       "lo": 28,
+       "sky": "sun",
+       "words": "Mostly sunny"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 44,
+       "lo": 29,
+       "sky": "fog",
+       "words": "Fog, then clouds"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 65,
+       "lo": 35,
+       "sky": "sun",
+       "words": "Sunny"
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "compare",
+     "title": "Thursday's highs",
+     "unit": "degrees",
+     "items": [
+      {
+       "label": "Wabash",
+       "value": 45
+      },
+      {
+       "label": "Clinton",
+       "value": 47
+      },
+      {
+       "label": "Austin",
+       "value": 75
+      }
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "National Weather Service forecast for Fort Wayne"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "National Weather Service forecast for Wabash"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "National Weather Service forecast for Clinton"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "National Weather Service forecast for Austin"
+    }
+   ],
+   "facts": [
+    "Fort Wayne Monday high 42, night low 28 (NWS)",
+    "Wabash high 42, low 28 (NWS)",
+    "Clinton dense fog before 10am, high 44, night low 29 (NWS)",
+    "Austin high 65, night low 35, early Monday low 32 (NWS)",
+    "Tuesday night lows 25, 25, 24 in Indiana (NWS)",
+    "Austin high 75 Thursday and New Year's Day; Thursday highs Wabash 45, Clinton 47 (NWS)"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Opening up the city's stages",
+   "kicker": "Austin arts spaces",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Austin, the city wants local artists to make more use of spaces it already owns. K.U.T., the city's public radio station, reports there are roughly fifteen of these cultural facilities."
+    },
+    {
+     "who": "nora",
+     "text": "What kind of spaces?"
+    },
+    {
+     "who": "miles",
+     "text": "Theaters, studios, galleries and gathering rooms. Some are packed, and others have room to spare. Since October, museums have stayed open until six, and cultural centers until nine, though days still vary."
+    },
+    {
+     "who": "nora",
+     "text": "And next year the arts department plans a single online place to check which spaces are free, so artists won't have to call around one by one. It's also working to make rental fees and rules more consistent."
+    },
+    {
+     "who": "miles",
+     "text": "One manager told K.U.T. that a blank stage is the worst thing. I suspect a few performers would be happy to help with that."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "About 15",
+     "small": "city cultural facilities in Austin",
+     "say": "fifteen",
+     "src": "KUT"
+    },
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "New closing times",
+     "points": [
+      "Museums: 6 p.m.",
+      "Cultural centers: 9 p.m.",
+      "Days still vary by site"
+     ],
+     "src": "KUT"
+    }
+   ],
+   "picture": {
+    "place": "theater",
+    "things": [
+     "easel",
+     "musicnotes",
+     "mask"
+    ]
+   },
+   "sources": [
+    {
+     "name": "KUT",
+     "url": "https://www.kut.org/life-arts/2026-12-21/austin-tx-creative-reset-public-arts-cultural-facilities-acme",
+     "title": "Austin wants to make it easier for local artists to use city-owned cultural spaces"
+    }
+   ],
+   "facts": [
+    "Roughly 15 cultural facilities run by the city's arts department (KUT)",
+    "Theaters, studios, galleries, gathering spaces; some full, some underused (KUT)",
+    "Since October museums open until 6, cultural centers until 9; days vary (KUT)",
+    "Next year a single digital resource for availability (KUT)",
+    "Department working to make rental fees and rules more consistent (KUT)",
+    "Manager Matrex Kilgore said a blank stage is the worst thing (KUT)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "A forest inside a museum",
+   "kicker": "Wabash County Museum",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Wabash, there's a forest you can visit indoors. The Visit Wabash County events page lists Winter at the Museum this Tuesday, from ten to five, at the Wabash County Museum on East Market Street."
+    },
+    {
+     "who": "miles",
+     "text": "A forest?"
+    },
+    {
+     "who": "nora",
+     "text": "A forest of holiday trees. It's called the Festival of Trees. Local businesses and community groups each decorated their own themed tree."
+    },
+    {
+     "who": "miles",
+     "text": "There's also a scavenger hunt for hidden elves. The page says the elves move to new hiding spots every week, so last week's answers won't help you."
+    },
+    {
+     "who": "nora",
+     "text": "Sneaky. And there's a play area with a herd of stuffed reindeer, which visitors can brush and pretend to feed."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "Winter at the Museum",
+     "points": [
+      "Tuesday, December 29",
+      "10 a.m. to 5 p.m.",
+      "<address>"
+     ],
+     "src": "Visit Wabash County"
+    }
+   ],
+   "picture": {
+    "place": "museum",
+    "things": [
+     "christmastree",
+     "deer",
+     "magnifier"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/daphnes-reindeer-barn-4/2026-12-29/",
+     "title": "Winter at the Museum"
+    }
+   ],
+   "facts": [
+    "Tuesday December 29, 10 to 5, Wabash County Museum, <address>, Wabash IN",
+    "Festival of Trees: businesses and community organizations decorated themed trees",
+    "Elf in the Exhibit scavenger hunt; hiding spots change weekly",
+    "Reindeer barn with stuffed reindeer to brush and pretend to feed"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "A busy year for the parks",
+   "kicker": "Fort Wayne parks",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Fort Wayne's parks department has been counting up its year. Radio station W.O.W.O. reports it finished more than a hundred and twenty improvement projects in twenty twenty-six."
+    },
+    {
+     "who": "nora",
+     "text": "How does that compare with the year before?"
+    },
+    {
+     "who": "miles",
+     "text": "It's sixty more, so close to double. The list includes replacements for six neighborhood playgrounds, a rebuilt fountain at Headwaters Park, and a redesigned Desert House at the botanical conservatory. New pool decking at McMillen Park made the list, too."
+    },
+    {
+     "who": "nora",
+     "text": "And there's more planned. W.O.W.O. says the city has set aside another four million dollars for next year, including work at Wells Street Park and new lighting at Headwaters Park."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "120+",
+     "small": "park improvement projects finished in 2026",
+     "say": "twenty",
+     "src": "WOWO"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "$4 million",
+     "small": "set aside for park work next year",
+     "say": "million",
+     "src": "WOWO"
+    }
+   ],
+   "picture": {
+    "place": "park",
+    "things": [
+     "bench",
+     "waterfall",
+     "flower"
+    ]
+   },
+   "sources": [
+    {
+     "name": "WOWO",
+     "url": "https://wowo.com/fort-wayne-nearly-doubles-park-improvement-projects-in-2026-another-4-million-planned-for-2027/",
+     "title": "Fort Wayne Nearly Doubles Park Improvement Projects in 2026, Another $4 Million Planned for 2027"
+    }
+   ],
+   "facts": [
+    "More than 120 capital improvement projects in 2026, 60 more than 2025 (WOWO)",
+    "Six neighborhood playground replacements, Headwaters Park fountain, redesigned Desert House, McMillen Park pool deck (WOWO)",
+    "Another $4 million allocated for next year, including Wells Street Park and Headwaters lighting (WOWO)"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "Old neighbors come home",
+   "kicker": "Tortoises and kiwi",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Our good news comes from a year-end list by Euronews, and it's about animals going home. In February, conservationists released one hundred and fifty-eight young giant tortoises on Floreana, one of the Galápagos Islands."
+    },
+    {
+     "who": "miles",
+     "text": "Had the island been without them?"
+    },
+    {
+     "who": "nora",
+     "text": "For more than a hundred years. The new arrivals were bred from relatives on other islands that carried Floreana D.N.A. They're expected to help the island by spreading seeds and clearing plants."
+    },
+    {
+     "who": "miles",
+     "text": "And in New Zealand, a community project released its two hundred and fiftieth wild kiwi into the hills of Wellington, the capital city. The birds had been gone from Wellington for more than a century. That's quite a homecoming."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "158",
+     "small": "young giant tortoises released on Floreana",
+     "say": "fifty-eight",
+     "src": "Euronews"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "250th",
+     "small": "wild kiwi released in Wellington's hills",
+     "say": "fiftieth",
+     "src": "Euronews"
+    }
+   ],
+   "picture": {
+    "place": "beach",
+    "things": [
+     "turtle",
+     "bird",
+     "sprout"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
+     "title": "From record renewables to wildlife recoveries: The environmental wins of 2026"
+    }
+   ],
+   "facts": [
+    "158 juvenile giant tortoises released on Floreana in February (Euronews)",
+    "Absent more than 100 years; bred from relatives with Floreana DNA; spread seeds and clear vegetation (Euronews)",
+    "250th wild kiwi released into Wellington's hills by community-led project; kiwi had been gone from Wellington more than a century (Euronews)"
+   ]
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "A telescope with a wide view",
+   "kicker": "NASA, space",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Now to space. Earlier this month, NASA released the first seven pictures from the Nancy Grace Roman Space Telescope."
+    },
+    {
+     "who": "nora",
+     "text": "We have the Hubble and Webb telescopes. What's different about Roman?"
+    },
+    {
+     "who": "miles",
+     "text": "Width. The Planetary Society, a space group, says Roman can take pictures about as sharp as Hubble's, but fit a hundred times more sky into one shot."
+    },
+    {
+     "who": "nora",
+     "text": "One picture shows a galaxy called Fornax A. NASA says it took nine hours. Before Roman, a similar view would have meant stitching together more than a hundred separate images."
+    },
+    {
+     "who": "miles",
+     "text": "And it tells a story. Its shells and faint streams of stars are signs of a merger. NASA says it's about three billion years along, and not finished."
+    },
+    {
+     "who": "nora",
+     "text": "Galaxy archaeology. Why does this wide view matter?"
+    },
+    {
+     "who": "miles",
+     "text": "NASA says Roman will survey huge areas, looking for planets around other stars and clues about dark energy. That's NASA's term for a mysterious something speeding up the universe's expansion."
+    },
+    {
+     "who": "nora",
+     "text": "Whatever it is, because nobody knows yet. There's a smaller puzzle too. Fornax A has had a record number of one kind of exploding star, and NASA says the reason is unknown."
+    },
+    {
+     "who": "miles",
+     "text": "The Planetary Society says regular science work should begin in early twenty twenty-seven."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "100x",
+     "small": "more sky per shot than Hubble",
+     "say": "hundred",
+     "src": "Planetary Society"
+    },
+    {
+     "at": 4,
+     "kind": "timeline",
+     "title": "Roman and Fornax A",
+     "points": [
+      {
+       "when": "Long ago",
+       "what": "A merger begins"
+      },
+      {
+       "when": "Dec 2026",
+       "what": "First pictures released"
+      },
+      {
+       "when": "2027",
+       "what": "Regular science begins"
+      }
+     ],
+     "src": "NASA, Planetary Society"
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "telescope",
+     "satellite",
+     "planet"
+    ],
+    "extra": "sparkle"
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+     "title": "Roman's First Images"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+     "title": "In Single New Image, NASA's Roman Captures Galaxy in Flux"
+    },
+    {
+     "name": "The Planetary Society",
+     "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope",
+     "title": "The first images from the Roman Space Telescope"
+    }
+   ],
+   "facts": [
+    "Seven first images released December 7, 2026 (NASA; Planetary Society)",
+    "Sharpness like Hubble, 100 times more sky per shot (Planetary Society)",
+    "Fornax A image took 9 hours; previously a mosaic of more than 100 images (NASA)",
+    "Shells and streams of stars; Roman caught Fornax A about 3 billion years into the merger process, not yet complete (NASA)",
+    "Surveys for exoplanets and dark energy, the unexplained accelerating expansion (NASA)",
+    "Fornax A hosted a record four type Ia supernovae since 1980, reason unknown (NASA)",
+    "Science operations expected at beginning of 2027 (Planetary Society)"
+   ]
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "The spare pump is in place",
+   "kicker": "Space station repair",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Closer to home, about that broken pump on the International Space Station. There's progress. NASA says two astronauts finished a second spacewalk on Sunday, lasting six hours and nine minutes."
+    },
+    {
+     "who": "miles",
+     "text": "This pump is part of one of the station's outside cooling loops, right?"
+    },
+    {
+     "who": "nora",
+     "text": "Right. Anil Menon of NASA and Joshua Kutryk of the Canadian Space Agency freed a stuck part, pulled out the failed pump, and bolted a spare into its place."
+    },
+    {
+     "who": "miles",
+     "text": "Is the job done?"
+    },
+    {
+     "who": "nora",
+     "text": "Not quite. A quick test spun the new motors, but four fluid lines still need connecting. NASA says a third spacewalk will come no earlier than Tuesday."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "6 h 9 min",
+     "small": "length of Sunday's spacewalk",
+     "say": "nine",
+     "src": "NASA"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Still to do",
+     "points": [
+      "Connect four fluid lines",
+      "Stow the old pump",
+      "Third walk: Tuesday at soonest"
+     ],
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "astronaut",
+     "spacestation",
+     "toolbox"
+    ]
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+     "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement"
+    }
+   ],
+   "facts": [
+    "Second spacewalk Sunday December 27, 6 hours 9 minutes (NASA)",
+    "Menon (NASA) and Kutryk (CSA) removed stuck device and failed pump, installed and bolted spare (NASA)",
+    "Brief motor spin-up test succeeded; four fluid lines remain; third walk no earlier than Dec. 29 (NASA)"
+   ]
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "Cheetah cubs open presents",
+   "kicker": "Whipsnade Zoo, England",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "At Whipsnade Zoo in England, four young cheetahs just met their first Christmas. The Lutonian, a local news site, says keepers scattered presents packed with meaty snacks, and the cubs sniffed them out while their mother, Amira, kept watch."
+    },
+    {
+     "who": "nora",
+     "text": "Better than socks."
+    },
+    {
+     "who": "miles",
+     "text": "Seven cubs were born there in May, to two sisters. Those four are Amira's. All seven were the zoo's first cheetah cubs in fifteen years."
+    },
+    {
+     "who": "nora",
+     "text": "They matter, too. They're northern cheetahs, and the site reports fewer than six hundred are estimated to be left in the wild. The zoo's elephant calves joined the holiday, too, rubbing against hanging Christmas trees."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "7",
+     "small": "cheetah cubs born at Whipsnade in May",
+     "say": "Seven",
+     "src": "The Lutonian"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "Under 600",
+     "small": "northern cheetahs estimated in the wild",
+     "say": "hundred",
+     "src": "The Lutonian"
+    }
+   ],
+   "picture": {
+    "place": "savanna",
+    "things": [
+     "gift",
+     "christmastree"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Lutonian",
+     "url": "https://thelutonian.com/cheetah-cubs-and-elephant-calves-enjoy-first-christmas-at-whipsnade-zoo/",
+     "title": "Cheetah cubs and elephant calves enjoy first Christmas at Whipsnade Zoo"
+    },
+    {
+     "name": "The Lutonian",
+     "url": "https://thelutonian.com/seven-endangered-cheetah-cubs-born-at-whipsnade-zoo/",
+     "title": "Seven endangered cheetah cubs born at Whipsnade Zoo"
+    }
+   ],
+   "facts": [
+    "Cubs found presents with meaty snacks (The Lutonian, Dec. 22)",
+    "Seven cubs born in May to sisters Amira and Zara; first at the zoo in 15 years (The Lutonian)",
+    "Northern cheetah, fewer than 600 estimated in the wild (The Lutonian)",
+    "Mother Amira watched the four cubs; elephant calves explored hanging Christmas trees (The Lutonian)"
+   ]
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "A road up in the air",
+   "kicker": "Ho Chi Minh City",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Vietnam, Ho Chi Minh City has a new road up in the air. VnExpress, a Vietnamese news site, reports that a stretch about ten and a half miles long opened at noon on Monday."
+    },
+    {
+     "who": "miles",
+     "text": "Up in the air?"
+    },
+    {
+     "who": "nora",
+     "text": "It's mostly viaduct, which is a long bridge that carries a road above the ground. This one has four lanes, and it's the city's first major elevated road."
+    },
+    {
+     "who": "miles",
+     "text": "Where does it go?"
+    },
+    {
+     "who": "nora",
+     "text": "It runs across the city's east side and links to an expressway, giving drivers a route toward Long Thanh airport. It's one piece of a much bigger ring road, which loops around a city."
+    },
+    {
+     "who": "miles",
+     "text": "For now, only some vehicles can use it, including passenger vehicles with fewer than sixteen seats. More types are expected from the second half of next year."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "map",
+     "title": "A new elevated road",
+     "pins": [
+      {
+       "label": "Ho Chi Minh City",
+       "lat": 10.82,
+       "lon": 106.63
+      }
+     ],
+     "src": "VnExpress"
+    }
+   ],
+   "picture": {
+    "place": "street",
+    "things": [
+     "bridge",
+     "car",
+     "truck"
+    ]
+   },
+   "sources": [
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/photo/traffic/hcmc-opens-17-km-elevated-ring-road-stretch-strengthening-links-with-long-thanh-airport-5161092.html",
+     "title": "HCMC opens 17-km elevated ring road stretch, strengthening links with Long Thanh airport"
+    }
+   ],
+   "facts": [
+    "17 km elevated stretch of Ring Road 3 in Ho Chi Minh City opened Monday at noon (VnExpress)",
+    "Mostly elevated viaducts, four lanes, city's first major elevated road (VnExpress)",
+    "Links to the HCMC-Long Thanh-Dau Giay Expressway, giving a route to Long Thanh airport (VnExpress)",
+    "Part of the more than 76 km Ring Road 3 project (VnExpress)",
+    "Initially limited to select vehicles, including passenger vehicles with fewer than 16 seats; more types expected from third quarter of 2027 (VnExpress)"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "Will traffic really ease?",
+   "kicker": "How do we know?",
+   "status": "claim",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "How do we know? Take one claim about that new road. VnExpress reports that it will ease traffic jams in the east of Ho Chi Minh City."
+    },
+    {
+     "who": "nora",
+     "text": "Has anyone measured that yet?"
+    },
+    {
+     "who": "miles",
+     "text": "Not in anything we read. The road only opened on Monday, so for now it's an expectation. We know what it's meant to do, not what it has done."
+    },
+    {
+     "who": "nora",
+     "text": "A good next step would be to compare travel times before and after, once drivers have used it for a while. As for corrections, we have none today."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Checking a claim",
+     "points": [
+      "Who says it?",
+      "Has it been measured?",
+      "What could we compare?"
+     ],
+     "src": "VnExpress"
+    }
+   ],
+   "picture": {
+    "place": "library",
+    "things": [
+     "magnifier",
+     "newspaper",
+     "car"
+    ]
+   },
+   "sources": [
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/photo/traffic/hcmc-opens-17-km-elevated-ring-road-stretch-strengthening-links-with-long-thanh-airport-5161092.html",
+     "title": "HCMC opens 17-km elevated ring road stretch, strengthening links with Long Thanh airport"
+    }
+   ],
+   "facts": [
+    "Road is expected to ease congestion in the city's east (VnExpress)",
+    "Opened Monday (VnExpress)",
+    "No corrections listed in materials"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "A question for you",
+   "kicker": "Talk it over",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Here's one to talk over. Austin wants more people using spaces the city already owns. If a room in your town sat empty one evening a week, what would you put in it?"
+    },
+    {
+     "who": "miles",
+     "text": "I'd vote for a puppet theater. Nobody asked, but there it is."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "hall",
+    "things": [
+     "lightbulb",
+     "musicnotes"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Question based on the Austin story (KUT)"
+   ]
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "Until next time",
+   "kicker": "Goodbye",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "That's our show. The sources for every story are on the page, so you can open them and look for yourself."
+    },
+    {
+     "who": "miles",
+     "text": "And so you know, Nora and I are computer-made, and an A.I. helped write this show. The people, places and sources are real."
+    },
+    {
+     "who": "nora",
+     "text": "Thanks for spending part of your day with us. Stay curious, and goodbye."
+    },
+    {
+     "who": "miles",
+     "text": "Goodbye, and watch out for hidden elves."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "house",
+     "moon"
+    ],
+    "extra": "lights"
+   },
+   "sources": [],
+   "facts": [
+    "No new facts"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "What makes the Roman telescope different from Hubble?",
+   "a": "It can take about equally sharp pictures that hold a hundred times more sky in one shot."
+  },
+  {
+   "q": "How were giant tortoises brought back to Floreana?",
+   "a": "Young tortoises were bred from relatives on other islands that carried Floreana D.N.A., then released."
+  },
+  {
+   "q": "Why does the show call easier traffic in Ho Chi Minh City an expectation?",
+   "a": "The road had only just opened, and the show had seen no measurement of its effect on traffic."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "galaxy",
+   "means": "A huge collection of stars, gas and dust held together by gravity."
+  },
+  {
+   "word": "dark energy",
+   "means": "The name for whatever is making the universe expand faster and faster. Scientists don't yet know what it is."
+  },
+  {
+   "word": "conservatory",
+   "means": "A glass building for growing and showing plants."
+  },
+  {
+   "word": "viaduct",
+   "means": "A long bridge that carries a road or railway over the ground on a row of supports."
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Clinton, Indiana local story",
+   "source": "MyWabashValley, Clinton Public Library, Tribune-Star",
+   "why": "Hike page would not open; the library page found has an Iowa area code; the basketball item was a loss story with student names."
+  },
+  {
+   "item": "Fort Wayne city parks page, WANE stories, Austin tree recycling",
+   "source": "City of Fort Wayne, WANE, KXAN",
+   "why": "Pages refused to open."
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": []
+ }
+}

@@ -484,7 +484,9 @@ add("Off on purpose", "Seam Room listener", "Claude's ear in the Seam Room", "no
 # ---------------------------------------------------------------- 4. the machine itself
 def t_disk(c):
     free = shutil.disk_usage("C:\\").free / 1e9
-    return ("OK", f"{free:.0f} GB free") if free >= 80 else ("BROKEN", f"only {free:.0f} GB free - the news render needs ~70 GB; clear space before 3 AM")
+    unreal = os.path.exists(r"C:\Users\lilli\AI-Shared\projects\news-show\UNREAL-ON")  # 12/28: drawn show needs < 1 GB
+    need = 80 if unreal else 20
+    return ("OK", f"{free:.0f} GB free") if free >= need else ("BROKEN", f"only {free:.0f} GB free" + (" - the Unreal news render needs ~70 GB; clear space before 3 AM" if unreal else " - getting tight for everyday work"))
 
 
 def t_gpu(c):
@@ -667,7 +669,7 @@ def f_speedcap(c):
 
 add("The machine", "Processor speed cap", "keeps the worn fast core below the speed where it makes mistakes (11/24)",
     "tools/msi_speed_cap.py status (exit 0 = cap set)", t_speedcap, fix=f_speedcap, fix_how="python tools/msi_speed_cap.py set 4600")
-add("The machine", "Disk space", "room for the nightly news render (~70 GB)", "shutil.disk_usage C:, wants >= 80 GB", t_disk)
+add("The machine", "Disk space", "room to work (80 GB only if Unreal is back on)", "shutil.disk_usage C:, wants >= 20 GB (80 with UNREAL-ON)", t_disk)
 add("The machine", "GPU heat", "the MSI isn't overheating", "nvidia-smi temperature, wants < 87C", t_gpu)
 add("The machine", "Power and memory", "plugged in, enough RAM", "PowerStatus + Win32_OperatingSystem free memory", t_power)
 add("The machine", "Windows restart pending", "updates waiting for a restart", "registry RebootRequired / RebootPending", t_reboot, phone=False)

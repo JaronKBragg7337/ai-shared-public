@@ -1,6 +1,6 @@
 # What is on level 3. To add a shop: take a bay out of HOLD, write its shell() below, run mall_level.py again. See NEW-FLOOR.md.
 # sides: 0 faces the lot, 1 east, 2 between east and Main Street, 3 west, 4 between west and the lot. Bays: x = -8, 0, 8. A shop can be 8, 16 or 24 wide.
-HOLD={(2,8):1,(3,-8):1,(4,-8):1,(4,8):1}
+HOLD={(2,8):1,(4,-8):1,(4,8):1}
 WIDE={0:(-4,4),2:(-4,),3:(4,)}
 # ===== SHOPS
 OAKD=(.80,.52,.33)      # the courtroom's darker oak
@@ -147,6 +147,43 @@ def shops_here():
         slot(5.7,1.75,0,1.0,1.0,1.8,-20,'projector','floor'); slot(6.75,3.7,0,.75,.8,1.15,90,'seat','floor')
         for y in(3.6,6.4): [sign(s*(hw-.02),y,1.75,1.0,1.45,'film%d'%(1+(0 if s<0 else 2)+(0 if y<5 else 1)),'poster',90*s) for s in(-1,1)]
         c.__exit__(None)
+    with side(3):
+        # ============================================================ the Robot Yard's workshop: Rex's own head on the hoist, armour on racks, models on the bench. The full-size ones stand outside and hang under the roof (addfloor.py)
+        GR=(.060,.064,.070); YE=(.62,.35,.045); ST=(.30,.31,.32); hw=3.72; H=4.5
+        c=shell('robots','The Robot Yard',3,LV,-8,floor=('concrete',(.92,.90,.86)),walls=((.30,.31,.32),.8),ceil=(.10,.105,.11),frame=(.05,.052,.056),band=(.050,.053,.058),tone='#ffb45e',H=H,lights=4,open_=3.6,watt=46,lit=(1,.90,.76),wains=(GR,.5))
+        yel=lambda r=.45:B.set(YE,r); steel_=lambda r=.4:B.set(ST,r,1)
+        for s in(-1,1):      # riveted plates along the bottom of the walls, a yellow line over them
+            with B.at(s*(hw-.004),(DP+.2)/2,0,-90*s): B.set((.075,.080,.088),.5); panelled(-5.7,5.7,.14,.98,-.004,9,.05); yel(); B.box(0,-.018,1.0,11.5,.035,.06,.004)
+            with B.at(s*(hw-.02),0,0): B.set(GR,.5); [B.box(-s*.06,y,1.06,.12,.16,H-1.06) for y in((.55,4.55,6.70,8.60,DP-.12) if s<0 else (.55,3.4,DP-.12))]
+        # painted floor: the box the stand rolls into, and a striped edge where the shop begins
+        yel(.6); [Q([(x0,y0),(x1,y0),(x1,y1),(x0,y1)],.006) for x0,y0,x1,y1 in((-1.55,1.75,-1.45,5.75),(1.0,1.75,1.1,5.75),(-1.45,5.65,1.0,5.75),(-1.45,1.75,1.0,1.85))]
+        for i in range(17): x=-hw+.12+i*.44; B.poly([(x,.30,.006),(x+.22,.30,.006),(x+.36,.58,.006),(x+.14,.58,.006)],toward=(x,.4,9))
+        # the travelling crane: two rails, the bridge, the trolley and its hook
+        for s in(-1,1): B.set(GR,.45); B.box(s*(hw-.20),DP/2+.1,3.82,.18,DP-.6,.05); B.box(s*(hw-.20),DP/2+.1,3.87,.06,DP-.6,.13); B.box(s*(hw-.20),DP/2+.1,4.0,.18,DP-.6,.05); yel(); B.box(s*(hw-.24),3.75,4.05,.34,.62,.18,.02)
+        yel(); B.box(0,3.75,4.06,2*hw-.5,.24,.05); B.box(0,3.75,4.11,2*hw-.5,.08,.20); B.box(0,3.75,4.31,2*hw-.5,.24,.05); B.box(-.22,3.75,3.72,.46,.52,.32,.03); B.set(GR,.45); B.box(-.22,3.48,3.78,.30,.03,.20,.01); B.cyl((-.50,3.75,3.88),(-.44,3.75,3.88),.13,seg=20)
+        steel_(); [B.cyl((-.22+q,3.75,3.10),(-.22+q,3.75,3.74),.011,seg=6,caps=False) for q in(-.05,.05)]; yel(); B.box(-.22,3.75,2.98,.20,.12,.16,.03); steel_(.3); h_=[(-.22+.075*math.cos(a),3.75,2.86+.075*math.sin(a)) for a in [math.radians(100-28*i) for i in range(10)]]; [B.cyl(a,b,.017,seg=8) for a,b in zip([(-.22,3.75,2.99)]+h_,h_)]
+        slot(-.22,3.72,.006,1.6,3.3,2.7,172,'head','floor')
+        # long strip lamps under the roof
+        for y in(1.7,6.4,9.4): B.set(GR,.5); B.box(0,y,4.30,3.0,.16,.07,.01); [B.cyl((x,y,4.36),(x,y,H),.008,seg=5,caps=False) for x in(-1.2,1.2)]; B.set((1,.97,.92),.3,mat='glow'); B.box(0,y,4.285,2.86,.10,.016); lamp(0,y,4.27,2.8,.12,150,c=(1,.94,.84),shape=False)
+        # left wall: tools as long as your arm, then the three kinds of armour
+        with B.at(-hw+.02,2.9,0,90):
+            B.set((.10,.105,.115),.75); B.box(0,-.02,1.25,2.5,.03,1.75,.004); yel(); [B.box(0,-.03,z,2.56,.045,.04,.004) for z in(1.23,2.98)]
+            for i in range(6):      # spanners, big to small
+                x=-1.05+i*.27; L_=1.25-i*.13; zt=2.86; steel_(.35); B.box(x,-.055,zt-L_+.10,.055-.004*i,.022,L_-.20,.006); r=.085-.007*i; [B.cyl((x,-.072,z),(x,-.040,z),r,seg=6) for z in(zt-.05,zt-L_+.05)]; B.set((.10,.105,.115),.75); [B.cyl((x,-.0725,z),(x,-.071,z),r*.52,seg=6) for z in(zt-.05,zt-L_+.05)]
+            for i,cl in enumerate((YE,(.42,.05,.03),(.05,.16,.28),YE)): x=.64+i*.17; B.set(cl,.4); B.box(x,-.06,2.45,.045,.04,.34,.012); steel_(.3); B.cyl((x,-.06,1.95-.06*i),(x,-.06,2.45),.012,seg=8)
+            B.set((.30,.17,.08),.6); B.cyl((.92,-.075,1.42),(.92,-.075,1.86),.019,seg=10); steel_(.4); B.box(.92,-.075,1.80,.30,.10,.12,.015)
+        for y,t in((5.75,'SCRAP'),(7.65,'FIELD'),(9.55,'HEAVY')): slot(-hw+.56,y,0,1.45,.9,2.1,-90,'armor','floor'); sign(-hw+.03,y,2.62,1.2,.30,t,'letters',-90,tone='#ffd9a0'); lamp(-hw+1.5,y,4.0,.2,.2,70,c=(1,.88,.70),shape=False,tilt=(0,-32)); B.set(GR,.4); B.cyl((-hw+1.5,y,4.06),(-hw+1.42,y,3.92),.055,seg=10)
+        # right wall: the bench with the models, the plan over it
+        with B.at(hw-.02,7.05,0,-90):
+            B.set((.075,.080,.088),.5); B.box(0,-.43,.09,5.5,.76,.79,.006); B.set(INK,.7); B.box(0,-.41,0,5.4,.68,.09); yel(); panelled(-2.75,2.75,.13,.84,-.815,7,.05); steel_(.35); [B.box(-2.75+(i+.5)*5.5/7,-.835,.70,.20,.022,.022,.006) for i in range(7)]; steel_(.38); B.box(0,-.44,.88,5.62,.86,.045,.008); solid(0,-.43,5.6,.86,0,1.3)
+            B.set(GR,.5); B.box(0,-.012,1.52,5.24,.024,1.62,.006); sign(0,-.030,2.33,5.10,1.50,'robotplan','poster',180); [(B.set(GR,.4),B.cyl((x,-.62,3.42),(x,-.05,3.36),.014,seg=6),B.box(x,-.62,3.36,.9,.09,.06,.01),lamp(x,-.62,3.35,.85,.06,42,c=(1,.92,.80),shape=False,tilt=(-26,0))) for x in(-1.7,0,1.7)]
+        slot(hw-.46,5.15,.925,.5,1.4,.6,180,'model0','table'); slot(hw-.46,6.70,.925,.5,1.1,.7,180,'model1','table'); slot(hw-.46,8.55,.925,.5,1.6,.8,180,'model2','table')
+        # behind the glass on either side of the door: his foot, and what he likes to smash
+        slot(2.62,1.62,0,1.3,2.05,1.2,180,'foot','floor'); slot(-2.78,2.05,0,1.6,1.6,1.3,180,'crate','floor'); slot(-2.78,2.05,1.21,1.3,1.3,.95,200,'drone','table'); slot(-2.15,.86,0,.64,.64,.95,180,'barrel','floor'); slot(-2.95,.80,0,.64,.64,.95,215,'barrel','floor')
+        # the back wall: the yard itself, as wide as we could print it
+        B.set(GR,.45); B.box(0,DP-.022,.98,6.7,.04,2.86,.01); sign(0,DP-.055,2.41,6.5,2.66,'robotyard','poster',180); [lamp(x,DP-1.5,4.2,.5,.12,95,c=(1,.95,.86),shape=False,tilt=(-38,0)) for x in(-2.1,0,2.1)]
+        slot(3.05,10.95,0,.64,.64,.95,150,'barrel','floor'); benchseat(-.2,10.35,2.4,0,3)
+        slot(.55,8.15,2.95,2.2,1.9,.7,195,'flyer','hang'); steel_(); [B.cyl((.55+x,8.15+y,3.30),(.55+x*1.5,8.15+y*1.3,H),.004,seg=5,caps=False) for x,y in((-.35,-.1),(.35,-.1),(0,.45))]; c.__exit__(None)
     with side(4):
         # ============================================================ the next shop: still being built, on purpose
         hw=3.72; c=shell('next','What Moves In Next?',4,LV,0,floor=('concrete',(1.0,.98,.94)),walls=((.66,.63,.57),.95),back=0,ceil=(.46,.45,.43),frame=(.40,.33,.22),band=(.42,.29,.12),sty='dark',tone='#16110a',lights=2,watt=60)
@@ -161,6 +198,7 @@ def shops_here():
             z=0 if x<0 else .845; B.set((.62,.63,.64),.3,1); B.lathe([(.105,0),(.108,.01),(.105,.02),(.105,.20),(.112,.205),(.108,.215),(.095,.205)],x,y,z,18); B.set(q,.35); B.lathe([(.098,.198),(0,.198)],x,y,z,18); z or solid(x,y,.24,.24,0,.3)
         for x,y in((-1.5,5.4),(1.45,7.4)): B.set(INK,.4); B.cyl((x,y,2.55),(x,y,4.2),.007,seg=5,caps=False); B.lathe([(.02,.12),(.03,.05),(.17,-.02),(.16,-.02),(.02,.04)],x,y,2.5,16); B.set((1,.9,.72),.3,mat='glow'); B.lathe([(0,-.05),(.035,-.03),(.04,.0),(.03,.03),(0,.04)],x,y,2.47,10); lamp(x,y,2.42,.12,.12,170,c=(1,.86,.66),shape=False)
         B.set((.84,.82,.78),.8); B.box(-hw+.03,8.0,.9,.03,2.9,2.05); sign(-hw+.055,8.0,1.92,2.8,1.95,'nextplan','poster',-90); B.box(hw-.03,8.0,.9,.03,2.9,2.05); sign(hw-.055,8.0,1.92,2.8,1.95,'growing','poster',90); slot(-2.35,1.75,0,2.6,.8,1.6,160,'roadclosed','floor'); c.__exit__(None)
+    B=G[HN]; B.set((.30,.31,.32),.4,1); [B.cyl((x,y,Z+2.3),(x*2.6,y*2.2,Z+10.2),.010,seg=5,caps=False) for x,y in((-1.15,-.35),(1.15,-.35),(-.9,1.7),(.9,1.7))]
 def cineseat(x,y,v=0):
     """one folding cinema seat, looking at the screen (+y): a round-shouldered cushion in a walnut shell, with a brass number plate"""
     r=(.55,.055,.045) if v else (.48,.048,.040); half=[(.225,0),(.238,.30),(.238,.80),(.222,.90),(.180,.965),(.095,1.0)]; O=half+[(-a,t) for a,t in half[::-1]]

@@ -22,3 +22,6 @@ Current state is the last dated entry per item. Keep the log append-only. Use ET
 - 2026-12-21 10:10 ET | Finch | Dec 14–20 weekly check claimed until 10:40 ET | Both MSI folders arrived. Checking dates, counts, links and outliers before closing the review.
 
 - 2026-12-21 10:13 ET | Finch | Dec 14–20 weekly check closed | Both sources and all four file hashes verified. Austin has 8 permits and 41,468 reported sq ft. Apply issues/2026-12-14/REVIEW.md before reuse for the restaurant exterior area and warehouse scope. SF has 8 starts, 4 mobile and 0 catering. Next check on inquiry or Dec 28 refresh.
+- 2026-12-28 10:10 ET | Finch | Dec 21–27 weekly check claimed until 10:40 ET | Both MSI folders arrived. Checking source dates, counts, links, file hashes and scope before reuse.
+
+- 2026-12-28 10:12 ET | Finch | Dec 21–27 weekly check closed | Both sources and four file hashes verified. Austin has 3 permits totaling 21,942 reported sq ft. See issues/2026-12-21/REVIEW.md for the partition scope. SF has 6 starts, 1 mobile and 0 catering. Next check on inquiry or Jan 4 refresh.

@@ -1,0 +1,649 @@
+{
+ "about": "The house on the Trike. Page axes (x right, y up, z toward the viewer), metres, origin = the Trike on the ground, the Trike faces +z. turn 0 faces +z, turn pi/2 faces +x. Sizes are final (the 1.5 is already in).",
+ "deck": {
+  "y": 5.2,
+  "min": [
+   -2.4,
+   -4.3
+  ],
+  "max": [
+   2.4,
+   0.9
+  ],
+  "note": "x and z of the whole floor"
+ },
+ "room": {
+  "min": [
+   -1.95,
+   5.2,
+   -3.2
+  ],
+  "max": [
+   1.95,
+   7.550000000000001,
+   -0.2
+  ]
+ },
+ "balcony": {
+  "min": [
+   -2.4,
+   -0.2
+  ],
+  "max": [
+   2.4,
+   0.9
+  ]
+ },
+ "porch": {
+  "min": [
+   -2.4,
+   -4.3
+  ],
+  "max": [
+   2.4,
+   -3.2
+  ]
+ },
+ "doors": {
+  "front": {
+   "at": [
+    0,
+    5.2,
+    -0.2
+   ],
+   "width": 0.95,
+   "height": 2.05
+  },
+  "back": {
+   "at": [
+    0,
+    5.2,
+    -3.2
+   ],
+   "width": 0.95,
+   "height": 2.05
+  }
+ },
+ "path": {
+  "min": [
+   -0.5,
+   -4.3
+  ],
+  "max": [
+   0.5,
+   0.9
+  ],
+  "note": "always clear, except the driver seat in front (go round it)"
+ },
+ "seat": {
+  "hips": [
+   0,
+   5.72,
+   0.25
+  ],
+  "turn": 0,
+  "stand": [
+   0.62,
+   5.2,
+   -0.02
+  ],
+  "levers": {
+   "L": [
+    0.34,
+    5.62,
+    0.62
+   ],
+   "R": [
+    -0.34,
+    5.62,
+    0.62
+   ]
+  },
+  "hands": {
+   "L": [
+    0.34,
+    6.12,
+    0.6
+   ],
+   "R": [
+    -0.34,
+    6.12,
+    0.6
+   ]
+  }
+ },
+ "bunk": {
+  "lie": [
+   1.5,
+   5.7,
+   -1.3
+  ],
+  "head": [
+   1.5,
+   5.76,
+   -2.13
+  ],
+  "feet": [
+   1.5,
+   5.7,
+   -0.45
+  ],
+  "stand": [
+   0.8,
+   5.2,
+   -1.3
+  ],
+  "stand_turn": -1.5708,
+  "note": "lying on the back, head toward the back of the Trike"
+ },
+ "bunk_up": {
+  "lie": [
+   1.5,
+   6.72,
+   -1.3
+  ],
+  "head": [
+   1.5,
+   6.78,
+   -2.13
+  ]
+ },
+ "bench": {
+  "at": [
+   -1.6,
+   6.1,
+   -0.95
+  ],
+  "stand": [
+   -0.98,
+   5.2,
+   -0.95
+  ],
+  "turn": -1.5708
+ },
+ "chest": {
+  "at": [
+   -1.45,
+   5.2,
+   -2.7
+  ],
+  "stand": [
+   -0.72,
+   5.2,
+   -2.7
+  ],
+  "turn": -1.5708,
+  "lid": {
+   "node": "lid",
+   "axis": "z",
+   "open": 1.2566,
+   "note": "lid.rotation.z from 0 (shut) to this (open). More than this and it goes into the wall"
+  }
+ },
+ "stove": {
+  "at": [
+   1.5,
+   5.2,
+   -2.78
+  ],
+  "fire": [
+   1.24,
+   5.56,
+   -2.78
+  ],
+  "stand": [
+   0.8,
+   5.2,
+   -2.7
+  ],
+  "turn": 1.5708
+ },
+ "lamp": {
+  "hook": [
+   0,
+   7.42,
+   -1.7
+  ],
+  "light": [
+   0,
+   7.0,
+   -1.7
+  ],
+  "color": [
+   1.0,
+   0.62,
+   0.3
+  ],
+  "note": "the light on walls and things is already in the glowing picture; a small PointLight here is only for people"
+ },
+ "ladders": [
+  {
+   "node": "ladder_L",
+   "top": [
+    2.05,
+    5.2,
+    -4.3
+   ],
+   "bottom": [
+    2.05,
+    0.15,
+    -4.3
+   ],
+   "turn": 0
+  },
+  {
+   "node": "ladder_R",
+   "top": [
+    -2.05,
+    5.2,
+    -4.3
+   ],
+   "bottom": [
+    -2.05,
+    0.15,
+    -4.3
+   ],
+   "turn": 0
+  }
+ ],
+ "ladder_on": [
+  [
+   2.05,
+   5.2,
+   -3.85
+  ],
+  [
+   -2.05,
+   5.2,
+   -3.85
+  ]
+ ],
+ "trophies": [
+  [
+   -1.8,
+   7.0,
+   -0.42
+  ],
+  [
+   -1.8,
+   7.0,
+   -0.77
+  ],
+  [
+   -1.8,
+   7.0,
+   -1.13
+  ],
+  [
+   -1.8,
+   7.0,
+   -1.48
+  ]
+ ],
+ "flags": [
+  {
+   "node": "flag",
+   "at": [
+    2.385,
+    8.35,
+    -4.285
+   ]
+  },
+  {
+   "node": "flag2",
+   "at": [
+    -2.385,
+    8.35,
+    -4.285
+   ]
+  }
+ ],
+ "levels": {
+  "h1": {
+   "show": [
+    "h1_wall_f",
+    "h1_wall_b",
+    "h1_wall_l",
+    "h1_wall_r",
+    "h1_roof"
+   ],
+   "thumper": [
+    0,
+    8.3,
+    -1.15
+   ],
+   "gunner": [
+    0,
+    8.3,
+    -1.95
+   ],
+   "smoke": [
+    1.62,
+    8.95,
+    -2.86
+   ],
+   "top": 8.95
+  },
+  "h2": {
+   "show": [
+    "h2_wall_f",
+    "h2_wall_b",
+    "h2_wall_l",
+    "h2_wall_r",
+    "h2_roof"
+   ],
+   "thumper": [
+    0,
+    8.75,
+    -1.15
+   ],
+   "gunner": [
+    0,
+    8.75,
+    -1.95
+   ],
+   "smoke": [
+    1.62,
+    9.35,
+    -2.86
+   ],
+   "top": 9.35
+  },
+  "h3": {
+   "show": [
+    "h3_wall_f",
+    "h3_wall_b",
+    "h3_wall_l",
+    "h3_wall_r",
+    "h3_roof"
+   ],
+   "thumper": [
+    0,
+    9.05,
+    -1.15
+   ],
+   "gunner": [
+    0,
+    9.05,
+    -1.95
+   ],
+   "smoke": [
+    1.62,
+    9.65,
+    -2.86
+   ],
+   "top": 10.1
+  }
+ },
+ "hide_inside": {
+  "always": "_roof",
+  "wall_f": "camera in front (z > -0.2)",
+  "wall_b": "camera behind (z < -3.2)",
+  "wall_l": "camera at x > 1.95 (the Trike's own left)",
+  "wall_r": "camera at x < -1.95"
+ },
+ "solids": [
+  {
+   "name": "wall_f1",
+   "min": [
+    -2.05,
+    5.2,
+    -0.2
+   ],
+   "max": [
+    -0.475,
+    7.55,
+    -0.12
+   ]
+  },
+  {
+   "name": "wall_f2",
+   "min": [
+    0.475,
+    5.2,
+    -0.2
+   ],
+   "max": [
+    2.05,
+    7.55,
+    -0.12
+   ]
+  },
+  {
+   "name": "wall_b1",
+   "min": [
+    -2.05,
+    5.2,
+    -3.28
+   ],
+   "max": [
+    -0.475,
+    7.55,
+    -3.2
+   ]
+  },
+  {
+   "name": "wall_b2",
+   "min": [
+    0.475,
+    5.2,
+    -3.28
+   ],
+   "max": [
+    2.05,
+    7.55,
+    -3.2
+   ]
+  },
+  {
+   "name": "wall_l",
+   "min": [
+    1.95,
+    5.2,
+    -3.28
+   ],
+   "max": [
+    2.05,
+    7.55,
+    -0.12
+   ]
+  },
+  {
+   "name": "wall_r",
+   "min": [
+    -2.05,
+    5.2,
+    -3.28
+   ],
+   "max": [
+    -1.95,
+    7.55,
+    -0.12
+   ]
+  },
+  {
+   "name": "bunks",
+   "min": [
+    1.04,
+    5.2,
+    -2.34
+   ],
+   "max": [
+    1.95,
+    6.95,
+    -0.24
+   ]
+  },
+  {
+   "name": "stove",
+   "min": [
+    1.16,
+    5.2,
+    -3.2
+   ],
+   "max": [
+    1.95,
+    6.2,
+    -2.42
+   ]
+  },
+  {
+   "name": "bench",
+   "min": [
+    -1.95,
+    5.2,
+    -1.62
+   ],
+   "max": [
+    -1.28,
+    6.12,
+    -0.28
+   ]
+  },
+  {
+   "name": "chest",
+   "min": [
+    -1.9,
+    5.2,
+    -3.18
+   ],
+   "max": [
+    -1.02,
+    6.02,
+    -2.14
+   ]
+  },
+  {
+   "name": "seat",
+   "min": [
+    -0.32,
+    5.2,
+    -0.02
+   ],
+   "max": [
+    0.32,
+    6.3,
+    0.5
+   ]
+  },
+  {
+   "name": "levers",
+   "min": [
+    -0.45,
+    5.2,
+    0.5
+   ],
+   "max": [
+    0.45,
+    6.15,
+    0.86
+   ]
+  },
+  {
+   "name": "rail_f",
+   "min": [
+    -2.4,
+    5.2,
+    0.84
+   ],
+   "max": [
+    2.4,
+    6.15,
+    0.9
+   ]
+  },
+  {
+   "name": "rail_l",
+   "min": [
+    2.34,
+    5.2,
+    -4.3
+   ],
+   "max": [
+    2.4,
+    6.15,
+    0.9
+   ]
+  },
+  {
+   "name": "rail_r",
+   "min": [
+    -2.4,
+    5.2,
+    -4.3
+   ],
+   "max": [
+    -2.34,
+    6.15,
+    0.9
+   ]
+  },
+  {
+   "name": "rail_b",
+   "min": [
+    -1.78,
+    5.2,
+    -4.3
+   ],
+   "max": [
+    1.78,
+    6.15,
+    -4.24
+   ]
+  }
+ ],
+ "camera": {
+  "drive": {
+   "at": [
+    0,
+    10.8,
+    -8.5
+   ],
+   "look": [
+    0,
+    4.6,
+    4.0
+   ],
+   "note": "behind and above, over the roof"
+  },
+  "driver_eyes": [
+   0,
+   6.44,
+   0.28
+  ],
+  "inside": {
+   "at": [
+    -2.6,
+    10.2,
+    1.6
+   ],
+   "look": [
+    0.1,
+    5.9,
+    -1.8
+   ],
+   "fov": 42,
+   "note": "roof and near walls hidden"
+  },
+  "wake": {
+   "at": [
+    -1.2,
+    7.0,
+    -0.9
+   ],
+   "look": [
+    1.5,
+    5.8,
+    -1.5
+   ]
+  }
+ },
+ "bones": {
+  "cradle": "hips",
+  "rest": "cabin"
+ },
+ "gear": {
+  "ram": "head",
+  "note": "gear.glb node names say the bone after the @"
+ }
+}

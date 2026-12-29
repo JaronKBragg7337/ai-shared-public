@@ -1,3 +1,20 @@
+# Put a robot in any game
+Copy `site/lab/robo-dino-look/drive/example.html`: the shortest page with a robot you can drive (thumbstick, keys, game controller, Bite and Fire). It loads everything from our own site by address, so a game anywhere on heartbeatobservatory.com can use it as is.
+
+```js
+const m = await Mech.load('rex', { gltf, scene, base: '/lab/robo-dino-look/assets/dinos/', big: false });   // rex, flyer, trike, or guest with url: '/lab/robo-dino-look/assets/tries/chatrex.glb'
+m.put(x, z, facing);
+m.tick(dt, { x, z, run, aim, fire, turn, up }, place);   // every frame. x, z = which way to go in the world, length 0 to 1. aim = a point. turn and up steer the flyer in the air
+m.act(); m.roar(); m.sweep(); m.takeoff(); m.land();      // bite or peck or ram, roar, tail swing, fly
+m.hurt(null, point, .25); m.armor; m.mend(); m.b.setLevel(null, 1); m.b.show('guns', false);
+m.on.step / shot / roar / bite / swipe / crash = (m, ...) => {}   // the game decides what each one does
+```
+- `place` is anything with `bump(m, dt)` (walls), and for the flyer `over(m)`, `turnback(m, dt)`, `room(m)`. Leave it out for an open field. The yard's own is `drive/js/range.js`.
+- `big: true` is for computers. Phones get the light version (about 3 MB plus 1.5 MB of pictures each).
+- The page needs a sun with shadows and `scene.environment` (metal is black without something to reflect).
+- Getting in and out: `m.way(person)` gives the steps, `drive/js/play.js` shows how (`boarding`).
+- Guns stay a glowing game look. If a kid's game doesn't want them: `m.b.show('guns', false)`.
+
 # Making another robot dinosaur with the same kit
 
 BRIEF.md = the owner's words. The T. rex (`build/rex*.py`) is the worked example and the quality bar: look at `out/p_stand_0_t.jpg`, `out/p_walk_0_s.jpg`,

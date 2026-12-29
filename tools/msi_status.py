@@ -57,7 +57,8 @@ def main():
 
     problems = []
     if gpu and gpu["temp"] >= LIMITS["gpu_temp_c"]: problems.append(("gpu-hot", f"GPU is {gpu['temp']}C (limit {LIMITS['gpu_temp_c']}C) - check the MSI's vents/fans"))
-    if disk < LIMITS["disk_free_gb"]: problems.append(("disk", f"only {disk:.0f} GB free - the news render needs ~70 GB"))
+    _unreal = os.path.exists(r"C:\Users\lilli\AI-Shared\projects\news-show\UNREAL-ON")  # 12/28: drawn show needs < 1 GB
+    if disk < (LIMITS["disk_free_gb"] if _unreal else 20): problems.append(("disk", f"only {disk:.0f} GB free" + (" - the Unreal news render needs ~70 GB" if _unreal else " - getting tight")))
     if ram_free is not None and ram_free < LIMITS["ram_free_gb"]: problems.append(("ram", f"only {ram_free:.1f} GB of RAM free"))
     if pct is not None and charging is False: problems.append(("unplugged", f"the MSI is on battery ({pct}%) - is it unplugged?"))
     for key, msg in problems: ntfy("MSI: " + msg, key)

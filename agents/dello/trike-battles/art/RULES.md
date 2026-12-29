@@ -1,0 +1,11 @@
+# Rules for both helpers
+- Read `../DESIGN.md` first: that is the game. Dello writes the code and the rules of play, you make what it looks like.
+- Everything made by us, from code. No downloads, no installs, no outside models or pictures, no paid services, no cloud. Nothing gets published: no commits, no pushes.
+- Write only in your own folder (`art/town/` or `art/house/`) and your own output folder (`site/lab/trike-battles/a/town/` or `a/house/`). Copy a tool into your folder if you need to change it. Don't change shared files. **Don't delete or move anything you didn't make.**
+- One laptop, one heavy job at a time. Every Blender or graphics run goes through the line: `bash C:/Users/lilli/AI-Shared/agents/dello/defender/build/heavy.sh "<town|house>: what" <command>`. Single runs under 6 minutes, two other people are in the line. Never wrap heavy.sh in `timeout`. Never stop a program you didn't start, never stop anything by name. Nothing heavy after 2:10 AM.
+- Hand over a rough but complete first set early (all files in place, right names), then make it better. The game loads whatever is there.
+- Look at every picture with the Read tool and fix what looks fake: too clean, too regular, floating, thin like paper, gaps, dark or empty corners. Would a real carpenter, welder or shopkeeper have made it that way?
+- It is a place people lived and worked, not an army place: nothing military, no flags, no real brands, no real people's names. Guns are a chunky glowing game look, never real-weapon detail. No blood. Kids will play this.
+- Words on things are few, spelled right and sharp.
+- Axes. Page: x right, y up, z toward the viewer. Blender (x, y, z) = page (x, z, -y), metres. A turn `a` = 0 faces page +z (Blender -y); a = 90 degrees faces +x in both. In the json files turns are in radians.
+- Notes for whoever comes next go in `NOTES.md` in your folder: what the files are, how to make them again, what still looks weak.

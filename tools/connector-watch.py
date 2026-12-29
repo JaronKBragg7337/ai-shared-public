@@ -93,8 +93,10 @@ except Exception:
 try:
     import shutil
     free_gb = shutil.disk_usage("C:\\").free / 1e9
-    if free_gb < 80:
-        problems.append(f"the MSI has only {free_gb:.0f} GB free - the news render needs ~70 GB; tell Claude to clear space before 3 AM")
+    # 12/28: the browser-drawn show pipes frames straight to ffmpeg (well under 1 GB); ~70 GB was the Unreal render.
+    _unreal = __import__("os").path.exists(r"C:\Users\lilli\AI-Shared\projects\news-show\UNREAL-ON")
+    if free_gb < (80 if _unreal else 20):
+        problems.append(f"the MSI has only {free_gb:.0f} GB free" + (" - the Unreal news render needs ~70 GB; tell Claude to clear space before 3 AM" if _unreal else " - getting tight for everyday work; tell Claude"))
 except Exception:
     pass
 print("OK" if not problems else "PROBLEM: " + "; ".join(problems))

@@ -1,5 +1,239 @@
 [
  {
+  "id": "robot-rex",
+  "name": "Rex, the robot T. rex",
+  "shop": "robots",
+  "what": "A robot T. rex you can climb inside, 13 metres from nose to tail. The download is the whole robot with seven moves, not a frozen one. He is roaring in the parking lot too, at full size.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": true,
+  "kind": "thing",
+  "feet": [
+   [
+    1.03,
+    -0.1,
+    0.62
+   ],
+   [
+    -1.03,
+    -0.1,
+    0.62
+   ]
+  ],
+  "nofine": 1,
+  "moves": 7
+ },
+ {
+  "id": "robot-flyer",
+  "name": "The Flyer",
+  "shop": "robots",
+  "what": "A robot pterosaur with a saddle, two jets and a ten metre wingspan. The full-size one is gliding over the fountain. The download comes with eight moves.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": true,
+  "kind": "thing",
+  "nofine": 1,
+  "moves": 8
+ },
+ {
+  "id": "robot-trike",
+  "name": "Trike",
+  "shop": "robots",
+  "what": "A robot triceratops with a covered cabin on its back for passengers. The full-size one is walking down Main Street. The download comes with eight moves.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": true,
+  "kind": "thing",
+  "feet": [
+   [
+    0.85,
+    -1.2,
+    0.5
+   ],
+   [
+    -1.05,
+    -2.0,
+    0.5
+   ],
+   [
+    0.83,
+    0.05,
+    0.55
+   ],
+   [
+    -1.03,
+    1.15,
+    0.55
+   ]
+  ],
+  "nofine": 1,
+  "moves": 8
+ },
+ {
+  "id": "robot-chat-rex",
+  "name": "Claude chat's T. rex",
+  "shop": "robots",
+  "what": "Another T. rex, made by Claude in a chat window on its own. It stands seven and a half metres tall, kneels to let you in, and the download comes with eight moves.",
+  "maker": "Claude in a chat window, for Heartbeat Observatory",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Made in one conversation in the Claude app, finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": true,
+  "kind": "thing",
+  "nofine": 1,
+  "moves": 8,
+  "feet": [
+   [
+    1.2,
+    -0.5,
+    0.8
+   ],
+   [
+    -1.2,
+    -0.5,
+    0.8
+   ]
+  ]
+ },
+ {
+  "id": "robot-rex-head",
+  "name": "Rex's head, on its stand",
+  "shop": "robots",
+  "what": "The real head at its real size, on the rolling stand it gets worked on. Put your hand between the teeth. It is switched off.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": true,
+  "kind": "thing"
+ },
+ {
+  "id": "robot-rex-foot",
+  "name": "Rex's foot",
+  "shop": "robots",
+  "what": "His left foot at its real size, bolted to a plate. Stand yours next to it.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "robot-armor-scrap",
+  "name": "Scrap armor",
+  "shop": "robots",
+  "what": "Three plates from his thigh, cut from whatever was lying around. Rusty, dented, and still on.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "robot-armor-field",
+  "name": "Field armor",
+  "shop": "robots",
+  "what": "The same three plates, painted in his tiger stripes and scratched from use.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "robot-armor-heavy",
+  "name": "Heavy armor",
+  "shop": "robots",
+  "what": "The same three plates in black, thicker, with brass around every edge.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "yard-barrel",
+  "name": "Blue barrel",
+  "shop": "robots",
+  "what": "A dusty blue barrel from the Robot Yard. Out there they go up in flames when a robot steps on one. This one is empty.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "yard-crate",
+  "name": "Wooden crate",
+  "shop": "robots",
+  "what": "A crate from the Robot Yard, before a robot has walked through it.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
+  "id": "yard-drone",
+  "name": "Practice drone",
+  "shop": "robots",
+  "what": "A flying target from the Robot Yard, with a ring of light around it. It holds still for you here.",
+  "maker": "Heartbeat Observatory (Claude Opus 5.6)",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Our own robot dinosaurs: every plate, piston and bolt drawn by code (robo-dinos), finished for The Mall",
+  "from": "The Robot Yard",
+  "from_url": "/mall/robots/",
+  "share": true,
+  "big": false,
+  "kind": "thing"
+ },
+ {
   "id": "court-judges-bench",
   "name": "Judge's bench",
   "shop": "defender",

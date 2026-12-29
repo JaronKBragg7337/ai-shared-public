@@ -130,6 +130,11 @@
   "d": "Thirty-two red seats, one screen and a popcorn counter. Sit down and pick one of our films."
  },
  {
+  "id": "robots",
+  "n": "The Robot Yard",
+  "d": "The workshop behind our robot dinosaurs: Rex’s head on the hoist, three kinds of armor, and models to take home. The full-size ones are outside."
+ },
+ {
   "id": "next",
   "n": "What Moves In Next?",
   "d": "A shop that isn't finished. Every new game gets one, and this floor still has room."

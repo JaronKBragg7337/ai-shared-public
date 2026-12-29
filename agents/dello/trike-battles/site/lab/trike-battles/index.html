@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<!-- hb:no-phone --><!-- hb:no-editor -->
+<meta name="robots" content="noindex">
+<title>Trike Battles | Heartbeat Observatory</title>
+<meta name="description" content="Your house walks. Live on a robot dinosaur, raid the town, and bring it all home.">
+<meta name="theme-color" content="#12332d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312332d'/%3E%3Cpath d='M7 15 16 7l9 8v9H7z' fill='%23f6c63c'/%3E%3Cpath d='M13 24v-6h6v6z' fill='%2312332d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="game.css">
+<script type="importmap">{"imports":{"three":"/lib/robots/1/three_/three/build/three.module.min.js","three/addons/":"/lib/robots/1/three_/three/jsm/"}}</script>
+</head>
+<body class="shut">
+<canvas id="gl" aria-label="A town with robot dinosaurs carrying houses"></canvas>
+<div id="tags" aria-hidden="true"></div>
+<div id="aim" hidden><i></i><b></b></div>
+<div id="plate" hidden><p><span id="pname"></span><em id="pwins"></em></p><div id="php"><i></i></div><ul id="chest"><li class="rs"><i></i><b>0</b></li><li class="rp"><i></i><b>0</b></li><li class="rc"><i></i><b>0</b></li></ul><div id="pack" hidden><span>Pack</span><div><i></i></div></div></div>
+<div id="corner"><button id="mapb" aria-label="Open the map"><canvas id="radar" width="184" height="184"></canvas></button><button id="menub">Menu</button></div>
+<p id="say" aria-live="polite"></p>
+<ol id="feed" aria-hidden="true"></ol>
+<div id="todo" hidden></div>
+<div id="ring" hidden><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="27"/><circle cx="32" cy="32" r="27" id="ringc"/></svg><span></span></div>
+<div id="stick"><i></i></div>
+<div id="use"></div>
+<div id="btns"><button id="b_fire" class="big">Fire</button><button id="b_ram">Ram</button><button id="b_lob">Lob</button><button id="b_roar">Roar</button><button id="b_swing" class="big">Wrench</button></div>
+<div id="keys" aria-hidden="true"></div>
+<div id="hurt"></div>
+<section id="sheet" hidden><button class="x">Close</button><div id="sheetin"></div></section>
+<section id="door"><div id="card"><h1>Trike Battles</h1><p id="pitch">Your house walks. Wake up on a robot dinosaur, raid the town, and get it all home before somebody else does.</p><div id="faces"></div><div id="go"><button id="play" class="c strong" disabled>Opening the town</button><button id="friends" class="c">Play with friends</button><button id="alone" class="c">Practice alone</button></div><p id="doors"></p><i id="load"></i></div></section>
+<noscript>This game needs JavaScript.</noscript>
+<script type="module" src="js/play.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@ for id,(shop,name,what,src,kind) in W.items():
     f=H+'/meta/'+id+'.json'; ok=all(os.path.exists(R+'/site/mall/'+p) for p in('assets/shelf/%s.glb'%id,'assets/thumb/%s.webp'%id,'get/%s.glb'%id,'get/%s.usdz'%id))
     if not os.path.exists(f) or not ok or id in HOLD: miss.append(id); continue
     m=json.load(open(f)); z=m['size']; s=SRC[src]; assert '\u2014' not in what+name and '\u2013' not in what+name,id
-    out.append(dict(id=id,name=name,shop=shop,what=what,maker=s[0],license='CC0 1.0',license_url=CC,source=s[1],**{'from':s[2],'from_url':s[3]},share=True,big=max(z)>3.,kind=kind)); sizes[id]=[*z,NOTE.get(id,name)+' REAL SIZE']
+    out.append(dict(id=id,name=name,shop=shop,what=what,maker=s[0],license='CC0 1.0',license_url=CC,source=s[1],**{'from':s[2],'from_url':s[3]},share=True,big=max(z)>3.,kind=kind,**EXTRA.get(id,{}))); sizes[id]=[*z,NOTE.get(id,name)+' REAL SIZE']
 old=json.load(open(R+'/SIZES.json')) if os.path.exists(R+'/SIZES.json') else {}
 for k in miss:
     if k in old: sizes[k]=old[k]

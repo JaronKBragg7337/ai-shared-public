@@ -565,6 +565,47 @@
   "next/roadclosed": [
    "canal-road-closed"
   ],
+  "robots/head": [
+   "robot-rex-head"
+  ],
+  "robots/armor": [
+   "robot-armor-scrap",
+   "robot-armor-field",
+   "robot-armor-heavy"
+  ],
+  "robots/model0": [
+   "robot-rex"
+  ],
+  "robots/model1": [
+   "robot-trike"
+  ],
+  "robots/model2": [
+   "robot-chat-rex"
+  ],
+  "robots/foot": [
+   "robot-rex-foot"
+  ],
+  "robots/crate": [
+   "yard-crate"
+  ],
+  "robots/drone": [
+   "yard-drone"
+  ],
+  "robots/barrel": [
+   "yard-barrel",
+   "yard-barrel",
+   "yard-barrel"
+  ],
+  "robots/flyer": [
+   "robot-flyer"
+  ],
+  "hall/lot": [
+   "robot-rex",
+   "robot-trike"
+  ],
+  "hall/sky": [
+   "robot-flyer"
+  ],
   "cinema/popper": [
    "cinema-popcorn-machine"
   ],
@@ -677,7 +718,11 @@
   "makers/makerhero": 1.3,
   "skate/deckwall": 1.15,
   "toys/toyhero": 9,
-  "throw-pillows": 0.74
+  "throw-pillows": 0.74,
+  "robots/model0": 0.0833,
+  "robots/model1": 0.0833,
+  "robots/model2": 0.0833,
+  "robots/flyer": 0.2
  },
  "drop": [
   "holiday-log",

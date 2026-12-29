@@ -1,0 +1,5 @@
+# python sheet.py out.jpg cols name name ...   (names of exr/tw_<name>.npy, linear) -> one picture as the page would show it
+import sys, numpy as np, os; from PIL import Image, ImageDraw; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, 'C:/Users/lilli/AI-Shared/agents/dello/robo-dinos/worlds/build'); from post import aces
+import json; ex = float(os.environ.get('EX', json.load(open('C:/Users/lilli/AI-Shared/agents/dello/robo-dinos/worlds/exr/plain_state.json'))['exposure'])); c = int(sys.argv[2]); N = sys.argv[3:]; W = int(os.environ.get('W', 1800 // c)); im = [Image.fromarray((aces(np.load('%s/exr/tw_%s.npy' % (H, n)).astype(np.float32), ex) * 255 + .5).astype(np.uint8)) for n in N]; h = max(round(m.height * W / m.width) for m in im); s = Image.new('RGB', (c * W, (len(N) + c - 1) // c * h))
+for i, (m, n) in enumerate(zip(im, N)): m = m.resize((W, round(m.height * W / m.width)), 1); ImageDraw.Draw(m).text((6, 4), n, fill=(255, 255, 0)); s.paste(m, (i % c * W, i // c * h))
+s.save('%s/test/%s' % (H, sys.argv[1]), quality=88)

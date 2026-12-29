@@ -1,0 +1,303 @@
+{
+ "size": 320,
+ "radius": 140,
+ "about": "x,z = middle of the building. w = along its front, d = front to back, h = top of the walls. a = degrees the front faces: 0 = +z (south), 90 = +x (east), 180 = -z (north), -90 = -x (west)",
+ "streets": [
+  {
+   "name": "Main Street",
+   "x0": -112,
+   "x1": 112,
+   "z0": -8,
+   "z1": 8,
+   "walk": 3.0
+  },
+  {
+   "name": "Mill Street",
+   "x0": -8,
+   "x1": 8,
+   "z0": -100,
+   "z1": 100,
+   "walk": 2.5
+  }
+ ],
+ "square": {
+  "x": 0,
+  "z": 0,
+  "r": 17,
+  "what": "a round town square where the streets cross: a dry stone fountain in the middle (solid, 3 m radius, 2.2 m tall) with worn paving round it"
+ },
+ "rail": {
+  "z": -86,
+  "x0": -140,
+  "x1": 140,
+  "what": "one track with three old box cars at x -30, -14 and 58; the one at x 58 stands open and can be raided on foot"
+ },
+ "buildings": [
+  {
+   "id": "garage",
+   "name": "Pike's Garage",
+   "x": -79,
+   "z": -20,
+   "w": 16,
+   "d": 14,
+   "h": 6.0,
+   "a": 0,
+   "wall": "brick",
+   "roof": "flat",
+   "rich": "parts",
+   "inside": "two roll-up doors, one car on a lift, tyre racks, tool wall, a gas pump island in front"
+  },
+  {
+   "id": "hardware",
+   "name": "Fenn Hardware",
+   "x": -56,
+   "z": -21,
+   "w": 14,
+   "d": 16,
+   "h": 6.5,
+   "a": 0,
+   "wall": "board",
+   "roof": "front",
+   "rich": "scrap",
+   "inside": "shelves, bins of bolts, ladders, paint, a long counter"
+  },
+  {
+   "id": "bank",
+   "name": "Harlow Savings Bank",
+   "x": -34,
+   "z": -20,
+   "w": 14,
+   "d": 14,
+   "h": 8.0,
+   "a": 0,
+   "wall": "stone",
+   "roof": "flat",
+   "rich": "cells",
+   "inside": "teller counter with a brass grille, an open vault door with a safe inside"
+  },
+  {
+   "id": "hotel",
+   "name": "The Redstone Hotel",
+   "x": 35,
+   "z": -20,
+   "w": 18,
+   "d": 14,
+   "h": 10.5,
+   "a": 0,
+   "wall": "brick",
+   "roof": "flat",
+   "rich": "scrap",
+   "inside": "lobby with a desk, key rack, stairs roped off, sofas, a dead palm"
+  },
+  {
+   "id": "store",
+   "name": "Orchard General Store",
+   "x": 58,
+   "z": -21,
+   "w": 14,
+   "d": 16,
+   "h": 6.0,
+   "a": 0,
+   "wall": "board",
+   "roof": "front",
+   "rich": "scrap",
+   "inside": "grocery shelves, a cold case, a counter with a till, sacks"
+  },
+  {
+   "id": "power",
+   "name": "Town Power House",
+   "x": 81,
+   "z": -22,
+   "w": 16,
+   "d": 18,
+   "h": 9.0,
+   "a": 0,
+   "wall": "brick",
+   "roof": "saw",
+   "rich": "cells",
+   "inside": "two big old generators, a switchboard wall with dials, pipes overhead"
+  },
+  {
+   "id": "feed",
+   "name": "Miller Feed Barn",
+   "x": -80,
+   "z": 22,
+   "w": 16,
+   "d": 18,
+   "h": 9.0,
+   "a": 180,
+   "wall": "barn",
+   "roof": "gable",
+   "rich": "scrap",
+   "inside": "hay bales, stalls, feed sacks, a loft you only look at"
+  },
+  {
+   "id": "diner",
+   "name": "The Copper Spoon",
+   "x": -57,
+   "z": 18,
+   "w": 16,
+   "d": 10,
+   "h": 4.6,
+   "a": 180,
+   "wall": "steel",
+   "roof": "round",
+   "rich": "parts",
+   "inside": "counter with stools, booths, a kitchen pass, a jukebox"
+  },
+  {
+   "id": "clinic",
+   "name": "Doc Avery's",
+   "x": -35,
+   "z": 19,
+   "w": 12,
+   "d": 12,
+   "h": 5.0,
+   "a": 180,
+   "wall": "plaster",
+   "roof": "hip",
+   "rich": "cells",
+   "inside": "waiting chairs, a curtain bed, a cabinet wall, an x-ray light box"
+  },
+  {
+   "id": "cinema",
+   "name": "The Star Theater",
+   "x": 36,
+   "z": 23,
+   "w": 16,
+   "d": 20,
+   "h": 9.0,
+   "a": 180,
+   "wall": "brick",
+   "roof": "flat",
+   "rich": "parts",
+   "inside": "a marquee outside; ticket booth, then rows of seats and a torn screen"
+  },
+  {
+   "id": "press",
+   "name": "The Daily Lantern",
+   "x": 57,
+   "z": 20,
+   "w": 12,
+   "d": 14,
+   "h": 6.5,
+   "a": 180,
+   "wall": "board",
+   "roof": "front",
+   "rich": "parts",
+   "inside": "a big old printing press, type cases, paper rolls, desks"
+  },
+  {
+   "id": "shop",
+   "name": "Voss Machine Works",
+   "x": 80,
+   "z": 21,
+   "w": 18,
+   "d": 16,
+   "h": 7.0,
+   "a": 180,
+   "wall": "tin",
+   "roof": "saw",
+   "rich": "parts",
+   "inside": "lathes, a drill press, a chain hoist, racks of steel"
+  },
+  {
+   "id": "mill",
+   "name": "Creek Grain Elevator",
+   "x": -21,
+   "z": -64,
+   "w": 14,
+   "d": 14,
+   "h": 24.0,
+   "a": 90,
+   "wall": "tin",
+   "roof": "tower",
+   "rich": "scrap",
+   "inside": "a hopper and chutes, sacks, a belt lift going up into the dark"
+  },
+  {
+   "id": "depot",
+   "name": "Cinder Creek Depot",
+   "x": 25,
+   "z": -74,
+   "w": 28,
+   "d": 10,
+   "h": 5.5,
+   "a": 180,
+   "wall": "board",
+   "roof": "hip",
+   "rich": "cells",
+   "inside": "benches, a ticket window, baggage carts, trunks; a platform and rails behind it"
+  },
+  {
+   "id": "saw",
+   "name": "Tally Sawmill",
+   "x": -24,
+   "z": 64,
+   "w": 20,
+   "d": 16,
+   "h": 6.5,
+   "a": 90,
+   "wall": "barn",
+   "roof": "gable",
+   "rich": "scrap",
+   "inside": "a big saw bench, log pile, stacks of planks, open on the front side"
+  },
+  {
+   "id": "water",
+   "name": "Water Works",
+   "x": 23,
+   "z": 64,
+   "w": 14,
+   "d": 12,
+   "h": 6.0,
+   "a": -90,
+   "wall": "brick",
+   "roof": "flat",
+   "rich": "cells",
+   "inside": "two pumps with wheels, a gauge wall, a round tank; a water tower stands behind it"
+  }
+ ],
+ "spawns": [
+  {
+   "x": -112,
+   "z": -52,
+   "a": 60
+  },
+  {
+   "x": -112,
+   "z": 56,
+   "a": 120
+  },
+  {
+   "x": 112,
+   "z": -56,
+   "a": -60
+  },
+  {
+   "x": 112,
+   "z": 58,
+   "a": -120
+  },
+  {
+   "x": -62,
+   "z": -108,
+   "a": 20
+  },
+  {
+   "x": 64,
+   "z": 108,
+   "a": -160
+  },
+  {
+   "x": -64,
+   "z": 110,
+   "a": 160
+  },
+  {
+   "x": 78,
+   "z": -112,
+   "a": -30
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# line drawings of the three robots, side on, all at one scale, for the plan on the workshop wall. bash go.sh plan i_plan.py  -> looks/plan_<who>.png (colours = which way each face looks)
+import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from i_robots import *
+PX=120        # dots per metre
+for who,ac,t,top in(('rex','stand',0,0),('trike','stand',0,0),('flyer','glide',.2,1)):
+    reset(); obs,B=bring(DI+'dinos/%s.glb'%who,ac,t); scn=bpy.context.scene; m=bpy.data.materials.new('n'); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); g=nt.nodes.new('ShaderNodeNewGeometry'); a=nt.nodes.new('ShaderNodeVectorMath'); a.operation='MULTIPLY_ADD'; a.inputs[1].default_value=(.45,)*3; a.inputs[2].default_value=(.5,)*3; e=nt.nodes.new('ShaderNodeEmission'); o=nt.nodes.new('ShaderNodeOutputMaterial'); nt.links.new(g.outputs['True Normal'],a.inputs[0]); nt.links.new(a.outputs[0],e.inputs[0]); nt.links.new(e.outputs[0],o.inputs[0])
+    for q in obs: q.data.materials.clear(); q.data.materials.append(m)
+    lo,hi=bounds(obs); c=(lo+hi)/2; w,h=(hi[1]-lo[1],hi[2]-lo[2]) if not top else (hi[0]-lo[0],hi[1]-lo[1]); W=int((w+.4)*PX); H_=int((h+.4)*PX); cd=bpy.data.cameras.new('c'); cd.type='ORTHO'; cd.ortho_scale=max(W,H_)/PX; cd.clip_end=99; co=bpy.data.objects.new('c',cd); d=Vector((1,0,0)) if not top else Vector((0,0,1)); co.location=Vector(tuple(float(v) for v in c))+d*30; co.rotation_euler=(-d).to_track_quat('-Z','Y').to_euler() if not top else (0,0,0); scn.collection.objects.link(co); scn.camera=co
+    gpu(); scn.render.resolution_x=W; scn.render.resolution_y=H_; scn.cycles.samples=8; scn.cycles.use_denoising=False; scn.render.film_transparent=True; scn.view_settings.view_transform='Raw'; scn.render.filepath=LOOK+'plan_%s.png'%who; scn.render.image_settings.file_format='PNG'; scn.render.image_settings.color_mode='RGBA'; bpy.ops.render.render(write_still=True); print('SEEN plan',who,W,H_,flush=True)

@@ -1,4 +1,76 @@
 {
+ "robot-rex": [
+  2.947,
+  13.342,
+  4.837,
+  "Rex, the robot T. rex REAL SIZE"
+ ],
+ "robot-flyer": [
+  10.51,
+  8.934,
+  2.951,
+  "The Flyer REAL SIZE"
+ ],
+ "robot-trike": [
+  2.994,
+  9.31,
+  6.166,
+  "Trike REAL SIZE"
+ ],
+ "robot-chat-rex": [
+  4.159,
+  17.057,
+  7.715,
+  "Claude chat's T. rex REAL SIZE"
+ ],
+ "robot-rex-head": [
+  1.484,
+  3.2,
+  2.595,
+  "Rex's head, on its stand REAL SIZE"
+ ],
+ "robot-rex-foot": [
+  1.234,
+  1.987,
+  1.11,
+  "Rex's foot REAL SIZE"
+ ],
+ "robot-armor-scrap": [
+  1.412,
+  0.87,
+  2.05,
+  "Scrap armor REAL SIZE"
+ ],
+ "robot-armor-field": [
+  1.412,
+  0.87,
+  2.05,
+  "Field armor REAL SIZE"
+ ],
+ "robot-armor-heavy": [
+  1.412,
+  0.87,
+  2.05,
+  "Heavy armor REAL SIZE"
+ ],
+ "yard-barrel": [
+  0.604,
+  0.604,
+  0.89,
+  "Blue barrel REAL SIZE"
+ ],
+ "yard-crate": [
+  1.542,
+  1.542,
+  1.204,
+  "Wooden crate REAL SIZE"
+ ],
+ "yard-drone": [
+  1.215,
+  1.215,
+  0.87,
+  "Practice drone REAL SIZE"
+ ],
  "court-judges-bench": [
   4.836,
   2.321,

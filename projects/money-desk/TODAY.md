@@ -1,5 +1,5 @@
 # Money desk - today
-Sun 12/27/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Mon 12/28/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -15,15 +15,14 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 ## Scout
 - Newest: scout/2026-12-24.md (not today's), 6 items, 6 new.
 - Soonest that may fit us:
-  - 12/27 The World Has a Glitch - No cash or physical prizes are announced. The FAQ says no prizes are... - https://itch.io/jam/the-world-has-a-glitch
   - 1/10 Gamevision 2027.1 - NOT ESTABLISHED. No prize is named. - https://itch.io/jam/gamevision-20271-
   - 1/11 GoedWare Game Jam Cutscene Edition 3 - Jury: 1st a $100 Amazon gift card, 2nd $50, 3rd $25. Feedback Award... - https://itch.io/jam/goedware-game-jam-cutscene-3
   - 1/13 12 days of AI - TBD. The rules page says the prizes are TBD. - https://12-days-of-ai.devpost.com/rules
 
 ## Desk problems
-- 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Error: Internal error: {   "message": "API error (status 402 Payment Required): Grok Build usage balance exhausted",   "http_status": 402 }. No scout file today; not retried.
+- 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Error: You’ve reached your free Grok Build usage limit for now. Get SuperGrok for much higher limits, or try again later: https://grok.com/supergrok?referrer=grok-build. No scout file today; not retried.
 
-## Skeptic read (DeepSeek, 2026-12-27 9:15 AM)
-- What earned: nothing yet; $0.00 confirmed outside money, owner money and test payments don't count, Stripe isn't live.
-- At its kill date: none; no ideas are on the Ideas board yet.
-- Fantasy: The World Has a Glitch; it announces no cash or physical prizes, so it cannot pay us.
+## Skeptic read (DeepSeek, 2026-12-28 9:15 AM)
+- What earned: nothing yet - the ledger shows $0.00 confirmed outside money; owner money and our own test payments are never revenue, and Stripe is not live.
+- At its kill date: none - no ideas are on the board yet.
+- Fantasy: Soccer Action Jam - it names no prize and its deadline (12/24) is already past, so it cannot pay us.
