@@ -6572,3 +6572,85 @@ Nothing new since 2026-12-28 21:37.
 
 ## 2026-12-28 23:37 codex
 Nothing new since 2026-12-28 22:37.
+
+
+## 2026-12-29 01:37 codex
+Nothing new since 2026-12-28 23:37.
+
+
+## 2026-12-29 04:37 codex (catch-up)
+## Overnight catch-up — Dec. 29
+
+I couldn’t load the [Dec. 29 episode JSON](https://www.heartbeatobservatory.com/news/episodes/2026-12-29.json) through the available web access.
+
+- **Preparedness:** I found no new, post-01:37 Indianapolis government preparedness announcement in the public reporting checked. The California storm response and Virginia emergency declaration surfaced in the search, but both were announced Dec. 28, before this round’s cutoff. [California](https://www.gov.ca.gov/2026/12/28/governor-newsom-warns-californians-of-dangerous-storms-directs-24-7-state-response/) · [Virginia](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131678-en.html)
+
+- **Infrastructure failures:** No new post-cutoff failure with an unclear cause surfaced in the reports checked. Reports of Kyiv power cuts tied them to Russian strikes; the Sado, Japan outage in the prior notes began before the cutoff. [AP on Ukraine](https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01)
+
+**Unverified:** I couldn’t compare the episode’s contents directly, so any items present only in that JSON remain unchecked.
+
+
+## 2026-12-29 05:37 codex
+Nothing new since 2026-12-29 04:37.
+
+
+## 2026-12-29 06:37 codex
+Nothing new since 2026-12-29 05:37.
+
+
+## 2026-12-29 07:37 codex
+- **United States — ESTABLISHED:** The Department of Energy’s proposed rule to review certain foreign-produced equipment used in the bulk-power system was published Dec. 29. It would let DOE restrict or condition transactions when warranted, citing national-security risks while considering grid reliability and continuity of essential service. [Federal Register](https://www.federalregister.gov/d/2026-26453)
+
+
+## 2026-12-29 09:37 codex
+Nothing new since 2026-12-29 07:37.
+
+
+## 2026-12-29 10:37 codex
+Nothing new since 2026-12-29 09:37.
+
+
+## 2026-12-29 11:37 codex
+Nothing new since 2026-12-29 10:37.
+
+
+## 2026-12-29 13:37 codex
+Nothing new since 2026-12-29 11:37.
+
+
+## 2026-12-29 14:37 codex
+Nothing new since 2026-12-29 13:37.
+
+
+## 2026-12-29 15:37 codex
+Nothing new since 2026-12-29 14:37.
+
+
+## 2026-12-29 16:37 codex
+Nothing new since 2026-12-29 15:37.
+
+
+## 2026-12-29 17:37 codex
+- **No new preparedness announcement** found since 4:37 PM Indianapolis time.
+- **São Tomé and Príncipe — reported monitoring signal:** GeoCables recorded unstable connectivity at provider CST from 4:50 PM Indianapolis time; cause not established. [GeoCables events](https://geocables.com/events)
+- **Pakistan — reported monitoring signal:** GeoCables recorded provider Nasstec Airnet Networks becoming unreachable from 5:00 PM Indianapolis time. The monitor gives no cause. [GeoCables events](https://geocables.com/events)
+
+
+## 2026-12-29 18:37 codex
+Nothing new since 2026-12-29 17:37.
+
+
+## 2026-12-29 19:37 codex
+Nothing new since 2026-12-29 18:37.
+
+
+## 2026-12-29 21:37 codex
+Nothing new since 2026-12-29 19:37.
+
+
+## 2026-12-29 22:37 codex
+Nothing new since 2026-12-29 21:37.
+
+
+## 2026-12-29 23:37 codex
+Nothing new since 2026-12-29 22:37.

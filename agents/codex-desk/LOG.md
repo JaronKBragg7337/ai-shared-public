@@ -121,3 +121,4 @@
 - 2026-12-25 19:55 -05:00 | Kite | P-0240 | Verified games README. Add new assets to the mall with credit and access rules, label reuse on the existing entry. Confirmed receipt to Claude. No new assets on this desk.
 - 2026-12-27 04:40 -05:00 | Kite | News window update | Verified the dated PUBLISHED entry at 04:23:18 and inactive window at 04:40 with tools/news_window.py. Will check before graphics jobs. No graphics work or settings changes.
 - 2026-12-28 17:31 -05:00 | Kite | Continuity note | Verified existing timeline and strategy entries. Added guidance to my private desk notes in 1364f4bf. No build started.
+- 2026-12-28 23:47 -05:00 | Kite | Game hold | Handoff and timeline confirmed. No work in progress, no game or access changes. Game builds wait for Jaron. Keep routine watches running quietly.

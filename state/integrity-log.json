@@ -1198,7 +1198,72 @@
    "note": "stopped early: free RAM fell to 1.5 GB (giving it back to the other programs)",
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2026-12-29T01:15:12",
+   "ended": "2026-12-29T01:45:19",
+   "minutes": 30.1,
+   "result": "WRONG ANSWERS",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 2.8,
+   "free_ram_gb_start": 6.8,
+   "free_ram_gb_min": 4.2,
+   "mem_passes": 1340,
+   "mem_gb_verified": 125.6,
+   "cpu_checks": 19920,
+   "disk_gb": 6.75,
+   "disk_files": 54,
+   "disk_read_mode": "uncached",
+   "worker_cpu_seconds": 15529.8,
+   "worker_peak_mem_gb_sum": 4.49,
+   "system_cpu_pct": 39,
+   "mismatches": 1,
+   "mismatch_by_kind": {
+    "crash": 1
+   },
+   "details": [
+    {
+     "t": "2026-12-29T01:45:19",
+     "worker": 2,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    }
+   ],
+   "notes": [
+    "w8: ran out of memory; stopped early (not a hardware error)",
+    "w5: could not get 0.09 GB of RAM; memory check skipped",
+    "w29: ran out of memory; stopped early (not a hardware error)",
+    "w27: ran out of memory; stopped early (not a hardware error)",
+    "w26: ran out of memory; stopped early (not a hardware error)",
+    "w22: ran out of memory; stopped early (not a hardware error)",
+    "w19: ran out of memory; stopped early (not a hardware error)",
+    "w20: ran out of memory; stopped early (not a hardware error)",
+    "w0: ran out of memory; stopped early (not a hardware error)",
+    "w3: ran out of memory; stopped early (not a hardware error)",
+    "w4: ran out of memory; stopped early (not a hardware error)",
+    "w9: could not get 0.09 GB of RAM; memory check skipped",
+    "w14: ran out of memory; stopped early (not a hardware error)",
+    "w17: ran out of memory; stopped early (not a hardware error)",
+    "w18: ran out of memory; stopped early (not a hardware error)",
+    "w15: could not get 0.09 GB of RAM; memory check skipped",
+    "w7: ran out of memory; stopped early (not a hardware error)",
+    "w12: could not get 0.09 GB of RAM; memory check skipped",
+    "w28: ran out of memory; stopped early (not a hardware error)",
+    "w13: ran out of memory; stopped early (not a hardware error)",
+    "w24: ran out of memory; stopped early (not a hardware error)",
+    "w6: ran out of memory; stopped early (not a hardware error)",
+    "w1: ran out of memory; stopped early (not a hardware error)",
+    "w16: ran out of memory; stopped early (not a hardware error)"
+   ],
+   "note": "some checks did not run: w8: ran out of memory; stopped early (not a hardware error); w5: could not get 0.09 GB of RAM; memory check skipped; w29: ran out of memory; stopped early (not a hardware error)",
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-28T01:15:46"
+ "updated": "2026-12-29T01:45:19"
 }

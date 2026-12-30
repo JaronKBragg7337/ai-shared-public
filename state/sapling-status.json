@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T19:00:01-05:00",
+  "updated": "2026-12-29T19:00:01-05:00",
   "state": "asleep",
   "last_action": "stop",
   "generation": 1712,
-  "ticks_today": 3375,
+  "ticks_today": 1277,
   "practice": {
-    "ok": 2226,
-    "total": 2226
+    "ok": 822,
+    "total": 822
   },
   "folds_today": 0,
   "new_facts_today": 0,
@@ -61,23 +61,23 @@
     }
   },
   "said": [
-    "pink tree . sam is soft .",
-    "the story .",
-    "means write ."
+    "inter bio .",
+    "the box .",
+    "black cup . zoe likes to play . zoe is at the farm ."
   ],
   "gpu_spend_estimate": 0.0,
   "gpu_cost_note": "estimate from logged start and stop times and hourly rates; rounded times and unpriced runs can change the bill",
   "last_learned": "2026-11-29T01:46-05:00",
   "last_chat": "2026-11-19T23:15-05:00",
-  "taken_in_today": 268,
+  "taken_in_today": 108,
   "stops_today": [
     {
-      "at": "08:01",
+      "at": "05:15",
       "by": "self",
-      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.216, \"rest\": 0.98, \"stop\": 0.3}"
+      "why": "chose stop: {\"practice\": 0.05, \"consolidate\": 0.0, \"explore\": 0.225, \"rest\": 0.98, \"stop\": 0.38}"
     },
     {
-      "at": "04:02",
+      "at": "04:00",
       "by": "owner",
       "why": "stop file written by the owner"
     }

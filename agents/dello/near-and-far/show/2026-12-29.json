@@ -1,0 +1,1006 @@
+{
+ "date": "2026-12-29",
+ "words": 1390,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello from Near and Far",
+   "kicker": "Tuesday, December 29",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and welcome to Near and Far. It's Tuesday, December the twenty-ninth. I'm Nora, and there are only a few days left in the year."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Today we have a shadow that's due next summer, a country that has beaten a disease, and a very small hippo."
+    },
+    {
+     "who": "nora",
+     "text": "It's good to have you with us. Let's start with the sky over our four towns."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Coming up",
+     "points": [
+      "An eclipse next summer",
+      "Bhutan's big win",
+      "A baby pygmy hippo",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "sources": [],
+   "facts": [],
+   "picture": {
+    "place": "earth",
+    "things": [
+     "calendar",
+     "moon"
+    ]
+   }
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "A calm Tuesday",
+   "kicker": "National Weather Service",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, the National Weather Service expects a mostly cloudy Tuesday, with a high near thirty-nine and a low around twenty-four tonight."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash looks much the same. Mostly cloudy, a high near thirty-nine, then down to about twenty-three overnight, with hardly any wind."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton has a freezing fog advisory. That's fog that can leave a thin coat of ice. After it clears, expect some sun, a high near forty-three, and a low around twenty-one."
+    },
+    {
+     "who": "miles",
+     "text": "Austin gets a partly sunny day, with a high near fifty-nine. Tonight drops to about thirty-four, so keep a jacket handy, Texas."
+    },
+    {
+     "who": "nora",
+     "text": "And looking ahead, all four towns warm up toward New Year's Day. The forecast has Fort Wayne in the forties and Austin in the middle seventies."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Tuesday",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 39,
+       "lo": 24,
+       "sky": "cloud",
+       "words": "Mostly cloudy"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 39,
+       "lo": 23,
+       "sky": "cloud",
+       "words": "Mostly cloudy"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 43,
+       "lo": 21,
+       "sky": "fog",
+       "words": "Fog, then sun"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 59,
+       "lo": 34,
+       "sky": "partly",
+       "words": "Partly sunny"
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "compare",
+     "title": "New Year's Day highs",
+     "unit": "degrees",
+     "items": [
+      {
+       "label": "Fort Wayne",
+       "value": 44
+      },
+      {
+       "label": "Wabash",
+       "value": 46
+      },
+      {
+       "label": "Clinton",
+       "value": 51
+      },
+      {
+       "label": "Austin",
+       "value": 76
+      }
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "Fort Wayne forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "Wabash forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "Clinton forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "Austin forecast"
+    }
+   ],
+   "facts": [
+    "Fort Wayne Tuesday high 39, night low 24 (NWS)",
+    "Wabash high 39, low 23, calm (NWS)",
+    "Clinton freezing fog advisory; high 43, low 21 (NWS, via materials)",
+    "Austin high 59, low 34 (NWS)",
+    "New Year's Day highs: Fort Wayne 44, Wabash 46, Clinton 51, Austin 76 (NWS)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "Helping students get to class",
+   "kicker": "Wabash County schools",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "We start in Wabash County. The News-Journal there reports that a group called Education for Conflict Resolution has received a grant of just over ten thousand dollars."
+    },
+    {
+     "who": "nora",
+     "text": "A grant is money given for a particular purpose. What's this one for?"
+    },
+    {
+     "who": "miles",
+     "text": "Among other things, a program that helps middle and high school students attend school more regularly. It uses mediation, where a trained, neutral person helps people talk a problem through."
+    },
+    {
+     "who": "nora",
+     "text": "So families get to be part of the conversation."
+    },
+    {
+     "who": "miles",
+     "text": "Yes. The group also trains volunteers from counties around Indiana to be mediators, so they can start similar programs of their own. The money comes from the Indiana Youth Institute, spread over three yearly payments."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "$10,244",
+     "small": "grant to Education for Conflict Resolution",
+     "say": "ten",
+     "src": "News-Journal"
+    },
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "What it supports",
+     "points": [
+      "School attendance mediation",
+      "Training volunteer mediators",
+      "Paid in three installments"
+     ],
+     "src": "News-Journal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Wabash County's News-Journal",
+     "url": "https://www.yournewsjournal.com/articles/education-for-conflict-resolution-receives-grant-money/",
+     "title": "Education for Conflict Resolution receives grant money"
+    }
+   ],
+   "facts": [
+    "Grant of $10,244 to Education for Conflict Resolution from Indiana Youth Institute (News-Journal)",
+    "School Attendance Mediation uses family mediation for middle and high school students in Wabash County public schools (News-Journal)",
+    "Trains volunteer mediators statewide to start programs (News-Journal)",
+    "Three annual installments (News-Journal)"
+   ],
+   "picture": {
+    "place": "classroom",
+    "things": [
+     "school",
+     "books"
+    ]
+   }
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "Midnight, but at noon",
+   "kicker": "Science Central",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, you don't have to stay up late to welcome the new year. The radio station WOWO reports that Science Central is holding its Countdown to Noon on Thursday."
+    },
+    {
+     "who": "miles",
+     "text": "A countdown to lunch. I like the sound of that."
+    },
+    {
+     "who": "nora",
+     "text": "It runs from ten in the morning to three in the afternoon on New Year's Eve. There are balloon drops at noon, and then again at two."
+    },
+    {
+     "who": "miles",
+     "text": "So if you miss the first new year, you get a second one. Do people need to sign up?"
+    },
+    {
+     "who": "nora",
+     "text": "The station says no special reservations are needed, and the event is included with regular admission. Science Central is on North Clinton Street."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "Countdown to Noon",
+     "points": [
+      "Thursday, December 31",
+      "Ten to three",
+      "Balloon drops at noon and two"
+     ],
+     "src": "WOWO"
+    }
+   ],
+   "sources": [
+    {
+     "name": "WOWO",
+     "url": "https://wowo.com/science-central-invites-families-to-ring-in-2027-before-bedtime/",
+     "title": "Science Central Invites Families to Ring in 2027 Before Bedtime"
+    }
+   ],
+   "facts": [
+    "Countdown to Noon, Thursday Dec. 31, 10 a.m. to 3 p.m. (WOWO)",
+    "Balloon drops at noon and 2 p.m. (WOWO)",
+    "Included with admission, no special reservations (WOWO)",
+    "<address> (WOWO)"
+   ],
+   "picture": {
+    "place": "museum",
+    "things": [
+     "balloons",
+     "clock"
+    ],
+    "extra": "sparkle"
+   }
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Counting birds in Austin",
+   "kicker": "Hornsby Bend",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Austin, people have been counting birds. KUT News reports that about two dozen birders met at Hornsby Bend, in East Austin, for the yearly Christmas Bird Count."
+    },
+    {
+     "who": "nora",
+     "text": "A count with feathers. And how did they do?"
+    },
+    {
+     "who": "miles",
+     "text": "Volunteers counted one hundred and eleven species there, and one hundred and twenty-six across the Austin area. One visitor was a short-eared owl, which a researcher there called pretty rare for Central Texas."
+    },
+    {
+     "who": "nora",
+     "text": "Why count at all?"
+    },
+    {
+     "who": "miles",
+     "text": "The results go into a national database that helps scientists track how bird populations are doing. And Hornsby Bend is also one of the city's main wastewater treatment sites."
+    },
+    {
+     "who": "nora",
+     "text": "So the owl chose the water works. Good taste in ponds."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "126",
+     "small": "bird species counted across the Austin area",
+     "say": "twenty-six",
+     "src": "KUT"
+    }
+   ],
+   "sources": [
+    {
+     "name": "KUT News",
+     "url": "https://www.kut.org/energy-environment/2026-12-27/christmas-bird-count-birders-hornsby-bend-austin",
+     "title": "Birders flock to Hornsby Bend for annual Christmas Bird Count"
+    }
+   ],
+   "facts": [
+    "About two dozen birders at Hornsby Bend (KUT)",
+    "111 species at Hornsby Bend, 126 across Austin area (KUT)",
+    "Short-eared owl, called pretty rare by Kevin Anderson, research coordinator (KUT)",
+    "Data goes to national database (KUT)",
+    "One of Austin's primary wastewater treatment facilities (KUT)"
+   ],
+   "picture": {
+    "place": "lake",
+    "things": [
+     "owl",
+     "bird"
+    ]
+   }
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "Bhutan is malaria-free",
+   "kicker": "World Health Organization",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Now some good news. This month, the World Health Organization certified Bhutan, a country in Asia that borders India, as free of malaria."
+    },
+    {
+     "who": "miles",
+     "text": "Malaria is an illness spread by mosquitoes. How big a problem was it there?"
+    },
+    {
+     "who": "nora",
+     "text": "The organization says Bhutan had nearly forty thousand cases in nineteen ninety-four. Its last indigenous case, meaning one picked up locally and not brought in from abroad, was in November of twenty twenty-one."
+    },
+    {
+     "who": "miles",
+     "text": "From forty thousand down to none. That's a long, patient effort."
+    },
+    {
+     "who": "nora",
+     "text": "About six decades of it. Health workers now check the area around any new case quickly, and treatment is free. Bhutan joins forty-seven other countries and one territory with this certificate."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "timeline",
+     "title": "Bhutan and malaria",
+     "points": [
+      {
+       "when": "1964",
+       "what": "National program begins"
+      },
+      {
+       "when": "1994",
+       "what": "Nearly 40,000 cases"
+      },
+      {
+       "when": "2021",
+       "what": "Last local case"
+      },
+      {
+       "when": "2026",
+       "what": "Certified malaria-free"
+      }
+     ],
+     "src": "WHO"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Health Organization",
+     "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+     "title": "Bhutan certified malaria-free by WHO"
+    },
+    {
+     "name": "World Health Organization",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+     "title": "Malaria fact sheet"
+    }
+   ],
+   "facts": [
+    "Certified December 2026; borders India (WHO)",
+    "Nearly 40,000 cases in 1994; last indigenous case November 2021 (WHO)",
+    "Six decades of effort; program launched 1964 (WHO)",
+    "House-to-house screening within 24-48 hours; free treatment (WHO)",
+    "48 countries and one territory including Bhutan (WHO)",
+    "Malaria is spread by mosquitoes (WHO malaria fact sheet)"
+   ],
+   "picture": {
+    "place": "mountains",
+    "things": [
+     "medal",
+     "stethoscope"
+    ]
+   }
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "A long shadow next August",
+   "kicker": "Total solar eclipse, 2027",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Here's one for next year's calendar. NASA's eclipse catalog shows a total solar eclipse on August the second. That's when the Moon completely covers the Sun."
+    },
+    {
+     "who": "nora",
+     "text": "Who gets to see the whole thing?"
+    },
+    {
+     "who": "miles",
+     "text": "The European Space Agency says the path of totality crosses southern Spain, northern Africa and the Arabian Peninsula. A wider area sees part of it. At most, NASA lists six minutes and twenty-three seconds of totality, over Egypt."
+    },
+    {
+     "who": "nora",
+     "text": "How can anyone know that so far ahead?"
+    },
+    {
+     "who": "miles",
+     "text": "The Moon and Earth move in patterns. One is called the Saros, about eighteen years and eleven days. After that stretch, the Sun, Earth and Moon line up in almost the same way again."
+    },
+    {
+     "who": "nora",
+     "text": "So this eclipse has older relatives."
+    },
+    {
+     "who": "miles",
+     "text": "It does. One came in two thousand nine. The next is in twenty forty-five, farther west, because Earth has turned an extra third of a day."
+    },
+    {
+     "who": "nora",
+     "text": "Is anything still uncertain?"
+    },
+    {
+     "who": "miles",
+     "text": "A little. NASA's catalog says the largest uncertainty in its predictions comes from fluctuations, or changes, in Earth's rotation. And nobody can promise clear skies this far out."
+    },
+    {
+     "who": "nora",
+     "text": "One rule, too: looking at the bright Sun without proper eclipse protection can badly hurt your eyes. Ordinary sunglasses don't count."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "map",
+     "title": "Greatest eclipse",
+     "pins": [
+      {
+       "label": "Southern Egypt",
+       "lat": 25.5,
+       "lon": 33.2
+      }
+     ],
+     "src": "NASA"
+    },
+    {
+     "at": 4,
+     "kind": "number",
+     "big": "18 years",
+     "small": "plus about 11 days: one Saros cycle",
+     "say": "eighteen",
+     "src": "NASA"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+     "title": "Eclipses During 2027"
+    },
+    {
+     "name": "NASA",
+     "url": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros136.html",
+     "title": "Catalog of Solar Eclipses of Saros 136"
+    },
+    {
+     "name": "NASA",
+     "url": "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html",
+     "title": "Eclipses and the Saros"
+    },
+    {
+     "name": "European Space Agency",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/05/Total_solar_eclipse_2_August_2027_Global_map",
+     "title": "Total solar eclipse 2 August 2027 - Global map"
+    },
+    {
+     "name": "NASA Science",
+     "url": "https://science.nasa.gov/eclipses/safety/",
+     "title": "Eclipse Viewing Safety"
+    }
+   ],
+   "facts": [
+    "Total solar eclipse Aug. 2, 2027 (NASA 2027 page)",
+    "Totality visible from southern Spain, northern Africa, Arabian Peninsula; partial over wider area (ESA)",
+    "Greatest eclipse 6m23s at 25.5N 33.2E (NASA Saros 136 catalog)",
+    "Saros about 18 years 11 days; similar geometry (NASA)",
+    "Same series: July 22, 2009 and August 12, 2045; each shifted about 120 degrees west (NASA)",
+    "Largest uncertainty is fluctuation in Earth's rotation (NASA Saros 136)",
+    "Sun viewing needs eye protection; sunglasses are not safe (NASA safety page)"
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "sun",
+     "moon",
+     "earthglobe"
+    ]
+   }
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "Not quite stars",
+   "kicker": "Webb Space Telescope",
+   "status": "mixed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Staying in space, NASA has been showing off a Webb telescope view of a young star cluster called N.G.C. six oh two."
+    },
+    {
+     "who": "miles",
+     "text": "It sits near the edge of a small neighbor galaxy, about two hundred thousand light-years away."
+    },
+    {
+     "who": "nora",
+     "text": "In research announced in twenty twenty-four, astronomers using Webb reported likely brown dwarfs there. Those are bigger than giant planets, but too small to shine the way true stars do."
+    },
+    {
+     "who": "miles",
+     "text": "You said likely."
+    },
+    {
+     "who": "nora",
+     "text": "I did. The team calls them candidates. If they're confirmed, they'd be the first young brown dwarfs found outside our own galaxy, the Milky Way. That could help show how stars formed long ago."
+    },
+    {
+     "who": "miles",
+     "text": "So, a maybe worth watching."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "number",
+     "big": "200,000",
+     "small": "light-years to the neighbor galaxy, roughly",
+     "say": "thousand",
+     "src": "ESA/Webb"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ESA/Webb",
+     "url": "https://esawebb.org/news/weic2425/",
+     "title": "Webb finds candidates for first young brown dwarfs outside the Milky Way"
+    },
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "title": "Webb Telescope Brings Hidden Stars to Light"
+    }
+   ],
+   "facts": [
+    "NASA features a Webb image of star cluster NGC 602 (NASA)",
+    "Near outskirts of Small Magellanic Cloud, satellite galaxy about 200,000 light-years away (ESA/Webb)",
+    "2024 release reports brown dwarf candidates (ESA/Webb)",
+    "Brown dwarfs: more massive than giant planets, not enough mass to become full stars (ESA/Webb)",
+    "Would be first young brown dwarfs outside the Milky Way; helps study early star formation (ESA/Webb)"
+   ],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "telescope",
+     "planet"
+    ],
+    "extra": "sparkle"
+   }
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "A very small hippo",
+   "kicker": "Metro Richmond Zoo",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Time for the hippo. The Guardian reports that the Metro Richmond Zoo in Virginia has a new baby pygmy hippo, born on December the twenty-first."
+    },
+    {
+     "who": "nora",
+     "text": "How small is small?"
+    },
+    {
+     "who": "miles",
+     "text": "About thirteen pounds. Adults weigh somewhere between three hundred and thirty and six hundred and sixty. He doesn't have a name yet."
+    },
+    {
+     "who": "nora",
+     "text": "Plenty of time to think of one. Does he have family there?"
+    },
+    {
+     "who": "miles",
+     "text": "He does, including an older sister named Poppy. The zoo says he was nursing soon after birth. His arrival matters, because only about two to three thousand pygmy hippos are believed to remain in the wild, in West Africa."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "13 pounds",
+     "small": "the calf's weight at first check",
+     "say": "thirteen",
+     "src": "The Guardian"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+     "title": "Virginia zoo welcomes birth of baby pygmy hippo"
+    }
+   ],
+   "facts": [
+    "Male calf born Dec. 21 at Metro Richmond Zoo (Guardian)",
+    "Older sibling Poppy (Guardian)",
+    "Weighed 13 lb; adults 330 to 660 lb; unnamed (Guardian)",
+    "Nursing shortly after birth (zoo, via Guardian)",
+    "About 2,000 to 3,000 believed to remain in wild; native to west Africa (Guardian)"
+   ],
+   "picture": {
+    "place": "river",
+    "things": [
+     "tree",
+     "flower"
+    ],
+    "ground": "green"
+   }
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "A first at the U.N.",
+   "kicker": "United Nations, New York",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Our world story is at the United Nations headquarters, in New York City. For the first time, a woman is set to lead the organization."
+    },
+    {
+     "who": "miles",
+     "text": "Who is it?"
+    },
+    {
+     "who": "nora",
+     "text": "Catherine Pollard, from Guyana, on the northern coast of South America. U.N. News says the General Assembly, where member countries meet, appointed her as caretaker Secretary-General."
+    },
+    {
+     "who": "miles",
+     "text": "Caretaker meaning temporary?"
+    },
+    {
+     "who": "nora",
+     "text": "Yes. She serves for two months, from January the first to the end of February, while the search for a longer-term leader goes on. Under the rules for this appointment, she won't be considered for that job."
+    },
+    {
+     "who": "miles",
+     "text": "Who's finishing up?"
+    },
+    {
+     "who": "nora",
+     "text": "António Guterres, whose second five-year term ends on Thursday. Ms. Pollard has worked at the United Nations since nineteen eighty-nine, so she knows the building well."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "U.N. headquarters",
+     "pins": [
+      {
+       "label": "New York City",
+       "lat": 40.75,
+       "lon": -73.97
+      }
+     ],
+     "src": "United Nations"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Caretaker leader",
+     "points": [
+      "Catherine Pollard of Guyana",
+      "January and February 2027",
+      "Search for successor goes on"
+     ],
+     "src": "UN News"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169065",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+    },
+    {
+     "name": "United Nations",
+     "url": "https://www.un.org/en/visit",
+     "title": "Visitors Services New York"
+    }
+   ],
+   "facts": [
+    "UN headquarters in New York (UN visitors page)",
+    "Pollard is first woman to lead the UN; from Guyana; appointed by General Assembly (UN News)",
+    "Term 1 January to 28 February 2027; not to be considered for next Secretary-General (UN News)",
+    "Guterres's second five-year term ends Dec. 31, a Thursday (UN News)",
+    "Joined UN in 1989 (UN News)",
+    "Guyana on northern coast of South America (general geography)"
+   ],
+   "picture": {
+    "place": "worldmap",
+    "things": [
+     "earthglobe",
+     "tallbuilding"
+    ]
+   }
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "How do we know?",
+   "kicker": "Checking malaria-free",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "How do we know Bhutan is really free of malaria? It takes more than a country saying so."
+    },
+    {
+     "who": "nora",
+     "text": "The World Health Organization asks for proof that malaria hasn't spread locally anywhere in the country for at least three years in a row. There also has to be a working system to catch new cases."
+    },
+    {
+     "who": "miles",
+     "text": "Then the organization sends a team to check the report on the ground, and independent advisers review it. Cases brought in from abroad can still happen. What counts is stopping the local spread."
+    },
+    {
+     "who": "nora",
+     "text": "That's a high bar, which is the point. And we have no corrections today."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "The test",
+     "points": [
+      "Three years, no local spread",
+      "A system to catch new cases",
+      "Outside team checks in person"
+     ],
+     "src": "WHO"
+    }
+   ],
+   "sources": [
+    {
+     "name": "World Health Organization",
+     "url": "https://www.who.int/teams/global-malaria-programme/elimination/certification-process",
+     "title": "Elimination certification process"
+    },
+    {
+     "name": "World Health Organization",
+     "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+     "title": "Bhutan certified malaria-free by WHO"
+    }
+   ],
+   "facts": [
+    "At least 3 consecutive years of interrupted local transmission and working surveillance (WHO)",
+    "Evaluation team makes field visits; advisory group reviews (WHO)",
+    "Imported cases still handled after certification (WHO release)"
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "magnifier",
+     "microscope"
+    ]
+   }
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "Something to talk about",
+   "kicker": "Your turn",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Here's our question. Bird counters and eclipse catalogs both depend on people writing things down carefully, year after year."
+    },
+    {
+     "who": "miles",
+     "text": "If you could start a record that people would still be reading in fifty years, what would you keep track of, and why? It could be something as small as the birds outside your window."
+    }
+   ],
+   "screen": [],
+   "sources": [],
+   "facts": [],
+   "picture": {
+    "place": "library",
+    "things": [
+     "book",
+     "pencils"
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "That's our show",
+   "kicker": "Sources are on the page",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "That's Near and Far for today. You'll find our sources on the page, if you'd like to look for yourself."
+    },
+    {
+     "who": "nora",
+     "text": "Miles and I are computer-made, and an A.I. helped write this show. The towns, the people, the places and the sources are all real."
+    },
+    {
+     "who": "miles",
+     "text": "Enjoy these last days of the year. And if you're in Clinton, take it slow in that fog."
+    },
+    {
+     "who": "nora",
+     "text": "Goodbye, everyone."
+    }
+   ],
+   "screen": [],
+   "sources": [],
+   "facts": [],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "house",
+     "lantern"
+    ]
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is mediation, and how is it used in the Wabash County program?",
+   "a": "A trained, neutral person helps people talk a problem through; family mediation is used to improve school attendance."
+  },
+  {
+   "q": "What does a country need to show to be certified malaria-free?",
+   "a": "At least three years in a row without local spread, and a working system to catch new cases."
+  },
+  {
+   "q": "Why can astronomers predict eclipses years ahead?",
+   "a": "The motions of the Moon and Earth follow patterns, such as the Saros cycle of about eighteen years and eleven days."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "grant",
+   "means": "Money given for a particular purpose."
+  },
+  {
+   "word": "totality",
+   "means": "The part of a solar eclipse when the Moon completely covers the Sun."
+  },
+  {
+   "word": "species",
+   "means": "A particular kind of living thing."
+  },
+  {
+   "word": "brown dwarf",
+   "means": "An object bigger than a giant planet but too small to shine as a true star."
+  },
+  {
+   "word": "caretaker",
+   "means": "Someone who holds a job for a short time until a longer-term choice is made."
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Clinton, Indiana local story",
+   "source": "Vermillion Trails Alliance, Clinton Public Library and others",
+   "why": "The hike report page would not open, and the library site found belongs to a Clinton outside Indiana."
+  },
+  {
+   "item": "US strikes on Cuba",
+   "source": "several",
+   "why": "Violent story."
+  },
+  {
+   "item": "Scientists turned fish cells into lasers",
+   "source": "Ars Technica",
+   "why": "The method involved killing fish."
+  },
+  {
+   "item": "Austin and Fort Wayne items from WANE and KXAN",
+   "source": "WANE, KXAN",
+   "why": "Pages could not be opened."
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": [
+   {
+    "id": "open",
+    "line": 0,
+    "problem": "No source text is provided for this segment.",
+    "serious": false
+   },
+   {
+    "id": "science",
+    "line": 8,
+    "problem": "The line says NASA’s catalog identifies changes in Earth’s rotation as the largest prediction uncertainty. The NASA source text provided gives eclipse predictions but does not state that cause.",
+    "serious": false
+   }
+  ]
+ }
+}

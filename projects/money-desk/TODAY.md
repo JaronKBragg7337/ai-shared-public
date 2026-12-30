@@ -1,5 +1,5 @@
 # Money desk - today
-Mon 12/28/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
+Tue 12/29/2026, 9:00 AM. Written by tools/money_ledger.py (plain counter, no AI).
 Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
 
 ## Money
@@ -20,9 +20,9 @@ Ledger: state/money-ledger.md. Rules: projects/money-desk/DESK.md.
   - 1/13 12 days of AI - TBD. The rules page says the prizes are TBD. - https://12-days-of-ai.devpost.com/rules
 
 ## Desk problems
-- 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Error: You’ve reached your free Grok Build usage limit for now. Get SuperGrok for much higher limits, or try again later: https://grok.com/supergrok?referrer=grok-build. No scout file today; not retried.
+- 08:30 | scout | FAILED (grok, 1 min): empty or failed answer: [no stdout] exit 1: Hooks loaded with 3 errors. See /hooks or grok inspect. Error: You’ve reached your free Grok Build usage limit for now. Get SuperGrok for much higher limits, or try again later: https://grok.com/supergrok?referrer=grok-build. No scout file today; not retried.
 
-## Skeptic read (DeepSeek, 2026-12-28 9:15 AM)
-- What earned: nothing yet - the ledger shows $0.00 confirmed outside money; owner money and our own test payments are never revenue, and Stripe is not live.
-- At its kill date: none - no ideas are on the board yet.
-- Fantasy: Soccer Action Jam - it names no prize and its deadline (12/24) is already past, so it cannot pay us.
+## Skeptic read (DeepSeek, 2026-12-29 9:15 AM)
+- What earned: nothing yet, because outside money all time is CONFIRMED $0.00 and owner money is never revenue.
+- At its kill date: none, because the Ideas board has no ideas yet.
+- Fantasy: Soccer Action Jam, because its deadline already passed and it names no prize.
