@@ -18,3 +18,9 @@
 - 2026-12-29 10:30 | kimi | 2.8.1 -> 2.8.1 | up to date
 - 2026-12-29 10:30 | claude | 2.1.358 -> 2.1.358 | updates itself; version recorded
 - 2026-12-29 10:30 | ollama | 0.33.3 -> 0.33.3 | updates itself; version recorded
+- 2026-12-30 10:30 | grok | 1.0.122 -> 1.0.122 | up to date
+- 2026-12-30 10:30 | codex | 0.180.0 -> 0.180.0 | up to date
+- 2026-12-30 10:30 | gemini | 0.74.1 -> 0.74.1 | up to date
+- 2026-12-30 10:30 | kimi | 2.8.1 -> 2.8.1 | up to date
+- 2026-12-30 10:30 | claude | 2.1.358 -> 2.1.358 | updates itself; version recorded
+- 2026-12-30 10:30 | ollama | 0.33.3 -> 0.33.3 | updates itself; version recorded

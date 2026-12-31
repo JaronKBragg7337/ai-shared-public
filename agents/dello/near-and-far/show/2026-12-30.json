@@ -1,0 +1,954 @@
+{
+ "date": "2026-12-30",
+ "words": 1408,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello from Near and Far",
+   "kicker": "Wednesday, December 30",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and welcome to Near and Far. It's Wednesday, December thirtieth, and I'm Nora. The year has just two days left, counting this one."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Coming up, a New Year's jump into spring water, a heat shield for three little helicopters headed to Mars, and a newcomer on a wildlife camera."
+    },
+    {
+     "who": "nora",
+     "text": "A splash, a shield, and some spots. Plus news from four towns. Let's start with the sky."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Coming up",
+     "points": [
+      "A New Year's splash",
+      "Helicopters for Mars",
+      "A jaguar on camera",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "calendar"
+    ],
+    "extra": "sparkle"
+   },
+   "sources": [],
+   "facts": [
+    "Date is Wednesday, December 30, 2026 (materials)"
+   ]
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "A mild end to the year",
+   "kicker": "Four town forecast",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, the National Weather Service expects a partly sunny Wednesday with a high near forty-one. Tonight turns mostly clear, down to around twenty-four."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash looks mostly sunny, with a high near forty-three and very little wind. Tonight's low is around twenty-five."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton may start with patches of freezing fog, which is fog that can leave ice on cold surfaces. Then it's sunny, near forty-five, and about twenty-five tonight."
+    },
+    {
+     "who": "miles",
+     "text": "Austin gets the warm seat. It's sunny with a high near sixty-eight, and tonight only drops to around forty-five."
+    },
+    {
+     "who": "nora",
+     "text": "Looking ahead, New Year's Day stays mild. The forecast has highs from the middle forties to about fifty-one in our Indiana towns, and near seventy-eight in Austin."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Today",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 41,
+       "lo": 24,
+       "sky": "partly",
+       "words": "Partly sunny"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 43,
+       "lo": 25,
+       "sky": "sun",
+       "words": "Mostly sunny"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 45,
+       "lo": 25,
+       "sky": "sun",
+       "words": "Fog, then sun"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 68,
+       "lo": 45,
+       "sky": "sun",
+       "words": "Sunny"
+      }
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "National Weather Service: Fort Wayne IN"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "National Weather Service: Wabash IN"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "National Weather Service: Clinton IN"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "National Weather Service: Austin TX"
+    }
+   ],
+   "facts": [
+    "Fort Wayne: partly sunny, high 41, mostly clear, low 24 (NWS Fort Wayne)",
+    "Wabash: mostly sunny, high 43, calm wind, low 25 (NWS Wabash)",
+    "Clinton: areas of freezing fog before 9am, sunny, high 45, low 25 (NWS Clinton)",
+    "Austin: sunny, high 68, low 45 (NWS Austin)",
+    "New Year's Day highs: Fort Wayne 45, Wabash 47, Clinton 51, Austin 78 (NWS, all four pages)"
+   ]
+  },
+  {
+   "id": "clinton",
+   "part": "near",
+   "town": "Clinton",
+   "title": "A first walk of the year",
+   "kicker": "Clinton area",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "We begin near Clinton. The Vermillion Trails Alliance is inviting people to start the new year on foot, with a First Day Hike on Friday."
+    },
+    {
+     "who": "nora",
+     "text": "A news release, reported by station W.T.W.O., says it runs from noon to one thirty at Trailhead Park in Hillsdale, Indiana."
+    },
+    {
+     "who": "miles",
+     "text": "What happens on the trail?"
+    },
+    {
+     "who": "nora",
+     "text": "There's a one mile walk with tree identification, which means learning to tell which tree is which. Children can take a special storybook walk instead."
+    },
+    {
+     "who": "miles",
+     "text": "Then comes hot cocoa around a campfire. Organizers suggest dressing for the weather and wearing comfortable shoes. Bare winter trees make a good puzzle, since you can't just check the leaves."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "First Day Hike",
+     "points": [
+      "Friday, noon to 1:30",
+      "Trailhead Park, Hillsdale",
+      "One mile, then cocoa"
+     ],
+     "src": "WTWO"
+    }
+   ],
+   "picture": {
+    "place": "forest",
+    "things": [
+     "baretree",
+     "campfire",
+     "shoes"
+    ],
+    "ground": "bare"
+   },
+   "sources": [
+    {
+     "name": "WTWO via Yahoo",
+     "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/vermillion-trails-alliance-holding-first-212013373.html",
+     "title": "Vermillion Trails Alliance holding First Day Hike for start of 2027"
+    },
+    {
+     "name": "Commercial-News",
+     "url": "https://www.commercial-news.com/news/vermillion-trails-alliance-offers-jan-1-hike/article_64b3960c-5a3c-5b4d-98c1-e2210165e7b8.html",
+     "title": "Vermillion Trails Alliance offers Jan. 1 hike"
+    }
+   ],
+   "facts": [
+    "Vermillion Trails Alliance holds a First Day Hike on Jan. 1, 2027 (WTWO, Commercial-News)",
+    "Noon to 1:30 p.m. at Trailhead Park in Hillsdale, Ind. (WTWO; Commercial-News dateline Hillsdale, Ind.)",
+    "One-mile hike with tree identification, or storybook walk for children; cocoa at campfire (WTWO)",
+    "Dress for the weather, comfortable shoes (WTWO)"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Jumping into January",
+   "kicker": "Austin, New Year's Day",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Austin, some people will greet the year by getting wet. The group Save Our Springs Alliance says its yearly Polar Bear Splash is Friday at spring-fed Barton Springs Pool."
+    },
+    {
+     "who": "miles",
+     "text": "Spring-fed means the water comes up out of the ground. The big group jump is at about ten in the morning, according to the group's website."
+    },
+    {
+     "who": "nora",
+     "text": "The group also lists free soup at noon at the South Gate. And there's something new this year, a costume contest."
+    },
+    {
+     "who": "miles",
+     "text": "What's the theme?"
+    },
+    {
+     "who": "nora",
+     "text": "Ancient Waters, Shared Futures. Ideas include prehistoric creatures and Barton Springs salamanders, with handmade and recycled costumes encouraged."
+    },
+    {
+     "who": "miles",
+     "text": "With a forecast near seventy-eight, these may be the most comfortable polar bears anywhere."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Polar Bear Splash",
+     "points": [
+      "Friday, January 1",
+      "Barton Springs Pool",
+      "Group jump about 10 a.m."
+     ],
+     "src": "Save Our Springs"
+    }
+   ],
+   "picture": {
+    "place": "park",
+    "things": [
+     "sun",
+     "tree"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "Save Our Springs Alliance",
+     "url": "https://sosalliance.org/",
+     "title": "Austin's Water Watchdog | Save Our Springs"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "National Weather Service: Austin TX"
+    }
+   ],
+   "facts": [
+    "Annual Polar Bear Splash Friday, Jan. 1, 2027, at spring-fed Barton Springs Pool (Save Our Springs Alliance)",
+    "Community jump about 10 a.m.; free soup at noon at South Gate (Save Our Springs Alliance)",
+    "New costume contest, theme Ancient Waters, Shared Futures; prehistoric creatures, salamanders; handmade and recycled encouraged (Save Our Springs Alliance)",
+    "New Year's Day high near 78 (NWS Austin)"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "A second life for trees",
+   "kicker": "Fort Wayne recycling",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Fort Wayne has a plan for real Christmas trees. The Journal Gazette reports that City Utilities is waiving its usual disposal fees through January fifteenth."
+    },
+    {
+     "who": "nora",
+     "text": "Waiving means they won't charge. Where do the trees go?"
+    },
+    {
+     "who": "miles",
+     "text": "To the Biosolids Handling Facility on Lake Avenue, weekdays from seven in the morning to three in the afternoon. It's closed on New Year's Day."
+    },
+    {
+     "who": "nora",
+     "text": "First, take off the lights, ornaments, tinsel, stand and any plastic bag. Artificial trees, wreaths and garlands aren't accepted, and you unload the tree yourself."
+    },
+    {
+     "who": "miles",
+     "text": "The trees get turned into mulch, a layer of chopped plant material that helps cover soil. The city plans to offer it to residents at no cost in spring."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "Jan. 15",
+     "small": "Last day for the free tree drop-off offer",
+     "say": "fifteenth",
+     "src": "Journal Gazette"
+    }
+   ],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "christmastree",
+     "recycling",
+     "truck"
+    ],
+    "ground": "bare"
+   },
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/fort-wayne-city-utilities-to-recycle-christmas-trees-into-mulch-at-no-cost-to-residents/article_12063392-4e47-423f-a2df-c0e320ec7cd3.html",
+     "title": "Fort Wayne City Utilities to recycle Christmas trees into mulch at no cost to residents"
+    }
+   ],
+   "facts": [
+    "City Utilities waives normal disposal fees for real trees through Jan. 15 (Journal Gazette)",
+    "Biosolids Handling Facility, <address>, 7 a.m. to 3 p.m. weekdays, closed Jan. 1 (Journal Gazette)",
+    "Remove lights, ornaments, tinsel, stands, bags; no artificial trees, wreaths, garlands; residents unload (Journal Gazette)",
+    "Trees become mulch offered to residents at no cost in spring (Journal Gazette)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "Paddles and boots",
+   "kicker": "Wabash County, Friday",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Wabash County has its own ways to begin the year. The Visit Wabash County events page lists a Polar Paddle on Friday morning at nine."
+    },
+    {
+     "who": "miles",
+     "text": "That's a trip of about twenty minutes down the Wabash River, launching at Hanging Rock, near Lagro. The listing says it's free, with chili and coffee afterward."
+    },
+    {
+     "who": "nora",
+     "text": "And if you'd rather stay on dry land?"
+    },
+    {
+     "who": "miles",
+     "text": "There's a First Day Hike at Asherwood at one in the afternoon, exploring ravines and rivers. A ravine is a deep, narrow valley. The page says space is limited, so check it before you go."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "timeline",
+     "title": "New Year's Day",
+     "points": [
+      {
+       "when": "9 a.m.",
+       "what": "Polar Paddle"
+      },
+      {
+       "when": "1 p.m.",
+       "what": "Hike at Asherwood"
+      },
+      {
+       "when": "2 p.m.",
+       "what": "Hike wraps up"
+      }
+     ],
+     "src": "Visit Wabash County"
+    }
+   ],
+   "picture": {
+    "place": "river",
+    "things": [
+     "canoe",
+     "soup"
+    ],
+    "ground": "bare"
+   },
+   "sources": [
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/polar-paddle/",
+     "title": "Polar Paddle - Visit Wabash County"
+    },
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/first-day-hike-asherwood/",
+     "title": "First Day Hike: Asherwood - Visit Wabash County"
+    }
+   ],
+   "facts": [
+    "Polar Paddle Jan. 1, 9 to 10 a.m., about 20 minutes on the Wabash River, launch at Hanging Rock, Lagro; free; chili and coffee after (Visit Wabash County)",
+    "First Day Hike at Asherwood Jan. 1, 1 to 2 p.m., ravines and rivers, space limited (Visit Wabash County)"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "A school carried uphill",
+   "kicker": "Good news from Vietnam",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Our good news comes from the mountains of Da Nang, in Vietnam. A small community there has a new, sturdy preschool, and neighbors helped carry it up the mountain."
+    },
+    {
+     "who": "nora",
+     "text": "Carry it? Literally?"
+    },
+    {
+     "who": "miles",
+     "text": "Much of the material, yes. The news site VnExpress says vehicles couldn't manage the last stretch, about seven kilometers of steep dirt road. So people hauled cement, bricks and steel on their backs."
+    },
+    {
+     "who": "nora",
+     "text": "Before this, young pupils studied in an old wooden building that termites had damaged, and storms sometimes flooded it."
+    },
+    {
+     "who": "miles",
+     "text": "The new school opened on December twenty-third. VnExpress helped back the project, along with the Hope Foundation, so it's part of the story it tells."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "7 km",
+     "small": "of steep road where supplies went by hand",
+     "say": "seven",
+     "src": "VnExpress"
+    }
+   ],
+   "picture": {
+    "place": "mountains",
+    "things": [
+     "school",
+     "books"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "VnExpress International",
+     "url": "https://e.vnexpress.net/news/news/da-nang-villagers-carry-building-materials-up-mountain-to-build-school-5161387.html",
+     "title": "Da Nang villagers carry building materials up mountain to build school"
+    }
+   ],
+   "facts": [
+    "Hamlet 6A in Da Nang's Tra Van Commune built a new preschool; residents carried cement, bricks and steel (VnExpress)",
+    "Vehicles could not pass the final 7 km of steep dirt road (VnExpress)",
+    "Children had studied in an aging, termite-infested wooden building that storms sometimes flooded (VnExpress)",
+    "School inaugurated Dec. 23; Hope Foundation and VnExpress support the school program (VnExpress)"
+   ]
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "A shield for Mars",
+   "kicker": "NASA's SkyFall mission",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Now to our bigger science story. NASA says it is building the heat shield for a mission called SkyFall, which will carry three helicopters to Mars."
+    },
+    {
+     "who": "miles",
+     "text": "Three helicopters! Why do they need a shield?"
+    },
+    {
+     "who": "nora",
+     "text": "Their capsule will hit the thin Martian atmosphere so fast that it heats up intensely. The shield is the protective layer that takes that heat, so the helicopters inside don't."
+    },
+    {
+     "who": "miles",
+     "text": "And then they land like the earlier rovers?"
+    },
+    {
+     "who": "nora",
+     "text": "Not quite. NASA's plan is for the helicopters to leave the capsule in midair and fly themselves down. Then they'd search for ice under the surface, gather data and scout places for future explorers."
+    },
+    {
+     "who": "miles",
+     "text": "We know a helicopter can fly there. NASA's little Ingenuity made the first powered, controlled flight on another planet."
+    },
+    {
+     "who": "nora",
+     "text": "The shield uses two materials made at NASA's Ames center in California. One of them, for the back side, should save about four weeks and roughly a million dollars."
+    },
+    {
+     "who": "miles",
+     "text": "What don't we know yet?"
+    },
+    {
+     "who": "nora",
+     "text": "Whether it all works on the day. NASA expects the capsule to reach Mars in twenty thirty, so the real test is still ahead, and so is any discovery of ice."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "3",
+     "small": "helicopters riding to Mars inside SkyFall",
+     "say": "three",
+     "src": "NASA"
+    },
+    {
+     "at": 6,
+     "kind": "facts",
+     "title": "The heat shield",
+     "points": [
+      "Built at NASA Ames",
+      "Two materials, front and back",
+      "Mars arrival due in 2030"
+     ],
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "mars",
+    "things": [
+     "helicopter",
+     "rocket"
+    ]
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+     "title": "NASA Builds SkyFall Mission's Heat Shield"
+    }
+   ],
+   "facts": [
+    "NASA is building SkyFall's thermal protection system to shield the capsule and three helicopters during atmospheric entry (NASA)",
+    "Helicopters deploy from capsule mid-air and fly to the surface; search for subsurface ice, collect data, scout for future exploration (NASA)",
+    "Ingenuity achieved the first powered, controlled flight on another planet (NASA)",
+    "Two Ames-developed materials, C-PICA forebody and MERINO aft body; MERINO expected to save about four weeks and about $1 million (NASA)",
+    "Capsule reaches Mars in 2030 (NASA)"
+   ]
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "The station cools again",
+   "kicker": "Space station repair",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "We've been following a repair on the International Space Station, and here's what's new. NASA says Tuesday's spacewalk finished the pump work and brought the broken cooling loop fully back."
+    },
+    {
+     "who": "nora",
+     "text": "Astronauts Anil Menon and Joshua Kutryk spent about six and a half hours outside. They connected four fluid lines to the spare pump and moved the failed one into storage."
+    },
+    {
+     "who": "miles",
+     "text": "Did the new pump start?"
+    },
+    {
+     "who": "nora",
+     "text": "It did. Ground teams switched it on, and NASA says that cooling loop, one of two outside the station, is operating normally. Over the coming days, they'll restore power to equipment that was shut off on purpose."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "number",
+     "big": "6h 27m",
+     "small": "length of Tuesday's spacewalk",
+     "say": "six",
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "spacestation",
+     "astronaut"
+    ]
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+     "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality"
+    }
+   ],
+   "facts": [
+    "Menon (NASA) and Kutryk (CSA) completed a 6 h 27 min spacewalk restoring full function to a cooling loop (NASA)",
+    "Connected four fluid lines; moved failed pump module to external storage (NASA)",
+    "Ground teams started the spare pump; Loop B operating normally; power to nonessential systems to be restored in coming days (NASA)"
+   ]
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "Meet Seis the jaguar",
+   "kicker": "Southern Arizona",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "A new jaguar has turned up in southern Arizona. The Associated Press reports that a University of Arizona wildlife camera photographed it on December twenty-first."
+    },
+    {
+     "who": "miles",
+     "text": "He's been nicknamed Seis, Spanish for six. He's a young male who wandered up from Mexico."
+    },
+    {
+     "who": "nora",
+     "text": "He's the third jaguar confirmed there in less than eighteen months. The center says that shows the habitat can support the species."
+    },
+    {
+     "who": "miles",
+     "text": "A lasting population isn't established, though. No females have moved in, and these cats need room to travel between mountain ranges."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "3",
+     "small": "jaguars confirmed there in under 18 months",
+     "say": "third",
+     "src": "Associated Press"
+    }
+   ],
+   "picture": {
+    "place": "mountains",
+    "things": [
+     "camera"
+    ],
+    "ground": "dry"
+   },
+   "sources": [
+    {
+     "name": "Associated Press via WTOP",
+     "url": "https://wtop.com/national/2026/12/another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us/",
+     "title": "Another jaguar spotted in Arizona, raising hope for species in US"
+    }
+   ],
+   "facts": [
+    "University of Arizona Wild Cat Research & Conservation Center photographed the jaguar Dec. 21 (AP)",
+    "Nicknamed Seis, young male, roamed in from Mexico (AP)",
+    "Third confirmed jaguar in less than 18 months; center says habitat can support the species (AP)",
+    "Without females no permanent presence; connectivity between mountain ranges is critical (AP)"
+   ]
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "Ancient art near mines",
+   "kicker": "Western Turkey",
+   "status": "mixed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Our world story is in western Turkey, in the Latmos Mountains near Lake Bafa. Rock shelters there hold paintings roughly eight thousand years old."
+    },
+    {
+     "who": "nora",
+     "text": "N.P.R. reports they show peaceful community life, including what looks like people dancing in a spring celebration."
+    },
+    {
+     "who": "miles",
+     "text": "The same mountains hold feldspar and quartz, minerals used to make things like ceramics. Mines that blast for them have been spreading, and one is about a quarter mile from a painted shelter."
+    },
+    {
+     "who": "nora",
+     "text": "A local guide worries that paintings nobody has recorded could be lost. Mining companies say their work is vital to Turkey's economy. N.P.R. says industry officials didn't answer its questions about the quarries."
+    },
+    {
+     "who": "miles",
+     "text": "Local people are also going to court. One farmer won a ruling that blocked a large quarry expansion."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "Latmos Mountains",
+     "pins": [
+      {
+       "label": "Latmos, Turkey",
+       "lat": 37.55,
+       "lon": 27.55
+      }
+     ],
+     "src": "NPR"
+    }
+   ],
+   "picture": {
+    "place": "mountains",
+    "things": [
+     "paint",
+     "mappaper"
+    ],
+    "ground": "dry"
+   },
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+     "title": "In Turkey, a mining boom puts prehistoric cave paintings at risk"
+    }
+   ],
+   "facts": [
+    "Latmos Mountains above Lake Bafa, western Turkey; paintings roughly 8,000 years old (NPR)",
+    "Paintings depict peaceful community life, apparently dancing in a spring celebration (NPR)",
+    "Feldspar and quartz used in ceramics; open-pit mines with blasting spreading; one a quarter mile from Kerdemlik shelter (NPR)",
+    "Guide worries undiscovered paintings may be in danger; companies say work is vital; industry officials did not respond to NPR (NPR)",
+    "A farmer won a court ruling blocking a quarry expansion (NPR)"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "How do we know?",
+   "kicker": "Telling jaguars apart",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "How do we know Seis is a new jaguar and not a repeat visitor? According to the Associated Press, he was at first mistaken for Cinco, the jaguar already known in the area."
+    },
+    {
+     "who": "miles",
+     "text": "The answer was in the spots. Each jaguar's pattern is different, so researchers can compare photographs and tell them apart."
+    },
+    {
+     "who": "nora",
+     "text": "We read the A.P. report, but we haven't compared the photos ourselves. So that part rests on the researchers, and we're telling you who they are: the University of Arizona's wild cat center. We have no corrections today."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Checking a jaguar",
+     "points": [
+      "Camera took the photo",
+      "Spot patterns compared",
+      "Not Cinco, but a new cat"
+     ],
+     "src": "Associated Press"
+    }
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "camera",
+     "magnifier"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Associated Press via WTOP",
+     "url": "https://wtop.com/national/2026/12/another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us/",
+     "title": "Another jaguar spotted in Arizona, raising hope for species in US"
+    }
+   ],
+   "facts": [
+    "Seis was initially mistaken for Cinco; spots reveal identity (AP)",
+    "No corrections listed in materials"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "Something to talk about",
+   "kicker": "For class or dinner",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Here's one to talk over. The people in Da Nang helped carry a school up a mountain, together."
+    },
+    {
+     "who": "nora",
+     "text": "What's something in your own community that would be worth carrying, one load at a time? And what would your load be?"
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "classroom",
+    "things": [
+     "books",
+     "pencils"
+    ]
+   },
+   "sources": [],
+   "facts": [
+    "Refers to the VnExpress story above"
+   ]
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "See you next time",
+   "kicker": "Goodbye for now",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "You'll find our sources on the page. Miles and I are computer-made, and an A.I. helped write this show. The people, places and sources are real."
+    },
+    {
+     "who": "miles",
+     "text": "So whether your Friday involves a paddle, a hike or a very warm polar bear, enjoy it. Goodbye from Near and Far."
+    },
+    {
+     "who": "nora",
+     "text": "Goodbye, and watch for spots."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "moon"
+    ],
+    "extra": "sparkle"
+   },
+   "sources": [],
+   "facts": [
+    "Disclosure required by the show's rules"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "What will the trees dropped off in Fort Wayne become?",
+   "a": "Mulch, which residents can get at no cost in the spring."
+  },
+  {
+   "q": "Why does the SkyFall capsule need a heat shield?",
+   "a": "Entering the Martian atmosphere at high speed creates intense heat, and the shield protects the helicopters inside."
+  },
+  {
+   "q": "How can researchers tell one jaguar from another?",
+   "a": "By comparing the spot patterns in photographs."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "waive",
+   "means": "to choose not to charge a fee"
+  },
+  {
+   "word": "mulch",
+   "means": "a layer of chopped plant material spread over soil"
+  },
+  {
+   "word": "atmosphere",
+   "means": "the layer of gases around a planet"
+  },
+  {
+   "word": "habitat",
+   "means": "the natural home of a living thing"
+  },
+  {
+   "word": "ravine",
+   "means": "a deep, narrow valley"
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Military strikes in Cuba",
+   "source": "AP, France 24",
+   "why": "violent story"
+  },
+  {
+   "item": "Winter storms and flood warnings",
+   "source": "National Weather Service and news outlets",
+   "why": "disaster coverage"
+  },
+  {
+   "item": "Austin Polar Bear Splash and tree recycling pages at KXAN and WANE",
+   "source": "KXAN, WANE",
+   "why": "pages refused automated reading; other sources used"
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": [
+   {
+    "id": "world",
+    "line": 3,
+    "problem": "The line says industry officials did not answer NPR’s questions about the quarries; the source text shown says mining companies consider their work vital to Turkey’s economy, but does not mention unanswered questions.",
+    "serious": false
+   },
+   {
+    "id": "world",
+    "line": 4,
+    "problem": "The line says a farmer won a ruling blocking a large quarry expansion; that ruling is not stated in the source text shown.",
+    "serious": false
+   },
+   {
+    "id": "world",
+    "line": 0,
+    "problem": "The map card gives the Latmos pin coordinates as 37.55, 27.55; those specific coordinates are not stated in the source text.",
+    "serious": false
+   }
+  ]
+ }
+}

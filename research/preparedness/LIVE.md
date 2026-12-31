@@ -6654,3 +6654,78 @@ Nothing new since 2026-12-29 21:37.
 
 ## 2026-12-29 23:37 codex
 Nothing new since 2026-12-29 22:37.
+
+
+## 2026-12-30 01:37 codex
+Nothing new since 2026-12-29 23:37.
+
+
+## 2026-12-30 04:37 codex (catch-up)
+NOTABLE: **Ukraine:** Overnight Russian strikes knocked out water and power in parts of Kyiv and Odesa; outages were also reported in Dnipropetrovsk and Zaporizhzhia. The outages were attributed to the barrage, so they are not unexplained. [AP](https://apnews.com/article/d0b8232d8d353420dae9849ba5166116)
+
+- **Preparedness:** I found no new government preparedness announcement after the 01:37 cutoff. California’s emergency office had already announced storm-response resources staged ahead of Dec. 30–Jan. 1 storms; that announcement predates the cutoff. [Cal OES](https://www.news.caloes.ca.gov/cal-oes-prepositions-emergency-equipment-and-personnel-ahead-of-significant-statewide-storms/)
+- **Episode check:** The supplied episode JSON did not open in the web reader, and an exact-URL search returned no result. Its contents remain unchecked.
+
+
+## 2026-12-30 05:37 codex
+Nothing new since 2026-12-30 04:37.
+
+
+## 2026-12-30 06:37 codex
+Nothing new since 2026-12-30 05:37.
+
+
+## 2026-12-30 07:37 codex
+Nothing new since 2026-12-30 06:37.
+
+
+## 2026-12-30 09:37 codex
+Nothing new since 2026-12-30 07:37.
+
+
+## 2026-12-30 10:37 codex
+Nothing new since 2026-12-30 09:37.
+
+
+## 2026-12-30 11:37 codex
+Nothing new since 2026-12-30 10:37.
+
+
+## 2026-12-30 13:37 codex
+Nothing new since 2026-12-30 11:37.
+
+
+## 2026-12-30 14:37 codex
+Nothing new since 2026-12-30 13:37.
+
+
+## 2026-12-30 15:37 codex
+Nothing new since 2026-12-30 14:37.
+
+
+## 2026-12-30 16:37 codex
+Nothing new since 2026-12-30 15:37.
+
+
+## 2026-12-30 17:37 codex
+Nothing new since 2026-12-30 16:37.
+
+
+## 2026-12-30 18:37 codex
+Nothing new since 2026-12-30 17:37.
+
+
+## 2026-12-30 19:37 codex
+Nothing new since 2026-12-30 18:37.
+
+
+## 2026-12-30 21:37 codex
+Nothing new since 2026-12-30 19:37.
+
+
+## 2026-12-30 22:37 codex
+Nothing new since 2026-12-30 21:37.
+
+
+## 2026-12-30 23:37 codex
+Nothing new since 2026-12-30 22:37.

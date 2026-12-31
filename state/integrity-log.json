@@ -1263,7 +1263,78 @@
    "note": "some checks did not run: w8: ran out of memory; stopped early (not a hardware error); w5: could not get 0.09 GB of RAM; memory check skipped; w29: ran out of memory; stopped early (not a hardware error)",
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2026-12-30T01:15:17",
+   "ended": "2026-12-30T01:15:33",
+   "minutes": 0.3,
+   "result": "WRONG ANSWERS",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 0.5,
+   "free_ram_gb_start": 4.5,
+   "free_ram_gb_min": 0.7,
+   "mem_passes": 17,
+   "mem_gb_verified": 1.6,
+   "cpu_checks": 32,
+   "disk_gb": 0,
+   "disk_files": 0,
+   "disk_read_mode": null,
+   "worker_cpu_seconds": 80.4,
+   "worker_peak_mem_gb_sum": 5.69,
+   "system_cpu_pct": 32,
+   "mismatches": 4,
+   "mismatch_by_kind": {
+    "crash": 4
+   },
+   "details": [
+    {
+     "t": "2026-12-30T01:15:33",
+     "worker": 8,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    },
+    {
+     "t": "2026-12-30T01:15:33",
+     "worker": 9,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    },
+    {
+     "t": "2026-12-30T01:15:33",
+     "worker": 12,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    },
+    {
+     "t": "2026-12-30T01:15:33",
+     "worker": 20,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    }
+   ],
+   "notes": [
+    "w18: could not get 0.09 GB of RAM; memory check skipped",
+    "w21: could not get 0.09 GB of RAM; memory check skipped",
+    "w26: ran out of memory; stopped early (not a hardware error)",
+    "w10: could not get 0.09 GB of RAM; memory check skipped",
+    "w13: could not get 0.09 GB of RAM; memory check skipped",
+    "w11: ran out of memory; stopped early (not a hardware error)",
+    "w7: ran out of memory; stopped early (not a hardware error)",
+    "w16: ran out of memory; stopped early (not a hardware error)",
+    "w15: ran out of memory; stopped early (not a hardware error)"
+   ],
+   "note": "stopped early: free RAM fell to 0.7 GB (giving it back to the other programs)",
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-29T01:45:19"
+ "updated": "2026-12-30T01:15:33"
 }
