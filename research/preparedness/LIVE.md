@@ -6729,3 +6729,79 @@ Nothing new since 2026-12-30 21:37.
 
 ## 2026-12-30 23:37 codex
 Nothing new since 2026-12-30 22:37.
+
+
+## 2026-12-31 01:37 codex
+Nothing new since 2026-12-30 23:37.
+
+
+## 2026-12-31 04:37 codex (catch-up)
+- **NOTABLE: Ukraine:** Overnight Russian missile and drone strikes knocked out power and water in parts of Kyiv and four other regions. Ukrainian officials attributed the outages to the strikes; they were not unexplained. AP reported more than 420,000 households without electricity after the barrage. [AP](https://apnews.com/article/bd174b4676c52a669054ea42af13f14a) [Reuters](https://www.reuters.com/world/europe/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/)
+
+- **Preparedness:** I found no new government preparedness move announced after the 1:37 AM Indianapolis cutoff.
+
+- **Episode check:** The supplied Dec. 31 episode JSON would not open in the web reader, and searching its exact URL returned no result. Its contents remain unchecked.
+
+
+## 2026-12-31 05:37 codex
+Nothing new since 2026-12-31 04:37.
+
+
+## 2026-12-31 06:37 codex
+Nothing new since 2026-12-31 05:37.
+
+
+## 2026-12-31 07:37 codex
+Nothing new since 2026-12-31 06:37.
+
+
+## 2026-12-31 09:37 codex
+Nothing new since 2026-12-31 07:37.
+
+
+## 2026-12-31 10:37 codex
+Nothing new since 2026-12-31 09:37.
+
+
+## 2026-12-31 11:37 codex
+Nothing new since 2026-12-31 10:37.
+
+
+## 2026-12-31 13:37 codex
+Nothing new since 2026-12-31 11:37.
+
+
+## 2026-12-31 14:37 codex
+Nothing new since 2026-12-31 13:37.
+
+
+## 2026-12-31 15:37 codex
+Nothing new since 2026-12-31 14:37.
+
+
+## 2026-12-31 16:37 codex
+Nothing new since 2026-12-31 15:37.
+
+
+## 2026-12-31 17:37 codex
+Nothing new since 2026-12-31 16:37.
+
+
+## 2026-12-31 18:37 codex
+Nothing new since 2026-12-31 17:37.
+
+
+## 2026-12-31 19:37 codex
+Nothing new since 2026-12-31 18:37.
+
+
+## 2026-12-31 21:37 codex
+Nothing new since 2026-12-31 19:37.
+
+
+## 2026-12-31 22:37 codex
+Nothing new since 2026-12-31 21:37.
+
+
+## 2026-12-31 23:37 codex
+Nothing new since 2026-12-31 22:37.

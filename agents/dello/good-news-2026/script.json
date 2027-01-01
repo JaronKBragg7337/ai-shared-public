@@ -1,0 +1,157 @@
+{
+ "title": "Good news to end 2026",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "lines": [
+  {
+   "s": "open",
+   "t": "Here are three good stories to end the year.",
+   "gap": 0.9,
+   "c": [
+    "Here are three good stories to end the year.@Here"
+   ]
+  },
+  {
+   "s": "street",
+   "t": "In Detroit, people are growing giant sequoias on empty lots.",
+   "gap": 0.35,
+   "c": [
+    "In Detroit, people are growing@In",
+    "giant sequoias on empty lots.@giant"
+   ]
+  },
+  {
+   "s": "giants",
+   "t": "The little trees are clones of two giants in California.",
+   "gap": 0.3,
+   "c": [
+    "The little trees are clones@The",
+    "of two giants in California.@of"
+   ]
+  },
+  {
+   "s": "giants",
+   "t": "One is called Stagg. It's the fifth-largest tree in the world.",
+   "gap": 0.45,
+   "c": [
+    "One is called Stagg.@One",
+    "It's the fifth-largest tree in the world.@It"
+   ]
+  },
+  {
+   "s": "burn",
+   "t": "The other one, Waterfall, was destroyed by a wildfire.",
+   "gap": 0.55,
+   "c": [
+    "The other one, Waterfall,@The",
+    "was destroyed by a wildfire.@was"
+   ]
+  },
+  {
+   "s": "grow",
+   "t": "But its copies got a second chance, on the east side of Detroit.",
+   "gap": 0.35,
+   "c": [
+    "But its copies got a second chance,@But",
+    "on the east side of Detroit.@on"
+   ]
+  },
+  {
+   "s": "grow",
+   "t": "They were about a foot tall when they went in the ground. | Giant sequoias can live more than three thousand years.",
+   "gap": 1.1,
+   "c": [
+    "They were about a foot tall@They",
+    "when they went in the ground.@when",
+    "Giant sequoias can live@Giant",
+    "more than 3,000 years.@more"
+   ]
+  },
+  {
+   "s": "lights",
+   "t": "In Surprise, Arizona, a crash at a holiday light parade sent four people to the hospital.",
+   "gap": 0.35,
+   "c": [
+    "In Surprise, Arizona,@In",
+    "a crash at a holiday light parade@a",
+    "sent four people to the hospital.@sent"
+   ]
+  },
+  {
+   "s": "lost",
+   "t": "After it, a one-eyed dog named Teddy was missing.",
+   "gap": 0.4,
+   "c": [
+    "After it, a one-eyed dog@After",
+    "named Teddy was missing.@named"
+   ]
+  },
+  {
+   "s": "chase",
+   "t": "Volunteers looked for her for days, and they saw coyotes chasing her.",
+   "gap": 0.4,
+   "c": [
+    "Volunteers looked for her for days,@Volunteers",
+    "and they saw coyotes chasing her.@and"
+   ]
+  },
+  {
+   "s": "trap",
+   "t": "So they put out food, and clothes that smelled like her family.",
+   "gap": 0.45,
+   "c": [
+    "So they put out food,@So",
+    "and clothes that smelled like her family.@and"
+   ]
+  },
+  {
+   "s": "trap",
+   "t": "And on December twenty-first, Teddy walked right in.",
+   "gap": 0.95,
+   "c": [
+    "And on December 21st,@And",
+    "Teddy walked right in.@Teddy"
+   ]
+  },
+  {
+   "s": "home",
+   "t": "She was home for Christmas.",
+   "gap": 1.4,
+   "c": [
+    "She was home for Christmas.@She"
+   ]
+  },
+  {
+   "s": "square",
+   "t": "And at midnight in Times Square, three thousand pounds of confetti comes down, thrown by hand.",
+   "gap": 0.4,
+   "c": [
+    "And at midnight in Times Square,@And",
+    "3,000 pounds of confetti comes down,@three",
+    "thrown by hand.@thrown"
+   ]
+  },
+  {
+   "s": "square",
+   "t": "Thousands of those pieces carry something people wrote. Their wishes for twenty twenty-seven.",
+   "gap": 0.7,
+   "c": [
+    "Thousands of those pieces carry@Thousands",
+    "something people wrote.@something",
+    "Their wishes for 2027.@Their"
+   ]
+  },
+  {
+   "s": "yours",
+   "t": "What would you write on yours?",
+   "gap": 1.3,
+   "c": []
+  },
+  {
+   "s": "end",
+   "t": "Happy New Year, from all of us at Heartbeat Observatory.",
+   "gap": 2.6,
+   "c": []
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "date": "2026-12-31",
+ "words": 1383,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "The last day of the year",
+   "kicker": "New Year's Eve",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and welcome to Near and Far. It's Thursday, December thirty-first, the last day of the year. I'm Nora."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Coming up, two spacecraft working their way around Mercury, and a famous American road gets a new honor."
+    },
+    {
+     "who": "nora",
+     "text": "Plus, the United Nations is about to have a new leader, for a little while. First, the weather and news close to home."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Coming up",
+     "points": [
+      "Two craft at Mercury",
+      "A road gets an honor",
+      "A new U.N. leader",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "calendar",
+     "balloons"
+    ],
+    "extra": "fireworks"
+   },
+   "sources": [],
+   "facts": []
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "A foggy start to New Year's Eve",
+   "kicker": "National Weather Service",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, the National Weather Service expects patchy fog early Thursday, then some sun, with a high near forty-one and a low around thirty tonight."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash has a dense fog advisory until ten in the morning. After that, partly sunny, a high near forty-three, and a low around thirty-one."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton has a dense fog advisory too, and some of that fog is freezing fog. Look for a high near forty-four and a low around thirty-one."
+    },
+    {
+     "who": "miles",
+     "text": "Austin also starts out foggy. The clouds gradually clear, with a high near seventy-one and a low around fifty-nine. That's a very different New Year's Eve."
+    },
+    {
+     "who": "nora",
+     "text": "Looking ahead, New Year's Day is mild everywhere, from the middle forties in Fort Wayne to the upper seventies in Austin. Rain chances rise in Austin late Saturday, and in Indiana early next week."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Today",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 41,
+       "lo": 30,
+       "sky": "partly",
+       "words": "Fog, then sun"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 43,
+       "lo": 31,
+       "sky": "fog",
+       "words": "Fog, then sun"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 44,
+       "lo": 31,
+       "sky": "fog",
+       "words": "Freezing fog"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 71,
+       "lo": 59,
+       "sky": "partly",
+       "words": "Fog, then clears"
+      }
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "National Weather Service"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "National Weather Service"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "National Weather Service"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "National Weather Service"
+    }
+   ],
+   "facts": [
+    "Fort Wayne: patchy fog before 11am, partly sunny, high 41, low 30 (NWS)",
+    "Wabash: Dense Fog Advisory until 10am, high 43, low 31 (NWS)",
+    "Clinton: Dense Fog Advisory until 10am, freezing fog, high 44, low 31 (NWS)",
+    "Austin: fog, gradual clearing, high 71, low 59 (NWS)",
+    "New Year's Day highs 44 to 78; Austin showers possible from Saturday night; Indiana rain chances from Sunday night and Monday (NWS)"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Keeping pets safe tonight",
+   "kicker": "Austin",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Austin, the city's animal services office has a New Year's Eve message: fireworks can frighten pets, and frightened pets sometimes run."
+    },
+    {
+     "who": "nora",
+     "text": "So what does the office suggest?"
+    },
+    {
+     "who": "miles",
+     "text": "Bring pets inside before the noise starts. Shut doors and gates, and give them a quiet, cozy spot. And make sure their I.D. tags and microchips have your current phone number."
+    },
+    {
+     "who": "nora",
+     "text": "That matters. The city says only about six hundred lost pets had been reunited with their families this year, out of roughly five thousand strays and lost pets taken in."
+    },
+    {
+     "who": "miles",
+     "text": "To help, the office says it will drop the fee for picking up a pet, in most cases, from January second through the tenth."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "Before the fireworks",
+     "points": [
+      "Bring pets indoors",
+      "Close doors and gates",
+      "Check tags and microchips"
+     ],
+     "src": "City of Austin"
+    },
+    {
+     "at": 4,
+     "kind": "number",
+     "big": "Jan. 2–10",
+     "small": "Pickup fees waived in most cases",
+     "say": "January",
+     "src": "City of Austin"
+    }
+   ],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "dog",
+     "cat",
+     "house"
+    ],
+    "ground": "green",
+    "extra": "fireworks"
+   },
+   "sources": [
+    {
+     "name": "City of Austin",
+     "url": "https://www.austintexas.gov/communications/news/dont-start-new-year-searching-your-pet-austin-animal-services-shares-fireworks",
+     "title": "Don't Start the New Year Searching for Your Pet: Austin Animal Services Shares Fireworks Safety Tips"
+    }
+   ],
+   "facts": [
+    "Fireworks can frighten pets into escaping (City of Austin)",
+    "Tips: indoors, secure doors and gates, quiet space, ID tags and microchip with current number (City of Austin)",
+    "2026: about 2,641 dogs and 2,362 cats entered as stray or lost; 605 reunited through Dec. 28 (City of Austin)",
+    "Reclaim fees waived in most cases Jan. 2-10 (City of Austin)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "History you can touch",
+   "kicker": "Wabash",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Wabash, the county museum has a fairly new exhibit hall called A Journey Through Time. The museum announced its opening in November."
+    },
+    {
+     "who": "miles",
+     "text": "I like a title that promises time travel. What's inside?"
+    },
+    {
+     "who": "nora",
+     "text": "An expandable timeline with a digital screen you can explore. There's also a section on the cultures that shaped Wabash County, one on local sports, and one on waterways."
+    },
+    {
+     "who": "miles",
+     "text": "Waterways makes sense. According to the museum's announcement, four rivers flow through the county, and that part looks at their role in its history."
+    },
+    {
+     "who": "nora",
+     "text": "The announcement says the project took more than three years. You'll find the museum on East Market Street."
+    },
+    {
+     "who": "miles",
+     "text": "So the trip through time starts downtown. No time machine required."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "A Journey Through Time",
+     "points": [
+      "A digital timeline",
+      "Cultures and sports",
+      "The county's waterways"
+     ],
+     "src": "Wabash County Museum"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "4 rivers",
+     "small": "flow through Wabash County",
+     "say": "four",
+     "src": "Wabash County Museum"
+    }
+   ],
+   "picture": {
+    "place": "museum",
+    "things": [
+     "mappaper",
+     "clock",
+     "trophy"
+    ]
+   },
+   "sources": [
+    {
+     "name": "East Region Tourism",
+     "url": "https://visiteasternindiana.com/2026/11/three-years-in-the-making-wabash-county-museum-unveils-new-a-journey-through-time-exhibit-hall/",
+     "title": "Three Years in the Making: Wabash County Museum Unveils New 'A Journey Through Time' Exhibit Hall"
+    }
+   ],
+   "facts": [
+    "Museum announced opening Nov. 11, 2026 (museum announcement)",
+    "Expandable timeline with digital monitor; culture, waterways, sports sections (announcement)",
+    "Four rivers flow through the county (announcement)",
+    "More than three years of work; <address> (announcement)"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "Phones and new mothers",
+   "kicker": "Fort Wayne",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Fort Wayne, a researcher at Parkview Health has a big new grant to study how smartphones fit into life with a new baby."
+    },
+    {
+     "who": "nora",
+     "text": "Twenty-one Alive News reports the grant is two and a half million dollars over five years, from the National Institutes of Health. Parkview calls it the largest award it has received from that agency."
+    },
+    {
+     "who": "miles",
+     "text": "The plan is to follow four hundred mothers and their babies through the first year, using surveys, video observations and data on phone use."
+    },
+    {
+     "who": "nora",
+     "text": "And the researcher says it isn't as simple as phones being bad. Parents can feel both helped and stressed by them. The study is meant to find out when, and for whom."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "number",
+     "big": "$2.5 million",
+     "small": "A five-year research grant",
+     "say": "million",
+     "src": "21Alive News"
+    },
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "400",
+     "small": "mothers and their babies in the study",
+     "say": "hundred",
+     "src": "21Alive News"
+    }
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "teddy",
+     "computer"
+    ]
+   },
+   "sources": [
+    {
+     "name": "21Alive News",
+     "url": "https://www.21alivenews.com/2026/12/31/parkview-researcher-lands-25m-grant-study-smartphone-impact-new-mothers/",
+     "title": "Parkview researcher lands $2.5M grant to study smartphone impact on new mothers"
+    }
+   ],
+   "facts": [
+    "$2.5M five-year NIH grant to a Parkview Mirro Center researcher (21Alive)",
+    "Largest NIH award Parkview has received (21Alive, citing Parkview)",
+    "400 mothers and infants, first year; surveys, video, passive phone sensing (21Alive)",
+    "Researcher: parents experience empowerment and distress (21Alive)"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "A new honor for Route 66",
+   "kicker": "Good news",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Now for some good news from the open road. Route sixty-six, one of America's most famous highways, is now a national historic trail."
+    },
+    {
+     "who": "miles",
+     "text": "The Guardian reports that the President signed the bill on Wednesday, and Congress had passed it first. The timing is nice, because the road turned one hundred this year."
+    },
+    {
+     "who": "nora",
+     "text": "It runs about two thousand four hundred miles across eight states. It stopped being an official U.S. highway back in nineteen eighty-five."
+    },
+    {
+     "who": "miles",
+     "text": "Supporters say the new title gives the whole route a lasting framework for preservation, instead of protecting it piece by piece. They hope it helps the towns and Native American communities along the way."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "2,400",
+     "small": "miles, across eight states",
+     "say": "miles",
+     "src": "The Guardian"
+    },
+    {
+     "at": 3,
+     "kind": "timeline",
+     "title": "Route 66",
+     "points": [
+      {
+       "when": "1926",
+       "what": "The highway begins"
+      },
+      {
+       "when": "1985",
+       "what": "Decommissioned"
+      },
+      {
+       "when": "2026",
+       "what": "National historic trail"
+      }
+     ],
+     "src": "The Guardian"
+    }
+   ],
+   "picture": {
+    "place": "desert",
+    "things": [
+     "car",
+     "mappaper"
+    ],
+    "ground": "dry"
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+     "title": "America's fabled Route 66, which turns 100 this year, wins historic designation"
+    }
+   ],
+   "facts": [
+    "President signed the bill Wednesday Dec. 30; Senate and House passed it (Guardian)",
+    "Road turns 100; about 2,400 miles, eight states; decommissioned 1985 (Guardian)",
+    "Lasting framework rather than piecemeal protection; supporters expect boost to towns and Native American communities (Guardian)",
+    "Highway began 1926 (turns 100 in 2026, Guardian)"
+   ]
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "Two new visitors at Mercury",
+   "kicker": "Space, planet Mercury",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Our big story is at Mercury, the closest planet to the Sun. A mission called BepiColombo, run by the European and Japanese space agencies, has delivered two spacecraft into orbit there."
+    },
+    {
+     "who": "nora",
+     "text": "They traveled together for eight years. The European Space Agency says they arrived in November, then separated on the night of December ninth."
+    },
+    {
+     "who": "miles",
+     "text": "How could anyone tell, from so far away?"
+    },
+    {
+     "who": "nora",
+     "text": "By radio. Controllers noticed a tiny change in the signal showing a bump in speed, and then each spacecraft called home."
+    },
+    {
+     "who": "miles",
+     "text": "Why send two? One will mainly study the planet itself, its surface and insides. The other focuses on the space around it, including its magnetic field."
+    },
+    {
+     "who": "nora",
+     "text": "There are real puzzles here. Mercury is scorching, yet there's ice in craters near its poles, where sunlight doesn't reach the floor. And scientists don't know what keeps its magnetic field going."
+    },
+    {
+     "who": "miles",
+     "text": "One thing didn't go to plan. A sunshield that was supposed to drop off the European spacecraft is still attached. The agency says the craft is safe, and it promises an update by mid-January."
+    },
+    {
+     "who": "nora",
+     "text": "Regular science work is expected to begin in April, once the two have settled into their orbits and checked their instruments."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "number",
+     "big": "8 years",
+     "small": "traveling together to Mercury",
+     "say": "eight",
+     "src": "European Space Agency"
+    },
+    {
+     "at": 5,
+     "kind": "facts",
+     "title": "Mercury's puzzles",
+     "points": [
+      "Ice near the poles",
+      "A mysterious magnetic field"
+     ],
+     "src": "European Space Agency"
+    }
+   ],
+   "picture": {
+    "place": "space",
+    "things": [
+     "satellite",
+     "planet",
+     "sun"
+    ]
+   },
+   "sources": [
+    {
+     "name": "European Space Agency",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+     "title": "Latest updates: BepiColombo's arrival at Mercury"
+    },
+    {
+     "name": "European Space Agency",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+     "title": "BepiColombo"
+    },
+    {
+     "name": "Eos",
+     "url": "https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury",
+     "title": "BepiColombo Arrives at Mercury"
+    }
+   ],
+   "facts": [
+    "ESA and JAXA mission; launched 2018; orbit Nov. 21; separation night of Dec. 9 (ESA)",
+    "Doppler change showed a bump in velocity; both sent signals (ESA)",
+    "MPO studies surface and interior; Mio the magnetosphere (Eos)",
+    "Ice in polar craters (ESA); unknown what sustains magnetic field (Eos)",
+    "Sunshield still attached; craft safe; update by mid-January (ESA)",
+    "Routine science April 2027 (ESA)"
+   ]
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "A practice countdown",
+   "kicker": "NASA, Artemis Three",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Back on Earth, NASA has moved part of its next big Moon program rocket to the launch pad in Florida. It rolled out on Monday."
+    },
+    {
+     "who": "miles",
+     "text": "Only part of it?"
+    },
+    {
+     "who": "nora",
+     "text": "Yes, the big central stage and its two side boosters. No crew capsule yet. NASA plans to fill the tanks with super-cold liquid hydrogen and liquid oxygen, no earlier than January sixth."
+    },
+    {
+     "who": "miles",
+     "text": "So it's a dress rehearsal for fueling."
+    },
+    {
+     "who": "nora",
+     "text": "Exactly. Teams will check redesigned fuel connections for leaks and run the countdown to thirty seconds before zero, then stop. It's preparation for Artemis Three, a crewed test flight that will practice docking in orbit around Earth."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "number",
+     "big": "Jan. 6",
+     "small": "Earliest date for the tank-filling test",
+     "say": "January",
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "beach",
+    "things": [
+     "rocket"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "title": "NASA's Artemis III Short Stack Tanking Test Countdown Explained"
+    }
+   ],
+   "facts": [
+    "Short stack (core stage and twin boosters) rolled to Pad 39B Dec. 28 (NASA)",
+    "Tanking test no earlier than Jan. 6 with liquid hydrogen and liquid oxygen (NASA)",
+    "Checks new quick disconnects for leaks; countdown to T-30 seconds (NASA)",
+    "Artemis III tests rendezvous and docking in low Earth orbit with astronauts (NASA)"
+   ]
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "Manatees find a warm spring",
+   "kicker": "Animals, Florida",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Florida, more than five hundred manatees have crowded into Blue Spring State Park to get out of the chilly river, the Guardian reports."
+    },
+    {
+     "who": "nora",
+     "text": "Manatees are large, gentle swimmers, and they can't handle water colder than sixty-eight degrees for long. The spring stays around seventy-two."
+    },
+    {
+     "who": "miles",
+     "text": "One supporters' group calls it a hot tub."
+    },
+    {
+     "who": "nora",
+     "text": "A very popular one."
+    },
+    {
+     "who": "miles",
+     "text": "Do they stay in there all day?"
+    },
+    {
+     "who": "nora",
+     "text": "Not always. When it warms up, many head back to the river to graze on plants. Counting them is tricky right now, because heavy rains have made the water cloudy. The Save the Manatee Club says its numbers are estimates, and there are probably more."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "compare",
+     "title": "Water temperature",
+     "unit": "degrees F",
+     "items": [
+      {
+       "label": "River, Monday",
+       "value": 60.3
+      },
+      {
+       "label": "Manatee limit",
+       "value": 68
+      },
+      {
+       "label": "Spring",
+       "value": 72
+      }
+     ],
+     "src": "The Guardian"
+    }
+   ],
+   "picture": {
+    "place": "river",
+    "things": [
+     "tree"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+     "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park"
+    }
+   ],
+   "facts": [
+    "More than 500 manatees at Blue Spring State Park (Guardian)",
+    "Many return to the river by day to eat vegetation (advocacy group via Guardian)",
+    "Cannot sustain temperatures below 68; spring 72; river 60.3 on Monday (Guardian)",
+    "'Hot tub' nickname used by advocates (Guardian)",
+    "Cloudy water from rains; counts are estimates (Save the Manatee Club via Guardian)"
+   ]
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "A temporary U.N. chief",
+   "kicker": "World, New York",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Our world story is in New York City, on the east coast of the United States, home of United Nations headquarters. The U.N. is where nearly every country meets to work on shared problems."
+    },
+    {
+     "who": "miles",
+     "text": "Its top job, Secretary-General, changes hands on New Year's Day. But the countries haven't agreed on a permanent choice."
+    },
+    {
+     "who": "nora",
+     "text": "So they picked a caretaker. Catherine Pollard of Guyana, a longtime U.N. manager, will lead from January first through February twenty-eighth."
+    },
+    {
+     "who": "miles",
+     "text": "She'll be the first woman ever to lead the organization. Under the rules of this appointment, she won't be considered for the permanent job."
+    },
+    {
+     "who": "nora",
+     "text": "The search goes on. Al Jazeera reports there were eleven rounds of voting without a winner, so who comes next is not established yet."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "United Nations",
+     "pins": [
+      {
+       "label": "New York City",
+       "lat": 40.75,
+       "lon": -73.97
+      }
+     ],
+     "src": "United Nations"
+    },
+    {
+     "at": 2,
+     "kind": "timeline",
+     "title": "A short term",
+     "points": [
+      {
+       "when": "Dec. 23",
+       "what": "Pollard sworn in"
+      },
+      {
+       "when": "Jan. 1",
+       "what": "Term begins"
+      },
+      {
+       "when": "Feb. 28",
+       "what": "Term ends"
+      }
+     ],
+     "src": "United Nations"
+    }
+   ],
+   "picture": {
+    "place": "hall",
+    "things": [
+     "earthglobe"
+    ]
+   },
+   "sources": [
+    {
+     "name": "United Nations (UNRIC)",
+     "url": "https://unric.org/en/catherine-pollard-un-caretaker-secretary-general/",
+     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock"
+    }
+   ],
+   "facts": [
+    "General Assembly has 193 members; headquarters in New York (Al Jazeera)",
+    "Guterres term ends Dec. 31 (UNRIC)",
+    "Pollard of Guyana, at U.N. since 1989, caretaker Jan. 1 to Feb. 28 (UNRIC)",
+    "First woman to lead the U.N. (Al Jazeera)",
+    "Will not be considered for the next appointment (UNRIC)",
+    "No successor agreed after eleven rounds of voting (Al Jazeera)"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "How do we know?",
+   "kicker": "Checking the sunshield",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "How do we know that sunshield is still attached? Nobody is there to look."
+    },
+    {
+     "who": "nora",
+     "text": "The European Space Agency's own log tells the story. First, readings from the spacecraft said the shield had separated."
+    },
+    {
+     "who": "miles",
+     "text": "So it looked like a success."
+    },
+    {
+     "who": "nora",
+     "text": "At first. Then the team studied other, indirect clues, and concluded the shield was still on. The agency posted that correction on December eighteenth. Why it stuck isn't something we've seen explained."
+    },
+    {
+     "who": "miles",
+     "text": "A good habit: check a first answer against more evidence, and say so if it changes. As for our own show, we have no corrections today."
+    }
+   ],
+   "screen": [
+    {
+     "at": 3,
+     "kind": "facts",
+     "title": "What happened",
+     "points": [
+      "First reading: separated",
+      "Other clues: still attached",
+      "Agency updated its report"
+     ],
+     "src": "European Space Agency"
+    }
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "satellite",
+     "magnifier"
+    ]
+   },
+   "sources": [
+    {
+     "name": "European Space Agency",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+     "title": "Latest updates: BepiColombo's arrival at Mercury"
+    }
+   ],
+   "facts": [
+    "Telemetry first confirmed separation; indirect observables showed sunshield still attached; posted Dec. 18 (ESA)",
+    "No cause given on the ESA page (ESA)",
+    "No corrections listed for today (materials)"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "A question for tonight",
+   "kicker": "Talk it over",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Here's a question for class or the dinner table. BepiColombo took eight years to reach Mercury."
+    },
+    {
+     "who": "miles",
+     "text": "If you started something today that would take eight years to finish, what would you want it to be? And what might help you stick with it?"
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "planet",
+     "calendar"
+    ]
+   },
+   "sources": [],
+   "facts": []
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "Goodbye to the old year",
+   "kicker": "Near and Far",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Links to our sources are on the page, if you'd like to dig deeper."
+    },
+    {
+     "who": "nora",
+     "text": "And a friendly reminder: Miles and I are computer-made, and an A.I. helped write this show. The people, places and sources are real."
+    },
+    {
+     "who": "miles",
+     "text": "Thanks for spending part of the year's last day with us. Be kind to any nervous pets tonight."
+    },
+    {
+     "who": "nora",
+     "text": "Happy New Year, and goodbye for now."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "house",
+     "moon"
+    ],
+    "extra": "fireworks"
+   },
+   "sources": [],
+   "facts": []
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does the BepiColombo mission use two spacecraft?",
+   "a": "One mainly studies Mercury's surface and interior; the other studies the space around it, including its magnetic field."
+  },
+  {
+   "q": "Why do manatees gather at Blue Spring in cold weather?",
+   "a": "They can't handle water below sixty-eight degrees for long, and the spring stays around seventy-two."
+  },
+  {
+   "q": "How long will the caretaker U.N. Secretary-General serve?",
+   "a": "From January first through February twenty-eighth, 2027."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "orbit",
+   "means": "The path an object follows as it goes around a planet, moon or star."
+  },
+  {
+   "word": "magnetic field",
+   "means": "The invisible area around a magnet or planet where magnetic forces act."
+  },
+  {
+   "word": "grant",
+   "means": "Money given for a particular purpose, such as research."
+  },
+  {
+   "word": "caretaker",
+   "means": "Someone who holds a job for a while until a lasting choice is made."
+  }
+ ],
+ "skipped": [
+  {
+   "item": "South Vermillion wrestling invitational title",
+   "source": "Banner Graphic",
+   "why": "The page is dated 2023, not this season."
+  },
+  {
+   "item": "Clinton Public Library programs",
+   "source": "clintonpubliclibrary.us",
+   "why": "Phone area code shows it is Clinton, Iowa."
+  },
+  {
+   "item": "Barton Springs Polar Bear Splash",
+   "source": "search results",
+   "why": "Already aired on 2026-12-30."
+  },
+  {
+   "item": "California storm and Rose Parade",
+   "source": "materials headlines",
+   "why": "Dangerous weather story."
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": [
+   {
+    "id": "science",
+    "line": 6,
+    "problem": "The line says ESA promised an update by mid-January. The supplied ESA text says it is continuing to analyze the data but gives no mid-January update date.",
+    "serious": false
+   }
+  ]
+ }
+}

@@ -1,21 +1,19 @@
-# News PAPER book (updated 2026-12-30 09:06 EST)
+# News PAPER book (updated 2026-12-31 09:05 EST)
 
 Paper only. No real money or orders. Each call uses a fixed percentage of the starting $10,000, with no compounding. The combined gross size of open calls and calls waiting for entry cannot exceed $10,000; extra calls are declined after the independent model decides.
 News and completed prices alone go to a fresh local model request with no tools or prior conversation. A decision before 1 PM Eastern enters at that day's close; later decisions enter at the next available close. The early cutoff also avoids backdating on early-close days. Due dates use calendar weeks/months; weekends and holidays settle at the next available close.
 Prices are Yahoo Finance daily closes, with no fees, slippage, short borrow costs or dividends explicitly modeled. Marks show their actual date and may be stale when prices are unavailable.
-Runs: 49. Passes: 1. Declined for account limit: 25. Settled: 78. Wins: 39. Hit rate: 50.0%.
+Runs: 50. Passes: 1. Declined for account limit: 26. Settled: 80. Wins: 39. Hit rate: 48.8%.
 Flat calls count in the settled total but are not wins. A pass is a decision, not a win or loss.
 
 SPY comparison: for each call, the same paper dollars buy SPY over the same entry and mark or settlement dates. This is a matched-exposure comparison, not one continuous $10,000 buy-and-hold account.
-Settled paper P&L: $+245.17; matched SPY: $-101.54.
-Open paper P&L: $-26.05; matched SPY: $-14.14.
+Settled paper P&L: $+222.29; matched SPY: $-108.12.
+Open paper P&L: $-8.08; matched SPY: $-80.73.
 
 ## Waiting for entry close
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
 |---|---|---|---|---|---|
-| 2026-12-30 | XLE | short | 1 week | 8% | Trump vows 'free Cuba' as he defends attack at summit of Latin American allies: Escalation risks disrupting global oil shipping routes near the Caribbean and Gulf of Mexico. |
-| 2026-12-30 | TLT | long | 1 week | 6% | World powers condemned the United States over its reported airstrike on a Cuban naval shipyard: Geopolitical shock and potential sanctions may drive investors toward safe-haven assets like government bonds. |
-| 2026-12-30 | QQQ | short | 1 week | 5% | Hacker stole Gemini 4 AI code in Christmas intrusion, Google says: Cybersecurity breaches and regulatory scrutiny of major tech firms could weigh on the broader technology sector. |
+| 2026-12-31 | USO | long | 1 week | 8% | Oil prices spike after reports Trump considering new strikes on Iran: Geopolitical tension from potential US-Iran conflict directly supports oil demand and supply disruption fears. |
 
 ## Declined calls
 | Decision date | ETF | Direction | Horizon | Size | Story and reason |
@@ -45,25 +43,27 @@ Open paper P&L: $-26.05; matched SPY: $-14.14.
 | 2026-12-27 | USO | short | 1 week | 8% | Iran says 2 oil tankers catch fire after striking sea mine near Strait of Hormuz: Supply disruption fears in the Strait of Hormuz typically drive crude prices higher; shorting USO bets on a lack of immediate supply shock or rapid resolution. |
 | 2026-12-28 | USO | long | 1 week | 3% | Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO: Supply chain disruption in key oil chokepoint supports price rise. |
 | 2026-12-28 | TLT | long | 1 week | 2% | The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates: Political pressure on central bank may drive bond yields down. |
+| 2026-12-31 | TLT | short | 1 week | 5% | Fed officials see further rate hikes amid US inflation concern, minutes show: Persistent inflation concerns and potential rate hikes by the Fed negatively impact long-term bond prices. |
 
 ## Open calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | TLT | long | 1 month | 3% | 2026-12-22 $79.88 | 2026-12-29 $79.45 | $-1.61 | $+3.12 | Wall Street extended its rally as technology shares led gains while the 10-year Treasury yield approached 5%: If tech-led rallies persist and inflation remains sticky near 5%, bond yields may stabilize or decline slightly if growth fears emerge, offering a defensive long position in Treasuries. |
-| 2026-12-23 | XLE | short | 1 week | 5% | 2026-12-23 $61.54 | 2026-12-29 $63.11 | $-12.76 | $+1.25 | A drone strike in Iraq killed three Iranians and a militia commander, while Iran reportedly fired on a US base in Kuwait - bbc https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss: Escalation of strikes between Iran/Iraq militias and US forces suggests rising oil volatility due to Strait of Hormuz threats. |
-| 2026-12-23 | GLD | long | 1 week | 5% | 2026-12-23 $331.31 | 2026-12-29 $324.24 | $-10.67 | $+1.25 | Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - bbc https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss: Escalating Russian strikes near ceasefire deadlines increase uncertainty in global markets, boosting demand for gold as a hedge. |
-| 2026-12-24 | USO | short | 1 week | 8% | 2026-12-24 $136.02 | 2026-12-29 $133.13 | $+17.00 | $-4.28 | Brent crude fell about 3% after U.S. President Donald Trump said there were no immediate plans for military action against Iran: Trump's statement de-escalates geopolitical risk in the Middle East, likely reducing oil price volatility and downward pressure on energy stocks. |
-| 2026-12-24 | TLT | long | 1 week | 5% | 2026-12-24 $79.67 | 2026-12-29 $79.45 | $-1.38 | $-2.67 | U.S. data showed core inflation reached a three-year high of 3.4%, reinforcing expectations of further Federal Reserve rate increases: Higher-than-expected inflation suggests the Fed may hold rates steady or cut later, which is generally bullish for long-term bonds as real yields stabilize. |
-| 2026-12-24 | SPY | long | 1 week | 7% | 2026-12-24 $740.23 | 2026-12-29 $736.27 | $-3.74 | $-3.74 | U.S. and China agree to extend their trade truce for 6 months until July: An extended trade truce reduces global uncertainty and supports risk-on sentiment in U.S. equities during the holiday season. |
-| 2026-12-25 | USO | short | 1 week | 3% | 2026-12-28 $135.50 | 2026-12-29 $133.13 | $+5.25 | $-0.94 | Iran said two more oil tankers caught fire after striking naval mines east of the Strait of Hormuz, while the United States disputed the account: Escalation in the Strait of Hormuz via mine strikes on tankers threatens global supply chains and could spike crude prices, but geopolitical uncertainty often leads to short-term volatility that favors hedging or positioning against immediate spikes if tensions are contained. |
-| 2026-12-25 | TLT | long | 1 month | 2% | 2026-12-28 $79.67 | 2026-12-29 $79.45 | $-0.55 | $-0.63 | The United States and China agreed to extend their trade truce for six months: A renewed trade truce between major economies reduces immediate geopolitical risk premiums and supports a stable macro environment conducive to lower yields and higher bond prices. |
-| 2026-12-26 | XLE | short | 1 week | 8% | 2026-12-28 $62.30 | 2026-12-29 $63.11 | $-10.40 | $-2.50 | Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy: Escalating attacks on shipping lanes near the Strait of Hormuz threaten crude supply chains and could spike prices, creating a short opportunity for energy ETFs if geopolitical tensions worsen. |
-| 2026-12-26 | GLD | long | 1 week | 6% | 2026-12-28 $329.02 | 2026-12-29 $324.24 | $-8.72 | $-1.88 | Russian army confirms launching nuclear-capable Oreshnik missile at Ukraine: The explicit confirmation of a nuclear-capable strike and the safety word 'nuclear' signal extreme geopolitical risk, which typically drives investors toward safe-haven assets like gold. |
-| 2026-12-26 | TLT | long | 1 week | 5% | 2026-12-28 $79.67 | 2026-12-29 $79.45 | $-1.38 | $-1.56 | US intelligence chief Jay Clayton said the federal government would intervene in New York City if local officials could not ensure public safety: Federal intervention threats and broader instability often correlate with flight-to-quality flows into long-duration Treasuries as investors seek safety amidst domestic and global uncertainty. |
-| 2026-12-28 | QQQ | short | 1 week | 5% | 2026-12-28 $678.67 | 2026-12-29 $674.72 | $+2.91 | $-1.56 | U.S. launched strike on Cuba.: Geopolitical escalation risks tech sector volatility. |
-| 2026-12-29 | USO | long | 1 week | 8% | 2026-12-29 $133.13 | 2026-12-29 $133.13 | $+0.00 | $+0.00 | Oil prices firmed as attacks on shipping in the Strait of Hormuz heightened concerns about Gulf supply risks: Escalating attacks on tankers near the Strait of Hormuz threaten global oil supply chains, driving spot prices higher and supporting USO. |
-| 2026-12-29 | GLD | long | 1 week | 6% | 2026-12-29 $324.24 | 2026-12-29 $324.24 | $+0.00 | $+0.00 | Investor risk aversion flares after US attacks on Cuba: The unprovoked US strike on Cuba has triggered global diplomatic condemnation and market instability, prompting a flight to safety into gold. |
-| 2026-12-29 | TLT | long | 1 week | 5% | 2026-12-29 $79.45 | 2026-12-29 $79.45 | $+0.00 | $+0.00 | Markets shrug off U.S. strike on Cuba: Geopolitical shocks often cause investors to sell equities and buy bonds as a hedge against uncertainty, supporting long-term Treasury prices. |
+| 2026-12-22 | TLT | long | 1 month | 3% | 2026-12-22 $79.88 | 2026-12-30 $79.17 | $-2.67 | $+0.37 | Wall Street extended its rally as technology shares led gains while the 10-year Treasury yield approached 5%: If tech-led rallies persist and inflation remains sticky near 5%, bond yields may stabilize or decline slightly if growth fears emerge, offering a defensive long position in Treasuries. |
+| 2026-12-24 | USO | short | 1 week | 8% | 2026-12-24 $136.02 | 2026-12-30 $130.31 | $+33.58 | $-11.48 | Brent crude fell about 3% after U.S. President Donald Trump said there were no immediate plans for military action against Iran: Trump's statement de-escalates geopolitical risk in the Middle East, likely reducing oil price volatility and downward pressure on energy stocks. |
+| 2026-12-24 | TLT | long | 1 week | 5% | 2026-12-24 $79.67 | 2026-12-30 $79.17 | $-3.14 | $-7.17 | U.S. data showed core inflation reached a three-year high of 3.4%, reinforcing expectations of further Federal Reserve rate increases: Higher-than-expected inflation suggests the Fed may hold rates steady or cut later, which is generally bullish for long-term bonds as real yields stabilize. |
+| 2026-12-24 | SPY | long | 1 week | 7% | 2026-12-24 $740.23 | 2026-12-30 $729.61 | $-10.04 | $-10.04 | U.S. and China agree to extend their trade truce for 6 months until July: An extended trade truce reduces global uncertainty and supports risk-on sentiment in U.S. equities during the holiday season. |
+| 2026-12-25 | USO | short | 1 week | 3% | 2026-12-28 $135.50 | 2026-12-30 $130.31 | $+11.49 | $-3.64 | Iran said two more oil tankers caught fire after striking naval mines east of the Strait of Hormuz, while the United States disputed the account: Escalation in the Strait of Hormuz via mine strikes on tankers threatens global supply chains and could spike crude prices, but geopolitical uncertainty often leads to short-term volatility that favors hedging or positioning against immediate spikes if tensions are contained. |
+| 2026-12-25 | TLT | long | 1 month | 2% | 2026-12-28 $79.67 | 2026-12-30 $79.17 | $-1.26 | $-2.43 | The United States and China agreed to extend their trade truce for six months: A renewed trade truce between major economies reduces immediate geopolitical risk premiums and supports a stable macro environment conducive to lower yields and higher bond prices. |
+| 2026-12-26 | XLE | short | 1 week | 8% | 2026-12-28 $62.30 | 2026-12-30 $62.67 | $-4.75 | $-9.72 | Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy: Escalating attacks on shipping lanes near the Strait of Hormuz threaten crude supply chains and could spike prices, creating a short opportunity for energy ETFs if geopolitical tensions worsen. |
+| 2026-12-26 | GLD | long | 1 week | 6% | 2026-12-28 $329.02 | 2026-12-30 $322.23 | $-12.38 | $-7.29 | Russian army confirms launching nuclear-capable Oreshnik missile at Ukraine: The explicit confirmation of a nuclear-capable strike and the safety word 'nuclear' signal extreme geopolitical risk, which typically drives investors toward safe-haven assets like gold. |
+| 2026-12-26 | TLT | long | 1 week | 5% | 2026-12-28 $79.67 | 2026-12-30 $79.17 | $-3.14 | $-6.07 | US intelligence chief Jay Clayton said the federal government would intervene in New York City if local officials could not ensure public safety: Federal intervention threats and broader instability often correlate with flight-to-quality flows into long-duration Treasuries as investors seek safety amidst domestic and global uncertainty. |
+| 2026-12-28 | QQQ | short | 1 week | 5% | 2026-12-28 $678.67 | 2026-12-30 $669.63 | $+6.66 | $-6.07 | U.S. launched strike on Cuba.: Geopolitical escalation risks tech sector volatility. |
+| 2026-12-29 | USO | long | 1 week | 8% | 2026-12-29 $133.13 | 2026-12-30 $130.31 | $-16.95 | $-7.24 | Oil prices firmed as attacks on shipping in the Strait of Hormuz heightened concerns about Gulf supply risks: Escalating attacks on tankers near the Strait of Hormuz threaten global oil supply chains, driving spot prices higher and supporting USO. |
+| 2026-12-29 | GLD | long | 1 week | 6% | 2026-12-29 $324.24 | 2026-12-30 $322.23 | $-3.72 | $-5.43 | Investor risk aversion flares after US attacks on Cuba: The unprovoked US strike on Cuba has triggered global diplomatic condemnation and market instability, prompting a flight to safety into gold. |
+| 2026-12-29 | TLT | long | 1 week | 5% | 2026-12-29 $79.45 | 2026-12-30 $79.17 | $-1.76 | $-4.52 | Markets shrug off U.S. strike on Cuba: Geopolitical shocks often cause investors to sell equities and buy bonds as a hedge against uncertainty, supporting long-term Treasury prices. |
+| 2026-12-30 | XLE | short | 1 week | 8% | 2026-12-30 $62.67 | 2026-12-30 $62.67 | $-0.00 | $+0.00 | Trump vows 'free Cuba' as he defends attack at summit of Latin American allies: Escalation risks disrupting global oil shipping routes near the Caribbean and Gulf of Mexico. |
+| 2026-12-30 | TLT | long | 1 week | 6% | 2026-12-30 $79.17 | 2026-12-30 $79.17 | $+0.00 | $+0.00 | World powers condemned the United States over its reported airstrike on a Cuban naval shipyard: Geopolitical shock and potential sanctions may drive investors toward safe-haven assets like government bonds. |
+| 2026-12-30 | QQQ | short | 1 week | 5% | 2026-12-30 $669.63 | 2026-12-30 $669.63 | $-0.00 | $+0.00 | Hacker stole Gemini 4 AI code in Christmas intrusion, Google says: Cybersecurity breaches and regulatory scrutiny of major tech firms could weigh on the broader technology sector. |
 
 ## Settled calls
 | Decision | ETF | Direction | Horizon | Size | Entry close | Mark or exit close | Paper P&L | SPY P&L | Story and reason |
@@ -146,11 +146,13 @@ Open paper P&L: $-26.05; matched SPY: $-14.14.
 | 2026-12-19 | TLT | long | 1 week | 6% | 2026-12-21 $79.98 | 2026-12-28 $79.67 | $-2.33 | $+5.82 | Senate passes farm bill that delays some SNAP cuts, sending measure to Trump: Delays in benefit cuts may reduce near-term inflationary pressure, supporting long-duration bonds. |
 | 2026-12-19 | GLD | long | 1 week | 5% | 2026-12-21 $331.29 | 2026-12-28 $329.02 | $-3.43 | $+4.85 | intelligence reports indicated Iran was considering chemical, biological, or radiological attacks against senior US officials, with no evidence of an imminent plot: Geopolitical tension involving nuclear-armed states often drives safe-haven demand for gold. |
 | 2026-12-22 | GLD | long | 1 week | 4% | 2026-12-22 $329.68 | 2026-12-29 $324.24 | $-6.60 | $+4.16 | Iran blames US for Iraq strike that killed three Iranians and an Iraqi: Heightened regional conflict involving Iran and the US often drives safe-haven demand for gold as investors hedge against potential broader Middle East instability. |
+| 2026-12-23 | XLE | short | 1 week | 5% | 2026-12-23 $61.54 | 2026-12-30 $62.67 | $-9.18 | $-3.29 | A drone strike in Iraq killed three Iranians and a militia commander, while Iran reportedly fired on a US base in Kuwait - bbc https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss: Escalation of strikes between Iran/Iraq militias and US forces suggests rising oil volatility due to Strait of Hormuz threats. |
+| 2026-12-23 | GLD | long | 1 week | 5% | 2026-12-23 $331.31 | 2026-12-30 $322.23 | $-13.70 | $-3.29 | Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - bbc https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss: Escalating Russian strikes near ceasefire deadlines increase uncertainty in global markets, boosting demand for gold as a hedge. |
 
 ## Settled by horizon
 | horizon | Calls | Wins | Paper P&L | Matched SPY P&L |
 |---|---|---|---|---|
-| 1 week | 77 | 39 | $+255.01 | $-108.58 |
+| 1 week | 79 | 39 | $+232.13 | $-115.16 |
 | 1 month | 1 | 0 | $-9.84 | $+7.04 |
 | 3 months | 0 | 0 | $+0.00 | $+0.00 |
 
@@ -159,9 +161,9 @@ Open paper P&L: $-26.05; matched SPY: $-14.14.
 |---|---|---|---|---|
 | SPY | 0 | 0 | $+0.00 | $+0.00 |
 | QQQ | 17 | 10 | $+71.26 | $-91.37 |
-| XLE | 15 | 7 | $+66.85 | $-59.94 |
+| XLE | 16 | 7 | $+57.67 | $-63.23 |
 | USO | 13 | 8 | $+126.84 | $+7.57 |
-| GLD | 16 | 4 | $-62.95 | $+53.39 |
+| GLD | 17 | 4 | $-76.65 | $+50.10 |
 | ITA | 0 | 0 | $+0.00 | $+0.00 |
 | TLT | 15 | 9 | $+30.78 | $-38.32 |
 | UUP | 2 | 1 | $+12.39 | $+27.13 |

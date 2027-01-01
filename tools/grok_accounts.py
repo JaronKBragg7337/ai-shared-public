@@ -10,6 +10,9 @@ is used, so we save it back after every swap and every run). Never prints tokens
   python tools/grok_accounts.py save            -> save the live sign-in into its own copy (after a fresh login)
   python tools/grok_accounts.py use acs|heartbeat
   python tools/grok_accounts.py other           -> swap to the account that is NOT live (used by the desk script on a limit error)
+  python tools/grok_accounts.py current         -> print the live account name (desk script swaps back to it if the other one fails)
+
+12/31: the heartbeat copy (saved 12/27) answered "Not signed in" - its sign-in expired; it needs a fresh grok login before it can be used again.
 """
 import json, os, shutil, sys, time
 
@@ -76,4 +79,5 @@ if __name__ == "__main__":
     elif cmd == "save": save()
     elif cmd == "use" and len(sys.argv) > 2: use(sys.argv[2])
     elif cmd == "other": sys.exit(0 if other() else 1)
+    elif cmd == "current": print(name_of(email_of(LIVE)) or "")
     else: print(__doc__)

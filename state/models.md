@@ -1,5 +1,7 @@
 # Every model Claude Code can call from the MSI (checked 2026-10-01 6:45 PM; Kimi/Grok-bot lines updated 2026-10-21; latest-model check 2026-10-24 9:40 PM; re-check the caches before trusting)
 
+**12/31 4:36 PM, Grok 5 beta (xAI/SpaceX SI launch posts, 3:43 PM):** beta by application (spacexsi.com), not in our CLI yet. Their own table: AA Intelligence Index Grok 5 60 vs Opus 5.6 65, GPT-6.3 Astra 61, Gemini 4 Neon 59, Opus 5.5 55; Grok 5 leads most coding/agent rows (TeslaBench, SWE-Marathon, FrontierSWE, APEX-Agents), Opus 5.6 leads Terminal-Bench 4.1, DeepFinance, Harvey legal, HLE-Diamond. Big claim: same coding score at roughly a third of Opus 5.6's cost per task. Their numbers, some on their own tests. Rule: Jaron's hands-on test first, then our CLI tests; main seat stays Opus. Also seen: GPT-6.3 Astra exists now.
+
 **12/11/2026 3:11 PM, GPT-6.3 Astra announced (@ChatGPT on X, Jaron relayed 3:54 PM):** "rolling out today"; Plus, Pro and
 Business users get **3x more usage than GPT-6.2 Astra on the same plan** (openai.com/index/introduc... link, not yet read).
 - What it changes for us: NOT ESTABLISHED until tested. Astra 6.2's role stays "tests only" (state/routing.json).

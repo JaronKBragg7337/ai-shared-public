@@ -1334,7 +1334,61 @@
    "note": "stopped early: free RAM fell to 0.7 GB (giving it back to the other programs)",
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2026-12-31T01:15:16",
+   "ended": "2026-12-31T01:15:26",
+   "minutes": 0.2,
+   "result": "WRONG ANSWERS",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 0.5,
+   "free_ram_gb_start": 4.5,
+   "free_ram_gb_min": 0.7,
+   "mem_passes": 11,
+   "mem_gb_verified": 1.0,
+   "cpu_checks": 0,
+   "disk_gb": 0,
+   "disk_files": 0,
+   "disk_read_mode": null,
+   "worker_cpu_seconds": 47.7,
+   "worker_peak_mem_gb_sum": 5.39,
+   "system_cpu_pct": 33,
+   "mismatches": 3,
+   "mismatch_by_kind": {
+    "crash": 3
+   },
+   "details": [
+    {
+     "t": "2026-12-31T01:15:26",
+     "worker": 8,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    },
+    {
+     "t": "2026-12-31T01:15:26",
+     "worker": 20,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    },
+    {
+     "t": "2026-12-31T01:15:26",
+     "worker": 29,
+     "kind": "crash",
+     "exitcode": "0x1",
+     "note": "the worker died on its own (0xc0000005 = access violation, like the ffmpeg segfault)"
+    }
+   ],
+   "notes": [],
+   "note": "stopped early: free RAM fell to 0.7 GB (giving it back to the other programs)",
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-30T01:15:33"
+ "updated": "2026-12-31T01:15:26"
 }
