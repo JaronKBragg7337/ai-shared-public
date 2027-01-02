@@ -1,10 +1,10 @@
 # Money ledger - Heartbeat Observatory LLC
-Rebuilt 2026-12-31 9:00 AM by tools/money_ledger.py (no AI). Rules: projects/money-desk/DESK.md.
+Rebuilt 2027-01-01 9:00 AM by tools/money_ledger.py (no AI). Rules: projects/money-desk/DESK.md.
 
 ## Totals
-- Outside revenue, all time: $0.00 (CONFIRMED 12/31/2026)
+- Outside revenue, all time: $0.00 (CONFIRMED 1/1/2027)
 - First outside dollar: not yet
-- This month (Dec 2026) revenue: $0.00 | costs: $100.00 | owner money in: $115.32
+- This month (Jan 2027) revenue: $0.00 | costs: $0.00 | owner money in: $0.00
 - Tax set-aside, rough 19% of net revenue (CHECK L1; not tax advice): $0.00
 - Bluevine, last seen: about $15 on 12/2 (CONFIRMED, handoff 2026-12-02-claude-code-evening.md: $115.32 owner money in, $100 Claude Max paid 5:24 PM). Kept by hand; the counter never changes this line.
 

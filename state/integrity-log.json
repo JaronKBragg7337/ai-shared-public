@@ -1388,7 +1388,37 @@
    "note": "stopped early: free RAM fell to 0.7 GB (giving it back to the other programs)",
    "python": "3.12.10",
    "numpy": "2.4.6"
+  },
+  {
+   "started": "2027-01-01T01:15:16",
+   "ended": "2027-01-01T01:15:25",
+   "minutes": 0.2,
+   "result": "INCOMPLETE",
+   "inject": false,
+   "workers": 30,
+   "logical_cores": 32,
+   "priority": "below_normal",
+   "affinity": null,
+   "mem_gb_planned": 0.5,
+   "free_ram_gb_start": 4.4,
+   "free_ram_gb_min": 0.6,
+   "mem_passes": 8,
+   "mem_gb_verified": 0.8,
+   "cpu_checks": 0,
+   "disk_gb": 0,
+   "disk_files": 0,
+   "disk_read_mode": null,
+   "worker_cpu_seconds": 50.2,
+   "worker_peak_mem_gb_sum": 5.72,
+   "system_cpu_pct": 37,
+   "mismatches": 0,
+   "mismatch_by_kind": {},
+   "details": [],
+   "notes": [],
+   "note": "stopped early: free RAM fell to 0.7 GB (giving it back to the other programs)",
+   "python": "3.12.10",
+   "numpy": "2.4.6"
   }
  ],
- "updated": "2026-12-31T01:15:26"
+ "updated": "2027-01-01T01:15:25"
 }

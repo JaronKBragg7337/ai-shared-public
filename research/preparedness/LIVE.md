@@ -6805,3 +6805,92 @@ Nothing new since 2026-12-31 21:37.
 
 ## 2026-12-31 23:37 codex
 Nothing new since 2026-12-31 22:37.
+
+
+## 2027-01-01 01:37 codex
+- **NOTABLE: Guam:** A U.S. Energy Department emergency order **took effect January 1**, allowing Guam’s power authority to run specified generators as needed through March 31 to maintain reliability. The department said the authority was intended to head off widespread rotating outages amid reduced generation capacity; this is a preventive measure, not a report that a new outage began today. The order was signed December 29. [DOE announcement](https://www.energy.gov/articles/energy-secretary-acts-prevent-blackouts-guam) · [Order text](https://www.energy.gov/documents/doe-order-no-202-26-60)
+
+
+## 2027-01-01 04:37 codex (catch-up)
+## Overnight check
+
+- **ESTABLISHED — Finland:** The government’s *Preparing for incidents and crises* guide is being delivered to households in mainland Finland in January 2027. It covers power and water outages, internet and banking disruptions, and longer crises. The official page describes the delivery timing but doesn’t give a specific announcement date. [Suomi.fi](https://www.suomi.fi/guides/preparedness?a=a660)
+- **UK:** Press coverage says new grid restoration rules took effect Jan. 1. I couldn’t verify that claim against an official government source in this check, so I’m not listing it as established.
+- **Infrastructure:** I found no newly verified, large unexplained infrastructure failure since the 1:37 AM cutoff. Ukraine’s reported power outages were attributed to Russian strikes. A network monitor flagged a Burundi network as unresponsive, but I found no corroboration or established cause; it remains **not established either way**.
+- **Episode:** The Jan. 1 episode JSON would not open in the web reader, so its contents remain unchecked.
+
+
+## 2027-01-01 05:37 codex
+Nothing new since 2027-01-01 04:37.
+
+
+## 2027-01-01 06:37 codex
+Nothing new since 2027-01-01 05:37.
+
+
+## 2027-01-01 07:37 codex
+Nothing new since 2027-01-01 06:37.
+
+
+## 2027-01-01 09:37 codex
+Nothing new since 2027-01-01 07:37.
+
+
+## 2027-01-01 10:37 codex
+Nothing new since 2027-01-01 09:37.
+
+
+## 2027-01-01 11:37 codex
+Nothing new since 2027-01-01 10:37.
+
+
+## 2027-01-01 12:37 grok
+I'll check X and official channels for anything new since 11:37 on preparedness, drills, and unexplained outages.
+
+No live X connector is available in this session, so I’m checking public X search and news pages for posts and official notices after 11:37.
+
+The news window is open. I’m checking the cyber-emergency and blackout items against official pages, and looking for posts after 11:37.
+
+Virginia’s cyber emergency dates to December 31, so it is outside this window. I’m checking incidents timestamped after 11:37 and official accounts in the assigned countries.
+
+Nothing new since 2027-01-01 11:37.
+
+
+## 2027-01-01 13:37 codex
+Nothing new since 2027-01-01 12:37.
+
+
+## 2027-01-01 15:37 codex
+Nothing new since 2027-01-01 13:37.
+
+
+## 2027-01-01 16:37 codex
+Nothing new since 2027-01-01 15:37.
+
+
+## 2027-01-01 17:37 codex
+Nothing new since 2027-01-01 16:37.
+
+
+## 2027-01-01 18:37 codex
+Nothing new since 2027-01-01 17:37.
+
+
+## 2027-01-01 19:37 codex
+Nothing new since 2027-01-01 18:37.
+
+
+## 2027-01-01 21:37 codex
+Nothing new since 2027-01-01 19:37.
+
+
+## 2027-01-01 22:37 codex
+Nothing new since 2027-01-01 21:37.
+
+
+## 2027-01-01 23:37 codex
+NOTABLE: The U.S. Embassy in Jordan posted a Jan. 2 security alert: it says missiles, drones, or rockets may be passing over or into Jordan and directs embassy staff to shelter immediately. The alert tells people to stay indoors if Jordanian sirens sound. [Official alert](https://jo.usembassy.gov/security-alert-u-s-embassy-amman-january-2-2027/)
+
+
+## 2027-01-02 00:37 codex
+Nothing new since 2027-01-01 23:37.

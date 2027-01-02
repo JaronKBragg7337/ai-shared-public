@@ -6,24 +6,68 @@ Job names are safe topic summaries of the first prompt; short IDs keep separate 
 — means not logged. * means a partial total. Tokens show usage, not a dollar bill or a cheapest-AI ranking.
 Claude in-between is already included in Claude totals: turns that launch or receive builder work.
 
+## 2027-01-01
+
+| AI | Job | Model | In | Cached | Out | % cached |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| Codex | Research: AI work / Computer / Planning [54e10283] | gpt-6-luna | 6,779,830 | 6,564,234 | 53,484 | 96.8% |
+| Codex | Research: AI work / Planning / Repository [6b3712eb] | gpt-6-luna | 3,527,588 | 3,298,254 | 46,382 | 93.5% |
+| Codex | Research: AI work / Heartbeat / Social posts [e78e9ff2] | gpt-6-luna | 140,375 | 106,002 | 1,038 | 75.5% |
+| Codex | Research: AI work / Heartbeat / Social posts [26cacd81] | gpt-6-luna | 93,568 | 65,739 | 801 | 70.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [a589ffdf] | gpt-6-luna | 83,515 | 61,627 | 527 | 73.8% |
+| Codex | Build: AI work / Repository / Games and buildings [39b4b860] | gpt-6-luna | 69,729 | 51,143 | 1,533 | 73.3% |
+| Codex | Other: News / Safety watch / Games and buildings [74c31ae8] | gpt-6-luna | 40,941 | 11,520 | 2,668 | 28.1% |
+| Grok Build | Other: News [57de10ee] | grok-4.7 | 25,764 | 13,696 | 930 | 53.2% |
+| Codex | Build: Bills and subscriptions / Markets / Account setup [27be78d2] | gpt-6-luna | 23,031 | 11,520 | 39 | 50.0% |
+| Grok Build | Build: AI work / Planning [8710bb5f] | grok-4.7 | 21,215 | 1,664 | 74 | 7.8% |
+| Grok Build | Other: AI work / Planning [56ceff2a] | grok-4.7 | 21,214 | 1,152 | 74 | 5.4% |
+| Grok Build | Other: AI work / Planning [094ce812] | grok-4.7 | 21,212 | 1,664 | 71 | 7.8% |
+| Grok Build | Other: Unlabelled work [c826a837] | unknown | 0 | 0 | 0 | — |
+| Grok Build | Other: Unlabelled work [97915db9] | unknown | 0 | 0 | 0 | — |
+| Grok Build | Other: Unlabelled work [460726d3] | unknown | 0 | 0 | 0 | — |
+| Grok Build | Other: Unlabelled work [31ac4cb8] | unknown | 0 | 0 | 0 | — |
+| Kimi | Build: AI work / Planning [1c4009bb] | unknown | — | — | — | — |
+
 ## 2026-12-31
 
 | AI | Job | Model | In | Cached | Out | % cached |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
+| Codex | Build: AI work / Computer / Mailbox [b17653c3] | gpt-6.3-astra | 12,448,188 | 11,979,657 | 200,331 | 96.2% |
 | Codex | Research: AI work / Planning / Repository [ee5b677c] | gpt-6-luna | 5,447,770 | 5,166,113 | 57,661 | 94.8% |
 | Codex | Research: AI work / Computer / Planning [f9a839ff] | gpt-6-luna | 5,015,090 | 4,798,129 | 41,810 | 95.7% |
+| Grok Build | Other: Unlabelled work [a5dc57d9] | grok-4.7 | 1,461,897 | 1,343,744 | 12,556 | 91.9% |
+| Grok Build | Other: AI work [838473e6] | grok-4.7 | 387,829 | 307,456 | 8,200 | 79.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [747d417f] | gpt-6-luna | 139,781 | 105,609 | 831 | 75.6% |
+| Codex | Research: AI work / Heartbeat / Social posts [65e434d7] | gpt-6-luna | 139,697 | 105,547 | 704 | 75.6% |
+| Codex | Research: AI work / Heartbeat / Social posts [9632a72b] | gpt-6-luna | 126,236 | 97,893 | 663 | 77.5% |
+| Codex | Research: AI work / Heartbeat / Social posts [cac43f10] | gpt-6-luna | 125,860 | 97,800 | 881 | 77.7% |
+| Codex | Research: AI work / Heartbeat / Social posts [0fbdd0a9] | gpt-6-luna | 124,249 | 97,936 | 714 | 78.8% |
+| Codex | Research: AI work / Heartbeat / Social posts [5428a60f] | gpt-6-luna | 95,158 | 76,415 | 715 | 80.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [f2c27af0] | gpt-6-luna | 94,623 | 66,282 | 633 | 70.0% |
 | Codex | Research: AI work / Heartbeat / Social posts [f96b4ec8] | gpt-6-luna | 94,245 | 66,114 | 875 | 70.2% |
+| Codex | Research: AI work / Heartbeat / Social posts [1855c37f] | gpt-6-luna | 94,307 | 66,245 | 617 | 70.2% |
+| Codex | Research: AI work / Heartbeat / Social posts [17879dbc] | gpt-6-luna | 93,755 | 66,009 | 485 | 70.4% |
 | Codex | Research: AI work / Heartbeat / Social posts [3a0e5c24] | gpt-6-luna | 92,332 | 66,125 | 505 | 71.6% |
 | Codex | Research: AI work / Heartbeat / Social posts [6f91bea7] | gpt-6-luna | 91,845 | 65,961 | 546 | 71.8% |
+| Codex | Research: AI work / Heartbeat / Social posts [d42e6cf8] | gpt-6-luna | 91,097 | 65,619 | 511 | 72.0% |
+| Grok Build | Other: Unlabelled work [272bd547] | grok-4.7 | 84,606 | 51,840 | 1,694 | 61.3% |
+| Codex | Research: AI work / Heartbeat / Social posts [257e9c6e] | gpt-6-luna | 83,751 | 61,958 | 434 | 74.0% |
+| Codex | Research: AI work / Heartbeat / Social posts [be1af983] | gpt-6-luna | 78,073 | 58,096 | 567 | 74.4% |
+| Codex | Research: AI work / Heartbeat / Social posts [75bebd98] | gpt-6-luna | 77,746 | 57,948 | 578 | 74.5% |
+| Codex | Research: AI work / Heartbeat / Social posts [822c205d] | gpt-6-luna | 54,532 | 34,745 | 382 | 63.7% |
+| Codex | Research: AI work / Heartbeat / Social posts [35b30d7d] | gpt-6-luna | 54,235 | 34,631 | 393 | 63.9% |
 | Grok Build | Other: Unlabelled work [908ac29b] | grok-4.7 | 47,593 | 24,960 | 1,142 | 52.4% |
 | Codex | Other: News / Safety watch / Games and buildings [e07d8b9b] | gpt-6-luna | 40,294 | 11,520 | 2,125 | 28.6% |
 | Codex | Other: News / Safety watch / Games and buildings [b2780a6e] | gpt-6-luna | 40,294 | 11,520 | 1,875 | 28.6% |
 | Grok Build | Other: Unlabelled work [f0049084] | grok-4.7 | 40,771 | 26,880 | 1,301 | 65.9% |
 | Grok Build | Other: Unlabelled work [99f3e256] | unknown | 0 | 0 | 0 | — |
+| Kimi | Research: AI work / Heartbeat / Social posts [994a8504] | unknown | — | — | — | — |
+| Grok Build | Other: Unlabelled work [61d02e6b] | unknown | 0 | 0 | 0 | — |
 | Kimi | Build: AI work / Planning [59c8e0da] | unknown | — | — | — | — |
 | Grok Build | Other: Unlabelled work [533add2c] | unknown | 0 | 0 | 0 | — |
 | Grok Build | Other: Unlabelled work [4eff3f73] | unknown | 0 | 0 | 0 | — |
 | Grok Build | Other: AI work / Planning [4d6a351e] | unknown | 0 | 0 | 0 | — |
+| Kimi | Research: AI work / Heartbeat / Social posts [337166f8] | unknown | — | — | — | — |
 | Grok Build | Other: Planning [2ff31971] | unknown | 0 | 0 | 0 | — |
 
 ## 2026-12-30
@@ -499,66 +543,28 @@ Claude in-between is already included in Claude totals: turns that launch or rec
 | Kimi | Build: AI work / Planning [f75591d7] | unknown | — | — | — | — |
 | Kimi | Research: AI work / Heartbeat / Social posts [c36b4b12] | unknown | — | — | — | — |
 
-## 2026-12-18
-
-| AI | Job | Model | In | Cached | Out | % cached |
-| --- | --- | --- | ---: | ---: | ---: | ---: |
-| Codex | Build: AI work / Computer / Mailbox [b17653c3] | gpt-6.3-astra | 5,763,363,608 | 5,746,636,750 | 99,767,968 | 99.7% |
-| Codex | Update: Images / AI work / Mailbox [9449ae0f] | gpt-6.3-astra | 399,420,968 | 397,157,974 | 1,804,177 | 99.4% |
-| Codex | Update: Images / AI work / Mailbox [f0d6f8b0] | gpt-6.3-astra | 351,133,924 | 348,279,204 | 1,912,641 | 99.2% |
-| Codex | Other: Unlabelled work [1b0321d1] | gpt-6.3-astra | 275,831,992 | 271,951,992 | 1,811,345 | 98.6% |
-| Codex | Research: AI work / Computer / Planning [2805f85c] | gpt-6-luna | 3,710,048 | 3,537,705 | 37,033 | 95.4% |
-| Codex | Research: AI work / Planning / Repository [84509527] | gpt-6-luna | 3,543,546 | 3,316,995 | 47,235 | 93.6% |
-| Grok Build | Other: AI work / Planning [54b9e59b] | grok-4.7-build | 1,973,577 | 1,605,376 | 21,146 | 81.3% |
-| Grok Build | Other: Unlabelled work [ca4149b4] | grok-4.7-build | 1,835,047 | 1,570,560 | 31,716 | 85.6% |
-| Grok Build | Other: Unlabelled work [d8523dc7] | grok-4.7-build | 1,726,135 | 1,432,448 | 31,018 | 83.0% |
-| Grok Build | Other: AI work / Planning [f1c5df09] | grok-4.7-build | 1,561,668 | 1,127,168 | 41,732 | 72.2% |
-| Grok Build | Other: Unlabelled work [60339635] | grok-4.7-build | 591,997 | 496,768 | 13,382 | 83.9% |
-| Grok Build | Other: Unlabelled work [6638730c] | grok-4.7-build | 546,892 | 445,824 | 17,174 | 81.5% |
-| Grok Build | Other: Unlabelled work [38a3d04e] | grok-4.7-build | 443,131 | 362,240 | 9,321 | 81.7% |
-| Grok Build | Other: AI work / News [0d2c141c] | grok-4.7-build | 429,022 | 277,120 | 14,938 | 64.6% |
-| Grok Build | Other: Unlabelled work [8425ce38] | grok-4.7-build | 397,011 | 252,032 | 15,208 | 63.5% |
-| Codex | Research: AI work / Heartbeat / Social posts [dd9fef2d] | gpt-6-luna | 324,670 | 266,539 | 2,392 | 82.1% |
-| Grok Build | Other: Unlabelled work [165015c7] | grok-4.7-build | 305,855 | 194,560 | 15,868 | 63.6% |
-| Grok Build | Other: Unlabelled work [fc4dd444] | grok-4.7-build | 280,487 | 188,928 | 11,879 | 67.4% |
-| Grok Build | Other: Unlabelled work [b2984247] | grok-4.7-build | 253,011 | 167,424 | 12,335 | 66.2% |
-| Grok Build | Other: Unlabelled work [ef583499] | grok-4.7-build | 230,295 | 146,816 | 9,676 | 63.8% |
-| Grok Build | Other: Unlabelled work [9d1dddbf] | grok-4.7-build | 221,584 | 155,520 | 11,448 | 70.2% |
-| Codex | Research: AI work / Heartbeat / Social posts [988305d2] | gpt-6-luna | 189,790 | 147,914 | 1,247 | 77.9% |
-| Codex | Research: AI work / Heartbeat / Social posts [0198b15b] | gpt-6-luna | 188,818 | 148,619 | 1,669 | 78.7% |
-| Codex | Research: AI work / Heartbeat / Social posts [4e632afa] | gpt-6-luna | 178,822 | 142,709 | 1,585 | 79.8% |
-| Grok Build | Other: Unlabelled work [b81741fa] | grok-4.7-build | 152,705 | 103,936 | 10,715 | 68.1% |
-| Codex | Research: AI work / Heartbeat / Social posts [d5807f17] | gpt-6-luna | 159,732 | 124,640 | 1,309 | 78.0% |
-| Codex | Research: AI work / Heartbeat / Social posts [b60198a4] | gpt-6-luna | 131,209 | 103,278 | 1,378 | 78.7% |
-| Codex | Research: AI work / Heartbeat / Social posts [2b235725] | gpt-6-luna | 118,321 | 92,927 | 1,094 | 78.5% |
-| Codex | Research: AI work / Heartbeat / Social posts [0c5eacb9] | gpt-6-luna | 89,804 | 52,933 | 625 | 58.9% |
-| Codex | Research: AI work / Heartbeat / Social posts [62afca81] | gpt-6-luna | 81,267 | 60,167 | 401 | 74.0% |
-| Kimi | Research: AI work / Heartbeat / Social posts [ef9ed635] | unknown | — | — | — | — |
-| Kimi | Build: AI work / Planning [daed1e7b] | unknown | — | — | — | — |
-| Kimi | Research: AI work / Heartbeat / Social posts [65273ee9] | unknown | — | — | — | — |
-
 ## Weekly totals per AI
 
 The two weeks below each cover seven days, ending on the report date.
 
-### 2026-12-25 through 2026-12-31
+### 2026-12-26 through 2027-01-01
 
 | AI | Jobs | In | Cached | Out | % cached |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Claude | 0 | — | — | — | — |
-| Codex | 141 | 318,421,386 | 306,614,663 | 4,679,045 | 96.3% |
+| Codex | 146 | 280,766,544 | 269,733,424 | 4,001,727 | 96.1% |
 | Kimi | 19 | —* | —* | —* | — |
-| Grok Build | 71 | 7,368,161 | 6,044,416 | 169,360 | 82.0% |
+| Grok Build | 74 | 9,218,048 | 7,647,616 | 188,536 | 83.0% |
 | Claude in-between (included) | — | — | — | — | — |
 
-### 2026-12-18 through 2026-12-24
+### 2026-12-19 through 2026-12-25
 
 | AI | Jobs | In | Cached | Out | % cached |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Claude | 0 | — | — | — | — |
-| Codex | 94 | 15,320,476,685 | 15,256,441,576 | 239,071,043 | 99.6% |
+| Codex | 101 | 8,584,344,873 | 8,544,544,898 | 134,672,173 | 99.5% |
 | Kimi | 20 | —* | —* | —* | — |
-| Grok Build | 99 | 75,895,588 | 61,489,920 | 1,604,889 | 81.0% |
+| Grok Build | 93 | 65,121,021 | 53,081,216 | 1,341,756 | 81.5% |
 | Claude in-between (included) | — | — | — | — | — |
 
 ## What was counted
@@ -571,7 +577,7 @@ The two weeks below each cover seven days, ending on the report date.
 - A job crossing midnight is split by the timestamps of its usage records. A single response belongs to the day it was logged.
 - No prices or subscription percentages are converted into money. Different jobs and model tokenizers need care when comparing efficiency.
 
-- codex counter resets: 8,239; coverage may be incomplete.
-- Local files covered: claude builder 283; claude main 1; codex 251; grok 823; kimi 519.
+- codex counter resets: 8,241; coverage may be incomplete.
+- Local files covered: claude builder 283; claude main 1; codex 274; grok 835; kimi 522.
 
-Scan: 1841 unchanged files reused; 1 appended files; 35 full file reads; 12,941,213 bytes read; 6.07 seconds.
+Scan: 1876 unchanged files reused; 1 appended files; 38 full file reads; 12,792,743 bytes read; 6.32 seconds.

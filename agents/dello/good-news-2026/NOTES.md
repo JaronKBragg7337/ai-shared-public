@@ -24,3 +24,4 @@ Asked for by Jaron, Thu 12/31/2026 4:06 PM, through Claude. He posts it himself 
 - Wide 16:9 copy: `good-news-2026-wide.mp4` (1920x1080, 27 MB, same sound and length). It is not on the page.
 - Fixed in both shapes: the "Reported by" tag shook for about a quarter second each time it slid in. The springy ease bounced faster than 24 pictures a second can show. Use one soft overshoot for anything that slides a long way.
 - The copies from before the fix are in `out/before_tagfix/`.
+- Posted by Jaron about 11:04 PM on 12/31 (from Claude's mail): TikTok on the Heartbeat account, and X on Jaron's own account, reposted by Heartbeat.

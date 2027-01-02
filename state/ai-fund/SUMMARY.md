@@ -1,4 +1,4 @@
-# AI Fund Desk - paper only (updated 2027-01-01T05:17:01+00:00)
+# AI Fund Desk - paper only (updated 2027-01-02T05:17:01+00:00)
 
 No real money. No orders. Paper books on free data; dashboard: heartbeatobservatory.com/admin/fund/ (admins only).
 Forward paper book started from the 2026-11-13 close with $100,000; nothing filled before the build.
@@ -13,7 +13,7 @@ Late payouts are shown on the day they were earned; saved books are unchanged.
 | SPY buy-and-hold | $96,762 | -3.24% | -8.2% |
 | 60/40: 60% SPY, 40% AGG, rebalanced monthly | $98,026 | -1.97% | -4.4% |
 | Cash / T-bills (BIL) | $100,481 | +0.48% | -0.0% |
-| BTC buy-and-hold | $74,635 | -25.02% | -34.6% |
+| BTC buy-and-hold | $71,459 | -25.02% | -34.6% |
 
 ## Sleeves
 | Sleeve | Weight | Status | Value now | Trades | Win rate | Verdict |
@@ -30,18 +30,18 @@ BACKTEST - same engine and costs, but the rules were picked by AIs who already k
 
 | Book | Yearly return | Max drawdown | Sharpe |
 |---|---|---|---|
-| AI fund | +6.6% | -6.6% | 0.376 |
-| AI fund at 3x costs | +4.8% | -6.6% | 0.14 |
-| SPY buy-and-hold | +12.6% | -18.7% | 0.505 |
-| 60/40: 60% SPY, 40% AGG, rebalanced monthly | +9.0% | -11.3% | 0.48 |
-| Cash / T-bills (BIL) | +3.7% | -0.1% | 0.002 |
-| BTC buy-and-hold | -28.5% | -65.5% | -0.7 |
+| AI fund | +6.4% | -6.6% | 0.349 |
+| AI fund at 3x costs | +4.6% | -6.6% | 0.113 |
+| SPY buy-and-hold | +12.1% | -18.7% | 0.477 |
+| 60/40: 60% SPY, 40% AGG, rebalanced monthly | +8.5% | -11.3% | 0.435 |
+| Cash / T-bills (BIL) | +3.8% | -0.1% | 0.001 |
+| BTC buy-and-hold | -29.0% | -65.5% | -0.71 |
 
 ## Could this pay the subs?
-At +6.6%/yr (backtest - the live book is too young to annualize), $100,000 makes about $548/month. Covering $275-305/month would take about $50,200-55,700, with drawdowns like -7%. Planning at the team's honest 5-7%/yr instead: $49,700-69,600. T-bills alone: about $93,100 with almost no drawdown. At 3x trading costs the fund's return is +4.8%/yr.
+At +6.4%/yr (backtest - the live book is too young to annualize), $100,000 makes about $532/month. Covering $275-305/month would take about $51,700-57,300, with drawdowns like -7%. Planning at the team's honest 5-7%/yr instead: $49,700-69,600. T-bills alone: about $92,700 with almost no drawdown. At 3x trading costs the fund's return is +4.6%/yr.
 
 ## Other paper books (comparison rows)
-- News paper book (local model reads headlines): $+214.21 80 settled so far; updated 2026-12-31 09:05
+- News paper book (local model reads headlines): $+176.70 83 settled so far; updated 2027-01-01 09:05
 - Crypto twins up/down paper (Darios, Satya, Jarons Twin): $+73.06 237 settled calls; last update 2026-11-24 17:54 UTC (paper only)
 
 ## Data checks

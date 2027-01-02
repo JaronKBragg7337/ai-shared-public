@@ -1,0 +1,1103 @@
+{
+ "date": "2027-01-01",
+ "words": 1373,
+ "segments": [
+  {
+   "id": "open",
+   "part": "open",
+   "town": null,
+   "title": "Hello and happy new year",
+   "kicker": "Friday, January first",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Hello, and happy new year. It's Friday, January first, twenty twenty-seven. I'm Nora, and this is Near and Far."
+    },
+    {
+     "who": "miles",
+     "text": "And I'm Miles. Today we have a year of rain in Austin, a dinosaur that turned out to be several, and a brand new national park."
+    },
+    {
+     "who": "nora",
+     "text": "Plus news from Wabash, Fort Wayne and Clinton. A fresh calendar, and we're already filling it up."
+    }
+   ],
+   "screen": [
+    {
+     "at": 1,
+     "kind": "facts",
+     "title": "Coming up",
+     "points": [
+      "A year of Austin rain",
+      "Velociraptor surprise",
+      "A new national park",
+      "News from four towns"
+     ],
+     "src": ""
+    }
+   ],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "calendar",
+     "earthglobe"
+    ],
+    "extra": "sparkle",
+    "ground": "bare"
+   },
+   "sources": [],
+   "facts": []
+  },
+  {
+   "id": "weather",
+   "part": "weather",
+   "town": null,
+   "title": "New Year's Day weather",
+   "kicker": "National Weather Service",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, the National Weather Service expects clouds to give way to mostly sunny skies today, with a high near forty-five and a low tonight around twenty-eight."
+    },
+    {
+     "who": "miles",
+     "text": "Wabash follows the same pattern. Clouds first, then mostly sunny, with a high near forty-six and a low around thirty tonight."
+    },
+    {
+     "who": "nora",
+     "text": "Clinton stays mostly cloudy, with a high near forty-eight. Tonight the clouds increase, and the low is about thirty-five."
+    },
+    {
+     "who": "miles",
+     "text": "Austin is the warm one. Some patchy fog early, then gradual clearing, and a high near seventy-eight. Tonight it only drops to about sixty-five."
+    },
+    {
+     "who": "nora",
+     "text": "Looking ahead, rain is likely on Monday in all three Indiana towns. Austin has a strong chance of showers on Sunday morning, and maybe a thunderstorm."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "weather",
+     "day": "Today",
+     "towns": [
+      {
+       "name": "Fort Wayne",
+       "state": "IN",
+       "hi": 45,
+       "lo": 28,
+       "sky": "partly",
+       "words": "Clearing later"
+      },
+      {
+       "name": "Wabash",
+       "state": "IN",
+       "hi": 46,
+       "lo": 30,
+       "sky": "partly",
+       "words": "Clearing later"
+      },
+      {
+       "name": "Clinton",
+       "state": "IN",
+       "hi": 48,
+       "lo": 35,
+       "sky": "cloud",
+       "words": "Mostly cloudy"
+      },
+      {
+       "name": "Austin",
+       "state": "TX",
+       "hi": 78,
+       "lo": 65,
+       "sky": "partly",
+       "words": "Fog, then clear"
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Looking ahead",
+     "points": [
+      "Indiana: rain likely Monday",
+      "Austin: showers Sunday"
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=41.0793&lon=-85.1394",
+     "title": "Fort Wayne forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=40.7978&lon=-85.8206",
+     "title": "Wabash forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=39.6567&lon=-87.3981",
+     "title": "Clinton forecast"
+    },
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431",
+     "title": "Austin forecast"
+    }
+   ],
+   "facts": [
+    "Fort Wayne: high 45, cloudy then mostly sunny, low 28 tonight (NWS Fort Wayne point)",
+    "Wabash: high 46, cloudy then mostly sunny, low 30 tonight (NWS Wabash point)",
+    "Clinton: high 48, mostly cloudy, increasing clouds, low 35 (NWS Clinton point)",
+    "Austin: patchy fog, gradual clearing, high 78, low 65 (NWS Austin point)",
+    "Monday rain: Fort Wayne 70%, Wabash 80%, Clinton 90% (NWS)",
+    "Austin Sunday showers 90%, possible thunderstorm (NWS)"
+   ]
+  },
+  {
+   "id": "austin",
+   "part": "near",
+   "town": "Austin",
+   "title": "Austin's year in rain",
+   "kicker": "Camp Mabry records",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "We start in Austin, where the rain totals for twenty twenty-six are in. The National Weather Service measured thirty-two point nine inches at Camp Mabry, the city's long-running weather station."
+    },
+    {
+     "who": "nora",
+     "text": "Is that a lot for Austin?"
+    },
+    {
+     "who": "miles",
+     "text": "It's a bit short. A normal year there is about thirty-six and a quarter inches, so twenty twenty-six came in more than three inches under."
+    },
+    {
+     "who": "nora",
+     "text": "Still, it was much wetter than the year before, which had just under twenty-six inches."
+    },
+    {
+     "who": "miles",
+     "text": "December was especially dry, with less than half an inch. Normal is closer to two and three quarters."
+    }
+   ],
+   "screen": [
+    {
+     "at": 2,
+     "kind": "compare",
+     "title": "Rain at Camp Mabry",
+     "unit": "inches",
+     "items": [
+      {
+       "label": "2025",
+       "value": 25.94
+      },
+      {
+       "label": "2026",
+       "value": 32.9
+      },
+      {
+       "label": "Normal year",
+       "value": 36.25
+      }
+     ],
+     "src": "National Weather Service"
+    },
+    {
+     "at": 4,
+     "kind": "number",
+     "big": "0.49 in",
+     "small": "December rain at Camp Mabry",
+     "say": "half",
+     "src": "National Weather Service"
+    }
+   ],
+   "picture": {
+    "place": "neighborhood",
+    "things": [
+     "raincloud",
+     "umbrella"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=ATT",
+     "title": "Climatological Report (Daily), NWS Austin/San Antonio"
+    }
+   ],
+   "facts": [
+    "2026 precipitation at Camp Mabry through Dec 31: 32.90 in (NWS report, Jan 1)",
+    "Normal annual 36.25 in, departure -3.35 (NWS)",
+    "Previous year 25.94 in (NWS)",
+    "December 0.49 in, normal 2.72 in (NWS)",
+    "Camp Mabry climate record begins 1897 (NWS)"
+   ]
+  },
+  {
+   "id": "fortwayne",
+   "part": "near",
+   "town": "Fort Wayne",
+   "title": "New desks on the way",
+   "kicker": "Fort Wayne Community Schools",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Fort Wayne, five middle schools are due for new classroom furniture this summer. The Journal Gazette reports it's about a two million dollar project for Fort Wayne Community Schools."
+    },
+    {
+     "who": "miles",
+     "text": "Which schools?"
+    },
+    {
+     "who": "nora",
+     "text": "Kekionga, Lakeside, Lane, Memorial Park and Portage. Memorial Park won't replace everything, since it got new furniture about five years ago."
+    },
+    {
+     "who": "miles",
+     "text": "Five other middle schools got theirs last summer. A district leader said full replacements hadn't happened in thirty to forty years."
+    },
+    {
+     "who": "miles",
+     "text": "The district's aim is to have matching furniture across all its middle schools."
+    },
+    {
+     "who": "nora",
+     "text": "So some of the old chairs may have seen more history lessons than anyone can count."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "$2 million",
+     "small": "New furniture for five middle schools",
+     "say": "two",
+     "src": "Journal Gazette"
+    },
+    {
+     "at": 3,
+     "kind": "timeline",
+     "title": "Furniture rounds",
+     "points": [
+      {
+       "when": "2026",
+       "what": "Five middle schools done"
+      },
+      {
+       "when": "2027",
+       "what": "Five more due in summer"
+      }
+     ],
+     "src": "Journal Gazette"
+    }
+   ],
+   "picture": {
+    "place": "classroom",
+    "things": [
+     "school",
+     "pencils",
+     "books"
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Journal Gazette",
+     "url": "https://www.journalgazette.net/local/schools/fort-wayne-community-schools-advances-2-million-furniture-upgrade/article_7e8c2a57-85a9-43b5-9193-411e019c4c67.html",
+     "title": "Fort Wayne Community Schools advances $2 million furniture upgrade"
+    }
+   ],
+   "facts": [
+    "$2 million ($1.95M) furniture for five middle schools, summer 2027 (Journal Gazette)",
+    "Schools: Kekionga, Lakeside, Lane, Memorial Park, Portage (Journal Gazette)",
+    "Memorial Park not full replacement; new furniture about five years ago (Journal Gazette)",
+    "Five other middle schools upgraded last summer (Journal Gazette)",
+    "Facilities director told board earlier: no full replacements in 30 to 40 years (Journal Gazette)"
+   ]
+  },
+  {
+   "id": "wabash",
+   "part": "near",
+   "town": "Wabash",
+   "title": "Bridges made of bricks",
+   "kicker": "North Manchester library",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "In Wabash County, the North Manchester Public Library has an engineering challenge on Monday at four in the afternoon. Its Lego League will learn about amazing bridges, then design their own."
+    },
+    {
+     "who": "nora",
+     "text": "It's the library's first Lego League of the new year. Builders pick a problem, like distance or a tricky site, and try to solve it. It's free, and there's no sign-up."
+    },
+    {
+     "who": "miles",
+     "text": "There's more on January twelfth. A program called Micro-Safari teaches people to use the library's microscopes, for ages nine and up."
+    },
+    {
+     "who": "nora",
+     "text": "Then they explore the library up close. A safari where nobody needs sunscreen."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "Lego bridge challenge",
+     "points": [
+      "Monday, January 4",
+      "4 to 5 p.m.",
+      "Free, no sign-up"
+     ],
+     "src": "Visit Wabash County"
+    },
+    {
+     "at": 2,
+     "kind": "facts",
+     "title": "Micro-Safari",
+     "points": [
+      "Tuesday, January 12",
+      "4 to 5 p.m.",
+      "Ages 9 and up"
+     ],
+     "src": "Visit Wabash County"
+    }
+   ],
+   "picture": {
+    "place": "library",
+    "things": [
+     "bridge",
+     "microscope"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/lego-league-stem-challenges-bridges/",
+     "title": "Lego League: STEM Challenges - Bridges"
+    },
+    {
+     "name": "Visit Wabash County",
+     "url": "https://visitwabashcounty.com/event/lab-rats-micro-safari/",
+     "title": "Lab Rats: Micro-Safari"
+    }
+   ],
+   "facts": [
+    "Lego League bridges, Jan 4, 4-5 pm, North Manchester Public Library, free, no registration (Visit Wabash County)",
+    "Challenges involve distance, site conditions, use (Visit Wabash County)",
+    "Micro-Safari Jan 12, 4-5 pm, microscopes, ages 9+, free (Visit Wabash County)",
+    "North Manchester address <address>, IN (Visit Wabash County)"
+   ]
+  },
+  {
+   "id": "clinton",
+   "part": "near",
+   "town": "Clinton",
+   "title": "A trail reaches further",
+   "kicker": "Vermillion County",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "In Vermillion County, a walking and biking project has a new boost. The Commercial-News reports that the county's community foundation gave the Vermillion Trails Alliance a four thousand dollar grant."
+    },
+    {
+     "who": "miles",
+     "text": "What is it for?"
+    },
+    {
+     "who": "nora",
+     "text": "A bigger plan to build a bridge over Little Raccoon Creek at Hillsdale, where the B and O Trail now stops."
+    },
+    {
+     "who": "miles",
+     "text": "So the trail could continue on the other side?"
+    },
+    {
+     "who": "nora",
+     "text": "That's the goal. The trail starts in Montezuma and crosses the Wabash River. The new link would add a way in from Vermillion County, including for emergency crews."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "$4,000",
+     "small": "Grant to the Vermillion Trails Alliance",
+     "say": "four",
+     "src": "Commercial-News"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "What the link adds",
+     "points": [
+      "A Vermillion County entrance",
+      "A future trailhead park",
+      "Easier upkeep"
+     ],
+     "src": "Commercial-News"
+    }
+   ],
+   "picture": {
+    "place": "forest",
+    "things": [
+     "bridge",
+     "bicycle",
+     "tree"
+    ]
+   },
+   "sources": [
+    {
+     "name": "Commercial-News, via Yahoo",
+     "url": "https://www.yahoo.com/news/articles/vermillion-county-foundation-awards-grant-201600607.html",
+     "title": "Vermillion County Foundation awards grant to Vermillion Trails Alliance"
+    }
+   ],
+   "facts": [
+    "$4,000 grant from Vermillion County Community Foundation (Commercial-News)",
+    "Bridge across Little Raccoon Creek at Hillsdale, Ind., where B&O Trail ends (Commercial-News)",
+    "Trail begins in Montezuma, crosses Wabash River (Commercial-News)",
+    "Adds Vermillion County access, trailhead park, maintenance, emergency access (Commercial-News)"
+   ]
+  },
+  {
+   "id": "good",
+   "part": "good",
+   "town": null,
+   "title": "Georgia's first national park",
+   "kicker": "Ocmulgee Mounds, Macon",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Our good news comes from Macon, Georgia. Ocmulgee Mounds is now a national park, the first one in that state."
+    },
+    {
+     "who": "nora",
+     "text": "The President signed the law on Wednesday. Before that, it passed the Senate with no one objecting."
+    },
+    {
+     "who": "miles",
+     "text": "What's there?"
+    },
+    {
+     "who": "nora",
+     "text": "Large earth mounds, and a very long human story. The Interior Secretary says the land preserves over twelve thousand years of continuous human history."
+    },
+    {
+     "who": "miles",
+     "text": "It's part of the ancestral homeland of the Muscogee, or Creek, Nation. The law also moves some nearby land the Nation owns into trust, which means the federal government holds it for the tribe's benefit."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "Ocmulgee Mounds",
+     "points": [
+      "In Macon, Georgia",
+      "Georgia's first national park",
+      "Muscogee ancestral homeland"
+     ],
+     "src": "Atlanta News First"
+    },
+    {
+     "at": 3,
+     "kind": "number",
+     "big": "12,000+",
+     "small": "Years of continuous human history there",
+     "say": "twelve",
+     "src": "Interior Department"
+    }
+   ],
+   "picture": {
+    "place": "park",
+    "things": [
+     "tree",
+     "mappaper"
+    ],
+    "ground": "green"
+   },
+   "sources": [
+    {
+     "name": "Atlanta News First",
+     "url": "https://www.atlantanewsfirst.com/2026/12/30/ocmulgee-mounds-becomes-georgias-first-national-park/",
+     "title": "Ocmulgee Mounds becomes Georgia's first national park"
+    },
+    {
+     "name": "CBS News Atlanta",
+     "url": "https://www.cbsnews.com/atlanta/news/macons-ocmulgee-mounds-becomes-georgias-1st-national-park-after-trump-signs-bill/",
+     "title": "Macon's Ocmulgee Mounds becomes Georgia's 1st national park after Trump signs bill"
+    }
+   ],
+   "facts": [
+    "Macon site is Georgia's first national park (Atlanta News First, CBS)",
+    "President signed Wednesday Dec 30 (Atlanta News First)",
+    "Senate passed by unanimous consent (Atlanta News First)",
+    "Over 12,000 years of continuous human history, Interior Secretary quote (Atlanta News First)",
+    "Ancestral homeland of Muscogee (Creek) Nation; about 133 acres into federal trust (Atlanta News First)"
+   ]
+  },
+  {
+   "id": "science",
+   "part": "science",
+   "town": null,
+   "title": "One raptor becomes four",
+   "kicker": "Dinosaur fossils, Mongolia",
+   "status": "mixed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Our big science story stars Velociraptor. New research says fossils filed under that one species actually belong to four."
+    },
+    {
+     "who": "miles",
+     "text": "Four? Did someone dig up new bones?"
+    },
+    {
+     "who": "nora",
+     "text": "They mostly took a new look at old ones. Most came from the Gobi Desert in Mongolia, collected in the nineteen nineties. The team was led by the American Museum of Natural History and Stony Brook University."
+    },
+    {
+     "who": "miles",
+     "text": "Sorting species by bones sounds hard. A young animal can look very different from its parents."
+    },
+    {
+     "who": "nora",
+     "text": "That's the puzzle. So the researchers focused on features set very early in life, like where nerves and blood vessels pass through the skull, and how skull bones fit together."
+    },
+    {
+     "who": "miles",
+     "text": "Those stay steady as the animal grows?"
+    },
+    {
+     "who": "nora",
+     "text": "Their earlier work suggests so. Then they built an algorithm, which is a step-by-step computer method, and taught it how much living animals vary within a species."
+    },
+    {
+     "who": "miles",
+     "text": "So living animals act as the measuring stick for extinct ones."
+    },
+    {
+     "who": "nora",
+     "text": "Exactly. The lead author compares such mix-ups to calling lions, tigers and leopards one cat."
+    },
+    {
+     "who": "miles",
+     "text": "What don't we know yet?"
+    },
+    {
+     "who": "nora",
+     "text": "Whether other experts agree, and how many more dinosaurs are hiding this way. The team plans to test more of them."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "4 species",
+     "small": "Where scientists had counted one",
+     "say": "four",
+     "src": "ScienceDaily"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Clues in the skull",
+     "points": [
+      "Paths of nerves",
+      "Paths of blood vessels",
+      "How skull bones fit"
+     ],
+     "src": "ScienceDaily"
+    }
+   ],
+   "picture": {
+    "place": "desert",
+    "things": [
+     "dinosaur",
+     "fossil",
+     "magnifier"
+    ],
+    "ground": "dry"
+   },
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+     "title": "Velociraptor was hiding three new dinosaur species in plain sight"
+    }
+   ],
+   "facts": [
+    "Fossils once assigned to one species represent four (ScienceDaily)",
+    "Led by American Museum of Natural History and Stony Brook; published in PNAS Dec 7 (ScienceDaily)",
+    "Most specimens from Gobi Desert, Mongolia, 1990s expeditions (ScienceDaily)",
+    "Features: nerve and vessel locations, skull bone fit, formed in embryo (ScienceDaily)",
+    "Algorithm based on variation in living animals (ScienceDaily)",
+    "Lead author compares to lions, tigers, leopards (ScienceDaily)",
+    "Team plans to reassess other dinosaurs (ScienceDaily)",
+    "Whether others agree is not established (our note)"
+   ]
+  },
+  {
+   "id": "science2",
+   "part": "science",
+   "town": null,
+   "title": "Look up this January",
+   "kicker": "NASA skywatching tips",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "NASA has a sky list for January. Before sunrise on Sunday, look southeast for a thin crescent Moon, with bright Venus nearby."
+    },
+    {
+     "who": "nora",
+     "text": "Venus will be as far west of the Sun as it gets, which helps."
+    },
+    {
+     "who": "nora",
+     "text": "And meteors?"
+    },
+    {
+     "who": "miles",
+     "text": "The Quadrantid shower peaks between Sunday night and Monday. In the U.S., NASA suggests trying before dawn on Monday, somewhere dark. Give your eyes half an hour to adjust."
+    },
+    {
+     "who": "nora",
+     "text": "Clouds may have other plans."
+    },
+    {
+     "who": "miles",
+     "text": "Later, on January twenty-second, comes the closest full Moon of the year, often called a supermoon."
+    },
+    {
+     "who": "nora",
+     "text": "And from January twenty-third to twenty-fifth, telescope users can hunt for Comet Encke after sunset."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "timeline",
+     "title": "January sky",
+     "points": [
+      {
+       "when": "Jan. 3",
+       "what": "Venus near the Moon"
+      },
+      {
+       "when": "Jan. 4",
+       "what": "Meteors before dawn"
+      },
+      {
+       "when": "Jan. 22",
+       "what": "Supermoon"
+      },
+      {
+       "when": "Jan. 23",
+       "what": "Comet Encke, telescope"
+      }
+     ],
+     "src": "NASA"
+    }
+   ],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "moon",
+     "comet",
+     "telescope"
+    ]
+   },
+   "sources": [
+    {
+     "name": "NASA Science",
+     "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "title": "What's Up: January 2027 Skywatching Tips from NASA"
+    }
+   ],
+   "facts": [
+    "Jan 3 before sunrise, crescent Moon and Venus in southeast (NASA)",
+    "Quadrantids peak overnight Jan 3-4; try before dawn Jan 4 in U.S.; dark spot; half hour to adjust (NASA)",
+    "Jan 3 Venus at greatest western elongation (NASA)",
+    "Comet Encke Jan 23-25, low in west after sunset, telescope needed (NASA)",
+    "Jan 22 supermoon, closest full Moon of 2027 (NASA)"
+   ]
+  },
+  {
+   "id": "animals",
+   "part": "animals",
+   "town": null,
+   "title": "Baboons who like a challenge",
+   "kicker": "A study from France",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "Some baboons, it seems, like a challenge. In a study in France, twenty-two of them could play touchscreen games for food, whenever they liked."
+    },
+    {
+     "who": "miles",
+     "text": "Nobody made them play? Let me guess, they stuck with the easy tasks."
+    },
+    {
+     "who": "nora",
+     "text": "Mostly, yes. But two, named Mako and Lome, often chose harder ones, even with easier snacks available."
+    },
+    {
+     "who": "miles",
+     "text": "Learning for its own sake?"
+    },
+    {
+     "who": "nora",
+     "text": "Possibly. It fits the idea that learning can feel rewarding. Still, the researchers say it's a small, captive group, and comparisons with people are premature."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "number",
+     "big": "22",
+     "small": "Baboons in the touchscreen study",
+     "say": "twenty-two",
+     "src": "PLOS One study"
+    },
+    {
+     "at": 4,
+     "kind": "facts",
+     "title": "Still unknown",
+     "points": [
+      "Do wild baboons do this?",
+      "Do they notice progress?"
+     ],
+     "src": "ScienceDaily"
+    }
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "computer",
+     "brain",
+     "apple"
+    ]
+   },
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "title": "Scientists discover a surprisingly human trait in baboons"
+    }
+   ],
+   "facts": [
+    "22 baboons at a CNRS station in France; touchscreen tasks for food; free to come and go (ScienceDaily, PLOS One study)",
+    "Easiest task chosen about two thirds of the time (ScienceDaily)",
+    "Mako and Lome preferred harder tasks (ScienceDaily)",
+    "Small captive group; analogies with humans premature; progress tracking not established (ScienceDaily)"
+   ]
+  },
+  {
+   "id": "world",
+   "part": "world",
+   "town": null,
+   "title": "Lithuania takes the chair",
+   "kicker": "Council of the European Union",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Now to northern Europe. Today Lithuania, a country on the Baltic Sea, takes over the presidency of the Council of the European Union."
+    },
+    {
+     "who": "nora",
+     "text": "It's a job Lithuania last held more than thirteen years ago. The Council is where governments of the member countries meet to make decisions. The job of leading it changes every six months."
+    },
+    {
+     "who": "miles",
+     "text": "So Lithuania runs the meetings?"
+    },
+    {
+     "who": "nora",
+     "text": "Yes, through June. Public broadcaster L.R.T. says it's meant to act as a fair go-between, helping countries find agreement."
+    },
+    {
+     "who": "miles",
+     "text": "Its goals include security, a stronger economy, adding new members, and settling the Union's next seven-year budget. About thirty thousand delegates are expected."
+    },
+    {
+     "who": "nora",
+     "text": "Euronews adds that almost seventy percent of Lithuania's electricity now comes from renewable sources, and it wants to share what it has learned about energy."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "map",
+     "title": "Lithuania",
+     "pins": [
+      {
+       "label": "Vilnius",
+       "lat": 54.69,
+       "lon": 25.28
+      }
+     ],
+     "src": "LRT"
+    },
+    {
+     "at": 4,
+     "kind": "number",
+     "big": "30,000",
+     "small": "Delegates Lithuania expects to welcome",
+     "say": "thirty",
+     "src": "LRT"
+    }
+   ],
+   "picture": {
+    "place": "worldmap",
+    "things": [
+     "earthglobe",
+     "townhall"
+    ]
+   },
+   "sources": [
+    {
+     "name": "LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda",
+     "title": "EU security and Ukraine's accession to top Lithuania's 2027 presidency agenda"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe",
+     "title": "Security, competitiveness and Ukraine: Lithuania's agenda for Europe"
+    }
+   ],
+   "facts": [
+    "Lithuania holds Council presidency first half of 2027 (LRT, Euronews)",
+    "Rotates every six months; must act as impartial broker (LRT)",
+    "Lithuania last held it more than 13 years ago (LRT)",
+    "Almost 70% of electricity from renewables; wants to share energy experience (Euronews)",
+    "Priorities include security, competitiveness, enlargement, next seven-year budget (LRT, Euronews)",
+    "About 30,000 delegates expected (LRT)",
+    "Vilnius is the capital (Euronews)"
+   ]
+  },
+  {
+   "id": "check",
+   "part": "check",
+   "town": null,
+   "title": "Checking the rain",
+   "kicker": "How do we know?",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "How do we know Austin's rain total? We opened the National Weather Service climate report for Camp Mabry, issued early today."
+    },
+    {
+     "who": "miles",
+     "text": "It was issued at two in the morning, and it covers everything through December thirty-first, so the year is complete. It also lists the normal amount, based on nineteen ninety-one through twenty twenty."
+    },
+    {
+     "who": "nora",
+     "text": "The same report shows the total for the year before, which is how we could compare them."
+    },
+    {
+     "who": "miles",
+     "text": "One caution. This is one station. Other parts of Austin could have caught more rain or less."
+    },
+    {
+     "who": "nora",
+     "text": "As for corrections, we have none today."
+    }
+   ],
+   "screen": [
+    {
+     "at": 0,
+     "kind": "facts",
+     "title": "How we checked",
+     "points": [
+      "Weather Service daily report",
+      "Covers through December 31",
+      "One station, not whole city"
+     ],
+     "src": "National Weather Service"
+    }
+   ],
+   "picture": {
+    "place": "lab",
+    "things": [
+     "magnifier",
+     "raincloud"
+    ]
+   },
+   "sources": [
+    {
+     "name": "National Weather Service",
+     "url": "https://forecast.weather.gov/product.php?site=EWX&product=CLI&issuedby=ATT",
+     "title": "Climatological Report (Daily), NWS Austin/San Antonio"
+    }
+   ],
+   "facts": [
+    "Report issued 2 a.m. Jan 1, covers Dec 31 summary (NWS)",
+    "Normal period 1991 to 2020 (NWS)",
+    "Measurement is for Austin Camp Mabry only (NWS)"
+   ]
+  },
+  {
+   "id": "talk",
+   "part": "talk",
+   "town": null,
+   "title": "Easy or hard?",
+   "kicker": "Something to talk about",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "miles",
+     "text": "Here's our question for class or the dinner table. When you can pick an easy task or a hard one, what makes the hard one feel worth it?"
+    },
+    {
+     "who": "nora",
+     "text": "Think about a game, an instrument, or a recipe you kept trying. What kept you going?"
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "kitchen",
+    "things": [
+     "piano",
+     "book",
+     "bread"
+    ]
+   },
+   "sources": [],
+   "facts": []
+  },
+  {
+   "id": "close",
+   "part": "close",
+   "town": null,
+   "title": "Until next time",
+   "kicker": "Thanks for joining us",
+   "status": "observed",
+   "lines": [
+    {
+     "who": "nora",
+     "text": "That's our first show of the year. The links to our sources are on the page, so you can check them yourself."
+    },
+    {
+     "who": "miles",
+     "text": "One more thing. Nora and I are computer-made, and an A.I. helped write this show. The people, places and sources are real."
+    },
+    {
+     "who": "nora",
+     "text": "Enjoy your new year, and if you're out before dawn on Monday, look up. Goodbye."
+    },
+    {
+     "who": "miles",
+     "text": "Goodbye, everyone."
+    }
+   ],
+   "screen": [],
+   "picture": {
+    "place": "nightsky",
+    "things": [
+     "moon",
+     "earthglobe"
+    ],
+    "extra": "sparkle"
+   },
+   "sources": [],
+   "facts": []
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why do young and adult animals make fossil species hard to tell apart?",
+   "a": "Skeletons change a lot as animals grow, so differences may come from age rather than species."
+  },
+  {
+   "q": "How did Austin's 2026 rain at Camp Mabry compare with a normal year?",
+   "a": "It was 32.9 inches, a little more than three inches below the normal 36.25."
+  },
+  {
+   "q": "How often does the leadership of the Council of the European Union change?",
+   "a": "Every six months."
+  }
+ ],
+ "words_to_know": [
+  {
+   "word": "species",
+   "means": "A particular kind of living thing."
+  },
+  {
+   "word": "algorithm",
+   "means": "A step-by-step method a computer can follow."
+  },
+  {
+   "word": "crescent",
+   "means": "The thin, curved shape of the Moon when only a sliver is lit."
+  },
+  {
+   "word": "delegate",
+   "means": "A person sent to speak or act for a group."
+  },
+  {
+   "word": "trust land",
+   "means": "Land the federal government holds for the benefit of a tribe."
+  }
+ ],
+ "skipped": [
+  {
+   "item": "Allen County construction record",
+   "source": "WANE 15",
+   "why": "The page could not be opened."
+  },
+  {
+   "item": "Wabash County year in review",
+   "source": "Wabash Plain Dealer",
+   "why": "Behind a subscription wall, and it includes tornado damage and a death."
+  },
+  {
+   "item": "Rose Parade storm and tornado",
+   "source": "BBC and others",
+   "why": "Severe weather with damage; not suited to the show."
+  },
+  {
+   "item": "New Year's Eve safety and celebrations",
+   "source": "KXAN",
+   "why": "The night has passed."
+  },
+  {
+   "item": "Fortlandia at the Wildflower Center",
+   "source": "University of Texas calendar",
+   "why": "Austin's rain totals were the stronger story."
+  }
+ ],
+ "down": [],
+ "checked": {
+  "writer": "Claude Sonnet 5.6",
+  "teacher": "Codex (GPT-6 Luna)",
+  "cut": [],
+  "notes": [
+   {
+    "id": "world",
+    "line": 0,
+    "problem": "The line says Lithuania takes over the presidency on January 1, 2027. The LRT source says the presidency is in the first half of 2027 but does not give January 1 as the start date.",
+    "serious": false
+   }
+  ]
+ }
+}
